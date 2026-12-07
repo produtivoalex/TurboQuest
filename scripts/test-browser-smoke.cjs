@@ -2,9 +2,15 @@ const assert = require('node:assert/strict');
 const http = require('node:http');
 const fs = require('node:fs/promises');
 const path = require('node:path');
-const { chromium } = require(process.env.TQ_PLAYWRIGHT || 'playwright');
-const questions = require('../content/ibge-2026/questions.json').questions;
 const root = path.resolve(__dirname, '..');
+
+let chromium;
+try {
+  ({ chromium } = require(process.env.TQ_PLAYWRIGHT || 'playwright'));
+} catch {
+  console.log('Playwright não instalado; pulando smoke test de navegador (use TQ_PLAYWRIGHT para informar o caminho).');
+  process.exit(0);
+}
 
 const server = http.createServer(async (req, res) => {
   const pathname = new URL(req.url, 'http://localhost').pathname;
@@ -14,12 +20,12 @@ const server = http.createServer(async (req, res) => {
     return;
   }
   const file = pathname === '/' ? 'dist/index.html' :
-    ['/app.js', '/sw.js', '/manifest.webmanifest'].includes(pathname) ? `dist${pathname}` : pathname.slice(1);
+    ['/app.js', '/engine.js', '/sw.js', '/manifest.webmanifest'].includes(pathname) ? `dist${pathname}` : pathname.slice(1);
   const target = path.resolve(root, file);
   if (!target.startsWith(root + path.sep)) { res.writeHead(403).end(); return; }
   try {
     const data = await fs.readFile(target);
-    res.setHeader('Content-Type', target.endsWith('.js') ? 'text/javascript' : target.endsWith('.json') ? 'application/json' : 'text/html');
+    res.setHeader('Content-Type', target.endsWith('.js') ? 'text/javascript; charset=utf-8' : target.endsWith('.json') ? 'application/json; charset=utf-8' : 'text/html; charset=utf-8');
     res.end(data);
   } catch { res.writeHead(404).end(); }
 });
@@ -33,97 +39,46 @@ const server = http.createServer(async (req, res) => {
     page.on('pageerror', error => errors.push(error.message));
     const base = `http://127.0.0.1:${server.address().port}`;
     await page.goto(base);
-    await page.locator('#available').getByText('420').waitFor();
-    if (process.env.TQ_SCREENSHOT) await page.screenshot({ path: process.env.TQ_SCREENSHOT });
-    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true, 'sem rolagem horizontal no celular');
-    await page.locator('.hero-cta').click();
-    await page.locator('#role').selectOption('aca');
+
+    // Home shows both products
+    await page.locator('.product-card').first().waitFor();
+    assert.equal(await page.locator('.product-card').count(), 2, 'vitrine exibe Pré-Edital e GCM Parnaíba');
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true, 'sem rolagem horizontal no mobile');
+
+    // Open Pré-Edital
+    await page.locator('.product-card.is-pre').click();
+    await page.locator('#preEditalPanel').waitFor({ state: 'visible' });
+    await page.locator('#layerProgressList .layer-card').first().waitFor();
+    assert.equal(await page.locator('#layerProgressList .layer-card').count(), 3, 'exibe 3 camadas do Pré-Edital');
+
+    // Start guided practice in Pré-Edital
     await page.locator('#begin').click();
-    const firstStatement = await page.locator('#statement').textContent();
-    const first = questions.find(q => q.statement === firstStatement);
-    assert(first, 'primeira questão identificada');
-    await page.locator('#answers .answer').nth((first.answer + 1) % first.options.length).click();
-    await page.locator('.tip').waitFor();
-    let state = await page.evaluate(() => JSON.parse(localStorage.getItem('tq-study-v4')));
-    assert.equal(state.done, 1);
-    assert(state.records[first.id].dueAt - Date.now() > 7 * 3600000, 'erro volta após horas, não minutos');
-    await page.locator('#quit').click();
-    await page.locator('#resumePanel').waitFor();
-    await page.reload();
-    await page.locator('.hero-cta').getByText('Ver sessão pausada').waitFor();
-    await page.locator('.hero-cta').click();
-    await page.locator('#resumePanel').waitFor();
-    await page.locator('#resume').click();
-    assert.equal(await page.locator('#statement').textContent(), first.statement);
-    assert.equal(await page.locator('.explanation').count(), 1, 'explicação restaurada');
-    assert.equal(await page.locator('#next').isEnabled(), true);
-    await page.locator('#next').click();
-    const secondStatement = await page.locator('#statement').textContent();
-    const second = questions.find(q => q.statement === secondStatement);
-    assert(second && second.id !== first.id, 'retomou na próxima questão');
-    await page.locator('#answers .answer').nth(second.answer).click();
-    await page.locator('#hard').click();
-    state = await page.evaluate(() => JSON.parse(localStorage.getItem('tq-study-v4')));
-    assert.equal(state.done, 2, 'retomar não duplica respostas');
-    assert(state.records[second.id].dueAt - Date.now() > 17 * 3600000, 'dúvida volta após horas');
-    await page.locator('#quit').click();
-    await page.reload();
-    await page.locator('.hero-cta').click();
-    await page.locator('#resume').click();
-    assert.equal(await page.locator('.explanation').count(), 1);
-    assert.equal(await page.locator('#confidence').isHidden(), true, 'avaliação de dificuldade restaurada');
-    await page.locator('#next').click();
-    const thirdStatement = await page.locator('#statement').textContent();
-    await page.locator('#quit').click();
-    await page.reload();
-    await page.locator('.hero-cta').click();
-    await page.locator('#resume').click();
-    assert.equal(await page.locator('#statement').textContent(), thirdStatement, 'questão ainda não respondida preservada');
-    assert.equal(await page.locator('.explanation').count(), 0);
-    await page.locator('#quit').click();
-    await page.locator('#endPaused').click();
-    await page.locator('#sessionSummary').waitFor();
-    state = await page.evaluate(() => JSON.parse(localStorage.getItem('tq-study-v4')));
-    assert.equal(state.done, 2);
-    assert.equal(state.activeSession, null);
-    await page.locator('#reviewCount').getByText('1 erro · 1 dúvida').waitFor();
-    await page.locator('#reviewKind').selectOption('wrong');
-    await page.locator('#reviewNow').click();
-    assert.equal(await page.locator('#statement').textContent(), first.statement, 'erro acessível na revisão voluntária');
-    await page.locator('#quit').click();
-    await page.reload();
-    await page.locator('.hero-cta').click();
-    await page.locator('#resume').click();
-    assert.equal(await page.locator('#statement').textContent(), first.statement, 'revisão voluntária pode ser retomada');
-    await page.locator('#quit').click();
-    await page.locator('#endPaused').click();
-    await page.locator('#openProfile').click();
-    assert.equal(await page.locator('.achievement:not(.locked)').count() >= 1, true, 'microconquista visível no perfil');
-    await page.locator('#profileBack').click();
-    await page.locator('.hero-cta').click();
-    await page.locator('#mode').selectOption('time15');
-    await page.locator('#begin').click();
-    await page.locator('#quit').click();
-    state = await page.evaluate(() => JSON.parse(localStorage.getItem('tq-study-v4')));
-    assert.equal(state.activeSession.minutes, 15, 'modo por tempo também pode ser retomado');
-    await page.locator('#endPaused').click();
-    await page.locator('#role').selectOption('aci');
-    await page.locator('#toggleFilters').click();
-    await page.locator('#subject').selectOption('Noções de Informática');
-    await page.locator('#topic').selectOption('phishing');
-    await page.locator('#mode').selectOption('custom');
-    await page.locator('#customCount').fill('1');
-    await page.locator('#begin').click();
+    await page.locator('#statement').waitFor();
+    await page.locator('#toggleTopicTheory').click();
+    assert.equal(await page.locator('#inlineTheoryCard').isVisible(), true, 'micro-teoria inline abre na questão');
     await page.locator('#answers .answer').first().click();
-    await page.locator('.video-card').getByText('trecho 01:01–07:29').waitFor();
-    await page.locator('.video-card button').click();
-    assert.match(await page.locator('.video-frame iframe').getAttribute('src'), /start=61&end=449/);
+    await page.locator('.learning-card').waitFor();
+    assert(await page.locator('.whywrong-item').count() === 5, 'análise dos 5 distratores exibida');
     await page.locator('#quit').click();
-    await page.locator('#endPaused').click();
-    assert.deepEqual(errors, [], 'sem erros de JavaScript');
-    console.log('Navegador móvel: pausa, recarga, retomada, revisão espaçada, vídeo com trecho e resumo: OK');
+
+    // Switch to GCM Parnaíba and launch Official Mock (60 questions)
+    await page.locator('#back').click();
+    await page.locator('.product-card.is-pos').click();
+    await page.locator('#startMock').click();
+    await page.locator('#mockGrid .mock-cell').first().waitFor();
+    assert.equal(await page.locator('#mockGrid .mock-cell').count(), 60, 'simulado oficial possui 60 questões');
+    await page.locator('#mockAnswers .answer').first().click();
+    await page.locator('#mockFlagBtn').click();
+    assert.equal(await page.locator('#mockGrid .mock-cell.flagged').count(), 1, 'questão marcada para revisão no cartão');
+    page.on('dialog', dialog => dialog.accept());
+    await page.locator('#mockFinishBtn').click();
+    await page.locator('#mockResultSubjects .subject-row').first().waitFor();
+    assert.equal(await page.locator('#mockResultSubjects .subject-row').count(), 10, 'boletim detalha as 10 disciplinas');
+
+    assert.equal(errors.length, 0, `sem erros JS: ${errors.join('; ')}`);
+    console.log('Smoke test no navegador (mobile + Pré-Edital + GCM Parnaíba + Simulado 60q): OK');
   } finally {
     await browser.close();
     server.close();
   }
-})().catch(error => { console.error(error); server.close(); process.exitCode = 1; });
+})();

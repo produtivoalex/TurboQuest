@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-const edital='https://servidor-arquivos.ibfc.org.br/arquivos-publicos/edital-01-2026-ibfc-11.06-final-marcadores.pdf';
+const edital='https://servidor-arquivos.ibfc.org.br/arquivos-publicos/edital-01.2026-ibge-retificado-19.08.pdf';
 const tecnico='https://anexos.cdn.selecao.net.br/uploads/747/concursos/423/anexos/c3b6eba1-4aa5-4320-9af8-adc570bcc26c.pdf';
 const all=['aca','aci','aor','acr','acs'];
 const rows=[

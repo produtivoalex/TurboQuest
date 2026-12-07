@@ -1,0 +1,28 @@
+{
+  "notice": "ibge-pss-2026-censo-agro",
+  "questionCountPolicy": "No fixed total. Add questions only to complete official topic coverage, ensure useful variation, and support diagnosis, practice, spaced review, and full exam simulations.",
+  "requiredPerRole": {
+    "fullMockQuestions": 60,
+    "distributionSource": "banco-manifesto.json roles[].subjects",
+    "questionReuseWithinOneMock": false
+  },
+  "workflow": [
+    "consolidate_official_scope",
+    "normalize_topics_per_role",
+    "map_question_to_topic_and_source",
+    "generate_or_author_only_for_identified_gaps",
+    "structural_and_role_validation",
+    "factual_source_and_answer_review",
+    "editorial_difficulty_and_distractor_review",
+    "duplicate_and_rights_review",
+    "full_mock_and_study-flow_tests",
+    "owner_approval_and_release"
+  ],
+  "coverageStatus": ["not_started", "draft", "questioned", "reviewed", "approved"],
+  "sizingPrinciples": [
+    "Every official syllabus topic must be represented in the taxonomy and have an explicit coverage status.",
+    "Do not count repeated/shared questions as separate inventory when estimating distinct item diversity.",
+    "Create additional variants when a topic needs varied practice or adaptive reviews; do not pad easy or unsupported topics.",
+    "A full simulated exam uses 60 unique items with the exact cargo matrix; a bank is not complete merely because the total exceeds 60."
+  ]
+}

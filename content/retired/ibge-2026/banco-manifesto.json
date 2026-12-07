@@ -1,0 +1,188 @@
+{
+  "id": "ibge-pss-2026-censo-agro",
+  "title": "IBGE - Processo Seletivo Simplificado 2026 | Censo Agropecuário, Florestal e Aquícola",
+  "status": "building",
+  "catalogAuditDate": "2026-09-26",
+  "saleReadiness": {
+    "status": "blocked",
+    "blockers": ["question_level_official_scope_crosswalk", "factual_and_answer_review", "rights_and_provenance_review", "small_student_pilot", "mobile_and_desktop_production_smoke_test"],
+    "audioIncluded": false,
+    "note": "A vitrine pode mostrar conteúdo e limitações, mas não habilita venda até todos os gates editoriais e de teste serem aprovados. Não vender a edição como preparação pré-prova após 2026-09-27."
+  },
+  "ownerOnlyPublishing": true,
+  "productScope": {
+    "saleUnit": "one_exam_edition",
+    "cargoSelection": "inside_product",
+    "typeLabel": "Processo seletivo simplificado",
+    "positioning": "Rota especializada por cargo, alinhada ao edital e adaptada ao desempenho; não é um banco genérico de concursos.",
+    "examLifecycle": "exam_imminent",
+    "releaseAfterExam": "archive_or_reposition; do_not_advertise_as_pre-exam_preparation_after_2026-09-27"
+  },
+  "exam": {
+    "board": "IBFC",
+    "category": "processo_seletivo_simplificado",
+    "categoryLabel": "Processo seletivo simplificado",
+    "notice": "Edital nº 01/2026, versão consolidada retificada em 19/08/2026",
+    "consolidatedNoticeDate": "2026-08-19",
+    "totalQuestions": 60,
+    "alternatives": 5,
+    "pointsPerQuestion": 1,
+    "minimumTotalPoints": 18,
+    "minimumPerSubjectPoint": 1,
+    "durationHours": 4,
+    "examDate": "2026-09-27",
+    "examTime": "Abertura 12:00; fechamento 12:45; início previsto 13:00 (horário de Brasília; confirmar cartão/local individual)"
+  },
+  "roles": [
+    {
+      "id": "aca",
+      "name": "Agente Censitário Administrativo (ACA)",
+      "vacancies": 1115,
+      "subjects": [
+        {"name": "Língua Portuguesa", "questions": 15, "points": 15},
+        {"name": "Raciocínio Lógico Quantitativo", "questions": 10, "points": 10},
+        {"name": "Noções de Administração", "questions": 35, "points": 35}
+      ]
+    },
+    {
+      "id": "aci",
+      "name": "Agente Censitário de Informática (ACI)",
+      "vacancies": 1094,
+      "subjects": [
+        {"name": "Língua Portuguesa", "questions": 15, "points": 15},
+        {"name": "Raciocínio Lógico Quantitativo", "questions": 10, "points": 10},
+        {"name": "Noções de Informática", "questions": 35, "points": 35}
+      ]
+    },
+    {
+      "id": "aor",
+      "name": "Agente Operacional Regional (AOR)",
+      "vacancies": 953,
+      "subjects": [
+        {"name": "Língua Portuguesa", "questions": 15, "points": 15},
+        {"name": "Raciocínio Lógico Quantitativo", "questions": 10, "points": 10},
+        {"name": "Noções de Administração/Situações Gerenciais", "questions": 30, "points": 30},
+        {"name": "Noções Básicas de Informática", "questions": 5, "points": 5}
+      ]
+    },
+    {
+      "id": "acr",
+      "name": "Agente Censitário Regional (ACR)",
+      "vacancies": 953,
+      "subjects": [
+        {"name": "Língua Portuguesa", "questions": 15, "points": 15},
+        {"name": "Raciocínio Lógico Quantitativo", "questions": 10, "points": 10},
+        {"name": "Noções de Administração/Situações Gerenciais", "questions": 15, "points": 15},
+        {"name": "Conhecimentos Técnicos", "questions": 20, "points": 20}
+      ]
+    },
+    {
+      "id": "acs",
+      "name": "Agente Censitário Supervisor (ACS)",
+      "vacancies": 4143,
+      "subjects": [
+        {"name": "Língua Portuguesa", "questions": 15, "points": 15},
+        {"name": "Raciocínio Lógico Quantitativo", "questions": 10, "points": 10},
+        {"name": "Noções de Administração/Situações Gerenciais", "questions": 20, "points": 20},
+        {"name": "Conhecimentos Técnicos", "questions": 15, "points": 15}
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "consolidated-notice",
+      "type": "official_notice_consolidated",
+      "title": "Edital nº 01/2026 - IBGE, versão retificada em 19/08/2026",
+      "url": "https://servidor-arquivos.ibfc.org.br/arquivos-publicos/edital-01.2026-ibge-retificado-19.08.pdf",
+      "versionDate": "2026-08-19",
+      "status": "current",
+      "supersedes": ["original-notice-local"]
+    },
+    {
+      "id": "rectification-01",
+      "type": "official_rectification",
+      "title": "1ª Retificação do Edital nº 01/2026",
+      "url": "https://servidor-arquivos.ibfc.org.br/arquivos-publicos/pagina-356-do-diario-oficial-da-uniao-secao-3-numero-123-de-03-07-2026-imprensa-nacional.pdf",
+      "versionDate": "2026-07-03",
+      "status": "current"
+    },
+    {
+      "id": "rectification-02",
+      "type": "official_rectification",
+      "title": "2ª Retificação do Edital nº 01/2026",
+      "url": "https://servidor-arquivos.ibfc.org.br/arquivos-publicos/retificacao-n.-02.pdf",
+      "versionDate": "2026-08-17",
+      "status": "current"
+    },
+    {
+      "id": "exam-convocation",
+      "type": "official_exam_convocation",
+      "title": "Convocação para Prova Objetiva - IBGE PSS 2026",
+      "url": "https://servidor-arquivos.ibfc.org.br/arquivos-publicos/convocacao-prova-objetiva-vs2.pdf",
+      "versionDate": "2026-09-15",
+      "status": "current"
+    },
+    {
+      "id": "last-minute-location-update",
+      "type": "official_logistics_notice",
+      "title": "Comunicado de alteração do local de prova - Maués/AM",
+      "url": "https://concursos-adm-sigcp.ibfc.org.br/informacoes/496/",
+      "versionDate": "2026-09-24",
+      "status": "current",
+      "note": "Conferir publicação e cartão individual; alteração logística, sem mudança do conteúdo programático."
+    },
+    {
+      "id": "technical-study",
+      "type": "official_technical_material",
+      "title": "Conhecimentos básicos para o 12º Censo Agropecuário, Florestal e Aquícola",
+      "url": "https://anexos.cdn.selecao.net.br/uploads/747/concursos/423/anexos/c3b6eba1-4aa5-4320-9af8-adc570bcc26c.pdf",
+      "status": "ingested"
+    },
+    {
+      "id": "ibfc-page",
+      "type": "official_exam_page",
+      "title": "Página oficial do processo seletivo no IBFC (monitorar comunicados)",
+      "url": "https://concursos-adm-sigcp.ibfc.org.br/informacoes/496/",
+      "status": "monitoring"
+    },
+    {
+      "id": "original-notice-local",
+      "type": "user_supplied_original_notice",
+      "title": "IBGE2026Edital.pdf fornecido localmente (versão inicial; substituída pela consolidada)",
+      "url": "https://ftp.ibge.gov.br/edital/PSS_Censo_Agro/2026_01/2026_01_ACA_ACR_ACI_ACS_Edital.pdf",
+      "status": "superseded"
+    }
+  ],
+  "contentPolicy": {
+    "questionCount": "coverage_and_learning_based; no fixed mass target",
+    "questionSource": "Prefer original questions grounded in official materials and modeled on publicly observable exam style.",
+    "reusePastQuestions": "Only reproduce when license/permission is confirmed and provenance is recorded; otherwise use as style analysis only.",
+    "publication": "Owner-curated only; students cannot submit or publish banks.",
+    "avoidClaims": ["guaranteed approval", "guaranteed pass in record time", "a universal minimum number of questions"]
+  },
+  "qualityGates": [
+    "official-consolidated-notice-and-all-rectifications-checked",
+    "role-subject-topic-map-matches-annex-iv",
+    "every-syllabus-topic-has-explicit-coverage-status",
+    "source-and-locator-support-the-tested-claim-and-answer",
+    "single-defensible-answer-and-plausible-distractors",
+    "answer-position-and-difficulty-reviewed",
+    "duplicate-and-near-duplicate-screened",
+    "role-compatibility-validated",
+    "independent-factual-and-editorial-review",
+    "full-exam-matrix-simulation-possible-per-role",
+    "mobile-and-desktop-study-flow-tested"
+  ],
+  "releaseReadiness": [
+    "Every role has at least one unique 60-question mock matching its official subject distribution.",
+    "The complete Annex IV topic map exists; gaps and source status are visible at topic level.",
+    "Approved questions have traceable facts, correct role mappings and completed editorial review.",
+    "After 27/09/2026, the product is archived or repositioned and is not advertised as pre-exam preparation for this edition."
+  ],
+  "nextPipelineSteps": [
+    "Normalize each official Annex IV bullet and map each current question to one controlled topic ID.",
+    "Complete topic-level coverage and source audit, starting with the weak/missing areas in audit-2026-09-26.md.",
+    "The opt-in external generator rejects missing/incompatible roles and unsupported generic sources; each item still requires editorial review before publication.",
+    "Use a new-edition source snapshot before reusing this bank for any later IBGE process."
+  ]
+}

@@ -1,81 +1,85 @@
 const assert = require('node:assert/strict');
-const engine = require('../dist/app.js');
-const manifest = require('../content/ibge-2026/banco-manifesto.json');
-const bank = require('../content/ibge-2026/questions.json').questions.filter(q => q.status === 'approved');
-const videoCatalog = require('../content/ibge-2026/video-catalog.json');
+const E = require('../dist/engine.js');
+const preManifest = require('../content/pre-edital-seguranca-gcm/banco-manifesto.json');
+const preBank = require('../content/pre-edital-seguranca-gcm/questions.json').questions.filter(q => q.status === 'approved');
+const phbManifest = require('../content/gcm-parnaiba-2026/banco-manifesto.json');
+const phbTax = require('../content/gcm-parnaiba-2026/taxonomia.json');
+const phbBank = require('../content/gcm-parnaiba-2026/questions.json').questions.filter(q => q.status === 'approved');
+
 const now = Date.now();
 
-for (const role of manifest.roles) {
-  const pool = bank.filter(q => q.roles.includes(role.id));
-  const queue = engine.buildQueue(pool, { records: {} }, manifest, role.id, 60, now);
-  assert.equal(queue.length, 60, `sessão completa para ${role.id}`);
-  assert.equal(new Set(queue.map(q => q.id)).size, 60, `sem duplicidade para ${role.id}`);
-  for (const subject of role.subjects) {
-    assert.equal(queue.filter(q => q.subject === subject.name).length, subject.questions,
-      `matriz do edital para ${role.id}: ${subject.name}`);
-  }
+// 1. Official Mock (60 questions exact matrix) for both products
+const preMock = E.buildOfficialMock(preBank, preManifest, 'gcm-geral');
+assert.equal(preMock.length, 60, 'Pré-Edital monta simulado integrador de 60 questões');
+assert.equal(new Set(preMock.map(q => q.id)).size, 60, 'sem duplicatas no simulado Pré-Edital');
+
+const phbMock = E.buildOfficialMock(phbBank, phbManifest, 'gcm-parnaiba');
+assert.equal(phbMock.length, 60, 'GCM Parnaíba monta simulado oficial de 60 questões');
+assert.equal(new Set(phbMock.map(q => q.id)).size, 60, 'sem duplicatas no simulado GCM Parnaíba');
+for (const sub of phbManifest.roles[0].subjects) {
+  assert.equal(phbMock.filter(q => q.subject === sub.name).length, sub.questions, `matriz Parnaíba: ${sub.name}`);
 }
 
-const aca = bank.filter(q => q.roles.includes('aca'));
-const portuguese = aca.filter(q => q.subject === 'Língua Portuguesa');
-const freshAdmin = engine.buildQueue(aca.filter(q => q.subject === 'Noções de Administração'),
-  { records: {} }, manifest, 'aca', 1, now);
-assert(/^ibge26-b010-/.test(freshAdmin[0].id), 'lote novo revisado precede lotes antigos não revisados');
-const missed = portuguese[portuguese.length - 1];
-const weakRecords = Object.fromEntries(portuguese.slice(0, 12).map(q => [q.id,
-  { attempts: 2, correct: 0, wrong: 2, dueAt: now - 1000 }]));
-const weakQueue = engine.buildQueue(aca, { records: weakRecords }, manifest, 'aca', 60, now);
-assert(weakQueue.filter(q => q.subject === 'Língua Portuguesa').length > 15,
-  'disciplina fraca recebe mais espaço que os 15 itens base');
+// 2. Weighted 100-point scoring & 60-point cutoff
+const allCorrectAnswers = Object.fromEntries(phbMock.map(q => [q.id, q.answer]));
+const perfectScore = E.scoreOfficialMock(phbMock, allCorrectAnswers, {}, phbManifest, 'gcm-parnaiba');
+assert.equal(perfectScore.totalPoints, 100, 'simulado gabaritado soma exatamente 100 pontos');
+assert.equal(perfectScore.passed, true, '100 pontos passa no corte de 60');
 
-const due = { attempts: 1, correct: 0, wrong: 1, dueAt: now - 1000 };
-const subjectPool = [missed, ...portuguese.slice(0, 10)];
-const dueQueue = engine.buildQueue(subjectPool, { records: { [missed.id]: due } }, manifest, 'aca', 1, now);
-assert.equal(dueQueue[0].id, missed.id, 'erro vencido vem antes de questão inédita na disciplina');
+const zeroAnswers = {};
+const zeroScore = E.scoreOfficialMock(phbMock, zeroAnswers, {}, phbManifest, 'gcm-parnaiba');
+assert.equal(zeroScore.totalPoints, 0);
+assert.equal(zeroScore.passed, false);
 
-const wrong = engine.schedule({ attempts: 1 }, false, null, now);
-assert.equal(wrong.dueAt - now, 8 * 3600000);
-const hard = engine.schedule({ attempts: 1, correct: 1 }, true, 'hard', now);
-assert.equal(hard.dueAt - now, 18 * 3600000);
-const wrongAgain = engine.schedule(wrong, false, null, now + 8 * 3600000);
-assert.equal(wrongAgain.dueAt - (now + 8 * 3600000), 16 * 3600000);
-assert.equal(engine.eligibleAt({ wrong: 1, lastAt: now, dueAt: now + 5 * 60000 }), now + 8 * 3600000,
-  'prazos antigos de 5 minutos não voltam imediatamente');
-assert.equal(engine.buildQueue([missed], { records: { [missed.id]: { wrong: 1, lastAt: now, dueAt: now + 5 * 60000 } } }, manifest, 'aca', 1, now + 30 * 60000).length, 0);
-assert.equal(engine.reviewQueue([missed], { records: { [missed.id]: { ...wrong, lastAt: now } } }, 'aca', 'wrong', 10).length, 1,
-  'revisão voluntária acessa erro antes do prazo automático');
-assert.equal(engine.reviewQueue([missed], { records: { [missed.id]: { ...wrong, lastAt: now } } }, 'aca', 'hard', 10).length, 0);
-assert.equal(engine.reviewQueue([missed], { records: { [missed.id]: { ...hard, lastAt: now } } }, 'aca', 'hard', 10).length, 1);
-const easy = engine.schedule({ attempts: 1, correct: 1 }, true, 'easy', now);
-assert.equal(easy.dueAt - now, 14 * 86400000);
-assert.equal(engine.buildQueue([missed], { records: { [missed.id]: easy } }, manifest, 'aca', 1, now).length, 0);
-const easyAgain = engine.schedule(easy, true, 'easy', now + 14 * 86400000);
-assert.equal(easyAgain.retired, true);
-assert.equal(engine.buildQueue([missed], { records: { [missed.id]: easyAgain } }, manifest, 'aca', 1, now + 50 * 86400000).length, 0);
-const gamified = { done: 5, days: { '2026-09-25': { done: 5, reviewed: 1 } }, records: {} };
-assert.deepEqual(engine.unlockAchievements(gamified, now).map(item => item.id), ['first', 'five', 'firstReview']);
-assert.equal(engine.unlockAchievements(gamified, now).length, 0, 'conquista não dispara repetidamente');
+// Verify Legislação de Trânsito (2.5 pts/q) vs RLM (1.0 pt/q)
+const onlyTraffic = Object.fromEntries(phbMock.filter(q => q.subject === 'Legislação de Trânsito').map(q => [q.id, q.answer]));
+const trafficScore = E.scoreOfficialMock(phbMock, onlyTraffic, {}, phbManifest, 'gcm-parnaiba');
+assert.equal(trafficScore.totalPoints, 25, '10 acertos em Trânsito valem 25 pontos');
 
-const old = engine.loadState({ getItem: key => key === 'tq-state-v3' ? '{"done":25,"correct":18}' : null });
-assert.equal(old.done, 25); assert.equal(old.correct, 18);
-assert.equal(engine.formatClock(125000), '02:05');
-assert.equal(engine.formatDuration(7500000), '2h 05min');
-assert.equal(engine.formatDuration(45000), '45 s');
-const report = engine.subjectReport({ records: {
-  [bank[0].id]: { attempts: 2, correct: 1, timeMs: 60000 },
-  older: { subject: 'Língua Portuguesa', attempts: 1, correct: 0, timeMs: 30000 }
-} }, bank);
-assert.equal(report.reduce((sum, row) => sum + row.done, 0), 3);
-assert.equal(report.find(row => row.subject === bank[0].subject).correct, 1);
-assert.equal(report.find(row => row.subject === 'Língua Portuguesa').wrong, 1);
-const legacyReport = engine.subjectReport({ done: 5, correct: 3, records: {} }, bank);
-assert.equal(legacyReport[0].subject, 'Histórico sem disciplina');
-assert.equal(legacyReport[0].wrong, 2);
-assert(bank.every(q => engine.studyTip(q).length > 50), 'todas as questões têm dica');
-const phishing = bank.find(q => q.topic === 'phishing');
-assert.equal(engine.studyVideo(phishing).startSeconds, 61);
-assert.equal(engine.studyVideo(phishing).endSeconds, 449);
-assert(bank.every(q => /^[A-Za-z0-9_-]{11}$/.test(engine.studyVideo(q, videoCatalog)?.id || '')),
-  'todas as questões têm vídeo indexado com ID válido');
-assert.equal(manifest.exam.category, 'processo_seletivo_simplificado');
-console.log('Fila, matriz, revisões, migração, tempo, relatórios e dicas: OK');
+// 3. Pre-Edital long-term SRS ladder (3d -> 7d -> 15d -> 30d -> 60d)
+let rec = E.schedule({ attempts: 1 }, true, 'easy', now, 'pre_edital');
+assert.equal(rec.intervalDays, 3);
+rec = E.schedule(rec, true, 'easy', now + 3 * 86400000, 'pre_edital');
+assert.equal(rec.intervalDays, 7);
+rec = E.schedule(rec, true, 'easy', now + 10 * 86400000, 'pre_edital');
+assert.equal(rec.intervalDays, 15);
+rec = E.schedule(rec, true, 'easy', now + 25 * 86400000, 'pre_edital');
+assert.equal(rec.intervalDays, 30);
+rec = E.schedule(rec, true, 'easy', now + 55 * 86400000, 'pre_edital');
+assert.equal(rec.retired, true, 'blinda questão após ciclo completo de longo prazo');
+
+// 4. Pre-Edital 3-layer queue + 30% review cap
+const psPre = E.freshProductState();
+for (const q of preBank.slice(0, 12)) {
+  psPre.records[q.id] = { attempts: 1, correct: 0, wrong: 1, lastOutcome: 'wrong', lastAt: now - 20 * 3600000, dueAt: now - 1000 };
+}
+const preQueue = E.buildPreEditalQueue(preBank, psPre, E.freshState(), preManifest, 'gcm-geral', 20, now);
+assert.equal(preQueue.length, 20);
+const reviewCountInQueue = preQueue.filter(q => psPre.records[q.id]).length;
+assert(reviewCountInQueue <= 6, `revisões limitadas a 30% da sessão (${reviewCountInQueue})`);
+
+// 5. Pre -> Pos-Edital Bridge (canonical topic mastery transfers!)
+const stateWithCanonical = E.freshState();
+const ptQ = preBank.find(q => q.canonicalTopicId === 'pt-crase');
+for (let i = 0; i < 3; i++) {
+  E.updateCanonicalRecord(stateWithCanonical, ptQ, true, 'easy', now + i * 1000);
+}
+const bridge = E.computePostEditalBridge(stateWithCanonical, phbManifest, phbTax, phbBank, 'gcm-parnaiba');
+assert(bridge.dominated.some(d => d.canonicalTopicId === 'pt-crase'), 'domínio de crase no Pré-Edital transfere para GCM Parnaíba');
+assert(bridge.readinessPct > 0, 'prontidão estimada é maior que 0% após estudo Pré-Edital');
+assert(bridge.newLocal.some(n => n.subject === 'Legislação Municipal'), 'tópicos locais inéditos aparecem como pendentes');
+
+// 6. Non-destructive cloud merge
+const local = E.freshState();
+const remote = E.freshState();
+E.getProductState(local, 'gcm-parnaiba-2026').records['phb-pt-001'] = { attempts: 2, correct: 1, wrong: 1, lastAt: 1000 };
+E.getProductState(remote, 'gcm-parnaiba-2026').records['phb-ctb-001'] = { attempts: 1, correct: 1, wrong: 0, lastAt: 2000 };
+const merged = E.mergeStates(local, remote);
+assert(merged.products['gcm-parnaiba-2026'].records['phb-pt-001'], 'merge preserva registro local');
+assert(merged.products['gcm-parnaiba-2026'].records['phb-ctb-001'], 'merge preserva registro remoto');
+
+// 7. Legacy v4 migration
+const migrated = E.loadState({ getItem: k => k === 'tq-study-v4' ? '{"done":12,"correct":9,"role":"aca","records":{}}' : null });
+assert.equal(migrated.products['ibge-2026-archived'].done, 12, 'migração segura do legado v4');
+
+console.log('Motor v2, Pré-Edital, Simulado 100pts, Ponte Pré->Pós e Merge: OK');

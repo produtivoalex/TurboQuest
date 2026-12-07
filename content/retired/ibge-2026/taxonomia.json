@@ -1,0 +1,3952 @@
+{
+  "version": "2.0",
+  "notice": "ibge-pss-2026-censo-agro",
+  "authority": "Anexo IV do edital consolidado em 19/08/2026; Conhecimentos Técnicos remetem ao estudo oficial do 12º Censo.",
+  "roleSubjects": {
+    "aca": [
+      "Língua Portuguesa",
+      "Raciocínio Lógico Quantitativo",
+      "Noções de Administração"
+    ],
+    "aci": [
+      "Língua Portuguesa",
+      "Raciocínio Lógico Quantitativo",
+      "Noções de Informática"
+    ],
+    "aor": [
+      "Língua Portuguesa",
+      "Raciocínio Lógico Quantitativo",
+      "Noções de Administração/Situações Gerenciais",
+      "Noções Básicas de Informática"
+    ],
+    "acr": [
+      "Língua Portuguesa",
+      "Raciocínio Lógico Quantitativo",
+      "Noções de Administração/Situações Gerenciais",
+      "Conhecimentos Técnicos"
+    ],
+    "acs": [
+      "Língua Portuguesa",
+      "Raciocínio Lógico Quantitativo",
+      "Noções de Administração/Situações Gerenciais",
+      "Conhecimentos Técnicos"
+    ]
+  },
+  "subjects": {
+    "Língua Portuguesa": [
+      "Compreensão e interpretação de texto",
+      "Significação das palavras: sinônimos, antônimos, homônimos e parônimos",
+      "Pontuação; estrutura e sequência lógica de frases e parágrafos",
+      "Ortografia oficial e acentuação gráfica",
+      "Classes das palavras",
+      "Concordância nominal e verbal",
+      "Regência nominal e verbal",
+      "Emprego dos verbos regulares, irregulares e anômalos; vozes dos verbos",
+      "Emprego dos pronomes",
+      "Sintaxe: termos essenciais, integrantes e acessórios da oração",
+      "Coesão e coerência: referenciação, substituição, repetição, conectores, tempos e modos verbais",
+      "Redação e reescrita de comunicados, ofícios e registros operacionais: clareza, objetividade e padrão formal"
+    ],
+    "Raciocínio Lógico Quantitativo": [
+      "Estrutura lógica de relações entre pessoas, lugares, coisas e/ou eventos; dedução de novas informações; avaliação das condições usadas para estabelecer relações",
+      "Estruturas lógicas",
+      "Lógica de argumentação",
+      "Diagramas lógicos",
+      "Aritmética",
+      "Álgebra básica",
+      "Geometria básica"
+    ],
+    "Noções de Administração": [
+      "Aspectos gerais da Administração; organizações como sistemas abertos",
+      "Funções administrativas: planejamento, organização, direção, coordenação e controle",
+      "Motivação, comunicação e liderança",
+      "Eficiência e funcionamento de grupos; indivíduo na organização, papéis e interações; trabalho em equipe e equipes de trabalho",
+      "Responsabilidade, coordenação, autoridade, poder e delegação",
+      "Qualidade na prestação de serviços",
+      "Atendimento ao público",
+      "Documentação e arquivo"
+    ],
+    "Noções de Administração/Situações Gerenciais": [
+      "Aspectos gerais da Administração; organizações como sistemas abertos",
+      "Funções administrativas: planejamento, organização, direção e controle",
+      "Motivação, comunicação e liderança",
+      "Processo decisório e resolução de problemas",
+      "Noções básicas de gerência e gestão de organizações e pessoas",
+      "Eficiência e funcionamento de grupos; indivíduo na organização, papéis e interações; trabalho em equipe e equipes de trabalho",
+      "Responsabilidade, coordenação, autoridade, poder e delegação",
+      "Avaliação de desempenho",
+      "Compromisso com a qualidade nos serviços prestados"
+    ],
+    "Noções Básicas de Informática": [
+      "Sistema operacional Windows: desktop, Menu Iniciar, pastas e arquivos",
+      "Gerenciamento de arquivos e pastas: tipos comuns, Explorador de Arquivos, criar, renomear, copiar, mover, recortar, colar, excluir e desfazer",
+      "Sistemas móveis Android: operações básicas e configuração/atualização; segurança da informação, senhas, perfis, integridade e confidencialidade",
+      "Planilhas: organização, filtros, classificação, SOMA, MÉDIA, CONT.SE e gráficos simples",
+      "Conectividade Wi-Fi/4G",
+      "Operação online/offline, registros de transmissão e logs"
+    ],
+    "Noções de Informática": [
+      "Operação de microcomputadores",
+      "CPU, monitor, memória, armazenamento, teclado, mouse e impressora: funções e configuração",
+      "Diretórios e arquivos",
+      "Sistemas operacionais Windows e Android 13 ou superior",
+      "Operações usuais de manuseio de dados",
+      "Segurança computacional; perfis de acesso, chaves, senhas, vírus, antivírus, backup e recuperação",
+      "Editores de texto, planilhas, navegadores; conhecimentos de Word e Excel",
+      "Redes e mecanismos básicos de comunicação",
+      "Transferência de arquivos e correio eletrônico",
+      "Organização de intranet e internet; Windows 10 ou superior, pastas, arquivos, configurações e manutenção simples"
+    ],
+    "Conhecimentos Técnicos": [
+      "IBGE, censos e produção de informações",
+      "Censo Agropecuário, Florestal e Aquícola: objetivo e organização da operação",
+      "Estrutura organizacional censitária, CNQ, CEQ e postos censitários",
+      "Atribuições de ACR, ACS e Recenseador; instrumentos de trabalho",
+      "Setor censitário, DMC, mapa digital, questionário e manual",
+      "Mapas, escala, imagens de satélite, descritivo e limites do setor",
+      "Divisão político-administrativa, geocódigo e tipos de setor",
+      "Povos e comunidades tradicionais; áreas de interesse operacional",
+      "CNEFE e componentes do endereço; latitude, longitude e GPS",
+      "Estabelecimento agropecuário: conceito, unidades recenseáveis e não recenseáveis",
+      "Data e período de referência; produção de subsistência",
+      "Lavoura, horticultura, aquicultura e exploração florestal",
+      "Produtor sem área; propriedade versus estabelecimento",
+      "Sede, estabelecimentos em mais de um setor e áreas não contínuas",
+      "Sucessão, partilha, litígio e exploração comunitária",
+      "Sigilo, ética e qualidade da coleta"
+    ]
+  },
+  "manualCoverage": {
+    "sourceId": "technical-study",
+    "sourceRequiredFor": [
+      "Conhecimentos Técnicos"
+    ],
+    "status": "official_sections_and_printed_pages_mapped_question_crosswalk_pending",
+    "note": "Printed page ranges were taken from the manual table of contents. The section-to-question crosswalk and factual support for each question still need editorial verification.",
+    "tableOfContents": [
+      {
+        "section": "O Instituto Brasileiro de Geografia e Estatística",
+        "pages": "4–5"
+      },
+      {
+        "section": "O Censo Agropecuário, Florestal e Aquícola; 12º Censo",
+        "pages": "6–10"
+      },
+      {
+        "section": "Estrutura Organizacional Censitária",
+        "pages": "11–19"
+      },
+      {
+        "section": "Instrumentos de trabalho",
+        "pages": "20–22"
+      },
+      {
+        "section": "Orientações de navegação para o trabalho em campo",
+        "pages": "23–31"
+      },
+      {
+        "section": "Divisão político-administrativa; Estruturas Territoriais",
+        "pages": "32–38"
+      },
+      {
+        "section": "Estruturas territoriais de Povos e Comunidades Tradicionais",
+        "pages": "39–42"
+      },
+      {
+        "section": "Endereço; Coordenadas Geográficas",
+        "pages": "43–50"
+      },
+      {
+        "section": "Estabelecimento Agropecuário",
+        "pages": "51–56"
+      },
+      {
+        "section": "Produtores sem área",
+        "pages": "57–58"
+      },
+      {
+        "section": "Situações especiais",
+        "pages": "59–66"
+      }
+    ]
+  },
+  "generationPolicy": {
+    "questionTypes": [
+      "interpretação",
+      "aplicação em cenário",
+      "distinção entre conceitos próximos",
+      "procedimento",
+      "cálculo",
+      "diagnóstico de erro",
+      "exceção quando prevista na fonte"
+    ],
+    "difficultyMix": "calibrar por tópico e padrão público da banca; não forçar questão difícil quando o conteúdo não sustenta",
+    "minimumAlternatives": 5,
+    "answerPositions": "balanced",
+    "mustCiteSource": true,
+    "mustCiteLocator": true,
+    "mustExplainDistractors": true,
+    "mustMatchRoleSubject": true,
+    "originalityAndRights": "Questões autorais; questão anterior é referência de estilo, não texto a copiar sem autorização.",
+    "rejectIf": [
+      "conteúdo fora do escopo sem justificativa",
+      "resposta por bom senso sem domínio do conteúdo",
+      "alternativa absurda",
+      "mais de uma resposta defensável",
+      "fonte sem localizador",
+      "fato não sustentado pela fonte",
+      "duplicidade semântica",
+      "gabarito não demonstrado",
+      "cargo incompatível com disciplina"
+    ]
+  },
+  "questionTopics": [
+    {
+      "id": "ibge26-conhecimentos-tecnicos-abordagem-inicial",
+      "subject": "Conhecimentos Técnicos",
+      "label": "abordagem inicial",
+      "questionCount": 3,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-alteracao-de-limites",
+      "subject": "Conhecimentos Técnicos",
+      "label": "alteração de limites",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-aquicultura",
+      "subject": "Conhecimentos Técnicos",
+      "label": "aquicultura",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-areas-de-interesse-operacional",
+      "subject": "Conhecimentos Técnicos",
+      "label": "áreas de interesse operacional",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-areas-nao-continuas",
+      "subject": "Conhecimentos Técnicos",
+      "label": "áreas não contínuas",
+      "questionCount": 4,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-arrendatario-sem-area-na-referencia",
+      "subject": "Conhecimentos Técnicos",
+      "label": "arrendatário sem área na referência",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-atividade-agropecuaria",
+      "subject": "Conhecimentos Técnicos",
+      "label": "atividade agropecuária",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-atividade-industrial",
+      "subject": "Conhecimentos Técnicos",
+      "label": "atividade industrial",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-atribuicoes-do-acr",
+      "subject": "Conhecimentos Técnicos",
+      "label": "atribuições do ACR",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-atribuicoes-do-acs",
+      "subject": "Conhecimentos Técnicos",
+      "label": "atribuições do ACS",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-ausencia-de-sede",
+      "subject": "Conhecimentos Técnicos",
+      "label": "ausência de sede",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-boitel",
+      "subject": "Conhecimentos Técnicos",
+      "label": "boitel",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-captura-de-coordenadas",
+      "subject": "Conhecimentos Técnicos",
+      "label": "captura de coordenadas",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-cnefe",
+      "subject": "Conhecimentos Técnicos",
+      "label": "CNEFE",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-cnefe-e-endereco-formal",
+      "subject": "Conhecimentos Técnicos",
+      "label": "CNEFE e endereço formal",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-cnefe-e-pontos-de-referencia",
+      "subject": "Conhecimentos Técnicos",
+      "label": "CNEFE e pontos de referência",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-componentes-do-endereco",
+      "subject": "Conhecimentos Técnicos",
+      "label": "componentes do endereço",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-conceito-de-estabelecimento",
+      "subject": "Conhecimentos Técnicos",
+      "label": "conceito de estabelecimento",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-continuidade-territorial",
+      "subject": "Conhecimentos Técnicos",
+      "label": "continuidade territorial",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-coordenadas-geograficas",
+      "subject": "Conhecimentos Técnicos",
+      "label": "coordenadas geográficas",
+      "questionCount": 3,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-data-de-referencia",
+      "subject": "Conhecimentos Técnicos",
+      "label": "data de referência",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-data-e-periodo-de-referencia",
+      "subject": "Conhecimentos Técnicos",
+      "label": "data e período de referência",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-descritivo-do-setor",
+      "subject": "Conhecimentos Técnicos",
+      "label": "descritivo do setor",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-dispositivo-movel-de-coleta",
+      "subject": "Conhecimentos Técnicos",
+      "label": "Dispositivo Móvel de Coleta",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-enderecamento-cnefe",
+      "subject": "Conhecimentos Técnicos",
+      "label": "endereçamento CNEFE",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-escala-cartografica",
+      "subject": "Conhecimentos Técnicos",
+      "label": "escala cartográfica",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-estabelecimento-agropecuario",
+      "subject": "Conhecimentos Técnicos",
+      "label": "estabelecimento agropecuário",
+      "questionCount": 4,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-estabelecimento-sem-producao",
+      "subject": "Conhecimentos Técnicos",
+      "label": "estabelecimento sem produção",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-estrutura-censitaria",
+      "subject": "Conhecimentos Técnicos",
+      "label": "estrutura censitária",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-estrutura-de-qualidade",
+      "subject": "Conhecimentos Técnicos",
+      "label": "estrutura de qualidade",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-estruturas-nao-setorizadas",
+      "subject": "Conhecimentos Técnicos",
+      "label": "estruturas não setorizadas",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-exploracao-comunitaria",
+      "subject": "Conhecimentos Técnicos",
+      "label": "exploração comunitária",
+      "questionCount": 4,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-geocodigo",
+      "subject": "Conhecimentos Técnicos",
+      "label": "geocódigo",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-identidade-autodeclarada",
+      "subject": "Conhecimentos Técnicos",
+      "label": "identidade autodeclarada",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-imagem-de-satelite",
+      "subject": "Conhecimentos Técnicos",
+      "label": "imagem de satélite",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-instrumentos-de-trabalho",
+      "subject": "Conhecimentos Técnicos",
+      "label": "instrumentos de trabalho",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-interpretacao-de-mapas",
+      "subject": "Conhecimentos Técnicos",
+      "label": "interpretação de mapas",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-lavoura-temporaria",
+      "subject": "Conhecimentos Técnicos",
+      "label": "lavoura temporária",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-lavouras",
+      "subject": "Conhecimentos Técnicos",
+      "label": "lavouras",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-lazer-versus-producao",
+      "subject": "Conhecimentos Técnicos",
+      "label": "lazer versus produção",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-limites-do-setor",
+      "subject": "Conhecimentos Técnicos",
+      "label": "limites do setor",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-limites-do-setor-censitario",
+      "subject": "Conhecimentos Técnicos",
+      "label": "limites do setor censitário",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-lista-previa-de-enderecos",
+      "subject": "Conhecimentos Técnicos",
+      "label": "lista prévia de endereços",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-litigio",
+      "subject": "Conhecimentos Técnicos",
+      "label": "litígio",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-localidade",
+      "subject": "Conhecimentos Técnicos",
+      "label": "localidade",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-logradouro-e-localidade",
+      "subject": "Conhecimentos Técnicos",
+      "label": "logradouro e localidade",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-logradouro-rural",
+      "subject": "Conhecimentos Técnicos",
+      "label": "logradouro rural",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-mapa-do-setor-e-navegacao",
+      "subject": "Conhecimentos Técnicos",
+      "label": "mapa do setor e navegação",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-mapa-e-descritivo",
+      "subject": "Conhecimentos Técnicos",
+      "label": "mapa e descritivo",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-modificador-e-complemento",
+      "subject": "Conhecimentos Técnicos",
+      "label": "modificador e complemento",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-periodo-de-referencia",
+      "subject": "Conhecimentos Técnicos",
+      "label": "período de referência",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-ponto-de-referencia",
+      "subject": "Conhecimentos Técnicos",
+      "label": "ponto de referência",
+      "questionCount": 3,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-povos-e-comunidades-tradicionais",
+      "subject": "Conhecimentos Técnicos",
+      "label": "Povos e Comunidades Tradicionais",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-producao-de-subsistencia",
+      "subject": "Conhecimentos Técnicos",
+      "label": "produção de subsistência",
+      "questionCount": 3,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-produtor-sem-area",
+      "subject": "Conhecimentos Técnicos",
+      "label": "produtor sem área",
+      "questionCount": 5,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-propriedade-e-estabelecimento",
+      "subject": "Conhecimentos Técnicos",
+      "label": "propriedade e estabelecimento",
+      "questionCount": 4,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-qualidade-da-coleta",
+      "subject": "Conhecimentos Técnicos",
+      "label": "qualidade da coleta",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-rios-e-estradas-na-area",
+      "subject": "Conhecimentos Técnicos",
+      "label": "rios e estradas na área",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-sede-e-areas-em-mais-de-um-setor",
+      "subject": "Conhecimentos Técnicos",
+      "label": "sede e áreas em mais de um setor",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-sede-e-setor",
+      "subject": "Conhecimentos Técnicos",
+      "label": "sede e setor",
+      "questionCount": 3,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-setor-censitario",
+      "subject": "Conhecimentos Técnicos",
+      "label": "setor censitário",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-setor-censitario-e-unidade-territorial",
+      "subject": "Conhecimentos Técnicos",
+      "label": "setor censitário e unidade territorial",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-setores-a-serem-excluidos",
+      "subject": "Conhecimentos Técnicos",
+      "label": "setores a serem excluídos",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-setores-excluidos",
+      "subject": "Conhecimentos Técnicos",
+      "label": "setores excluídos",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-sigilo-no-endereco",
+      "subject": "Conhecimentos Técnicos",
+      "label": "sigilo no endereço",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-situacao-e-tipo-de-setor",
+      "subject": "Conhecimentos Técnicos",
+      "label": "situação e tipo de setor",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-subsistencia",
+      "subject": "Conhecimentos Técnicos",
+      "label": "subsistência",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-sucessao-e-partilha",
+      "subject": "Conhecimentos Técnicos",
+      "label": "sucessão e partilha",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-tipos-especiais-de-setor",
+      "subject": "Conhecimentos Técnicos",
+      "label": "tipos especiais de setor",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-conhecimentos-tecnicos-unidades-recenseaveis",
+      "subject": "Conhecimentos Técnicos",
+      "label": "unidades recenseáveis",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-acentuacao",
+      "subject": "Língua Portuguesa",
+      "label": "acentuação",
+      "questionCount": 2,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-ambiguidade",
+      "subject": "Língua Portuguesa",
+      "label": "ambiguidade",
+      "questionCount": 2,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-coesao-causal-e-adversativa",
+      "subject": "Língua Portuguesa",
+      "label": "coesão causal e adversativa",
+      "questionCount": 2,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-coesao-e-conectores",
+      "subject": "Língua Portuguesa",
+      "label": "coesão e conectores",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-coesao-referencial",
+      "subject": "Língua Portuguesa",
+      "label": "coesão referencial",
+      "questionCount": 2,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-coesao-textual",
+      "subject": "Língua Portuguesa",
+      "label": "coesão textual",
+      "questionCount": 2,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-colocacao-pronominal",
+      "subject": "Língua Portuguesa",
+      "label": "colocação pronominal",
+      "questionCount": 4,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-compreensao-e-interpretacao",
+      "subject": "Língua Portuguesa",
+      "label": "compreensão e interpretação",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-concordancia-com-fazer",
+      "subject": "Língua Portuguesa",
+      "label": "concordância com fazer",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-concordancia-com-haver",
+      "subject": "Língua Portuguesa",
+      "label": "concordância com haver",
+      "questionCount": 2,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-concordancia-e-impessoalidade",
+      "subject": "Língua Portuguesa",
+      "label": "concordância e impessoalidade",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-concordancia-nominal",
+      "subject": "Língua Portuguesa",
+      "label": "concordância nominal",
+      "questionCount": 3,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-concordancia-verbal",
+      "subject": "Língua Portuguesa",
+      "label": "concordância verbal",
+      "questionCount": 3,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-crase",
+      "subject": "Língua Portuguesa",
+      "label": "crase",
+      "questionCount": 3,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-crase-em-locucao",
+      "subject": "Língua Portuguesa",
+      "label": "crase em locução",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-inferencia-textual",
+      "subject": "Língua Portuguesa",
+      "label": "inferência textual",
+      "questionCount": 3,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-interpretacao-de-conectores",
+      "subject": "Língua Portuguesa",
+      "label": "interpretação de conectores",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-interpretacao-de-texto",
+      "subject": "Língua Portuguesa",
+      "label": "interpretação de texto",
+      "questionCount": 3,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-oracao-restritiva",
+      "subject": "Língua Portuguesa",
+      "label": "oração restritiva",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-ortografia",
+      "subject": "Língua Portuguesa",
+      "label": "ortografia",
+      "questionCount": 2,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-paralelismo",
+      "subject": "Língua Portuguesa",
+      "label": "paralelismo",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-paralelismo-sintatico",
+      "subject": "Língua Portuguesa",
+      "label": "paralelismo sintático",
+      "questionCount": 2,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-paronimos",
+      "subject": "Língua Portuguesa",
+      "label": "parônimos",
+      "questionCount": 2,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-pontuacao",
+      "subject": "Língua Portuguesa",
+      "label": "pontuação",
+      "questionCount": 2,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-pontuacao-de-adjunto-deslocado",
+      "subject": "Língua Portuguesa",
+      "label": "pontuação de adjunto deslocado",
+      "questionCount": 2,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-pontuacao-e-sentido",
+      "subject": "Língua Portuguesa",
+      "label": "pontuação e sentido",
+      "questionCount": 2,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-pronomes-e-referencia",
+      "subject": "Língua Portuguesa",
+      "label": "pronomes e referência",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-reescrita",
+      "subject": "Língua Portuguesa",
+      "label": "reescrita",
+      "questionCount": 2,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-referencia-pronominal",
+      "subject": "Língua Portuguesa",
+      "label": "referência pronominal",
+      "questionCount": 3,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-regencia-de-informar",
+      "subject": "Língua Portuguesa",
+      "label": "regência de informar",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-regencia-nominal",
+      "subject": "Língua Portuguesa",
+      "label": "regência nominal",
+      "questionCount": 2,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-regencia-verbal",
+      "subject": "Língua Portuguesa",
+      "label": "regência verbal",
+      "questionCount": 4,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-sentido-de-conectivos",
+      "subject": "Língua Portuguesa",
+      "label": "sentido de conectivos",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-valor-semantico",
+      "subject": "Língua Portuguesa",
+      "label": "valor semântico",
+      "questionCount": 2,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-voz-passiva",
+      "subject": "Língua Portuguesa",
+      "label": "voz passiva",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-voz-passiva-analitica",
+      "subject": "Língua Portuguesa",
+      "label": "voz passiva analítica",
+      "questionCount": 2,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-lingua-portuguesa-voz-verbal",
+      "subject": "Língua Portuguesa",
+      "label": "voz verbal",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-basicas-de-informatica-android-e-aplicativos",
+      "subject": "Noções Básicas de Informática",
+      "label": "Android e aplicativos",
+      "questionCount": 1,
+      "roles": [
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-basicas-de-informatica-armazenamento",
+      "subject": "Noções Básicas de Informática",
+      "label": "armazenamento",
+      "questionCount": 1,
+      "roles": [
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-basicas-de-informatica-arquivos-e-copias",
+      "subject": "Noções Básicas de Informática",
+      "label": "arquivos e cópias",
+      "questionCount": 2,
+      "roles": [
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-basicas-de-informatica-arquivos-e-pastas",
+      "subject": "Noções Básicas de Informática",
+      "label": "arquivos e pastas",
+      "questionCount": 2,
+      "roles": [
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-basicas-de-informatica-backup",
+      "subject": "Noções Básicas de Informática",
+      "label": "backup",
+      "questionCount": 2,
+      "roles": [
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-basicas-de-informatica-classificacao-de-dados",
+      "subject": "Noções Básicas de Informática",
+      "label": "classificação de dados",
+      "questionCount": 1,
+      "roles": [
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-basicas-de-informatica-confidencialidade",
+      "subject": "Noções Básicas de Informática",
+      "label": "confidencialidade",
+      "questionCount": 1,
+      "roles": [
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-basicas-de-informatica-cont-se",
+      "subject": "Noções Básicas de Informática",
+      "label": "CONT.SE",
+      "questionCount": 1,
+      "roles": [
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-basicas-de-informatica-copia-de-seguranca",
+      "subject": "Noções Básicas de Informática",
+      "label": "cópia de segurança",
+      "questionCount": 1,
+      "roles": [
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-basicas-de-informatica-graficos-em-planilhas",
+      "subject": "Noções Básicas de Informática",
+      "label": "gráficos em planilhas",
+      "questionCount": 1,
+      "roles": [
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-basicas-de-informatica-integridade-dos-dados",
+      "subject": "Noções Básicas de Informática",
+      "label": "integridade dos dados",
+      "questionCount": 1,
+      "roles": [
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-basicas-de-informatica-logs-de-transmissao",
+      "subject": "Noções Básicas de Informática",
+      "label": "logs de transmissão",
+      "questionCount": 1,
+      "roles": [
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-basicas-de-informatica-navegacao-na-web",
+      "subject": "Noções Básicas de Informática",
+      "label": "navegação na web",
+      "questionCount": 1,
+      "roles": [
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-basicas-de-informatica-operacao-offline",
+      "subject": "Noções Básicas de Informática",
+      "label": "operação offline",
+      "questionCount": 2,
+      "roles": [
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-basicas-de-informatica-perfis-e-senhas",
+      "subject": "Noções Básicas de Informática",
+      "label": "perfis e senhas",
+      "questionCount": 2,
+      "roles": [
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-basicas-de-informatica-planilhas-e-filtros",
+      "subject": "Noções Básicas de Informática",
+      "label": "planilhas e filtros",
+      "questionCount": 2,
+      "roles": [
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-basicas-de-informatica-recortar-e-copiar",
+      "subject": "Noções Básicas de Informática",
+      "label": "recortar e copiar",
+      "questionCount": 1,
+      "roles": [
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-basicas-de-informatica-seguranca-digital",
+      "subject": "Noções Básicas de Informática",
+      "label": "segurança digital",
+      "questionCount": 1,
+      "roles": [
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-basicas-de-informatica-soma-e-media",
+      "subject": "Noções Básicas de Informática",
+      "label": "SOMA e MÉDIA",
+      "questionCount": 2,
+      "roles": [
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-basicas-de-informatica-wi-fi-e-dados-moveis",
+      "subject": "Noções Básicas de Informática",
+      "label": "Wi-Fi e dados móveis",
+      "questionCount": 1,
+      "roles": [
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-amplitude-de-controle",
+      "subject": "Noções de Administração",
+      "label": "amplitude de controle",
+      "questionCount": 2,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-analise-swot",
+      "subject": "Noções de Administração",
+      "label": "análise SWOT",
+      "questionCount": 2,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-atendimento-ao-publico",
+      "subject": "Noções de Administração",
+      "label": "atendimento ao público",
+      "questionCount": 3,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-centralizacao",
+      "subject": "Noções de Administração",
+      "label": "centralização",
+      "questionCount": 2,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-centralizacao-e-descentralizacao",
+      "subject": "Noções de Administração",
+      "label": "centralização e descentralização",
+      "questionCount": 1,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-comunicacao",
+      "subject": "Noções de Administração",
+      "label": "comunicação",
+      "questionCount": 1,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-comunicacao-e-feedback",
+      "subject": "Noções de Administração",
+      "label": "comunicação e feedback",
+      "questionCount": 2,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-controle",
+      "subject": "Noções de Administração",
+      "label": "controle",
+      "questionCount": 2,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-controle-concomitante",
+      "subject": "Noções de Administração",
+      "label": "controle concomitante",
+      "questionCount": 2,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-controle-preventivo",
+      "subject": "Noções de Administração",
+      "label": "controle preventivo",
+      "questionCount": 1,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-coordenacao",
+      "subject": "Noções de Administração",
+      "label": "coordenação",
+      "questionCount": 1,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-decisao-programada",
+      "subject": "Noções de Administração",
+      "label": "decisão programada",
+      "questionCount": 2,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-delegacao",
+      "subject": "Noções de Administração",
+      "label": "delegação",
+      "questionCount": 3,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-departamentalizacao",
+      "subject": "Noções de Administração",
+      "label": "departamentalização",
+      "questionCount": 2,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-direcao",
+      "subject": "Noções de Administração",
+      "label": "direção",
+      "questionCount": 1,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-documentacao-e-arquivo",
+      "subject": "Noções de Administração",
+      "label": "documentação e arquivo",
+      "questionCount": 2,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-efetividade",
+      "subject": "Noções de Administração",
+      "label": "efetividade",
+      "questionCount": 3,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-eficacia-e-eficiencia",
+      "subject": "Noções de Administração",
+      "label": "eficácia e eficiência",
+      "questionCount": 1,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-eficiencia-e-eficacia",
+      "subject": "Noções de Administração",
+      "label": "eficiência e eficácia",
+      "questionCount": 2,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-estrutura-informal",
+      "subject": "Noções de Administração",
+      "label": "estrutura informal",
+      "questionCount": 2,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-estrutura-organizacional",
+      "subject": "Noções de Administração",
+      "label": "estrutura organizacional",
+      "questionCount": 1,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-funcoes-administrativas",
+      "subject": "Noções de Administração",
+      "label": "funções administrativas",
+      "questionCount": 1,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-gestao-de-processos",
+      "subject": "Noções de Administração",
+      "label": "gestão de processos",
+      "questionCount": 1,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-indicadores",
+      "subject": "Noções de Administração",
+      "label": "indicadores",
+      "questionCount": 3,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-motivacao",
+      "subject": "Noções de Administração",
+      "label": "motivação",
+      "questionCount": 2,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-niveis-de-planejamento",
+      "subject": "Noções de Administração",
+      "label": "níveis de planejamento",
+      "questionCount": 1,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-organizacao",
+      "subject": "Noções de Administração",
+      "label": "organização",
+      "questionCount": 2,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-organizacao-formal-e-informal",
+      "subject": "Noções de Administração",
+      "label": "organização formal e informal",
+      "questionCount": 1,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-organizacoes-como-sistemas-abertos",
+      "subject": "Noções de Administração",
+      "label": "organizações como sistemas abertos",
+      "questionCount": 1,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-planejamento",
+      "subject": "Noções de Administração",
+      "label": "planejamento",
+      "questionCount": 2,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-planejamento-e-controle",
+      "subject": "Noções de Administração",
+      "label": "planejamento e controle",
+      "questionCount": 1,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-planejamento-estrategico",
+      "subject": "Noções de Administração",
+      "label": "planejamento estratégico",
+      "questionCount": 1,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-planejamento-tatico",
+      "subject": "Noções de Administração",
+      "label": "planejamento tático",
+      "questionCount": 2,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-processo-decisorio",
+      "subject": "Noções de Administração",
+      "label": "processo decisório",
+      "questionCount": 3,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-processos",
+      "subject": "Noções de Administração",
+      "label": "processos",
+      "questionCount": 1,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-qualidade",
+      "subject": "Noções de Administração",
+      "label": "qualidade",
+      "questionCount": 2,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-sistemas-abertos",
+      "subject": "Noções de Administração",
+      "label": "sistemas abertos",
+      "questionCount": 1,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-unidade-de-comando",
+      "subject": "Noções de Administração",
+      "label": "unidade de comando",
+      "questionCount": 2,
+      "roles": [
+        "aca"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-analise-de-causa",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "análise de causa",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-avaliacao-de-desempenho",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "avaliação de desempenho",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-capacitacao",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "capacitação",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-comunicacao-ascendente",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "comunicação ascendente",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-comunicacao-de-mudanca",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "comunicação de mudança",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-comunicacao-e-feedback",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "comunicação e feedback",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-comunicacao-organizacional",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "comunicação organizacional",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-conflito-de-prioridades",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "conflito de prioridades",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-continuidade-operacional",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "continuidade operacional",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-controle-corretivo",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "controle corretivo",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-controle-de-qualidade",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "controle de qualidade",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-controle-e-indicadores",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "controle e indicadores",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-controle-preventivo",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "controle preventivo",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-coordenacao",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "coordenação",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-delegacao",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "delegação",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-delegacao-e-responsabilidade",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "delegação e responsabilidade",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-distribuicao-de-trabalho",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "distribuição de trabalho",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-eficacia-e-eficiencia",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "eficácia e eficiência",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-feedback",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "feedback",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-feedback-construtivo",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "feedback construtivo",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-gestao-de-conflitos",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "gestão de conflitos",
+      "questionCount": 3,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-gestao-de-mudancas",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "gestão de mudanças",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-gestao-de-riscos",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "gestão de riscos",
+      "questionCount": 4,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-indicadores",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "indicadores",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-indicadores-de-desempenho",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "indicadores de desempenho",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-indicadores-e-contexto",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "indicadores e contexto",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-lideranca",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "liderança",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-lideranca-situacional",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "liderança situacional",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-metas-smart",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "metas SMART",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-negociacao",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "negociação",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-planejamento",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "planejamento",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-planejamento-e-controle",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "planejamento e controle",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-prestacao-de-contas",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "prestação de contas",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-priorizacao",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "priorização",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-priorizacao-de-tarefas",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "priorização de tarefas",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-processo-decisorio",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "processo decisório",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-qualidade-em-servicos",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "qualidade em serviços",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-responsabilidade-e-autoridade",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "responsabilidade e autoridade",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-reuniao-de-equipe",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "reunião de equipe",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-sistemas-abertos",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "sistemas abertos",
+      "questionCount": 1,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-tomada-de-decisao",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "tomada de decisão",
+      "questionCount": 3,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-administracao-situacoes-gerenciais-trabalho-em-equipe",
+      "subject": "Noções de Administração/Situações Gerenciais",
+      "label": "trabalho em equipe",
+      "questionCount": 2,
+      "roles": [
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-arquivos-e-pastas",
+      "subject": "Noções de Informática",
+      "label": "arquivos e pastas",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-atalhos-de-teclado",
+      "subject": "Noções de Informática",
+      "label": "atalhos de teclado",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-autenticacao-adicional",
+      "subject": "Noções de Informática",
+      "label": "autenticação adicional",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-autenticacao-multifator",
+      "subject": "Noções de Informática",
+      "label": "autenticação multifator",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-backup",
+      "subject": "Noções de Informática",
+      "label": "backup",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-backup-e-sincronizacao",
+      "subject": "Noções de Informática",
+      "label": "backup e sincronização",
+      "questionCount": 2,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-classificacao-de-tabela",
+      "subject": "Noções de Informática",
+      "label": "classificação de tabela",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-classificacao-e-filtro",
+      "subject": "Noções de Informática",
+      "label": "classificação e filtro",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-cont-se",
+      "subject": "Noções de Informática",
+      "label": "CONT.SE",
+      "questionCount": 2,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-cont-se-com-texto",
+      "subject": "Noções de Informática",
+      "label": "CONT.SE com texto",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-controle-de-versoes",
+      "subject": "Noções de Informática",
+      "label": "controle de versões",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-copia-oculta",
+      "subject": "Noções de Informática",
+      "label": "cópia oculta",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-csv-e-planilha",
+      "subject": "Noções de Informática",
+      "label": "CSV e planilha",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-dns",
+      "subject": "Noções de Informática",
+      "label": "DNS",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-e-mail",
+      "subject": "Noções de Informática",
+      "label": "e-mail",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-editor-de-texto",
+      "subject": "Noções de Informática",
+      "label": "editor de texto",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-extensoes-de-arquivo",
+      "subject": "Noções de Informática",
+      "label": "extensões de arquivo",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-filtro-de-dados",
+      "subject": "Noções de Informática",
+      "label": "filtro de dados",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-formatacao",
+      "subject": "Noções de Informática",
+      "label": "formatação",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-funcao-cont-se",
+      "subject": "Noções de Informática",
+      "label": "função CONT.SE",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-https",
+      "subject": "Noções de Informática",
+      "label": "HTTPS",
+      "questionCount": 2,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-media-e-celulas-vazias",
+      "subject": "Noções de Informática",
+      "label": "MÉDIA e células vazias",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-menor-privilegio",
+      "subject": "Noções de Informática",
+      "label": "menor privilégio",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-navegacao-privada",
+      "subject": "Noções de Informática",
+      "label": "navegação privada",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-navegadores",
+      "subject": "Noções de Informática",
+      "label": "navegadores",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-nuvem-e-sincronizacao",
+      "subject": "Noções de Informática",
+      "label": "nuvem e sincronização",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-ordenacao",
+      "subject": "Noções de Informática",
+      "label": "ordenação",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-permissoes-de-acesso",
+      "subject": "Noções de Informática",
+      "label": "permissões de acesso",
+      "questionCount": 2,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-phishing",
+      "subject": "Noções de Informática",
+      "label": "phishing",
+      "questionCount": 2,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-planilhas-e-cont-se",
+      "subject": "Noções de Informática",
+      "label": "planilhas e CONT.SE",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-planilhas-eletronicas",
+      "subject": "Noções de Informática",
+      "label": "planilhas eletrônicas",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-redes",
+      "subject": "Noções de Informática",
+      "label": "redes",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-referencia-absoluta",
+      "subject": "Noções de Informática",
+      "label": "referência absoluta",
+      "questionCount": 2,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-referencia-mista",
+      "subject": "Noções de Informática",
+      "label": "referência mista",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-referencias-absolutas",
+      "subject": "Noções de Informática",
+      "label": "referências absolutas",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-referencias-mistas",
+      "subject": "Noções de Informática",
+      "label": "referências mistas",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-seguranca-da-informacao",
+      "subject": "Noções de Informática",
+      "label": "segurança da informação",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-seguranca-de-dispositivos",
+      "subject": "Noções de Informática",
+      "label": "segurança de dispositivos",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-nocoes-de-informatica-senhas",
+      "subject": "Noções de Informática",
+      "label": "senhas",
+      "questionCount": 1,
+      "roles": [
+        "aci"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-analise-combinatoria",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "análise combinatória",
+      "questionCount": 2,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-argumentacao",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "argumentação",
+      "questionCount": 2,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-aritmetica",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "aritmética",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-aritmetica-e-porcentagem",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "aritmética e porcentagem",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-condicional",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "condicional",
+      "questionCount": 2,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-condicional-e-contrapositiva",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "condicional e contrapositiva",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-conjuncao-e-disjuncao",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "conjunção e disjunção",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-conjuntos",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "conjuntos",
+      "questionCount": 3,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-deducao-e-condicoes",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "dedução e condições",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-diagramas-logicos",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "diagramas lógicos",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-equacao-do-primeiro-grau",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "equação do primeiro grau",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-equacoes",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "equações",
+      "questionCount": 2,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-equivalencia-logica",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "equivalência lógica",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-escala-cartografica",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "escala cartográfica",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-estruturas-logicas",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "estruturas lógicas",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-fracoes",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "frações",
+      "questionCount": 2,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-fracoes-de-um-total",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "frações de um total",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-geometria-basica",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "geometria básica",
+      "questionCount": 2,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-inclusao-exclusao",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "inclusão-exclusão",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-juros-simples",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "juros simples",
+      "questionCount": 2,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-logica-de-argumentacao",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "lógica de argumentação",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-logica-proposicional",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "lógica proposicional",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-media-aritmetica",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "média aritmética",
+      "questionCount": 3,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-media-ponderada",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "média ponderada",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-mediana",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "mediana",
+      "questionCount": 2,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-negacao-de-quantificador",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "negação de quantificador",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-negacao-de-quantificadores",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "negação de quantificadores",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-negacao-logica",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "negação lógica",
+      "questionCount": 2,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-porcentagem",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "porcentagem",
+      "questionCount": 3,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-porcentagens-sucessivas",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "porcentagens sucessivas",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-probabilidade",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "probabilidade",
+      "questionCount": 3,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-probabilidade-de-complemento",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "probabilidade de complemento",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-probabilidade-sem-reposicao",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "probabilidade sem reposição",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-razao",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "razão",
+      "questionCount": 2,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-razao-e-proporcao",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "razão e proporção",
+      "questionCount": 2,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-razoes-sucessivas",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "razões sucessivas",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-regra-de-tres",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "regra de três",
+      "questionCount": 2,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-regra-de-tres-composta",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "regra de três composta",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-sequencia-de-diferencas",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "sequência de diferenças",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-sequencias",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "sequências",
+      "questionCount": 3,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-sistema-de-equacoes",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "sistema de equações",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-variacao-percentual",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "variação percentual",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    },
+    {
+      "id": "ibge26-raciocinio-logico-quantitativo-velocidade-media",
+      "subject": "Raciocínio Lógico Quantitativo",
+      "label": "velocidade média",
+      "questionCount": 1,
+      "roles": [
+        "aca",
+        "aci",
+        "acr",
+        "acs",
+        "aor"
+      ],
+      "status": "needs_official_crosswalk",
+      "note": "Rótulo normalizado do banco; ainda não equivale a validação integral contra cada item do Anexo IV."
+    }
+  ],
+  "topicNormalization": {
+    "status": "normalized_labels_crosswalk_pending",
+    "count": 289,
+    "description": "Stable IDs preserve existing question labels. Each entry still requires editorial mapping to the exact Annex IV/manual locator before coverage can be claimed."
+  },
+  "subjectLocators": {
+    "Língua Portuguesa": {
+      "Compreensão e interpretação de texto": "Edital consolidado, Anexo IV, Língua Portuguesa, item 1, pp. 203–206 (repetido por cargo)",
+      "Significação das palavras: sinônimos, antônimos, homônimos e parônimos": "Edital consolidado, Anexo IV, Língua Portuguesa, item 2, pp. 203–206 (repetido por cargo)",
+      "Pontuação; estrutura e sequência lógica de frases e parágrafos": "Edital consolidado, Anexo IV, Língua Portuguesa, item 3, pp. 203–206 (repetido por cargo)",
+      "Ortografia oficial e acentuação gráfica": "Edital consolidado, Anexo IV, Língua Portuguesa, item 4, pp. 203–206 (repetido por cargo)",
+      "Classes das palavras": "Edital consolidado, Anexo IV, Língua Portuguesa, item 5, pp. 203–206 (repetido por cargo)",
+      "Concordância nominal e verbal": "Edital consolidado, Anexo IV, Língua Portuguesa, item 6, pp. 203–206 (repetido por cargo)",
+      "Regência nominal e verbal": "Edital consolidado, Anexo IV, Língua Portuguesa, item 7, pp. 203–206 (repetido por cargo)",
+      "Emprego dos verbos regulares, irregulares e anômalos; vozes dos verbos": "Edital consolidado, Anexo IV, Língua Portuguesa, item 8, pp. 203–206 (repetido por cargo)",
+      "Emprego dos pronomes": "Edital consolidado, Anexo IV, Língua Portuguesa, item 9, pp. 203–206 (repetido por cargo)",
+      "Sintaxe: termos essenciais, integrantes e acessórios da oração": "Edital consolidado, Anexo IV, Língua Portuguesa, item 10, pp. 203–206 (repetido por cargo)",
+      "Coesão e coerência: referenciação, substituição, repetição, conectores, tempos e modos verbais": "Edital consolidado, Anexo IV, Língua Portuguesa, item 11, pp. 203–206 (repetido por cargo)",
+      "Redação e reescrita de comunicados, ofícios e registros operacionais: clareza, objetividade e padrão formal": "Edital consolidado, Anexo IV, Língua Portuguesa, item 12, pp. 203–206 (repetido por cargo)"
+    },
+    "Raciocínio Lógico Quantitativo": {
+      "Estrutura lógica de relações entre pessoas, lugares, coisas e/ou eventos; dedução de novas informações; avaliação das condições usadas para estabelecer relações": "Edital consolidado, Anexo IV, Raciocínio Lógico Quantitativo, item 1, pp. 203–206 (repetido por cargo)",
+      "Estruturas lógicas": "Edital consolidado, Anexo IV, Raciocínio Lógico Quantitativo, item 2 (área: Estruturas lógicas), pp. 203–206 (repetido por cargo)",
+      "Lógica de argumentação": "Edital consolidado, Anexo IV, Raciocínio Lógico Quantitativo, item 2 (área: Lógica de argumentação), pp. 203–206 (repetido por cargo)",
+      "Diagramas lógicos": "Edital consolidado, Anexo IV, Raciocínio Lógico Quantitativo, item 2 (área: Diagramas lógicos), pp. 203–206 (repetido por cargo)",
+      "Aritmética": "Edital consolidado, Anexo IV, Raciocínio Lógico Quantitativo, item 2 (área: Aritmética), pp. 203–206 (repetido por cargo)",
+      "Álgebra básica": "Edital consolidado, Anexo IV, Raciocínio Lógico Quantitativo, item 2 (área: Álgebra básica), pp. 203–206 (repetido por cargo)",
+      "Geometria básica": "Edital consolidado, Anexo IV, Raciocínio Lógico Quantitativo, item 2 (área: Geometria básica), pp. 203–206 (repetido por cargo)"
+    },
+    "Noções de Administração": {
+      "Aspectos gerais da Administração; organizações como sistemas abertos": "Edital consolidado, Anexo IV, ACA — Noções de Administração, item 1, p. 203",
+      "Funções administrativas: planejamento, organização, direção, coordenação e controle": "Edital consolidado, Anexo IV, ACA — Noções de Administração, item 2, p. 203",
+      "Motivação, comunicação e liderança": "Edital consolidado, Anexo IV, ACA — Noções de Administração, item 3, p. 203",
+      "Eficiência e funcionamento de grupos; indivíduo na organização, papéis e interações; trabalho em equipe e equipes de trabalho": "Edital consolidado, Anexo IV, ACA — Noções de Administração, item 4, p. 203",
+      "Responsabilidade, coordenação, autoridade, poder e delegação": "Edital consolidado, Anexo IV, ACA — Noções de Administração, item 5, p. 203",
+      "Qualidade na prestação de serviços": "Edital consolidado, Anexo IV, ACA — Noções de Administração, item 6, p. 203",
+      "Atendimento ao público": "Edital consolidado, Anexo IV, ACA — Noções de Administração, item 7, p. 203",
+      "Documentação e arquivo": "Edital consolidado, Anexo IV, ACA — Noções de Administração, item 8, p. 203"
+    },
+    "Noções de Administração/Situações Gerenciais": {
+      "Aspectos gerais da Administração; organizações como sistemas abertos": "Edital consolidado, Anexo IV, AOR/ACR/ACS — Situações Gerenciais, item 1, pp. 203–204",
+      "Funções administrativas: planejamento, organização, direção e controle": "Edital consolidado, Anexo IV, AOR/ACR/ACS — Situações Gerenciais, item 2, pp. 203–204",
+      "Motivação, comunicação e liderança": "Edital consolidado, Anexo IV, AOR/ACR/ACS — Situações Gerenciais, item 3, pp. 203–204",
+      "Processo decisório e resolução de problemas": "Edital consolidado, Anexo IV, AOR/ACR/ACS — Situações Gerenciais, item 4, pp. 203–204",
+      "Noções básicas de gerência e gestão de organizações e pessoas": "Edital consolidado, Anexo IV, AOR/ACR/ACS — Situações Gerenciais, item 5, pp. 203–204",
+      "Eficiência e funcionamento de grupos; indivíduo na organização, papéis e interações; trabalho em equipe e equipes de trabalho": "Edital consolidado, Anexo IV, AOR/ACR/ACS — Situações Gerenciais, item 6, pp. 203–204",
+      "Responsabilidade, coordenação, autoridade, poder e delegação": "Edital consolidado, Anexo IV, AOR/ACR/ACS — Situações Gerenciais, item 7, pp. 203–204",
+      "Avaliação de desempenho": "Edital consolidado, Anexo IV, AOR/ACR/ACS — Situações Gerenciais, item 8, pp. 203–204",
+      "Compromisso com a qualidade nos serviços prestados": "Edital consolidado, Anexo IV, AOR/ACR/ACS — Situações Gerenciais, item 9, pp. 203–204"
+    },
+    "Noções Básicas de Informática": {
+      "Sistema operacional Windows: desktop, Menu Iniciar, pastas e arquivos": "Edital consolidado, Anexo IV, AOR — Noções Básicas de Informática, item 1, p. 204",
+      "Gerenciamento de arquivos e pastas: tipos comuns, Explorador de Arquivos, criar, renomear, copiar, mover, recortar, colar, excluir e desfazer": "Edital consolidado, Anexo IV, AOR — Noções Básicas de Informática, item 2, p. 204",
+      "Sistemas móveis Android: operações básicas e configuração/atualização; segurança da informação, senhas, perfis, integridade e confidencialidade": "Edital consolidado, Anexo IV, AOR — Noções Básicas de Informática, item 3, p. 204",
+      "Planilhas: organização, filtros, classificação, SOMA, MÉDIA, CONT.SE e gráficos simples": "Edital consolidado, Anexo IV, AOR — Noções Básicas de Informática, item 4, p. 204",
+      "Conectividade Wi-Fi/4G": "Edital consolidado, Anexo IV, AOR — Noções Básicas de Informática, item 5, p. 204",
+      "Operação online/offline, registros de transmissão e logs": "Edital consolidado, Anexo IV, AOR — Noções Básicas de Informática, item 6, p. 204"
+    },
+    "Noções de Informática": {
+      "Operação de microcomputadores": "Edital consolidado, Anexo IV, ACI — Noções de Informática, item 1, p. 205",
+      "CPU, monitor, memória, armazenamento, teclado, mouse e impressora: funções e configuração": "Edital consolidado, Anexo IV, ACI — Noções de Informática, item 2, p. 205",
+      "Diretórios e arquivos": "Edital consolidado, Anexo IV, ACI — Noções de Informática, item 3, p. 205",
+      "Sistemas operacionais Windows e Android 13 ou superior": "Edital consolidado, Anexo IV, ACI — Noções de Informática, item 4, p. 205",
+      "Operações usuais de manuseio de dados": "Edital consolidado, Anexo IV, ACI — Noções de Informática, item 5, p. 205",
+      "Segurança computacional; perfis de acesso, chaves, senhas, vírus, antivírus, backup e recuperação": "Edital consolidado, Anexo IV, ACI — Noções de Informática, item 6, p. 205",
+      "Editores de texto, planilhas, navegadores; conhecimentos de Word e Excel": "Edital consolidado, Anexo IV, ACI — Noções de Informática, item 7, p. 205",
+      "Redes e mecanismos básicos de comunicação": "Edital consolidado, Anexo IV, ACI — Noções de Informática, item 8, p. 205",
+      "Transferência de arquivos e correio eletrônico": "Edital consolidado, Anexo IV, ACI — Noções de Informática, item 9, p. 205",
+      "Organização de intranet e internet; Windows 10 ou superior, pastas, arquivos, configurações e manutenção simples": "Edital consolidado, Anexo IV, ACI — Noções de Informática, item 10, p. 205"
+    },
+    "Conhecimentos Técnicos": {
+      "IBGE, censos e produção de informações": "Apostila, seção “O Instituto Brasileiro de Geografia e Estatística”, pp. 4–5",
+      "Censo Agropecuário, Florestal e Aquícola: objetivo e organização da operação": "Apostila, seções sobre o Censo Agropecuário e o 12º Censo, pp. 6–10",
+      "Estrutura organizacional censitária, CNQ, CEQ e postos censitários": "Apostila, “Estrutura Organizacional Censitária”, pp. 11–19",
+      "Atribuições de ACR, ACS e Recenseador; instrumentos de trabalho": "Apostila, “Instrumentos de trabalho”, pp. 20–22",
+      "Setor censitário, DMC, mapa digital, questionário e manual": "Apostila, instrumentos de trabalho e orientações de navegação em campo, pp. 20–31",
+      "Mapas, escala, imagens de satélite, descritivo e limites do setor": "Apostila, “Orientações de navegação para o trabalho em campo”, pp. 23–31",
+      "Divisão político-administrativa, geocódigo e tipos de setor": "Apostila, “Divisão político-administrativa do Brasil” e “Estruturas Territoriais”, pp. 32–38",
+      "Povos e comunidades tradicionais; áreas de interesse operacional": "Apostila, “Estruturas territoriais de Povos e Comunidades Tradicionais”, pp. 39–42",
+      "CNEFE e componentes do endereço; latitude, longitude e GPS": "Apostila, “Endereço” e “Coordenadas Geográficas”, pp. 43–50",
+      "Estabelecimento agropecuário: conceito, unidades recenseáveis e não recenseáveis": "Apostila, “Estabelecimento Agropecuário”, pp. 51–56",
+      "Data e período de referência; produção de subsistência": "Apostila, “Estabelecimento Agropecuário” e “Produtores sem área”, pp. 51–58",
+      "Lavoura, horticultura, aquicultura e exploração florestal": "Apostila, “Estabelecimento Agropecuário” e “Situações especiais”, pp. 51–66; confirmar suporte específico da regra no texto integral",
+      "Produtor sem área; propriedade versus estabelecimento": "Apostila, “Produtores sem área” e “Situações especiais”, pp. 57–66",
+      "Sede, estabelecimentos em mais de um setor e áreas não contínuas": "Apostila, “Estabelecimento Agropecuário” e “Situações especiais”, pp. 51–66",
+      "Sucessão, partilha, litígio e exploração comunitária": "Apostila, “Situações especiais”, pp. 59–66",
+      "Sigilo, ética e qualidade da coleta": "Apostila: verificar seção e página específica por questão; escopo geral no edital, Anexo IV, p. 204"
+    }
+  },
+  "noticeLocators": {
+    "sourceId": "consolidated-notice",
+    "locator": "Anexo IV — Conteúdos Programáticos, pp. 203–206; the exact page depends on cargo and subject.",
+    "status": "official_scope_locator_confirmed_question_level_crosswalk_pending"
+  }
+}

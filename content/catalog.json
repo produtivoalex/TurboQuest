@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "defaultProductId": "gcm-parnaiba-2026",
+  "products": [
+    {
+      "id": "pre-edital-seguranca-gcm",
+      "mode": "pre_edital",
+      "area": "seguranca_publica",
+      "badge": "Pré-Edital · Carreira",
+      "title": "Segurança Pública & Guardas Municipais",
+      "subtitle": "Base sólida em 3 camadas antes do edital sair, com revisão espaçada de longo prazo e transição automática para editais da área.",
+      "boardLabel": "Multibancas (IGEDUC · IBFC · FGV · Cebraspe)",
+      "accent": "#1677ff",
+      "basePath": "/content/pre-edital-seguranca-gcm",
+      "bridgeTargets": ["gcm-parnaiba-2026"]
+    },
+    {
+      "id": "gcm-parnaiba-2026",
+      "mode": "pos_edital",
+      "area": "seguranca_publica",
+      "badge": "Pós-Edital · Prova 11/04/2027",
+      "title": "GCM Parnaíba (PI) · Edital 001/2026",
+      "subtitle": "Rota cirúrgica pela matriz oficial do Instituto IGEDUC (60 questões, 100 pontos com pesos reais, 25 vagas + 75 CR).",
+      "boardLabel": "Instituto IGEDUC · Prova 11/04/2027",
+      "accent": "#0d47a1",
+      "basePath": "/content/gcm-parnaiba-2026",
+      "preEditalSource": "pre-edital-seguranca-gcm"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "turboquest",
+  "version": "2.0.0",
+  "private": true,
+  "description": "TurboQuest - Plataforma especializada de estudo pré-edital e pós-edital para concursos",
+  "scripts": {
+    "build:pages": "node scripts/build-pages.mjs",
+    "test": "node scripts/test-study-engine.cjs",
+    "validate": "node scripts/validate-catalog.mjs",
+    "readiness": "node scripts/release-readiness.mjs",
+    "smoke": "node scripts/test-browser-smoke.cjs"
+  }
+}

@@ -1,6 +1,6 @@
 // Lote autoral: cada item traz cinco justificativas específicas, uma por alternativa.
 import fs from 'node:fs';
-const EDITAL='https://servidor-arquivos.ibfc.org.br/arquivos-publicos/edital-01-2026-ibfc-11.06-final-marcadores.pdf';
+const EDITAL='https://servidor-arquivos.ibfc.org.br/arquivos-publicos/edital-01.2026-ibge-retificado-19.08.pdf';
 const TEC='https://anexos.cdn.selecao.net.br/uploads/747/concursos/423/anexos/c3b6eba1-4aa5-4320-9af8-adc570bcc26c.pdf';
 const CERT='https://cartilha.cert.br/';
 const ALL=['aca','aci','aor','acr','acs'], MAN=['aor','acr','acs'], TECH=['acr','acs'];

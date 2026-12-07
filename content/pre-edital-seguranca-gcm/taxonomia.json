@@ -1,0 +1,371 @@
+{
+  "version": 2,
+  "productId": "pre-edital-seguranca-gcm",
+  "mode": "pre_edital",
+  "questionTopics": [
+    {
+      "id": "pre-pt-interpretacao",
+      "canonicalTopicId": "pt-interpretacao-coesao",
+      "subject": "Língua Portuguesa",
+      "label": "Compreensão, inferência e coesão textual",
+      "layer": "base",
+      "summary": "Compreensão pede o que está literalmente dito no texto; interpretação pede conclusão válida a partir das pistas do autor. Coesão conecta ideias com pronomes e conectivos.",
+      "keyRules": [
+        "Volte ao trecho exato e confira se a alternativa não extrapola nem restringe demais o sentido original.",
+        "Conjunções adversativas (mas, porém, contudo, todavia) quebram expectativa; concessivas (embora, conquanto) admitem o fato sem anular a ideia principal.",
+        "Pronome relativo \"onde\" exige lugar físico estático; para lei, documento ou situação use \"em que\" ou \"no qual\"."
+      ],
+      "watchOut": "Distratores clássicos trocam \"pode contribuir\" por \"determina obrigatoriamente\" ou invertem causa e consequência."
+    },
+    {
+      "id": "pre-pt-crase",
+      "canonicalTopicId": "pt-crase",
+      "subject": "Língua Portuguesa",
+      "label": "Emprego do sinal indicativo de crase",
+      "layer": "base",
+      "summary": "A crase é a fusão da preposição \"a\" (exigida pelo termo anterior) com o artigo definido feminino \"a(s)\" ou com o \"a\" inicial de aquele/aquela/aquilo.",
+      "keyRules": [
+        "Substitua o termo feminino por um masculino: se surgir \"ao\", há crase antes da feminina.",
+        "Proibida antes de verbo, palavra masculina, pronomes indefinidos (\"cada\", \"toda\") e palavras repetidas (\"dia a dia\").",
+        "Facultativa antes de possessivo feminino singular (\"minha\", \"sua\"), nome próprio feminino e após \"até\"."
+      ],
+      "watchOut": "Antes de \"distância\", só há crase quando a distância é especificada (\"à distância de 100 metros\"); sem especificação, não leva crase."
+    },
+    {
+      "id": "pre-pt-concordancia",
+      "canonicalTopicId": "pt-concordancia",
+      "subject": "Língua Portuguesa",
+      "label": "Concordância verbal e nominal",
+      "layer": "base",
+      "summary": "O verbo concorda com o núcleo do sujeito; adjetivos, artigos e numerais concordam em gênero e número com o substantivo correspondente.",
+      "keyRules": [
+        "Verbos impessoais: \"haver\" (existir/ocorrer) e \"fazer\" (tempo decorrido) ficam sempre na 3ª pessoa do singular.",
+        "Com \"se\" apassivador (VTD + se + sujeito paciente), o verbo concorda com o sujeito (\"Lavraram-se dois autos\"). Com índice de indeterminação (VTI/VI + se), fica no singular (\"Precisa-se de agentes\").",
+        "Expressão partitiva (\"a maioria dos guardas\"): verbo aceita singular ou plural."
+      ],
+      "watchOut": "Sujeito nunca vem regido por preposição; ignore adjuntos adverbiais no plural entre o sujeito e o verbo."
+    },
+    {
+      "id": "pre-pt-pontuacao-regencia",
+      "canonicalTopicId": "pt-pontuacao-regencia",
+      "subject": "Língua Portuguesa",
+      "label": "Pontuação e regência verbal/nominal",
+      "layer": "base",
+      "summary": "A vírgula separa termos deslocados, explicativos ou coordenados, mas nunca deve separar sujeito de verbo nem verbo de complemento na ordem direta.",
+      "keyRules": [
+        "Oração adjetiva explicativa vem entre vírgulas (generaliza todos); restritiva vem sem vírgulas (delimita um subconjunto).",
+        "Regência clássica: \"assistir\" (ver) pede \"a\"; \"visar\" (objetivar) pede \"a\"; \"obedecer/desobedecer\" pede \"a\"; \"preferir\" pede \"a\" (não \"do que\").",
+        "\"Implicar\" no sentido de acarretar é VTD (sem preposição \"em\")."
+      ],
+      "watchOut": "Na reescrita com pronomes relativos, verifique se a preposição exigida pelo verbo apareceu antes do \"que/qual\"."
+    },
+    {
+      "id": "pre-rlm-logica",
+      "canonicalTopicId": "rlm-proposicoes-equivalencias",
+      "subject": "Raciocínio Lógico e Matemático",
+      "label": "Proposições, negações e equivalências lógicas",
+      "layer": "base",
+      "summary": "Proposição é uma oração declarativa que pode ser julgada Verdadeira (V) ou Falsa (F). Perguntas, ordens e frases abertas sem valor definido não são proposições.",
+      "keyRules": [
+        "Condicional (P → Q) só é FALSA quando P é V e Q é F (\"Vera Fischer é falsa\").",
+        "Equivalências de P → Q: Contrapositiva (~Q → ~P) e Disjunção (~P ou Q).",
+        "Negação de P → Q: mantém a 1ª e nega a 2ª (P e ~Q). Negação de \"Todo A é B\" é \"Algum/Existe A que não é B\"."
+      ],
+      "watchOut": "Nunca negue \"Se P, então Q\" usando outra condicional (\"Se ~P, então ~Q\")."
+    },
+    {
+      "id": "pre-rlm-porcentagem",
+      "canonicalTopicId": "rlm-porcentagem-proporcao",
+      "subject": "Raciocínio Lógico e Matemático",
+      "label": "Porcentagem, razão, proporção e regra de três",
+      "layer": "base",
+      "summary": "Porcentagens sucessivas aplicam fatores multiplicativos sobre a nova base; grandezas inversas exigem inverter a razão na regra de três.",
+      "keyRules": [
+        "Aumento de x% multiplica por (1 + x/100); desconto de x% multiplica por (1 − x/100).",
+        "Subir 20% e depois cair 20% dá 1,20 × 0,80 = 0,96 (queda líquida de 4%).",
+        "Em regra de três composta, compare cada grandeza com a da incógnita: mais agentes → menos horas = inversamente proporcional."
+      ],
+      "watchOut": "Não some nem subtraia percentuais sucessivos diretamente."
+    },
+    {
+      "id": "pre-rlm-conjuntos",
+      "canonicalTopicId": "rlm-conjuntos-probabilidade",
+      "subject": "Raciocínio Lógico e Matemático",
+      "label": "Conjuntos, diagramas lógicos e probabilidade",
+      "layer": "base",
+      "summary": "Problemas de dois conjuntos usam inclusão-exclusão para não somar a interseção duas vezes; probabilidade divide favoráveis pelo total de casos possíveis.",
+      "keyRules": [
+        "União: n(A ∪ B) = n(A) + n(B) − n(A ∩ B). \"Nenhum\" = Total − n(A ∪ B).",
+        "\"Exatamente um dos dois\" = n(A) + n(B) − 2 × n(A ∩ B).",
+        "Para \"pelo menos um\", tente o complemento: P = 1 − P(nenhum)."
+      ],
+      "watchOut": "Em diagramas lógicos, \"Algum A é B\" não impede que \"Todo A seja B\"."
+    },
+    {
+      "id": "pre-tic-seguranca",
+      "canonicalTopicId": "tic-seguranca-informacao",
+      "subject": "Tecnologia da Informação e Comunicação",
+      "label": "Segurança da informação, ameaças e backups",
+      "layer": "base",
+      "summary": "Segurança da informação protege confidencialidade, integridade, disponibilidade e autenticidade contra engenharia social e códigos maliciosos.",
+      "keyRules": [
+        "Phishing usa páginas ou mensagens falsas para roubar senhas; Ransomware sequestra arquivos por criptografia e exige resgate.",
+        "Firewall filtra tráfego de rede por portas/regras; Antivírus detecta malwares locais.",
+        "Backup isolado/offline recupera dados após perda; sincronização automática pode replicar exclusões ou criptografia."
+      ],
+      "watchOut": "Modo anônimo do navegador apenas não grava histórico/cookies locais; não esconde tráfego da rede/provedor."
+    },
+    {
+      "id": "pre-tic-office",
+      "canonicalTopicId": "tic-planilhas-editores",
+      "subject": "Tecnologia da Informação e Comunicação",
+      "label": "Editores de texto, planilhas e atalhos",
+      "layer": "base",
+      "summary": "Planilhas usam referências relativas/absolutas e funções para contagem e soma; editores utilizam atalhos padronizados.",
+      "keyRules": [
+        "$ trava a coluna ou linha imediatamente à direita ($A1 trava coluna; A$1 trava linha; $A$1 trava ambos).",
+        "CONT.SE(intervalo; critério) conta quantas células atendem à condição; SOMA(A1:A5) soma todo o bloco de A1 até A5.",
+        "Em navegadores e editores: Ctrl+Z desfaz, Ctrl+C copia, Ctrl+X recorta, Ctrl+V cola."
+      ],
+      "watchOut": "Dois-pontos (:) significa \"até\" (intervalo contínuo); ponto-e-vírgula (;) significa \"e\" (argumentos separados)."
+    },
+    {
+      "id": "pre-tic-redes",
+      "canonicalTopicId": "tic-redes-sistemas",
+      "subject": "Tecnologia da Informação e Comunicação",
+      "label": "Redes, navegação web e sistemas operacionais",
+      "layer": "base",
+      "summary": "Redes comunicam dispositivos via protocolos (DNS, HTTP/HTTPS, TCP/IP); sistemas operacionais (Windows e Linux) gerenciam arquivos, permissões e processos.",
+      "keyRules": [
+        "HTTPS protege a confidencialidade e integridade em trânsito via TLS, mas não garante que o domínio seja confiável.",
+        "DNS traduz nomes amigáveis (URLs/domínios) em endereços IP.",
+        "No e-mail, Cco (cópia oculta) esconde os destinatários entre si; Cc os mantém visíveis."
+      ],
+      "watchOut": "Intranet usa a mesma tecnologia da web (TCP/IP, HTTP), porém restrita a uma organização."
+    },
+    {
+      "id": "pre-const-direitos",
+      "canonicalTopicId": "const-direitos-fundamentais",
+      "subject": "Direito Constitucional",
+      "label": "Direitos e garantias fundamentais (art. 5º CF/88)",
+      "layer": "nucleo",
+      "summary": "O art. 5º da CF/88 protege a vida, liberdade, igualdade, segurança e propriedade, além das regras de inviolabilidade de domicílio, prisão e remédios constitucionais.",
+      "keyRules": [
+        "Casa é asilo inviolável: só se entra sem consentimento em flagrante delito, desastre, para prestar socorro, ou durante o DIA por determinação judicial.",
+        "Prisão só em flagrante delito ou ordem escrita e fundamentada da autoridade judiciária competente (salvo transgressão/crime militar).",
+        "Racismo e ação de grupos armados contra a ordem constitucional são inafiançáveis E imprescritíveis. Tortura, tráfico, terrorismo e hediondos (3TH) são inafiançáveis e insuscetíveis de graça/anistia (mas prescrevem!)."
+      ],
+      "watchOut": "Ordem judicial NÃO autoriza entrar na casa à noite sem consentimento do morador."
+    },
+    {
+      "id": "pre-const-adm",
+      "canonicalTopicId": "const-administracao-publica",
+      "subject": "Direito Constitucional",
+      "label": "Administração Pública na Constituição (arts. 37 a 41)",
+      "layer": "nucleo",
+      "summary": "A Administração Pública direta e indireta obedece aos princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência (LIMPE) e às regras de ingresso, acumulação e estabilidade.",
+      "keyRules": [
+        "Concurso público tem validade de até 2 anos, prorrogável uma única vez por igual período.",
+        "Regra geral veda acumulação remunerada de cargos, salvo compatibilidade de horários para: 2 de professor; 1 de professor + 1 técnico/científico; 2 privativos de profissionais de saúde.",
+        "Estabilidade ocorre após 3 anos de efetivo exercício e avaliação especial de desempenho (EC 19/98)."
+      ],
+      "watchOut": "Cargos em comissão (livre nomeação/exoneração) destinam-se APENAS a direção, chefia e assessoramento."
+    },
+    {
+      "id": "pre-const-seguranca",
+      "canonicalTopicId": "const-seguranca-art144",
+      "subject": "Direito Constitucional",
+      "label": "Segurança Pública e Guardas Municipais (art. 144 CF/88)",
+      "layer": "nucleo",
+      "summary": "O art. 144 define os órgãos de segurança pública e prevê no § 8º que os Municípios podem constituir guardas municipais destinadas à proteção de seus bens, serviços e instalações, conforme dispuser a lei.",
+      "keyRules": [
+        "Rol do art. 144: PF, PRF, PFF, Polícias Civis, Polícias Militares e Corpos de Bombeiros Militares, Polícias Penais.",
+        "Art. 144, § 8º: Guardas Municipais protegem bens, serviços e instalações municipais (e, segundo STF/Estatuto, integram o SUSP e podem atuar no policiamento preventivo comunitário e trânsito municipal quando previsto em lei).",
+        "Polícia Civil exerce polícia judiciária estadual; Polícia Militar exerce polícia ostensiva e preservação da ordem pública."
+      ],
+      "watchOut": "Cuidado com a literalidade da CF/88 vs. Lei 13.022/2014: observe se o enunciado pergunta o texto expresso do art. 144, § 8º ou o Estatuto das Guardas."
+    },
+    {
+      "id": "pre-penal-teoria",
+      "canonicalTopicId": "penal-teoria-excludentes",
+      "subject": "Direito Penal",
+      "label": "Teoria do crime e excludentes de ilicitude",
+      "layer": "nucleo",
+      "summary": "Pelo conceito analítico tripartido, crime é fato típico, ilícito e culpável. As excludentes de ilicitude (art. 23 do CP) tornam lícita uma conduta que, em tese, seria típica.",
+      "keyRules": [
+        "4 excludentes de ilicitude (art. 23 CP): Estado de necessidade, Legítima defesa, Estrito cumprimento de dever legal e Exercício regular de direito.",
+        "Legítima defesa: usa moderadamente os meios necessários para repelir injusta agressão, atual ou iminente, a direito seu ou de outrem.",
+        "O agente responde pelo excesso doloso ou culposo em qualquer excludente (art. 23, parágrafo único)."
+      ],
+      "watchOut": "Não cabe legítima defesa contra agressão FUTURA ou já encerrada (agressão passada = vingança)."
+    },
+    {
+      "id": "pre-penal-adm",
+      "canonicalTopicId": "penal-crimes-administracao",
+      "subject": "Direito Penal",
+      "label": "Crimes contra a Administração Pública",
+      "layer": "nucleo",
+      "summary": "O Código Penal pune condutas de funcionários públicos (crimes funcionais: peculato, concussão, corrupção passiva, prevaricação) e de particulares contra a Administração (desacato, desobediência, resistência, corrupção ativa).",
+      "keyRules": [
+        "Peculato: apropriar-se de bem público ou desviá-lo em razão do cargo. Se houver erro de terceiro, peculato mediante erro de outrem.",
+        "Concussão = EXIGIR vantagem indevida; Corrupção passiva = SOLICITAR, RECEBER ou ACEITAR promessa.",
+        "Prevaricação = retardar ou deixar de praticar ato de ofício para satisfazer interesse ou sentimento pessoal (sem vantagem patrimonial negociada)."
+      ],
+      "watchOut": "Corrupção ativa (particular OFERECE/PROMETE) não depende de o funcionário aceitar para se consumar; se o particular só cede à exigência (concussão), não comete corrupção ativa."
+    },
+    {
+      "id": "pre-penal-pessoa-patrimonio",
+      "canonicalTopicId": "penal-crimes-pessoa-patrimonio",
+      "subject": "Direito Penal",
+      "label": "Crimes contra a pessoa e contra o patrimônio",
+      "layer": "nucleo",
+      "summary": "Inclui homicídio, lesão corporal, constrangimento ilegal, furto, roubo, extorsão e dano — ocorrências frequentes na rotina de patrulhamento preventivo.",
+      "keyRules": [
+        "Furto (art. 155): subtrair coisa alheia móvel SEM violência nem grave ameaça à pessoa. Roubo (art. 157): COM violência ou grave ameaça (ou reduzindo a capacidade de resistência).",
+        "Roubo impróprio: violência/ameaça ocorre logo DEPOIS da subtração para assegurar a impunidade ou detenção da coisa.",
+        "Dano qualificado (art. 163, parágrafo único, III): destruir/inutilizar coisa alheia contra patrimônio da União, Estado, Distrito Federal ou Município (ex.: viatura da GCM)."
+      ],
+      "watchOut": "Dano ao patrimônio público municipal é crime de dano qualificado, não simples!"
+    },
+    {
+      "id": "pre-adm-principios-poderes",
+      "canonicalTopicId": "adm-principios-poderes",
+      "subject": "Direito Administrativo",
+      "label": "Princípios e poderes administrativos",
+      "layer": "nucleo",
+      "summary": "Os princípios orientam toda atuação estatal (LIMPE + supremacia/indisponibilidade do interesse público, autotutela, proporcionalidade); os poderes são instrumentos para cumprir essa finalidade.",
+      "keyRules": [
+        "Poder de Polícia limita ou condiciona liberdade e propriedade particulares em prol do interesse público (atributos: discricionariedade, autoexecutoriedade e coercibilidade).",
+        "Poder Disciplinar apura infrações e aplica sanções a servidores públicos e particulares com vínculo específico (ex.: contratados).",
+        "Poder Hierárquico organiza subordinação, delegação e avocação internas (não existe hierarquia entre Administração e cidadão comum!)."
+      ],
+      "watchOut": "Multa aplicada a motorista ou comerciante sem vínculo contratual com o órgão decorre do Poder de Polícia, nunca do Poder Disciplinar."
+    },
+    {
+      "id": "pre-adm-atos",
+      "canonicalTopicId": "adm-atos-administrativos",
+      "subject": "Direito Administrativo",
+      "label": "Atos administrativos: requisitos, atributos e extinção",
+      "layer": "nucleo",
+      "summary": "Todo ato administrativo possui 5 requisitos (Competência, Finalidade, Forma, Motivo e Objeto — COFIFOMO) e atributos próprios (presunção de legitimidade, imperatividade, autoexecutoriedade, tipicidade).",
+      "keyRules": [
+        "Anulação: desfaz ato ILEGAL, com efeito retroativo (ex tunc); pode ser feita pela própria Administração (autotutela) ou pelo Judiciário.",
+        "Revogação: desfaz ato LÍCITO por conveniência e oportunidade (mérito), com efeito prospectivo (ex nunc); só a própria Administração pode revogar.",
+        "Competência, Finalidade e Forma são, em regra, elementos vinculados; Motivo e Objeto formam o mérito nos atos discricionários."
+      ],
+      "watchOut": "O Poder Judiciário NÃO pode revogar ato discricionário legal da Administração — só pode anular se houver ilegalidade."
+    },
+    {
+      "id": "pre-adm-estatuto-resp",
+      "canonicalTopicId": "adm-responsabilidade-estatuto13022",
+      "subject": "Direito Administrativo",
+      "label": "Responsabilidade civil do Estado e Lei 13.022/2014",
+      "layer": "nucleo",
+      "summary": "O art. 37, § 6º da CF adota a responsabilidade objetiva do Estado pelos danos de seus agentes nessa qualidade, e a Lei nº 13.022/2014 estabelece o Estatuto Geral das Guardas Municipais.",
+      "keyRules": [
+        "Responsabilidade do Estado (art. 37, § 6º): objetiva (basta conduta + dano + nexo causal, sem provar dolo/culpa). Direito de regresso contra o agente exige dolo ou culpa (subjetiva).",
+        "Lei 13.022/2014, art. 2º: incumbe às guardas municipais, instituições de caráter civil, uniformizadas e armadas conforme previsto em lei, a função de proteção municipal preventiva.",
+        "Princípios mínimos (art. 3º): proteção dos direitos humanos, preservação da vida, patrulhamento preventivo, compromisso com a evolução social e uso progressivo da força."
+      ],
+      "watchOut": "Guarda Municipal tem caráter CIVIL (não militar!) e é vedada a utilização de denominação idêntica às forças militares (art. 19)."
+    },
+    {
+      "id": "pre-dh-teoria-dudh",
+      "canonicalTopicId": "dh-teoria-dudh",
+      "subject": "Direitos Humanos",
+      "label": "Teoria geral e Declaração Universal dos Direitos Humanos (1948)",
+      "layer": "nucleo",
+      "summary": "Os Direitos Humanos possuem características de universalidade, indivisibilidade, interdependência, imprescritibilidade, inalienabilidade e irrenunciabilidade, positivados na DUDH/1948.",
+      "keyRules": [
+        "Historicidade, universalidade, inalienabilidade (não podem ser vendidos/cedidos), irrenunciabilidade e imprescritibilidade.",
+        "DUDH (1948): adotada pela Assembleia Geral da ONU em 10/12/1948; formalmente uma resolução (não tratado), mas reconhecida com força normativa/costumeira fundamental.",
+        "Art. 1º DUDH: todos os seres humanos nascem livres e iguais em dignidade e direitos. Art. 5º: vedação absoluta à tortura."
+      ],
+      "watchOut": "Não confunda: a DUDH de 1948 foi adotada como Resolução da ONU (soft law originária), não como tratado ratificado pelo Senado."
+    },
+    {
+      "id": "pre-dh-pacto",
+      "canonicalTopicId": "dh-pacto-sao-jose",
+      "subject": "Direitos Humanos",
+      "label": "Convenção Americana (Pacto de São José) e Sistema Interamericano",
+      "layer": "nucleo",
+      "summary": "O Pacto de São José da Costa Rica (1969), incorporado ao Brasil pelo Decreto nº 678/1992, possui status supralegal (acima das leis ordinárias e abaixo da CF) segundo o STF.",
+      "keyRules": [
+        "Proíbe a prisão civil por dívida, salvo a decorrente de inadimplemento inescusável de obrigação alimentícia (Súmula Vinculante 25 do STF afastou prisão do depositário infiel).",
+        "Garante audiência de custódia: toda pessoa presa deve ser conduzida, sem demora, à presença de juiz ou outra autoridade autorizada por lei.",
+        "Comissão Interamericana (OEA) recebe petições e faz recomendações; Corte Interamericana julga Estados que aceitaram sua jurisdição."
+      ],
+      "watchOut": "Tratado de Direitos Humanos aprovado em 2 turnos por 3/5 nas duas Casas do Congresso equivale à Emenda Constitucional (art. 5º, § 3º); os anteriores sem esse rito têm status supralegal."
+    },
+    {
+      "id": "pre-dh-uso-forca",
+      "canonicalTopicId": "dh-uso-forca-seguranca",
+      "subject": "Direitos Humanos",
+      "label": "Uso diferenciado da força e princípios para segurança pública",
+      "layer": "nucleo",
+      "summary": "A atuação policial e das guardas municipais rege-se pelos Princípios Básicos da ONU sobre o Uso da Força e Armas de Fogo e pela Lei nº 13.060/2014 (instrumentos de menor potencial ofensivo).",
+      "keyRules": [
+        "Princípios do uso da força: Legalidade, Necessidade, Proporcionalidade, Moderação e Conveniência.",
+        "Arma de fogo é medida EXTREMA: apenas em legítima defesa própria ou de terceiro contra perigo iminente de morte ou lesão grave.",
+        "Lei 13.060/2014 e Súmula Vinculante 11 do STF: uso de algemas é excepcional (resistência, fundado receio de fuga ou perigo à integridade física), devendo ser justificado por escrito."
+      ],
+      "watchOut": "Não é lícito atirar pelas costas em suspeito desarmado em fuga que não representa risco letal iminente."
+    },
+    {
+      "id": "pre-ctb-competencias",
+      "canonicalTopicId": "ctb-normas-competencias",
+      "subject": "Legislação de Trânsito",
+      "label": "Sistema Nacional de Trânsito e competência municipal (CTB)",
+      "layer": "nucleo",
+      "summary": "O Código de Trânsito Brasileiro (Lei nº 9.503/1997) organiza o SNT e atribui aos órgãos executivos de trânsito municipais (art. 24) a gestão da circulação, estacionamento, parada e fiscalização urbana.",
+      "keyRules": [
+        "Art. 24 do CTB: cabe ao Município planejar, operar, sinalizar e fiscalizar infrações de circulação, estacionamento e parada, além de veículos de tração animal e ciclomotores.",
+        "CONTRAN é o órgão máximo normativo e consultivo da União; CETRAN atua nos Estados.",
+        "Normas gerais de circulação: preferência na rotatória é de quem já circula por ela; cruzamento não sinalizado tem preferência quem vem pela direita do condutor."
+      ],
+      "watchOut": "Em cruzamento não sinalizado com fluxo proveniente de rodovia, a preferência é de quem vem pela rodovia (art. 29, III, b)!"
+    },
+    {
+      "id": "pre-ctb-infracoes",
+      "canonicalTopicId": "ctb-infracoes-penalidades",
+      "subject": "Legislação de Trânsito",
+      "label": "Infrações, pontuação e penalidades administrativas",
+      "layer": "nucleo",
+      "summary": "As infrações classificam-se em 4 naturezas (Leve = 3 pts, Média = 4 pts, Grave = 5 pts, Gravíssima = 7 pts) e geram penalidades (advertência, multa, suspensão, cassação, frequência obrigatória em curso).",
+      "keyRules": [
+        "Pontuação para suspensão em 12 meses (Lei 14.071/2020): 20 pontos (2+ gravíssimas), 30 pontos (1 gravíssima) ou 40 pontos (nenhuma gravíssima; ou para quem exerce atividade remunerada — EAR — independentemente das gravíssimas!).",
+        "Dirigir sob influência de álcool ou recusar o etilômetro (arts. 165 e 165-A): infração gravíssima (10x), multa + suspensão do direito de dirigir por 12 meses + recolhimento da CNH e retenção do veículo.",
+        "Conversão de multa leve ou média em advertência por escrito é obrigatória (art. 267) se o infrator não cometeu nenhuma outra infração nos últimos 12 meses."
+      ],
+      "watchOut": "Condutor com EAR (Exerce Atividade Remunerada) tem teto de 40 pontos em 12 meses, mesmo que tenha gravíssimas!"
+    },
+    {
+      "id": "pre-ctb-medidas-sinalizacao",
+      "canonicalTopicId": "ctb-medidas-sinalizacao",
+      "subject": "Legislação de Trânsito",
+      "label": "Medidas administrativas e hierarquia da sinalização",
+      "layer": "nucleo",
+      "summary": "Medidas administrativas (retenção, remoção, recolhimento de CNH/CRLV, realização de teste de alcoolemia) são providências imediatas do agente no local, não se confundindo com penalidades.",
+      "keyRules": [
+        "Hierarquia da sinalização (art. 89): 1º Ordens do agente de trânsito > 2º Indicações do semáforo > 3º Demais sinais > 4º Normas gerais de trânsito.",
+        "Retenção = imobilização do veículo no local até sanar a irregularidade; Remoção = deslocamento ao depósito/pátio (ex.: estacionar em vaga de deficiente ou bloqueando garagem).",
+        "Sinalização de regulamentação (vermelha e branca, em regra circular) tem caráter imperativo e gera infração quando descumprida."
+      ],
+      "watchOut": "As ordens do agente de trânsito prevalecem inclusive sobre o semáforo vermelho ou verde!"
+    },
+    {
+      "id": "pre-ctb-crimes",
+      "canonicalTopicId": "ctb-crimes-transito",
+      "subject": "Legislação de Trânsito",
+      "label": "Crimes de trânsito (arts. 291 a 312 do CTB)",
+      "layer": "nucleo",
+      "summary": "Os crimes de trânsito (arts. 302–312) têm natureza penal e exigem dolo ou culpa, com causas de aumento e regras próprias para embriaguez ao volante, fuga do local e omissão de socorro.",
+      "keyRules": [
+        "Art. 306 (embriaguez ao volante): concentração igual ou superior a 6 dg de álcool por litro de sangue ou 0,30 mg/L no ar alveolar (ou sinais notórios de alteração psicomotora).",
+        "Art. 304 (omissão de socorro): deixar de prestar socorro imediato à vítima, ou não solicitar auxílio público quando não puder fazê-lo sem risco pessoal.",
+        "Art. 301: ao condutor que prestar pronto e integral socorro à vítima NÃO se imporá prisão em flagrante nem se exigirá fiança."
+      ],
+      "watchOut": "Não confundir infração administrativa do art. 165 (qualquer concentração > 0 no etilômetro) com o crime do art. 306 (≥ 0,34 mg/L na medição descontada a margem, ou ≥ 0,30 mg/L no texto legal/alteração psicomotora)."
+    }
+  ]
+}

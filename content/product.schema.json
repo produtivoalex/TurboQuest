@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://turboquest.vercel.app/content/product.schema.json",
+  "title": "TurboQuest exam product manifest",
+  "type": "object",
+  "required": ["id", "title", "mode", "status", "ownerOnlyPublishing", "exam", "roles", "sources", "qualityGates"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "title": {"type": "string", "minLength": 5},
+    "mode": {"enum": ["pre_edital", "pos_edital"]},
+    "area": {"type": "string"},
+    "status": {"enum": ["building", "review", "published", "archived"]},
+    "ownerOnlyPublishing": {"const": true},
+    "exam": {
+      "type": "object",
+      "required": ["board", "category", "notice", "totalQuestions", "alternatives", "durationHours"],
+      "properties": {
+        "board": {"type": "string"},
+        "category": {"type": "string"},
+        "notice": {"type": "string"},
+        "consolidatedNoticeDate": {"type": "string", "format": "date"},
+        "totalQuestions": {"type": "integer", "minimum": 1},
+        "alternatives": {"type": "integer", "minimum": 2},
+        "durationHours": {"type": "number", "exclusiveMinimum": 0},
+        "examDate": {"type": ["string", "null"]},
+        "examTime": {"type": "string"},
+        "pointsPerQuestion": {"type": "number", "exclusiveMinimum": 0},
+        "totalPoints": {"type": "number", "exclusiveMinimum": 0},
+        "minimumTotalPoints": {"type": "number", "minimum": 0},
+        "minimumPerSubjectPoint": {"type": "number", "minimum": 0}
+      },
+      "additionalProperties": true
+    },
+    "layers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "order", "name", "description", "subjects"],
+        "properties": {
+          "id": {"type": "string"},
+          "order": {"type": "integer", "minimum": 1},
+          "name": {"type": "string"},
+          "description": {"type": "string"},
+          "unlockThreshold": {"type": "number", "minimum": 0, "maximum": 1},
+          "subjects": {"type": "array", "items": {"type": "string"}}
+        },
+        "additionalProperties": true
+      }
+    },
+    "roles": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "subjects"],
+        "properties": {
+          "id": {"type": "string"},
+          "name": {"type": "string"},
+          "vacancies": {"type": "integer", "minimum": 0},
+          "subjects": {
+            "type": "array", "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["name", "questions", "points"],
+              "properties": {
+                "name": {"type": "string"},
+                "questions": {"type": "integer", "minimum": 1},
+                "points": {"type": "number", "minimum": 0},
+                "pointsPerQuestion": {"type": "number", "exclusiveMinimum": 0},
+                "layer": {"type": "string"},
+                "taxonomyRef": {"type": "string"}
+              },
+              "additionalProperties": true
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "sources": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "title", "url", "status"],
+        "properties": {
+          "id": {"type": "string"},
+          "type": {"type": "string"},
+          "title": {"type": "string"},
+          "url": {"type": "string", "format": "uri"},
+          "versionDate": {"type": "string", "format": "date"},
+          "supersedes": {"type": "array", "items": {"type": "string"}},
+          "status": {"enum": ["current", "superseded", "monitoring", "ingested"]}
+        },
+        "additionalProperties": true
+      }
+    },
+    "qualityGates": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string"}},
+    "productScope": {"type": "object"},
+    "contentPolicy": {"type": "object"},
+    "releaseReadiness": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": true
+}

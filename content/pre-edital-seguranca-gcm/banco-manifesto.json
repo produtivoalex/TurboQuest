@@ -1,0 +1,200 @@
+{
+  "id": "pre-edital-seguranca-gcm",
+  "title": "Pré-Edital · Segurança Pública & Guardas Municipais",
+  "mode": "pre_edital",
+  "area": "seguranca_publica",
+  "status": "published",
+  "catalogAuditDate": "2026-12-06",
+  "saleReadiness": {
+    "status": "ready",
+    "blockers": [],
+    "audioIncluded": false,
+    "note": "Trilha contínua pré-edital com foco em base sólida, revisão espaçada de longo prazo e transição automática para editais específicos de GCM."
+  },
+  "ownerOnlyPublishing": true,
+  "productScope": {
+    "saleUnit": "career_pre_edital",
+    "cargoSelection": "inside_product",
+    "typeLabel": "Pré-Edital · Carreira",
+    "positioning": "Base sólida em 3 camadas antes do edital sair, com micro-teoria, explicação dos distratores e aproveitamento automático quando o edital for publicado.",
+    "bridgeTargets": [
+      "gcm-parnaiba-2026"
+    ]
+  },
+  "exam": {
+    "board": "Multibancas (IGEDUC · IBFC · FGV · Cebraspe)",
+    "category": "pre_edital_carreira",
+    "categoryLabel": "Pré-Edital · Segurança Pública / GCM",
+    "notice": "Núcleo programático consolidado de concursos para Guardas Civis Municipais (nível médio)",
+    "totalQuestions": 60,
+    "alternatives": 5,
+    "pointsPerQuestion": 1,
+    "totalPoints": 60,
+    "minimumTotalPoints": 36,
+    "minimumPerSubjectPoint": 0,
+    "durationHours": 4,
+    "examDate": null,
+    "examTime": "Simulado integrador de 60 questões (4h)"
+  },
+  "layers": [
+    {
+      "id": "base",
+      "order": 1,
+      "name": "Camada 1 · Base Universal",
+      "description": "Língua Portuguesa, Raciocínio Lógico e TIC — presentes em praticamente 100% dos editais de GCM.",
+      "unlockThreshold": 0.65,
+      "subjects": [
+        "Língua Portuguesa",
+        "Raciocínio Lógico e Matemático",
+        "Tecnologia da Informação e Comunicação"
+      ]
+    },
+    {
+      "id": "nucleo",
+      "order": 2,
+      "name": "Camada 2 · Núcleo Jurídico & Operacional",
+      "description": "Constitucional, Penal, Administrativo (incluindo Lei 13.022/2014), Direitos Humanos e CTB.",
+      "unlockThreshold": 0.65,
+      "subjects": [
+        "Direito Constitucional",
+        "Direito Penal",
+        "Direito Administrativo",
+        "Direitos Humanos",
+        "Legislação de Trânsito"
+      ]
+    },
+    {
+      "id": "banca",
+      "order": 3,
+      "name": "Camada 3 · Aprofundamento & Pegadinhas de Banca",
+      "description": "Casos práticos, exceções legais e questões de nível difícil no estilo das principais bancas.",
+      "unlockThreshold": 0.75,
+      "subjects": [
+        "Língua Portuguesa",
+        "Raciocínio Lógico e Matemático",
+        "Legislação de Trânsito",
+        "Direito Constitucional",
+        "Direito Penal",
+        "Direito Administrativo",
+        "Direitos Humanos"
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "id": "gcm-geral",
+      "name": "Carreira Guarda Civil Municipal (Pré-Edital)",
+      "vacancies": 0,
+      "subjects": [
+        {
+          "name": "Língua Portuguesa",
+          "questions": 10,
+          "points": 10,
+          "pointsPerQuestion": 1,
+          "layer": "base"
+        },
+        {
+          "name": "Raciocínio Lógico e Matemático",
+          "questions": 6,
+          "points": 6,
+          "pointsPerQuestion": 1,
+          "layer": "base"
+        },
+        {
+          "name": "Tecnologia da Informação e Comunicação",
+          "questions": 6,
+          "points": 6,
+          "pointsPerQuestion": 1,
+          "layer": "base"
+        },
+        {
+          "name": "Direito Constitucional",
+          "questions": 8,
+          "points": 8,
+          "pointsPerQuestion": 1,
+          "layer": "nucleo"
+        },
+        {
+          "name": "Direito Penal",
+          "questions": 8,
+          "points": 8,
+          "pointsPerQuestion": 1,
+          "layer": "nucleo"
+        },
+        {
+          "name": "Direito Administrativo",
+          "questions": 8,
+          "points": 8,
+          "pointsPerQuestion": 1,
+          "layer": "nucleo"
+        },
+        {
+          "name": "Direitos Humanos",
+          "questions": 6,
+          "points": 6,
+          "pointsPerQuestion": 1,
+          "layer": "nucleo"
+        },
+        {
+          "name": "Legislação de Trânsito",
+          "questions": 8,
+          "points": 8,
+          "pointsPerQuestion": 1,
+          "layer": "nucleo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "cf88",
+      "type": "federal_constitution",
+      "title": "Constituição da República Federativa do Brasil de 1988",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "status": "current"
+    },
+    {
+      "id": "lei13022",
+      "type": "federal_statute",
+      "title": "Lei nº 13.022/2014 — Estatuto Geral das Guardas Municipais",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13022.htm",
+      "status": "current"
+    },
+    {
+      "id": "ctb",
+      "type": "federal_code",
+      "title": "Lei nº 9.503/1997 — Código de Trânsito Brasileiro (CTB)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "status": "current"
+    },
+    {
+      "id": "cp",
+      "type": "federal_code",
+      "title": "Decreto-Lei nº 2.848/1940 — Código Penal Brasileiro",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+      "status": "current"
+    },
+    {
+      "id": "dudh",
+      "type": "international_treaty",
+      "title": "Declaração Universal dos Direitos Humanos (ONU, 1948)",
+      "url": "https://www.unicef.org/brazil/declaracao-universal-dos-direitos-humanos",
+      "status": "current"
+    },
+    {
+      "id": "certbr",
+      "type": "technical_guide",
+      "title": "Cartilha de Segurança para Internet — CERT.br",
+      "url": "https://cartilha.cert.br/",
+      "status": "current"
+    }
+  ],
+  "qualityGates": [
+    "canonical-topic-map-complete",
+    "micro-theory-available-per-topic",
+    "all-five-options-justified",
+    "step-by-step-and-shortcut-present",
+    "substantive-official-sources",
+    "full-60-question-mock-supported"
+  ]
+}

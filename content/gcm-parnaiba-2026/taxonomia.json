@@ -1,0 +1,271 @@
+{
+  "version": 2,
+  "productId": "gcm-parnaiba-2026",
+  "mode": "pos_edital",
+  "questionTopics": [
+    {
+      "id": "phb-pt-interpretacao",
+      "canonicalTopicId": "pt-interpretacao-coesao",
+      "subject": "Língua Portuguesa",
+      "label": "Compreensão textual, figuras de linguagem e coesão",
+      "layer": "",
+      "summary": "Abrange interpretação de textos variados, valor semântico dos conectivos, figuras de linguagem (metáfora, metonímia, ironia, antítese) e coesão referencial.",
+      "keyRules": [
+        "A resposta correta nunca contradiz nem extrapola o texto-base.",
+        "Metáfora compara implicitamente sem \"como\"; Metonímia substitui por proximidade lógica (autor pela obra, parte pelo todo); Antítese aproxima termos opostos.",
+        "Coesão com pronomes demonstrativos: \"este\" retoma o termo mais próximo ou anuncia o que virá; \"esse\" retoma o termo já citado ou mais distante."
+      ],
+      "watchOut": "Não confundir sentido literal (denotação) com sentido figurado (conotação)."
+    },
+    {
+      "id": "phb-pt-ortografia-classes",
+      "canonicalTopicId": "pt-crase",
+      "subject": "Língua Portuguesa",
+      "label": "Ortografia, acentuação, classes de palavras e crase",
+      "layer": "",
+      "summary": "Regras de acentuação gráfica (oxítonas, paroxítonas, proparoxítonas, hiatos), emprego de crase e funções de advérbios, preposições e conjunções.",
+      "keyRules": [
+        "Todas as proparoxítonas são acentuadas (\"público\", \"trânsito\", \"município\" — atenção: município é paroxítona terminada em ditongo crescente!).",
+        "Oxítonas terminadas em A, E, O, EM (e plurais) levam acento.",
+        "Após o Acordo Ortográfico, ditongos abertos ÉI e ÓI perderam acento nas paroxítonas (\"ideia\", \"jiboia\"), mas mantiveram nas oxítonas (\"herói\", \"papéis\")."
+      ],
+      "watchOut": "Palavra com hiato \"i\" ou \"u\" tônico sozinho na sílaba acentua-se (\"saída\", \"Parnaíba\"), salvo se seguido de NH (\"rainha\") ou após ditongo em paroxítona (\"feiura\")."
+    },
+    {
+      "id": "phb-pt-sintaxe",
+      "canonicalTopicId": "pt-concordancia",
+      "subject": "Língua Portuguesa",
+      "label": "Concordância, regência e pontuação",
+      "layer": "",
+      "summary": "Sintaxe do período simples e composto cobrada pela IGEDUC: concordância verbal/nominal, regência e emprego dos sinais de pontuação.",
+      "keyRules": [
+        "Verbo \"haver\" existencial e \"fazer\" temporal são invariáveis (singular).",
+        "\"A maioria dos candidatos passou/passaram\": ambos corretos com partitivo + plural.",
+        "Vírgula nunca separa sujeito de verbo nem verbo de objeto."
+      ],
+      "watchOut": "Cuidado com \"trata-se de\" (sempre singular) vs \"vendem-se imóveis\" (plural)."
+    },
+    {
+      "id": "phb-pt-pontuacao-regencia",
+      "canonicalTopicId": "pt-pontuacao-regencia",
+      "subject": "Língua Portuguesa",
+      "label": "Significação das palavras, regência e pontuação",
+      "layer": "",
+      "summary": "Distingue homônimos/parônimos (\"ratificar\" vs \"retificar\", \"mandado\" vs \"mandato\", \"flagrante\" vs \"fragrante\") além de regência e vírgulas.",
+      "keyRules": [
+        "Ratificar = confirmar; Retificar = corrigir. Mandado = ordem judicial; Mandato = período de cargo político/procuração.",
+        "Flagrante = no ato evidente; Fragrante = perfumado. Infringir = violar lei; Infligir = aplicar pena.",
+        "Despercebido = não notado; Desapercebido = desprevenido."
+      ],
+      "watchOut": "Parônimos jurídicos como \"mandado de prisão\" x \"mandato eletivo\" e \"infringir\" x \"infligir\" são clássicos em provas de GCM."
+    },
+    {
+      "id": "phb-rlm-logica",
+      "canonicalTopicId": "rlm-proposicoes-equivalencias",
+      "subject": "Raciocínio Lógico e Matemático",
+      "label": "Proposições, tabelas-verdade e equivalências",
+      "layer": "",
+      "summary": "Cobre conectivos (e, ou, ou...ou, se...então, se e somente se), tautologia, negação de proposições e equivalências lógicas.",
+      "keyRules": [
+        "Disjunção exclusiva (\"Ou P ou Q\") só é V quando os valores são DIFERENTES.",
+        "Bicondicional (\"P se e somente se Q\") só é V quando os valores são IGUAIS.",
+        "Equivalência de P → Q: (~Q → ~P) ou (~P ∨ Q)."
+      ],
+      "watchOut": "Na tabela-verdade, \"P ∨ Q\" (OU inclusivo) é verdadeira mesmo se ambas forem V."
+    },
+    {
+      "id": "phb-rlm-aritmetica",
+      "canonicalTopicId": "rlm-porcentagem-proporcao",
+      "subject": "Raciocínio Lógico e Matemático",
+      "label": "Porcentagem, razão, proporção e regra de três",
+      "layer": "",
+      "summary": "Resolução de problemas numéricos práticos com porcentagens, descontos, escalas, divisão proporcional e regras de três.",
+      "keyRules": [
+        "Para calcular x% de y rapidamente, use (x × y) ÷ 100 ou frações de referência (25% = ÷4; 20% = ÷5; 10% = ÷10).",
+        "Para achar o valor original antes de um aumento de 25%, divida por 1,25 (não tire 25% do novo valor!)."
+      ],
+      "watchOut": "Descontar 20% do valor já aumentado em 20% não volta ao início."
+    },
+    {
+      "id": "phb-rlm-conjuntos",
+      "canonicalTopicId": "rlm-conjuntos-probabilidade",
+      "subject": "Raciocínio Lógico e Matemático",
+      "label": "Diagramas lógicos e teoria dos conjuntos",
+      "layer": "",
+      "summary": "Operações de união, interseção, diferença entre conjuntos e inferências válidas a partir de diagramas categóricos.",
+      "keyRules": [
+        "A − B representa os elementos que pertencem SOMENTE a A.",
+        "n(A ∪ B) = n(A) + n(B) − n(A ∩ B)."
+      ],
+      "watchOut": "Sempre preencha o diagrama de Venn começando pela interseção central."
+    },
+    {
+      "id": "phb-tic-sistemas-office",
+      "canonicalTopicId": "tic-planilhas-editores",
+      "subject": "Conhecimentos de Tecnologia da Informação e Comunicação",
+      "label": "Sistemas operacionais, Office e LibreOffice",
+      "layer": "",
+      "summary": "Conceitos de Windows/Linux, gerenciamento de pastas e atalhos/fórmulas em suítes de escritório (Word/Writer, Excel/Calc, PowerPoint/Impress).",
+      "keyRules": [
+        "No Windows, Shift+Delete exclui o arquivo permanentemente sem enviá-lo para a Lixeira.",
+        "Extensões padrão abertas do LibreOffice: .odt (Writer), .ods (Calc), .odp (Impress). Do MS Office: .docx, .xlsx, .pptx.",
+        "No Linux, o diretório raiz é `/` e o usuário administrador supremo é o `root`."
+      ],
+      "watchOut": "Em planilhas, `MÉDIA(A1:A4)` divide a soma por 4 (células numéricas), enquanto texto e células vazias são ignorados na média."
+    },
+    {
+      "id": "phb-tic-internet-seguranca",
+      "canonicalTopicId": "tic-seguranca-informacao",
+      "subject": "Conhecimentos de Tecnologia da Informação e Comunicação",
+      "label": "Internet, intranet, e-mail e segurança da informação",
+      "layer": "",
+      "summary": "Navegação segura, e-mail corporativo, malwares (vírus, worm, cavalo de Troia, spyware, ransomware), firewall e backup.",
+      "keyRules": [
+        "Worm se propaga automaticamente pela rede explorando falhas, sem precisar de arquivo hospedeiro; Vírus precisa de arquivo/programa hospedeiro e execução.",
+        "Cavalo de Troia (Trojan) disfarça-se de software legítimo para abrir portas/executar ações ocultas.",
+        "Autenticação em dois fatores (2FA) combina algo que você sabe (senha) com algo que você tem/é (token/biometria)."
+      ],
+      "watchOut": "Firewall não remove vírus já instalado no computador; quem remove é o antivírus/antimalware."
+    },
+    {
+      "id": "phb-reg-historia",
+      "canonicalTopicId": "parnaiba-regionais-historia",
+      "subject": "Conhecimentos Regionais de Parnaíba",
+      "label": "História e formação político-administrativa de Parnaíba",
+      "layer": "",
+      "summary": "Da ocupação indígena Tremembé e ciclo do charque no Porto das Barcas à adesão precoce à Independência (1822) e elevação à cidade em 14 de agosto de 1844.",
+      "keyRules": [
+        "Povos originários: indígenas Tremembés; nome \"Parnaíba\" vem do tupi-guarani (\"rio de águas barrentas\").",
+        "Ciclo do Charque e Porto das Barcas (séc. XVIII): impulsionou o comércio fluvial e deu origem ao centro histórico.",
+        "19 de outubro de 1822: adesão à Independência do Brasil sob liderança de Simplício Dias da Silva; 14 de agosto de 1844: elevação à categoria de cidade (Lei Provincial nº 166)."
+      ],
+      "watchOut": "Não confundir a data da adesão à Independência / Dia do Piauí (19 de outubro de 1822) com o aniversário de elevação à cidade de Parnaíba (14 de agosto de 1844)."
+    },
+    {
+      "id": "phb-reg-geografia-economia",
+      "canonicalTopicId": "parnaiba-regionais-geografia",
+      "subject": "Conhecimentos Regionais de Parnaíba",
+      "label": "Geografia, Delta do Parnaíba, cultura e economia",
+      "layer": "",
+      "summary": "Localização litorânea no norte piauiense, limites municipais, o Delta do Parnaíba (único delta em mar aberto das Américas), turismo, comércio e pesca/carcinicultura.",
+      "keyRules": [
+        "Limites de Parnaíba: Norte = Oceano Atlântico; Sul = Buriti dos Lopes e Bom Princípio do Piauí; Leste = Luís Correia e Ilha Grande; Oeste = Araioses (MA), separado pelo Rio Parnaíba.",
+        "Delta do Parnaíba: único delta em mar aberto das Américas (e um dos três do mundo, junto ao Nilo e Mekong), com mais de 70 ilhas e ilhotas.",
+        "Economia e cultura: polo comercial/serviços do norte do PI, ecoturismo (Rota das Emoções, Porto das Barcas, Praia da Pedra do Sal e complexo eólico), pesca e carcinicultura."
+      ],
+      "watchOut": "A Praia da Pedra do Sal e o Porto das Barcas ficam em Parnaíba; Coqueiro e Atalaia ficam no município vizinho Luís Correia!"
+    },
+    {
+      "id": "phb-legmun-gcm",
+      "canonicalTopicId": "parnaiba-legmun-gcm",
+      "subject": "Legislação Municipal",
+      "label": "Lei nº 1.989/2003 e Leis Complementares da GCM Parnaíba",
+      "layer": "",
+      "summary": "Normas municipais que criam, estruturam e atualizam a Guarda Civil Municipal de Parnaíba: Lei nº 1.989/2003, LC 023/2013, LC 010/2017 (unificação Trânsito + GCM) e LC 096/2025 (fim do limite máximo de idade), em harmonia com a Lei Federal 13.022/2014.",
+      "keyRules": [
+        "Lei Municipal nº 1.989/2003: cria e organiza a Guarda Civil Municipal de Parnaíba, suas atribuições, regime de trabalho, jornada e escalas (arts. 28 a 31).",
+        "LC nº 010/2017: unificou os quadros de Agentes de Trânsito e Guardas Civis Municipais de Parnaíba.",
+        "LC nº 096/2025: revogou o limite máximo de idade para ingresso na GCM de Parnaíba, alinhando o Edital 001/2026 à exigência apenas de idade mínima de 18 anos."
+      ],
+      "watchOut": "O edital da GCM Parnaíba (pela LC 096/2025) NÃO fixa limite máximo de idade — exige apenas mínimo de 18 anos até a matrícula no curso de formação e CNH AB ou superior."
+    },
+    {
+      "id": "phb-ctb-normas-gerais",
+      "canonicalTopicId": "ctb-normas-competencias",
+      "subject": "Legislação de Trânsito",
+      "label": "Normas gerais de circulação, conduta e competência municipal (CTB)",
+      "layer": "",
+      "summary": "Velocidades máximas em vias sem sinalização, distância lateral ao ultrapassar ciclistas, uso de faróis e competências do órgão executivo municipal (art. 24 CTB).",
+      "keyRules": [
+        "Velocidades urbanas sem sinalização (art. 61): Trânsito Rápido = 80 km/h | Arterial = 60 km/h | Coletora = 40 km/h | Local = 30 km/h.",
+        "Ao passar ou ultrapassar bicicleta, guardar distância lateral mínima de 1,50 m (art. 201).",
+        "Veículos de emergência (polícia, bombeiro, ambulância, fiscalização de trânsito quando em serviço de urgência) têm prioridade de passagem e livre circulação/estacionamento/parada quando com dispositivos sonoro e luminoso acionados (art. 29, VII)."
+      ],
+      "watchOut": "Velocidade MÍNIMA em qualquer via não pode ser inferior à METADE da máxima estabelecida (art. 62)!"
+    },
+    {
+      "id": "phb-ctb-infracoes",
+      "canonicalTopicId": "ctb-infracoes-penalidades",
+      "subject": "Legislação de Trânsito",
+      "label": "Infrações, categorias de CNH, penalidades e medidas",
+      "layer": "",
+      "summary": "Categorias A–E da CNH, prazos de validade do exame de aptidão física/mental (Lei 14.071/2020), infrações gravíssimas com multiplicador e medidas administrativas.",
+      "keyRules": [
+        "Validade do exame de aptidão física/mental (art. 147, § 2º): 10 anos (< 50 anos); 5 anos (50 a 69 anos); 3 anos (≥ 70 anos).",
+        "Recusa ao bafômetro (art. 165-A) e direção sob álcool (art. 165): gravíssima 10x + suspensão por 12 meses + recolhimento CNH + retenção.",
+        "Estacionar em vaga de idoso ou PcD sem credencial (art. 181, XX): infração GRAVÍSSIMA + multa + remoção do veículo."
+      ],
+      "watchOut": "Estacionar em fila dupla = grave; em passeio/calçada = grave + remoção; em vaga de PcD/idoso = gravíssima + remoção!"
+    },
+    {
+      "id": "phb-ctb-crimes-sinalizacao",
+      "canonicalTopicId": "ctb-crimes-transito",
+      "subject": "Legislação de Trânsito",
+      "label": "Sinalização viária e crimes de trânsito",
+      "layer": "",
+      "summary": "Classificação dos sinais (regulamentação, advertência, indicação, obras), gestos do agente/condutor e crimes de trânsito (arts. 302–312 do CTB).",
+      "keyRules": [
+        "Placas de Regulamentação: fundo branco, borda vermelha, circular (exceções de formato: PARE = octogonal; Dê a preferência = triangular invertida).",
+        "Placas de Advertência: fundo amarelo, losango (alertam para perigos potenciais, não geram multa por si sós como regra).",
+        "Fuga do local do sinistro para fugir à responsabilidade penal ou civil (art. 305 CTB) é crime declarado constitucional pelo STF."
+      ],
+      "watchOut": "Não confundir placa de Regulamentação (imperativa) com placa de Advertência (alerta preventivo amarelo)."
+    },
+    {
+      "id": "phb-const-direitos-seguranca",
+      "canonicalTopicId": "const-direitos-fundamentais",
+      "subject": "Direito Constitucional",
+      "label": "Princípios fundamentais, art. 5º, Administração e art. 144 CF/88",
+      "layer": "",
+      "summary": "Fundamentos da República (art. 1º), objetivos (art. 3º), direitos individuais/coletivos (art. 5º), princípios da Administração (art. 37) e segurança pública/Guardas Municipais (art. 144, § 8º).",
+      "keyRules": [
+        "Fundamentos (SO-CI-DI-VA-PLU — art. 1º): Soberania, Cidadania, Dignidade da pessoa humana, Valores sociais do trabalho e da livre iniciativa, Pluralismo político.",
+        "Objetivos fundamentais (CON-GA-ER-PRO — art. 3º): CONstruir sociedade livre/justa/solidária; GArantir desenvolvimento nacional; ERradicar pobreza/marginalização; PROmover bem de todos sem preconceitos.",
+        "Art. 144, § 8º: proteção de bens, serviços e instalações municipais (STF Tema 656/ADPF 995 reconhece atuação na segurança pública urbana dentro dos limites legais)."
+      ],
+      "watchOut": "Bancas misturam fundamentos (art. 1º: substantivos) com objetivos (art. 3º: verbos no infinitivo!) e princípios das relações internacionais (art. 4º)."
+    },
+    {
+      "id": "phb-penal-essencial",
+      "canonicalTopicId": "penal-crimes-administracao",
+      "subject": "Direito Penal",
+      "label": "Aplicação da lei penal, excludentes e crimes funcionais/patrimoniais",
+      "layer": "",
+      "summary": "Princípio da anterioridade/legalidade (art. 1º), lei penal no tempo/espaço, excludentes de ilicitude (art. 23), crimes contra a pessoa, patrimônio e Administração Pública.",
+      "keyRules": [
+        "A lei penal não retroage, salvo para beneficiar o réu (art. 5º, XL CF e art. 2º CP — abolitio criminis e novatio legis in mellius).",
+        "Crime praticado por funcionário público contra a Administração: peculato (apropriar/desviar bem que tem posse), concussão (exigir), corrupção passiva (solicitar/receber/aceitar), prevaricação (sentimento pessoal).",
+        "Tempo do crime (art. 4º CP) = momento da AÇÃO ou OMISSÃO (Teoria da Atividade). Lugar do crime (art. 6º CP) = tanto onde ocorreu a ação/omissão quanto onde se produziu ou deveria produzir o resultado (Teoria da Ubiquidade)."
+      ],
+      "watchOut": "Decore o macete LUTA: LUgar = Ubiquidade | Tempo = Atividade!"
+    },
+    {
+      "id": "phb-adm-essencial",
+      "canonicalTopicId": "adm-principios-poderes",
+      "subject": "Direito Administrativo",
+      "label": "Administração direta/indireta, princípios, poderes, atos e responsabilidade",
+      "layer": "",
+      "summary": "Descentralização (cria entidades da indireta: autarquias, fundações, EP, SEM) vs desconcentração (órgãos sem personalidade), poderes, atos e responsabilidade civil do Estado.",
+      "keyRules": [
+        "Administração Indireta (FASE): Fundações públicas, Autarquias, Sociedades de Economia Mista e Empresas Públicas — todas têm personalidade jurídica própria!",
+        "Órgãos públicos (como secretarias ou a própria GCM se vinculada diretamente ao Executivo) NÃO têm personalidade jurídica própria (fruto de desconcentração).",
+        "Atributos dos atos administrativos (PATI): Presunção de legitimidade/veracidade, Autoexecutoriedade, Tipicidade e Imperatividade."
+      ],
+      "watchOut": "DesCOncentração = cria Órgãos (dentro da mesma pessoa jurídica). DesCEntralização = cria Entidades (nova pessoa jurídica)."
+    },
+    {
+      "id": "phb-dh-essencial",
+      "canonicalTopicId": "dh-uso-forca-seguranca",
+      "subject": "Direitos Humanos",
+      "label": "DUDH, Pacto de São José, CF/88 e uso progressivo da força",
+      "layer": "",
+      "summary": "Direitos humanos fundamentais na ordem internacional e constitucional, garantias processuais do preso, vedação à tortura e parâmetros legais de emprego da força.",
+      "keyRules": [
+        "Preso tem direito à identificação dos responsáveis por sua prisão ou interrogatório policial e ao direito de permanecer calado (art. 5º, LXIII e LXIV CF).",
+        "Lei nº 9.455/1997 (Crime de Tortura): inafiançável, insuscetível de graça/anistia; o agente que se omite diante de tortura tendo dever de evitá-la/apurá-la também responde (pena de detenção).",
+        "Uso progressivo da força começa com presença visual e verbalização, passando a controle físico e instrumentos menos letais antes de qualquer força letal."
+      ],
+      "watchOut": "Na Lei de Tortura, a omissão diante da tortura quando havia dever de evitar/apurar é punida com detenção (não se isenta de pena!)."
+    }
+  ]
+}

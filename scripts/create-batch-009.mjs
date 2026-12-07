@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 
-const EDITAL='https://servidor-arquivos.ibfc.org.br/arquivos-publicos/edital-01-2026-ibfc-11.06-final-marcadores.pdf';
+const EDITAL='https://servidor-arquivos.ibfc.org.br/arquivos-publicos/edital-01.2026-ibge-retificado-19.08.pdf';
 const TEC='https://anexos.cdn.selecao.net.br/uploads/747/concursos/423/anexos/c3b6eba1-4aa5-4320-9af8-adc570bcc26c.pdf';
 const MS='https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel';
 const MSCOUNT='https://support.microsoft.com/pt-br/excel/get-started/use-the-countif-function-in-microsoft-excel';

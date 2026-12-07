@@ -1,0 +1,841 @@
+(function (root, factory) {
+  const api = factory();
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  if (root) root.TurboEngine = api;
+})(typeof globalThis !== 'undefined' ? globalThis : this, function () {
+  const STORAGE_KEY = 'tq-study-v5';
+  const V4_KEY = 'tq-study-v4';
+  const LEGACY_KEY = 'tq-state-v3';
+  const DAY_MS = 86400000;
+  const HOUR_MS = 3600000;
+  const DEFAULT_DAILY_GOAL = 10;
+
+  function localDay(now = Date.now()) {
+    const date = new Date(now);
+    return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`;
+  }
+
+  function freshProductState() {
+    return {
+      role: '',
+      done: 0,
+      correct: 0,
+      routine: { minutesPerDay: 60, daysPerWeek: 5 },
+      records: {},
+      days: {},
+      totalStudyMs: 0,
+      activeSession: null,
+      mockHistory: [],
+      errorCauses: { base: 0, trap: 0, attention: 0, time: 0 }
+    };
+  }
+
+  function freshState() {
+    return {
+      version: 5,
+      activeProductId: '',
+      products: {},
+      canonical: {},
+      achievements: {},
+      updatedAt: 0
+    };
+  }
+
+  function getProductState(state, productId) {
+    if (!state.products) state.products = {};
+    if (!state.products[productId]) state.products[productId] = freshProductState();
+    const p = state.products[productId];
+    p.routine ||= { minutesPerDay: 60, daysPerWeek: 5 };
+    p.records ||= {};
+    p.days ||= {};
+    p.mockHistory ||= [];
+    p.errorCauses ||= { base: 0, trap: 0, attention: 0, time: 0 };
+    return p;
+  }
+
+  function loadState(storage) {
+    try {
+      const saved = JSON.parse(storage.getItem(STORAGE_KEY) || 'null');
+      if (saved && typeof saved === 'object' && saved.products) {
+        return {
+          ...freshState(),
+          ...saved,
+          products: saved.products || {},
+          canonical: saved.canonical || {},
+          achievements: saved.achievements || {}
+        };
+      }
+    } catch { /* Damaged local storage must not block study. */ }
+
+    const state = freshState();
+    try {
+      const v4 = JSON.parse(storage.getItem(V4_KEY) || 'null');
+      if (v4 && typeof v4 === 'object') {
+        state.achievements = v4.achievements || {};
+        state.updatedAt = Number(v4.updatedAt) || 0;
+        const legacyProduct = getProductState(state, 'ibge-2026-archived');
+        legacyProduct.done = Number(v4.done) || 0;
+        legacyProduct.correct = Number(v4.correct) || 0;
+        legacyProduct.role = v4.role || '';
+        legacyProduct.records = v4.records || {};
+        legacyProduct.days = v4.days || {};
+        legacyProduct.totalStudyMs = Number(v4.totalStudyMs) || 0;
+        return state;
+      }
+    } catch { /* Keep fresh state. */ }
+
+    try {
+      const v3 = JSON.parse(storage.getItem(LEGACY_KEY) || 'null');
+      if (v3 && typeof v3 === 'object') {
+        const legacyProduct = getProductState(state, 'legacy');
+        legacyProduct.done = Number(v3.done) || 0;
+        legacyProduct.correct = Number(v3.correct) || 0;
+      }
+    } catch { /* Keep fresh state. */ }
+    return state;
+  }
+
+  function mergeRecord(a, b) {
+    if (!a) return b;
+    if (!b) return a;
+    const latest = (b.lastAt || 0) >= (a.lastAt || 0) ? b : a;
+    return {
+      ...latest,
+      attempts: Math.max(a.attempts || 0, b.attempts || 0),
+      correct: Math.max(a.correct || 0, b.correct || 0),
+      wrong: Math.max(a.wrong || 0, b.wrong || 0),
+      hard: Math.max(a.hard || 0, b.hard || 0),
+      timeMs: Math.max(a.timeMs || 0, b.timeMs || 0)
+    };
+  }
+
+  function mergeStates(localState, remoteState) {
+    if (!remoteState || typeof remoteState !== 'object') return localState;
+    if (!localState || typeof localState !== 'object') return remoteState;
+    const merged = freshState();
+    merged.activeProductId = (localState.updatedAt || 0) >= (remoteState.updatedAt || 0)
+      ? (localState.activeProductId || remoteState.activeProductId || '')
+      : (remoteState.activeProductId || localState.activeProductId || '');
+    merged.updatedAt = Math.max(localState.updatedAt || 0, remoteState.updatedAt || 0);
+
+    const awardIds = new Set([...Object.keys(localState.achievements || {}), ...Object.keys(remoteState.achievements || {})]);
+    for (const id of awardIds) {
+      const l = localState.achievements?.[id];
+      const r = remoteState.achievements?.[id];
+      merged.achievements[id] = l && r ? Math.min(l, r) : (l || r);
+    }
+
+    const canonicalIds = new Set([...Object.keys(localState.canonical || {}), ...Object.keys(remoteState.canonical || {})]);
+    for (const id of canonicalIds) {
+      merged.canonical[id] = mergeRecord(localState.canonical?.[id], remoteState.canonical?.[id]);
+    }
+
+    const productIds = new Set([...Object.keys(localState.products || {}), ...Object.keys(remoteState.products || {})]);
+    for (const pid of productIds) {
+      const lp = localState.products?.[pid];
+      const rp = remoteState.products?.[pid];
+      if (!lp) { merged.products[pid] = JSON.parse(JSON.stringify(rp)); continue; }
+      if (!rp) { merged.products[pid] = JSON.parse(JSON.stringify(lp)); continue; }
+      const mp = freshProductState();
+      mp.role = (localState.updatedAt || 0) >= (remoteState.updatedAt || 0) ? (lp.role || rp.role) : (rp.role || lp.role);
+      mp.routine = (localState.updatedAt || 0) >= (remoteState.updatedAt || 0) ? (lp.routine || rp.routine) : (rp.routine || lp.routine);
+      mp.totalStudyMs = Math.max(lp.totalStudyMs || 0, rp.totalStudyMs || 0);
+
+      const qIds = new Set([...Object.keys(lp.records || {}), ...Object.keys(rp.records || {})]);
+      for (const qid of qIds) mp.records[qid] = mergeRecord(lp.records?.[qid], rp.records?.[qid]);
+
+      const dayKeys = new Set([...Object.keys(lp.days || {}), ...Object.keys(rp.days || {})]);
+      for (const day of dayKeys) {
+        const ld = lp.days?.[day] || { done: 0, correct: 0, reviewed: 0 };
+        const rd = rp.days?.[day] || { done: 0, correct: 0, reviewed: 0 };
+        mp.days[day] = {
+          done: Math.max(ld.done || 0, rd.done || 0),
+          correct: Math.max(ld.correct || 0, rd.correct || 0),
+          reviewed: Math.max(ld.reviewed || 0, rd.reviewed || 0)
+        };
+      }
+
+      const recDone = Object.values(mp.records).reduce((s, r) => s + (r.attempts || 0), 0);
+      const recCorrect = Object.values(mp.records).reduce((s, r) => s + (r.correct || 0), 0);
+      mp.done = Math.max(lp.done || 0, rp.done || 0, recDone);
+      mp.correct = Math.max(lp.correct || 0, rp.correct || 0, recCorrect);
+
+      for (const cause of ['base', 'trap', 'attention', 'time']) {
+        mp.errorCauses[cause] = Math.max(lp.errorCauses?.[cause] || 0, rp.errorCauses?.[cause] || 0);
+      }
+
+      const mocksById = new Map();
+      for (const m of [...(rp.mockHistory || []), ...(lp.mockHistory || [])]) {
+        if (m && m.finishedAt) mocksById.set(m.finishedAt, m);
+      }
+      mp.mockHistory = [...mocksById.values()].sort((a, b) => a.finishedAt - b.finishedAt).slice(-20);
+      mp.activeSession = (localState.updatedAt || 0) >= (remoteState.updatedAt || 0)
+        ? (lp.activeSession || rp.activeSession || null)
+        : (rp.activeSession || lp.activeSession || null);
+      merged.products[pid] = mp;
+    }
+
+    return merged;
+  }
+
+  function median(values) {
+    if (!values.length) return null;
+    const sorted = [...values].sort((a, b) => a - b);
+    const mid = Math.floor(sorted.length / 2);
+    return sorted.length % 2 ? sorted[mid] : (sorted[mid - 1] + sorted[mid]) / 2;
+  }
+
+  function eligibleAt(record) {
+    if (!record || record.retired) return Infinity;
+    const minimumGap = record.lastOutcome === 'hard' ? 18 : record.lastOutcome === 'wrong' ? 8 :
+      record.hard || record.wrong ? 8 : 0;
+    return Math.max(Number(record.dueAt) || 0, (Number(record.lastAt) || 0) + minimumGap * HOUR_MS);
+  }
+
+  function schedule(record, ok, confidence, now, mode = 'pos_edital') {
+    const next = { ...record };
+    const previousInterval = Math.max(0, Number(next.intervalDays) || 0);
+    if (!ok) {
+      next.wrong = (next.wrong || 0) + 1;
+      next.lastOutcome = 'wrong';
+      if (mode === 'pre_edital') {
+        next.intervalDays = next.wrong > 1 ? 18 / 24 : 12 / 24;
+      } else {
+        next.intervalDays = next.wrong > 1 ? 16 / 24 : 8 / 24;
+      }
+      next.dueAt = now + next.intervalDays * DAY_MS;
+      return next;
+    }
+
+    if (confidence === 'hard') {
+      next.hard = (next.hard || 0) + 1;
+      next.lastOutcome = 'hard';
+      if (mode === 'pre_edital') {
+        next.intervalDays = previousInterval < 2 ? 2 : Math.max(2, Math.round(previousInterval / 2));
+      } else {
+        next.intervalDays = previousInterval < 1 ? 18 / 24 : Math.max(2, Math.round(previousInterval / 2));
+      }
+      next.dueAt = now + next.intervalDays * DAY_MS;
+      return next;
+    }
+
+    next.easyCount = (next.easyCount || 0) + 1;
+    next.lastOutcome = 'easy';
+    if (mode === 'pre_edital') {
+      const ladder = [3, 7, 15, 30, 60];
+      const nextDays = ladder.find(d => d > previousInterval) || 60;
+      if (previousInterval >= 30 && next.easyCount >= 4) {
+        next.retired = true;
+        next.intervalDays = 60;
+        next.dueAt = null;
+      } else {
+        next.intervalDays = (next.wrong || next.hard) && previousInterval < 3 ? 3 : nextDays;
+        next.dueAt = now + next.intervalDays * DAY_MS;
+      }
+      return next;
+    }
+
+    if (next.easyCount >= 2) {
+      next.retired = true;
+      next.dueAt = null;
+    } else {
+      next.intervalDays = (next.wrong || next.hard) ? 3 : 14;
+      next.dueAt = now + next.intervalDays * DAY_MS;
+    }
+    return next;
+  }
+
+  function updateCanonicalRecord(state, q, ok, confidence, now) {
+    const cid = q.canonicalTopicId || q.topicId || `${q.subject}::${q.topic}`;
+    state.canonical ||= {};
+    const prev = state.canonical[cid] || { attempts: 0, correct: 0, wrong: 0, hard: 0, easyCount: 0, lastAt: 0, intervalDays: 0 };
+    const next = {
+      ...prev,
+      subject: q.subject,
+      topic: q.topic,
+      attempts: (prev.attempts || 0) + 1,
+      correct: (prev.correct || 0) + (ok ? 1 : 0),
+      wrong: (prev.wrong || 0) + (ok ? 0 : 1),
+      lastAt: now,
+      lastOutcome: ok ? (confidence || 'easy') : 'wrong'
+    };
+    const gapDays = prev.lastAt ? (now - prev.lastAt) / DAY_MS : 0;
+    if (ok && confidence !== 'hard') {
+      next.easyCount = (prev.easyCount || 0) + 1;
+      if (gapDays >= 14 && (prev.attempts || 0) >= 2 && (next.correct / next.attempts) >= 0.75) {
+        next.blindado = true;
+      }
+    } else if (!ok) {
+      next.blindado = false;
+    }
+    state.canonical[cid] = next;
+    return next;
+  }
+
+  function subjectAccuracy(productState, subject, bank) {
+    const ids = new Set(bank.filter(q => q.subject === subject).map(q => q.id));
+    let attempts = 0, correct = 0;
+    for (const [id, record] of Object.entries(productState.records || {})) {
+      if (ids.has(id)) { attempts += record.attempts || 0; correct += record.correct || 0; }
+    }
+    return attempts ? correct / attempts : null;
+  }
+
+  function examWeights(manifest, role, subjects) {
+    const row = manifest?.roles?.find(item => item.id === role) || manifest?.roles?.[0];
+    const source = row?.subjects || [];
+    const raw = Object.fromEntries(subjects.map(subject => {
+      const match = source.find(item => item.name === subject);
+      const val = match ? (Number(match.points) || Number(match.questions) || 1) : 1;
+      return [subject, val];
+    }));
+    const total = Object.values(raw).reduce((sum, value) => sum + value, 0) || 1;
+    return Object.fromEntries(subjects.map(subject => [subject, raw[subject] / total]));
+  }
+
+  function priorityForQuestion(q, productState, fullState, bank, now) {
+    const record = productState.records?.[q.id];
+    if (record && eligibleAt(record) > now) return -Infinity;
+    const subjectRate = subjectAccuracy(productState, q.subject, bank);
+    const subjectNeed = subjectRate === null ? 0 : Math.max(0, 0.85 - subjectRate);
+    const topicRecords = bank.filter(item => (item.topicId || item.topic) === (q.topicId || q.topic) && item.subject === q.subject)
+      .map(item => productState.records?.[item.id]).filter(Boolean);
+    const topicAttempts = topicRecords.reduce((sum, item) => sum + (item.attempts || 0), 0);
+    const topicCorrect = topicRecords.reduce((sum, item) => sum + (item.correct || 0), 0);
+    let topicNeed = topicAttempts ? Math.max(0, 0.85 - topicCorrect / topicAttempts) : 0;
+
+    if (!topicAttempts && q.canonicalTopicId && fullState?.canonical?.[q.canonicalTopicId]) {
+      const c = fullState.canonical[q.canonicalTopicId];
+      if (c.attempts) topicNeed = Math.max(0, 0.85 - (c.correct / c.attempts));
+    }
+
+    if (!record) {
+      const alreadyMasteredElsewhere = q.canonicalTopicId && fullState?.canonical?.[q.canonicalTopicId]?.blindado ? 6 : 0;
+      return 40 + 16 * subjectNeed + 18 * topicNeed - alreadyMasteredElsewhere;
+    }
+    const overdueDays = Math.max(0, (now - (record.dueAt || 0)) / DAY_MS);
+    const difficulty = (record.wrong || 0) * 4 + (record.hard || 0) * 2;
+    return 55 + Math.min(15, overdueDays * 2) + difficulty + 16 * subjectNeed + 18 * topicNeed;
+  }
+
+  function buildQueue(pool, productState, manifest, role, count, now = Date.now(), fullState = null) {
+    const activeRole = role || manifest?.roles?.[0]?.id || '';
+    const allowed = manifest?.roles?.find(item => item.id === activeRole)?.subjects.map(item => item.name);
+    const scope = allowed ? pool.filter(q => allowed.includes(q.subject)) : pool;
+    const available = scope.filter(q => !productState.records?.[q.id] || eligibleAt(productState.records[q.id]) <= now);
+    if (!available.length) return [];
+
+    const subjects = [...new Set(available.map(q => q.subject))];
+    const base = examWeights(manifest, activeRole, subjects);
+    const weights = Object.fromEntries(subjects.map(subject => {
+      const accuracy = subjectAccuracy(productState, subject, scope);
+      const weakness = accuracy === null ? 0 : Math.max(0, 0.85 - accuracy);
+      return [subject, base[subject] * (1 + 1.5 * weakness)];
+    }));
+    const totalWeight = Object.values(weights).reduce((sum, value) => sum + value, 0) || 1;
+    const chosen = [], picked = new Set(), subjectCounts = Object.fromEntries(subjects.map(s => [s, 0]));
+    const scores = new Map(available.map(q => [q.id, priorityForQuestion(q, productState, fullState, scope, now) + Math.random() * 0.1]));
+    const limit = Math.min(count, available.length);
+    while (chosen.length < limit) {
+      const target = subjects.filter(subject => available.some(q => q.subject === subject && !picked.has(q.id)))
+        .sort((a, b) => ((chosen.length + 1) * weights[b] / totalWeight - subjectCounts[b]) -
+                         ((chosen.length + 1) * weights[a] / totalWeight - subjectCounts[a]))[0];
+      if (!target) break;
+      const next = available.filter(q => q.subject === target && !picked.has(q.id))
+        .sort((a, b) => scores.get(b.id) - scores.get(a.id))[0];
+      chosen.push(next); picked.add(next.id); subjectCounts[target]++;
+    }
+    return chosen;
+  }
+
+  function topicMastery(recordsMap, itemsForTopic, canonicalMap = null) {
+    let attempts = 0, correct = 0, anyBlindado = false;
+    for (const item of itemsForTopic) {
+      const rec = recordsMap?.[item.id];
+      if (rec) {
+        attempts += rec.attempts || 0;
+        correct += rec.correct || 0;
+        if (rec.retired || ((rec.intervalDays || 0) >= 14 && rec.lastOutcome === 'easy')) anyBlindado = true;
+      }
+      if (item.canonicalTopicId && canonicalMap?.[item.canonicalTopicId]?.blindado) anyBlindado = true;
+    }
+    if (!attempts && itemsForTopic[0]?.canonicalTopicId && canonicalMap?.[itemsForTopic[0].canonicalTopicId]) {
+      const c = canonicalMap[itemsForTopic[0].canonicalTopicId];
+      attempts = c.attempts || 0;
+      correct = c.correct || 0;
+      if (c.blindado) anyBlindado = true;
+    }
+    const accuracy = attempts ? correct / attempts : null;
+    if (!attempts) return { attempts: 0, correct: 0, accuracy: null, status: 'not_started' };
+    if (attempts >= 3 && accuracy >= 0.75) {
+      return { attempts, correct, accuracy, status: anyBlindado ? 'blindado' : 'consolidated' };
+    }
+    return { attempts, correct, accuracy, status: 'building' };
+  }
+
+  function layerSummary(pool, productState, fullState, manifest) {
+    const layers = [...(manifest?.layers || [])].sort((a, b) => a.order - b.order);
+    return layers.map(layer => {
+      const items = pool.filter(q => (q.layer || '') === layer.id || layer.subjects.includes(q.subject));
+      const topics = new Map();
+      for (const q of items) {
+        const key = q.topicId || `${q.subject}::${q.topic}`;
+        if (!topics.has(key)) topics.set(key, []);
+        topics.get(key).push(q);
+      }
+      let consolidated = 0, building = 0, blindado = 0;
+      for (const group of topics.values()) {
+        const m = topicMastery(productState.records, group, fullState?.canonical);
+        if (m.status === 'blindado') { blindado++; consolidated++; }
+        else if (m.status === 'consolidated') consolidated++;
+        else if (m.status === 'building') building++;
+      }
+      const totalTopics = topics.size || 1;
+      return {
+        ...layer,
+        totalTopics: topics.size,
+        consolidated,
+        blindado,
+        building,
+        progressRate: consolidated / totalTopics
+      };
+    });
+  }
+
+  function dailyTargetFromRoutine(routine) {
+    const mins = Number(routine?.minutesPerDay) || 60;
+    if (mins <= 30) return 10;
+    if (mins <= 60) return 20;
+    if (mins <= 90) return 30;
+    return 40;
+  }
+
+  function buildPreEditalQueue(pool, productState, fullState, manifest, role, count, now = Date.now()) {
+    const activeRole = role || manifest?.roles?.[0]?.id || '';
+    const allowed = manifest?.roles?.find(item => item.id === activeRole)?.subjects.map(item => item.name);
+    const scope = allowed ? pool.filter(q => allowed.includes(q.subject)) : pool;
+    const available = scope.filter(q => !productState.records?.[q.id] || eligibleAt(productState.records[q.id]) <= now);
+    if (!available.length) return [];
+
+    const dueReviews = available.filter(q => productState.records?.[q.id] && eligibleAt(productState.records[q.id]) <= now)
+      .sort((a, b) => priorityForQuestion(b, productState, fullState, scope, now) - priorityForQuestion(a, productState, fullState, scope, now));
+    const reviewCap = Math.min(dueReviews.length, Math.max(1, Math.floor(count * 0.3)));
+    const chosen = dueReviews.slice(0, reviewCap);
+    const picked = new Set(chosen.map(q => q.id));
+
+    const summary = layerSummary(scope, productState, fullState, manifest);
+    const activeLayer = summary.find(l => l.progressRate < (l.unlockThreshold ?? 0.65)) || summary[summary.length - 1];
+    const layerOrderMap = Object.fromEntries(summary.map(l => [l.id, l.order]));
+
+    const unseenPool = available.filter(q => !picked.has(q.id) && !productState.records?.[q.id]);
+    const extraDuePool = available.filter(q => !picked.has(q.id) && productState.records?.[q.id]);
+    const neededAdvance = Math.max(0, Math.min(count, available.length) - chosen.length);
+    const remainingPool = unseenPool.length >= neededAdvance ? unseenPool : [...unseenPool, ...extraDuePool];
+    const rankedAdvance = remainingPool.map(q => {
+      const qLayerId = q.layer || summary.find(l => l.subjects.includes(q.subject))?.id || 'base';
+      const qOrder = layerOrderMap[qLayerId] || 1;
+      const activeOrder = activeLayer?.order || 1;
+      const layerBoost = qOrder === activeOrder ? 35 : qOrder < activeOrder ? 15 : qOrder === activeOrder + 1 ? 5 : -10;
+      const basePriority = priorityForQuestion(q, productState, fullState, scope, now);
+      return { q, score: basePriority + layerBoost + Math.random() * 0.1 };
+    }).sort((a, b) => b.score - a.score);
+
+    const needed = Math.min(count, available.length) - chosen.length;
+    const subjects = [...new Set(rankedAdvance.map(item => item.q.subject))];
+    const subjectCounts = Object.fromEntries(subjects.map(s => [s, 0]));
+    while (chosen.length < Math.min(count, available.length) && rankedAdvance.length) {
+      // Favor top layer-ranked items while keeping mild subject diversity
+      let bestIdx = 0;
+      let bestAdjusted = -Infinity;
+      const limitScan = Math.min(rankedAdvance.length, 24);
+      for (let i = 0; i < limitScan; i++) {
+        const item = rankedAdvance[i];
+        const diversityPenalty = subjectCounts[item.q.subject] * 4;
+        const val = item.score - diversityPenalty;
+        if (val > bestAdjusted) { bestAdjusted = val; bestIdx = i; }
+      }
+      const [pickedItem] = rankedAdvance.splice(bestIdx, 1);
+      chosen.push(pickedItem.q);
+      subjectCounts[pickedItem.q.subject] = (subjectCounts[pickedItem.q.subject] || 0) + 1;
+    }
+    return chosen.slice(0, Math.min(count, available.length));
+  }
+
+  function shuffleArray(items) {
+    const arr = [...items];
+    for (let i = arr.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [arr[i], arr[j]] = [arr[j], arr[i]];
+    }
+    return arr;
+  }
+
+  function buildOfficialMock(pool, manifest, role) {
+    const activeRole = role || manifest?.roles?.[0]?.id || '';
+    const roleDef = manifest?.roles?.find(item => item.id === activeRole) || manifest?.roles?.[0];
+    if (!roleDef) return [];
+    const chosen = [];
+    const picked = new Set();
+    for (const subjectDef of roleDef.subjects) {
+      const candidates = shuffleArray(pool.filter(q => q.subject === subjectDef.name && (!q.roles?.length || q.roles.includes(activeRole)) && !picked.has(q.id)));
+      const take = candidates.slice(0, subjectDef.questions);
+      for (const q of take) {
+        chosen.push(q);
+        picked.add(q.id);
+      }
+    }
+    return chosen;
+  }
+
+  function scoreOfficialMock(mockQuestions, answersMap, timeByQuestionMs, manifest, role) {
+    const activeRole = role || manifest?.roles?.[0]?.id || '';
+    const roleDef = manifest?.roles?.find(item => item.id === activeRole) || manifest?.roles?.[0];
+    const subjectMap = new Map();
+
+    for (const subjectDef of (roleDef?.subjects || [])) {
+      const ppq = Number(subjectDef.pointsPerQuestion) || (Number(subjectDef.points) / Math.max(1, subjectDef.questions)) || 1;
+      subjectMap.set(subjectDef.name, {
+        name: subjectDef.name,
+        expectedQuestions: subjectDef.questions,
+        questions: 0,
+        correct: 0,
+        wrong: 0,
+        blank: 0,
+        pointsPerQuestion: ppq,
+        points: 0,
+        maxPoints: Number(subjectDef.points) || (subjectDef.questions * ppq),
+        timeMs: 0
+      });
+    }
+
+    let totalCorrect = 0, totalWrong = 0, totalBlank = 0, totalPoints = 0, maxPoints = 0;
+    for (const q of mockQuestions) {
+      const row = subjectMap.get(q.subject) || {
+        name: q.subject, expectedQuestions: 0, questions: 0, correct: 0, wrong: 0, blank: 0,
+        pointsPerQuestion: Number(manifest?.exam?.pointsPerQuestion) || 1, points: 0, maxPoints: 0, timeMs: 0
+      };
+      row.questions++;
+      const selected = answersMap[q.id];
+      const elapsed = Number(timeByQuestionMs?.[q.id]) || 0;
+      row.timeMs += elapsed;
+      if (selected === undefined || selected === null) {
+        row.blank++;
+        totalBlank++;
+      } else if (selected === q.answer) {
+        row.correct++;
+        totalCorrect++;
+        row.points += row.pointsPerQuestion;
+        totalPoints += row.pointsPerQuestion;
+      } else {
+        row.wrong++;
+        totalWrong++;
+      }
+      subjectMap.set(q.subject, row);
+    }
+
+    const subjects = [...subjectMap.values()].map(row => {
+      const computedMax = row.questions * row.pointsPerQuestion;
+      maxPoints += computedMax;
+      const lostPoints = Math.max(0, computedMax - row.points);
+      return {
+        ...row,
+        maxPoints: computedMax,
+        lostPoints,
+        accuracy: row.questions ? row.correct / row.questions : 0,
+        passedMin: (manifest?.exam?.minimumPerSubjectPoint || 0) <= 0 || row.points >= manifest.exam.minimumPerSubjectPoint
+      };
+    });
+
+    const minTotal = Number(manifest?.exam?.minimumTotalPoints) || 0;
+    const passedTotal = totalPoints >= minTotal;
+    const passedPerSubject = subjects.every(s => s.passedMin);
+    const bestGainSubjects = [...subjects].filter(s => s.lostPoints > 0).sort((a, b) => b.lostPoints - a.lostPoints);
+
+    return {
+      totalQuestions: mockQuestions.length,
+      answeredCount: totalCorrect + totalWrong,
+      correctCount: totalCorrect,
+      wrongCount: totalWrong,
+      blankCount: totalBlank,
+      totalPoints: Number(totalPoints.toFixed(2)),
+      maxPoints: Number(maxPoints.toFixed(2)),
+      minimumTotalPoints: minTotal,
+      passedTotal,
+      passedPerSubject,
+      passed: passedTotal && passedPerSubject,
+      subjects,
+      bestGainSubjects
+    };
+  }
+
+  function computePostEditalBridge(state, targetManifest, targetTaxonomy, targetBank, role) {
+    const activeRole = role || targetManifest?.roles?.[0]?.id || '';
+    const roleDef = targetManifest?.roles?.find(item => item.id === activeRole) || targetManifest?.roles?.[0];
+    const allowedSubjects = roleDef ? new Set(roleDef.subjects.map(s => s.name)) : null;
+    const subjectWeightMap = new Map((roleDef?.subjects || []).map(s => [s.name, Number(s.points) || s.questions || 1]));
+
+    const topicsByCanonical = new Map();
+    const taxonomyTopics = targetTaxonomy?.questionTopics || [];
+    for (const t of taxonomyTopics) {
+      if (allowedSubjects && !allowedSubjects.has(t.subject)) continue;
+      const cid = t.canonicalTopicId || t.id;
+      if (!topicsByCanonical.has(cid)) {
+        topicsByCanonical.set(cid, {
+          canonicalTopicId: cid,
+          topicId: t.id,
+          subject: t.subject,
+          label: t.label,
+          weight: subjectWeightMap.get(t.subject) || 1
+        });
+      }
+    }
+    for (const q of (targetBank || [])) {
+      if (allowedSubjects && !allowedSubjects.has(q.subject)) continue;
+      const cid = q.canonicalTopicId || q.topicId;
+      if (cid && !topicsByCanonical.has(cid)) {
+        topicsByCanonical.set(cid, {
+          canonicalTopicId: cid,
+          topicId: q.topicId,
+          subject: q.subject,
+          label: q.topic,
+          weight: subjectWeightMap.get(q.subject) || 1
+        });
+      }
+    }
+
+    const dominated = [], inProgress = [], newLocal = [];
+    let weightedSum = 0, totalWeight = 0;
+
+    for (const entry of topicsByCanonical.values()) {
+      const c = state?.canonical?.[entry.canonicalTopicId];
+      totalWeight += entry.weight;
+      if (c && c.attempts >= 3 && (c.correct / c.attempts) >= 0.75) {
+        dominated.push({ ...entry, accuracy: c.correct / c.attempts, attempts: c.attempts, blindado: !!c.blindado });
+        weightedSum += entry.weight * (c.blindado ? 1 : 0.9);
+      } else if (c && c.attempts > 0) {
+        inProgress.push({ ...entry, accuracy: c.correct / c.attempts, attempts: c.attempts });
+        weightedSum += entry.weight * Math.min(0.6, (c.correct / c.attempts) * 0.7);
+      } else {
+        newLocal.push(entry);
+      }
+    }
+
+    const subjectGaps = (roleDef?.subjects || []).map(s => {
+      const subjectTopics = [...topicsByCanonical.values()].filter(t => t.subject === s.name);
+      const dominatedHere = dominated.filter(d => d.subject === s.name).length;
+      const ratio = subjectTopics.length ? dominatedHere / subjectTopics.length : 0;
+      return {
+        subject: s.name,
+        points: Number(s.points) || s.questions,
+        questions: s.questions,
+        topicsTotal: subjectTopics.length,
+        topicsDominated: dominatedHere,
+        gapScore: (Number(s.points) || s.questions) * (1 - ratio)
+      };
+    }).sort((a, b) => b.gapScore - a.gapScore);
+
+    return {
+      totalTopics: topicsByCanonical.size,
+      dominated,
+      inProgress,
+      newLocal,
+      readinessPct: totalWeight ? Math.round((weightedSum / totalWeight) * 100) : 0,
+      subjectGaps
+    };
+  }
+
+  function reviewQueue(pool, productState, role, kind = 'all', count = 20) {
+    return pool.filter(q => (!role || !q.roles?.length || q.roles.includes(role)) && (() => {
+      const record = productState.records?.[q.id];
+      if (!record || record.retired) return false;
+      const outcome = record.lastOutcome || (record.wrong ? 'wrong' : record.hard ? 'hard' : '');
+      return (kind === 'all' || outcome === kind) && (outcome === 'wrong' || outcome === 'hard');
+    })()).sort((a, b) => {
+      const left = productState.records[a.id], right = productState.records[b.id];
+      return (left.lastOutcome === 'wrong' ? -1 : 0) - (right.lastOutcome === 'wrong' ? -1 : 0) ||
+        (left.lastAt || 0) - (right.lastAt || 0);
+    }).slice(0, count);
+  }
+
+  const ACHIEVEMENTS = [
+    { id: 'first', icon: '✦', title: 'Primeiro passo', target: 1, value: ctx => ctx.totalDone },
+    { id: 'ten', icon: '⚡', title: 'Dez resolvidas', target: 10, value: ctx => ctx.totalDone },
+    { id: 'fifty', icon: '✹', title: '50 resolvidas', target: 50, value: ctx => ctx.totalDone },
+    { id: 'hundred', icon: '★', title: 'Centena', target: 100, value: ctx => ctx.totalDone },
+    { id: 'firstReview', icon: '↻', title: 'Primeira revisão', target: 1, value: ctx => ctx.totalReviewed },
+    { id: 'tenReviews', icon: '◎', title: 'Dez revisões', target: 10, value: ctx => ctx.totalReviewed },
+    { id: 'recovered', icon: '↗', title: 'Aprendeu com o erro', target: 1, value: ctx => ctx.recoveredCount },
+    { id: 'threeDays', icon: '☀', title: 'Três dias de estudo', target: 3, value: ctx => ctx.studyDays },
+    { id: 'firstMock', icon: '◷', title: 'Primeiro simulado', target: 1, value: ctx => ctx.mockCount },
+    { id: 'consolidated3', icon: '◆', title: 'Base consolidada', target: 3, value: ctx => ctx.consolidatedCanonical }
+  ];
+
+  function achievementContext(state) {
+    let totalDone = 0, totalReviewed = 0, recoveredCount = 0, mockCount = 0;
+    const daysSet = new Set();
+    for (const p of Object.values(state.products || {})) {
+      totalDone += p.done || 0;
+      mockCount += (p.mockHistory || []).length;
+      for (const [dayKey, day] of Object.entries(p.days || {})) {
+        if ((day.done || 0) > 0) daysSet.add(dayKey);
+        totalReviewed += day.reviewed || 0;
+      }
+      for (const r of Object.values(p.records || {})) {
+        if (r.wrong && r.lastOutcome === 'easy') recoveredCount++;
+      }
+    }
+    const consolidatedCanonical = Object.values(state.canonical || {})
+      .filter(c => (c.attempts || 0) >= 3 && (c.correct / c.attempts) >= 0.75).length;
+    return { totalDone, totalReviewed, recoveredCount, studyDays: daysSet.size, mockCount, consolidatedCanonical };
+  }
+
+  function unlockAchievements(state, now = Date.now()) {
+    state.achievements ||= {};
+    const ctx = achievementContext(state);
+    const unlocked = [];
+    for (const award of ACHIEVEMENTS) {
+      if (!state.achievements[award.id] && award.value(ctx) >= award.target) {
+        state.achievements[award.id] = now;
+        unlocked.push(award);
+      }
+    }
+    return unlocked;
+  }
+
+  function formatClock(ms) {
+    const seconds = Math.max(0, Math.floor(ms / 1000));
+    return `${String(Math.floor(seconds / 60)).padStart(2, '0')}:${String(seconds % 60).padStart(2, '0')}`;
+  }
+
+  function formatDuration(ms) {
+    const minutes = Math.floor(Math.max(0, ms) / 60000);
+    return minutes >= 60 ? `${Math.floor(minutes / 60)}h ${String(minutes % 60).padStart(2, '0')}min` :
+      minutes ? `${minutes} min` : `${Math.floor(Math.max(0, ms) / 1000)} s`;
+  }
+
+  function subjectReport(productState, bank) {
+    const byId = new Map(bank.map(q => [q.id, q]));
+    const result = new Map();
+    for (const [id, record] of Object.entries(productState.records || {})) {
+      const subject = record.subject || byId.get(id)?.subject || 'Outras questões';
+      const row = result.get(subject) || { subject, done: 0, correct: 0, wrong: 0, timeMs: 0 };
+      row.done += record.attempts || 0;
+      row.correct += record.correct || 0;
+      row.wrong += Math.max(0, (record.attempts || 0) - (record.correct || 0));
+      row.timeMs += record.timeMs || 0;
+      result.set(subject, row);
+    }
+    return [...result.values()].sort((a, b) => b.done - a.done || a.subject.localeCompare(b.subject));
+  }
+
+  function topicReport(productState, bank, role = '', canonicalMap = null, now = Date.now()) {
+    const groups = new Map();
+    for (const q of bank) {
+      if (role && q.roles?.length && !q.roles.includes(role)) continue;
+      const key = q.topicId || `${q.subject}::${q.topic}`;
+      if (!groups.has(key)) {
+        groups.set(key, {
+          id: key,
+          canonicalTopicId: q.canonicalTopicId || key,
+          subject: q.subject,
+          topic: q.topic,
+          layer: q.layer || '',
+          items: [],
+          due: 0
+        });
+      }
+      const g = groups.get(key);
+      g.items.push(q);
+      const record = productState.records?.[q.id];
+      if (record && !record.retired && eligibleAt(record) <= now && (record.wrong || record.hard)) g.due++;
+    }
+    return [...groups.values()].map(g => {
+      const mastery = topicMastery(productState.records, g.items, canonicalMap);
+      return {
+        id: g.id,
+        canonicalTopicId: g.canonicalTopicId,
+        subject: g.subject,
+        topic: g.topic,
+        layer: g.layer,
+        eligible: g.items.length,
+        attempts: mastery.attempts,
+        correct: mastery.correct,
+        wrong: Math.max(0, mastery.attempts - mastery.correct),
+        due: g.due,
+        accuracy: mastery.accuracy,
+        masteryStatus: mastery.status
+      };
+    }).sort((a, b) => b.due - a.due || (a.accuracy ?? -1) - (b.accuracy ?? -1) || a.attempts - b.attempts || a.topic.localeCompare(b.topic));
+  }
+
+  const FALLBACK_SHORTCUTS = [
+    [/Trânsito|CTB/i, 'MÉTODO RÁPIDO', 'No CTB, separe primeiro a competência (órgão municipal x estadual x PRF), a gravidade da infração e se a conduta é crime de trânsito (arts. 302–312) ou apenas infração administrativa.'],
+    [/Constitucional/i, 'ATENÇÃO', 'Em Direito Constitucional, localize o sujeito da regra (União, Estado, Município ou Guarda Municipal no art. 144, § 8º) e desconfie de alternativas com palavras absolutas ("sempre", "em qualquer hipótese") sem ressalva constitucional.'],
+    [/Penal/i, 'MÉTODO RÁPIDO', 'Em Direito Penal, teste nesta ordem: tipicidade (conduta + dolo/culpa) → ilicitude (há legítima defesa ou estrito cumprimento do dever?) → culpabilidade. Nos crimes contra a Administração, confira quem é o sujeito ativo (funcionário público x particular).'],
+    [/Administrativo/i, 'EXATO', 'Em Direito Administrativo, diferencie Poder de Polícia (limita liberdade/propriedade em favor da coletividade) de Poder Disciplinar (aplica sanção a servidores ou particulares vinculados). Em atos, anulação corrige ilegalidade; revogação trata de mérito.'],
+    [/Direitos Humanos/i, 'ATENÇÃO', 'Nos Direitos Humanos, lembre do núcleo duro: dignidade, vedação absoluta à tortura e uso progressivo/proporcional da força (necessidade, proporcionalidade e legalidade).'],
+    [/Legislação Municipal|Parnaíba/i, 'MÉTODO RÁPIDO', 'Em Legislação Municipal, confirme se a regra vem do Estatuto Geral das Guardas (Lei 13.022/2014) ou de norma própria de Parnaíba (Lei 1.989/2003 e Leis Complementares, como a LC 096/2025 sobre idade).'],
+    [/Regionais/i, 'MÉTODO RÁPIDO', 'Em Conhecimentos Regionais de Parnaíba, conecte o marco ao contexto: Rio Parnaíba/Delta (único em mar aberto das Américas), Porto das Barcas/ciclo do charque, 14 de agosto de 1844 (cidade) e limites geográficos.'],
+    [/Português/i, 'MÉTODO RÁPIDO', 'Em Língua Portuguesa, leia o comando antes do texto, ache o núcleo do sujeito ou o referente do pronome e teste a reescrita preservando o sentido original.'],
+    [/Raciocínio Lógico|Matemátic/i, 'EXATO', 'Organize os dados antes da conta: em porcentagens use fator multiplicativo; em lógica proposicional, lembre que "Se P então Q" só é falsa quando P é V e Q é F.'],
+    [/Informática|Tecnologia/i, 'MÉTODO RÁPIDO', 'Em TIC, separe conceito de rede/segurança (phishing, ransomware, backup, HTTPS) da função exata do comando ou fórmula no editor/planilha.']
+  ];
+
+  function studyShortcut(q) {
+    if (q.shortcut && q.shortcut.text) {
+      return {
+        type: q.shortcut.type || 'MÉTODO RÁPIDO',
+        text: q.shortcut.text,
+        flow: q.shortcut.flow || null,
+        why: q.shortcut.why || '',
+        source: q.sources?.[0] ? [q.sources[0].title, q.sources[0].url] : null
+      };
+    }
+    const found = FALLBACK_SHORTCUTS.find(([rx]) => rx.test(q.subject || ''));
+    return {
+      type: found ? found[1] : 'MÉTODO RÁPIDO',
+      text: found ? found[2] : 'Leia a condição principal do enunciado e elimine primeiro as alternativas que contradizem a regra legal ou conceitual.',
+      flow: null,
+      why: '',
+      source: q.sources?.[0] ? [q.sources[0].title, q.sources[0].url] : null
+    };
+  }
+
+  function studyTip(q) { return studyShortcut(q).text; }
+
+  return {
+    STORAGE_KEY,
+    DEFAULT_DAILY_GOAL,
+    localDay,
+    freshState,
+    freshProductState,
+    getProductState,
+    loadState,
+    mergeStates,
+    median,
+    eligibleAt,
+    schedule,
+    updateCanonicalRecord,
+    subjectAccuracy,
+    examWeights,
+    priorityForQuestion,
+    buildQueue,
+    topicMastery,
+    layerSummary,
+    dailyTargetFromRoutine,
+    buildPreEditalQueue,
+    buildOfficialMock,
+    scoreOfficialMock,
+    computePostEditalBridge,
+    reviewQueue,
+    ACHIEVEMENTS,
+    achievementContext,
+    unlockAchievements,
+    formatClock,
+    formatDuration,
+    subjectReport,
+    topicReport,
+    studyShortcut,
+    studyTip
+  };
+});

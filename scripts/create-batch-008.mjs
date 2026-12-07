@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 
-const EDITAL='https://servidor-arquivos.ibfc.org.br/arquivos-publicos/edital-01-2026-ibfc-11.06-final-marcadores.pdf';
+const EDITAL='https://servidor-arquivos.ibfc.org.br/arquivos-publicos/edital-01.2026-ibge-retificado-19.08.pdf';
 const TEC='https://ftp.ibge.gov.br/edital/PSS_Censo_Agro/2026_02/Edital_2_2026_AC_ACQ_Apostila_de_Estudo_dos_conhecimentos_tecnicos.pdf';
 const EXCEL='https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel';
 const CERT='https://cartilha.cert.br/fasciculos/phishing-golpes/fasciculo-phishing-golpes-alta.pdf';
