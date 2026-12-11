@@ -34,9 +34,10 @@
     .meter{height:7px;background:#e7eaf0;border-radius:99px;margin-top:11px;overflow:hidden}.meter i{display:block;height:100%;width:0;background:var(--blue);border-radius:99px;transition:width .3s}
     .resume-panel{border-color:#c9dcff;background:#f8fbff}.resume-panel h3{font-size:20px;letter-spacing:-.03em;margin:6px 0 4px}.resume-panel p{color:var(--soft);margin:0}
     .bridge-panel{border-color:#bfe3d2;background:#f2fbf6}.bridge-panel h3{margin:6px 0 6px;font-size:19px}
+    .radar-panel{border-color:#d4e3ff;background:#f7faff}.radar-panel h3{margin:6px 0 6px;font-size:19px}.trap-box{background:#fff8ea;border:1px solid #f4dfb4;border-radius:12px;padding:10px 12px;margin-top:8px;font-size:13px;color:#684509}.tier-pill{display:inline-block;font-size:10px;font-weight:750;padding:3px 8px;border-radius:999px;margin-left:6px;background:#e8f1ff;color:#1458b8}.tier-pill.core{background:#eaf9f2;color:#167e57}
     .layer-list{display:grid;gap:10px;margin-top:14px}.layer-card{background:#f8f9fc;border:1px solid #e4e8f0;border-radius:14px;padding:13px 15px}.layer-head{display:flex;justify-content:space-between;gap:10px;align-items:baseline}.layer-head b{font-size:14px}.layer-head span{font-size:12px;color:var(--soft)}
     .summary{max-width:740px;background:#eaf7f1;border:1px solid #c9e7d7;border-radius:18px;padding:18px;margin:16px 0;color:#1b4f3a}
-    .filters{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.field{display:grid;gap:6px}.field label{font-size:11px;color:var(--soft);font-weight:700;letter-spacing:.04em}.field select,.field input{width:100%;border:1px solid var(--line);background:#fafafa;border-radius:10px;padding:10px 11px;color:var(--ink)}.field+.field{margin-top:14px}.filters .field+.field,.routine-grid .field+.field{margin-top:0}
+    .filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}.field{display:grid;gap:6px}.field label{font-size:11px;color:var(--soft);font-weight:700;letter-spacing:.04em}.field select,.field input{width:100%;border:1px solid var(--line);background:#fafafa;border-radius:10px;padding:10px 11px;color:var(--ink)}.field+.field{margin-top:14px}.filters .field+.field,.routine-grid .field+.field{margin-top:0}
     .routine-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
     .filter-actions{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap;align-items:center}
     .blue{background:var(--blue);color:#fff;border:0;border-radius:999px;padding:11px 19px;font-weight:700}.blue:disabled{opacity:.45;cursor:default}
@@ -132,6 +133,8 @@
     <p class="quiet" id="productMeta"></p>
     <h3 class="section-title">Matriz oficial e pesos</h3>
     <div class="subject-list" id="productRoles"></div>
+    <h3 class="section-title">Raio-X Estratégico da Banca</h3>
+    <div class="subject-list" id="productIntel"></div>
     <div class="panel"><b id="productCoverageTitle">Cobertura editorial</b><p id="productCoverage" class="quiet"></p></div>
     <div class="filter-actions"><button class="blue" id="productStart" type="button">Ir para o painel de estudo →</button></div>
   </section>
@@ -144,6 +147,17 @@
         <button class="textbtn" id="openTheoryHub" type="button">Base rápida (Micro-teoria)</button>
         <button class="textbtn" id="toggleFilters" type="button">Filtrar</button>
         <button class="outline" id="back" type="button">Trocar trilha</button>
+      </div>
+    </div>
+
+    <div class="panel radar-panel" id="radarPanel" hidden>
+      <div class="kicker" id="radarKicker">Raio-X da Banca · Vantagem Estratégica</div>
+      <h3 id="radarTitle">Onde cada acerto vale mais pontos</h3>
+      <p id="radarSummary" class="quiet"></p>
+      <div id="radarTopics" class="layer-list"></div>
+      <div class="filter-actions">
+        <button class="blue" id="trainHighYield" type="button">Treinar o que mais cai →</button>
+        <button class="outline" id="trainTraps" type="button">Treinar só pegadinhas ↗</button>
       </div>
     </div>
 
@@ -196,6 +210,7 @@
         <div class="field"><label for="subject">DISCIPLINA</label><select id="subject"><option value="">Todas as disciplinas</option></select></div>
         <div class="field"><label for="topic">TÓPICO</label><select id="topic"><option value="">Todos os tópicos</option></select></div>
         <div class="field"><label for="difficulty">DIFICULDADE</label><select id="difficulty"><option value="">Todas</option><option value="easy">Fácil</option><option value="medium">Média</option><option value="hard">Difícil</option><option value="very-hard">Muito difícil</option></select></div>
+        <div class="field"><label for="strategicFocus">FOCO ESTRATÉGICO</label><select id="strategicFocus"><option value="">Todos os focos</option><option value="high_yield">Alta incidência (o que mais cai)</option><option value="traps">Só pegadinhas da banca</option></select></div>
       </div>
       <div class="filter-actions"><button class="blue" id="apply" type="button">Aplicar filtros</button><button class="outline" id="clear" type="button">Limpar</button></div>
     </div>

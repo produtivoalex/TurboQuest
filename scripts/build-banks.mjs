@@ -19,6 +19,7 @@ import { LOTE4_RLM } from './data-phb-lote4-rlm.mjs';
 import { LOTE4_TIC } from './data-phb-lote4-tic.mjs';
 import { LOTE5_REG } from './data-phb-lote5-reg.mjs';
 import { LOTE5_LEGMUN } from './data-phb-lote5-legmun.mjs';
+import { PARNAIBA_BOARD_INTELLIGENCE, PRE_EDITAL_BOARD_INTELLIGENCE } from './data-board-intelligence.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -61,9 +62,12 @@ const EXTRA_PRE_DH_QUESTION = {
   sources: [{ title: 'Lei nº 13.060/2014', locator: 'Arts. 2º e 4º', url: 'https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13060.htm' }]
 };
 
-function enrichQuestion(q) {
+function enrichQuestion(q, intelligence) {
+  const topicMeta = intelligence?.topicIntelligence?.[q.topicId] || {};
   return {
     ...q,
+    highYield: topicMeta.yieldTier === 'core' || (topicMeta.incidencePct || 0) >= 85,
+    isTrap: q.shortcut?.type === 'ATENÇÃO',
     topicCrosswalkStatus: 'reviewed',
     editorialReview: {
       factual: 'passed',
@@ -80,27 +84,35 @@ function enrichQuestion(q) {
   };
 }
 
-function writeProduct(dirName, manifest, topics, questions) {
+function writeProduct(dirName, manifest, topics, questions, intelligence) {
   const dir = path.join(root, 'content', dirName);
   fs.mkdirSync(dir, { recursive: true });
-  const enrichedQuestions = questions.map(enrichQuestion);
+  const enrichedManifest = intelligence ? { ...manifest, boardIntelligence: intelligence } : manifest;
+  const enrichedQuestions = questions.map(q => enrichQuestion(q, intelligence));
   const taxonomy = {
     version: 2,
     productId: manifest.id,
     mode: manifest.mode,
-    questionTopics: topics.map(t => ({
-      id: t.id,
-      canonicalTopicId: t.canonicalTopicId,
-      subject: t.subject,
-      label: t.label,
-      layer: t.layer || '',
-      summary: t.summary,
-      keyRules: t.keyRules,
-      watchOut: t.watchOut
-    }))
+    questionTopics: topics.map(t => {
+      const meta = intelligence?.topicIntelligence?.[t.id] || {};
+      return {
+        id: t.id,
+        canonicalTopicId: t.canonicalTopicId,
+        subject: t.subject,
+        label: t.label,
+        layer: t.layer || '',
+        incidencePct: meta.incidencePct || 70,
+        yieldTier: meta.yieldTier || 'medium',
+        boardPattern: meta.boardPattern || '',
+        classicTrap: meta.classicTrap || '',
+        summary: t.summary,
+        keyRules: t.keyRules,
+        watchOut: t.watchOut
+      };
+    })
   };
 
-  fs.writeFileSync(path.join(dir, 'banco-manifesto.json'), JSON.stringify(manifest, null, 2));
+  fs.writeFileSync(path.join(dir, 'banco-manifesto.json'), JSON.stringify(enrichedManifest, null, 2));
   fs.writeFileSync(path.join(dir, 'taxonomia.json'), JSON.stringify(taxonomy, null, 2));
   fs.writeFileSync(path.join(dir, 'questions.json'), JSON.stringify({ questions: enrichedQuestions }, null, 2));
   console.log(`${dirName}: ${enrichedQuestions.length} questões, ${topics.length} tópicos com micro-teoria.`);
@@ -112,5 +124,5 @@ const preQuestions = [...PRE_EDITAL_PART1_QUESTIONS, ...PRE_EDITAL_PART2A_QUESTI
 const phbTopics = [...PARNAIBA_TOPICS_PART1, ...PARNAIBA_TOPICS_PART2];
 const phbQuestions = [...PARNAIBA_PART1_QUESTIONS, ...PARNAIBA_PART2_QUESTIONS, ...PARNAIBA_PART3_QUESTIONS, ...LOTE1_CTB_A, ...LOTE1_CTB_B, ...LOTE1_CONST, ...LOTE2_PT_A, ...LOTE2_PT_B, ...LOTE2_PENAL, ...LOTE3_ADM, ...LOTE3_DH, ...LOTE4_RLM, ...LOTE4_TIC, ...LOTE5_REG, ...LOTE5_LEGMUN];
 
-writeProduct('pre-edital-seguranca-gcm', PRE_EDITAL_MANIFEST, preTopics, preQuestions);
-writeProduct('gcm-parnaiba-2026', PARNAIBA_MANIFEST, phbTopics, phbQuestions);
+writeProduct('pre-edital-seguranca-gcm', PRE_EDITAL_MANIFEST, preTopics, preQuestions, PRE_EDITAL_BOARD_INTELLIGENCE);
+writeProduct('gcm-parnaiba-2026', PARNAIBA_MANIFEST, phbTopics, phbQuestions, PARNAIBA_BOARD_INTELLIGENCE);

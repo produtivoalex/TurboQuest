@@ -293,7 +293,7 @@
     return Object.fromEntries(subjects.map(subject => [subject, raw[subject] / total]));
   }
 
-  function priorityForQuestion(q, productState, fullState, bank, now) {
+  function priorityForQuestion(q, productState, fullState, bank, now, manifest = null, role = '') {
     const record = productState.records?.[q.id];
     if (record && eligibleAt(record) > now) return -Infinity;
     const subjectRate = subjectAccuracy(productState, q.subject, bank);
@@ -309,13 +309,27 @@
       if (c.attempts) topicNeed = Math.max(0, 0.85 - (c.correct / c.attempts));
     }
 
+    let strategicBonus = q.highYield ? 3 : 0;
+    if (q.isTrap || q.shortcut?.type === 'ATENÇÃO') strategicBonus += 1.5;
+    if (manifest) {
+      const topicMeta = manifest.boardIntelligence?.topicIntelligence?.[q.topicId];
+      if (topicMeta?.incidencePct) {
+        strategicBonus += Math.max(0, (topicMeta.incidencePct - 70) * 0.25);
+      }
+      const activeRole = role || manifest.roles?.[0]?.id;
+      const roleSub = manifest.roles?.find(r => r.id === activeRole)?.subjects?.find(s => s.name === q.subject);
+      const ptsPerQ = Number(roleSub?.pointsPerQuestion || 0);
+      if (ptsPerQ >= 2.0) strategicBonus += 4;
+      else if (ptsPerQ >= 1.5) strategicBonus += 2;
+    }
+
     if (!record) {
       const alreadyMasteredElsewhere = q.canonicalTopicId && fullState?.canonical?.[q.canonicalTopicId]?.blindado ? 6 : 0;
-      return 40 + 16 * subjectNeed + 18 * topicNeed - alreadyMasteredElsewhere;
+      return 40 + 16 * subjectNeed + 18 * topicNeed + strategicBonus - alreadyMasteredElsewhere;
     }
     const overdueDays = Math.max(0, (now - (record.dueAt || 0)) / DAY_MS);
     const difficulty = (record.wrong || 0) * 4 + (record.hard || 0) * 2;
-    return 55 + Math.min(15, overdueDays * 2) + difficulty + 16 * subjectNeed + 18 * topicNeed;
+    return 55 + Math.min(15, overdueDays * 2) + difficulty + 16 * subjectNeed + 18 * topicNeed + strategicBonus;
   }
 
   function buildQueue(pool, productState, manifest, role, count, now = Date.now(), fullState = null) {
@@ -334,7 +348,7 @@
     }));
     const totalWeight = Object.values(weights).reduce((sum, value) => sum + value, 0) || 1;
     const chosen = [], picked = new Set(), subjectCounts = Object.fromEntries(subjects.map(s => [s, 0]));
-    const scores = new Map(available.map(q => [q.id, priorityForQuestion(q, productState, fullState, scope, now) + Math.random() * 0.1]));
+    const scores = new Map(available.map(q => [q.id, priorityForQuestion(q, productState, fullState, scope, now, manifest, activeRole) + Math.random() * 0.1]));
     const limit = Math.min(count, available.length);
     while (chosen.length < limit) {
       const target = subjects.filter(subject => available.some(q => q.subject === subject && !picked.has(q.id)))
@@ -436,7 +450,7 @@
       const qOrder = layerOrderMap[qLayerId] || 1;
       const activeOrder = activeLayer?.order || 1;
       const layerBoost = qOrder === activeOrder ? 35 : qOrder < activeOrder ? 15 : qOrder === activeOrder + 1 ? 5 : -10;
-      const basePriority = priorityForQuestion(q, productState, fullState, scope, now);
+      const basePriority = priorityForQuestion(q, productState, fullState, scope, now, manifest, activeRole);
       return { q, score: basePriority + layerBoost + Math.random() * 0.1 };
     }).sort((a, b) => b.score - a.score);
 
@@ -803,6 +817,71 @@
 
   function studyTip(q) { return studyShortcut(q).text; }
 
+  function computeStrategicRadar(manifest, taxonomy, bank, productState, fullState, role) {
+    const activeRole = manifest?.roles?.find(r => r.id === role) || manifest?.roles?.[0];
+    const subjects = activeRole?.subjects || [];
+    const intel = manifest?.boardIntelligence || {};
+    const topicMetaMap = intel.topicIntelligence || {};
+
+    const subjectRoi = subjects.map(sub => {
+      const subBank = bank.filter(q => q.subject === sub.name);
+      const acc = subjectAccuracy(productState, sub.name, bank);
+      const effectiveAcc = acc === null ? 0 : acc;
+      const openPoints = Number(((sub.points || sub.questions || 1) * (1 - effectiveAcc)).toFixed(1));
+      const pPerQ = Number(sub.pointsPerQuestion || ((sub.points || sub.questions) / Math.max(1, sub.questions)));
+      return {
+        subject: sub.name,
+        questions: sub.questions,
+        points: sub.points || sub.questions,
+        pointsPerQuestion: Number(pPerQ.toFixed(2)),
+        accuracy: acc,
+        openPoints,
+        bankCount: subBank.length
+      };
+    }).sort((a, b) => b.openPoints - a.openPoints || b.points - a.points);
+
+    const topics = (taxonomy?.questionTopics || []).map(t => {
+      const items = bank.filter(q => (q.topicId || q.topic) === t.id || (q.topic === t.label && q.subject === t.subject));
+      const mastery = topicMastery(productState?.records || {}, items, fullState?.canonical || {});
+      const sub = subjects.find(s => s.name === t.subject);
+      const subPoints = Number(sub?.points || sub?.questions || 1);
+      const meta = topicMetaMap[t.id] || {};
+      const incidencePct = Number(t.incidencePct || meta.incidencePct || 70);
+      const yieldTier = t.yieldTier || meta.yieldTier || (incidencePct >= 85 ? 'core' : incidencePct >= 75 ? 'high' : 'medium');
+      const impactScore = Number(((incidencePct / 100) * subPoints * (1 - (mastery.accuracy ?? 0) * 0.65)).toFixed(1));
+      return {
+        id: t.id,
+        label: t.label,
+        subject: t.subject,
+        incidencePct,
+        yieldTier,
+        boardPattern: t.boardPattern || meta.boardPattern || '',
+        classicTrap: t.classicTrap || meta.classicTrap || t.watchOut || '',
+        points: subPoints,
+        masteryLevel: mastery.level,
+        accuracy: mastery.accuracy,
+        questionCount: items.length,
+        impactScore
+      };
+    }).sort((a, b) => b.impactScore - a.impactScore || b.incidencePct - a.incidencePct);
+
+    return {
+      boardName: intel.boardName || manifest?.exam?.board || 'Banca',
+      analyzedProfile: intel.analyzedProfile || '',
+      researchSummary: intel.researchSummary || '',
+      questionStyle: intel.questionStyle || [],
+      scoringLeverage: intel.scoringLeverage || '',
+      commonTraps: intel.commonTraps || [],
+      subjectRoi,
+      topTopics: topics,
+      counts: {
+        total: bank.length,
+        highYield: bank.filter(q => q.highYield).length,
+        traps: bank.filter(q => q.isTrap || q.shortcut?.type === 'ATENÇÃO').length
+      }
+    };
+  }
+
   return {
     STORAGE_KEY,
     DEFAULT_DAILY_GOAL,
@@ -827,6 +906,7 @@
     buildOfficialMock,
     scoreOfficialMock,
     computePostEditalBridge,
+    computeStrategicRadar,
     reviewQueue,
     ACHIEVEMENTS,
     achievementContext,

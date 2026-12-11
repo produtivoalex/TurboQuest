@@ -82,4 +82,17 @@ assert(merged.products['gcm-parnaiba-2026'].records['phb-ctb-001'], 'merge prese
 const migrated = E.loadState({ getItem: k => k === 'tq-study-v4' ? '{"done":12,"correct":9,"role":"aca","records":{}}' : null });
 assert.equal(migrated.products['ibge-2026-archived'].done, 12, 'migração segura do legado v4');
 
-console.log('Motor v2, Pré-Edital, Simulado 100pts, Ponte Pré->Pós e Merge: OK');
+// 8. Board Intelligence & Strategic Radar
+const radar = E.computeStrategicRadar(phbManifest, phbTax, phbBank, E.getProductState(E.freshState(), 'gcm-parnaiba-2026'), E.freshState(), 'gcm-parnaiba');
+assert(radar.counts.highYield > 0, 'banco possui questões marcadas como alta incidência');
+assert(radar.counts.traps > 0, 'banco possui questões armadilha/pegadinha');
+assert.equal(radar.subjectRoi[0].subject, 'Legislação de Trânsito', 'disciplina de maior peso/ROI em aberto lidera ranking');
+const ctbQ = phbBank.find(q => q.subject === 'Legislação de Trânsito' && q.highYield);
+const rlmQ = phbBank.find(q => q.subject === 'Raciocínio Lógico e Matemático' && !q.highYield) || phbBank.find(q => q.subject === 'Raciocínio Lógico e Matemático');
+assert(
+  E.priorityForQuestion(ctbQ, E.getProductState(E.freshState(), 'gcm-parnaiba-2026'), E.freshState(), phbBank, now, phbManifest, 'gcm-parnaiba') >
+  E.priorityForQuestion(rlmQ, E.getProductState(E.freshState(), 'gcm-parnaiba-2026'), E.freshState(), phbBank, now, phbManifest, 'gcm-parnaiba'),
+  'questão de alta incidência + maior peso na prova recebe prioridade superior'
+);
+
+console.log('Motor v2, Pré-Edital, Simulado 100pts, Ponte Pré->Pós, Radar de Banca e Merge: OK');

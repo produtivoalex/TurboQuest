@@ -157,6 +157,54 @@
     }));
 
     $('#productCoverage').textContent = `${bank.length} questões autorais revisadas (com passo a passo, análise dos 5 distratores, atalho de prova e fontes oficiais). ${manifest.saleReadiness?.note || ''}`;
+
+    const radar = E.computeStrategicRadar(manifest, taxonomy, bank, pState(), state, pState().role || manifest.roles[0]?.id);
+    const intelCards = [];
+    if (radar.researchSummary || radar.questionStyle?.length) {
+      const styleCard = document.createElement('div');
+      styleCard.className = 'subject-row';
+      styleCard.innerHTML = `<strong>Como a banca ${radar.boardName} cobra</strong><small>${radar.researchSummary}</small>`;
+      if (radar.questionStyle?.length) {
+        const ul = document.createElement('ul');
+        ul.style.cssText = 'margin:8px 0 0;padding-left:18px;font-size:13px;color:var(--soft);display:grid;gap:4px';
+        radar.questionStyle.forEach(item => {
+          const li = document.createElement('li');
+          li.textContent = item;
+          ul.append(li);
+        });
+        styleCard.append(ul);
+      }
+      intelCards.push(styleCard);
+    }
+    if (radar.topTopics?.length) {
+      const topCard = document.createElement('div');
+      topCard.className = 'subject-row';
+      topCard.innerHTML = `<strong>Assuntos com maior probabilidade e peso (${radar.counts.highYield} questões de alta incidência)</strong>`;
+      const list = document.createElement('div');
+      list.className = 'layer-list';
+      radar.topTopics.slice(0, 6).forEach(t => {
+        const item = document.createElement('div');
+        item.className = 'layer-card';
+        item.innerHTML = `<div class="layer-head"><b>${t.label}<span class="tier-pill ${t.yieldTier === 'core' ? 'core' : ''}">${t.incidencePct}% incidência</span></b><span>${t.subject} · ${t.points} pts na prova</span></div>` +
+          (t.boardPattern ? `<small class="quiet">${t.boardPattern}</small>` : '');
+        list.append(item);
+      });
+      topCard.append(list);
+      intelCards.push(topCard);
+    }
+    if (radar.commonTraps?.length) {
+      const trapCard = document.createElement('div');
+      trapCard.className = 'subject-row';
+      trapCard.innerHTML = `<strong>Pegadinhas clássicas da banca (${radar.counts.traps} questões armadilha no banco)</strong>`;
+      radar.commonTraps.forEach(tr => {
+        const box = document.createElement('div');
+        box.className = 'trap-box';
+        box.innerHTML = `<b>${tr.subject}:</b> ${tr.trap}`;
+        trapCard.append(box);
+      });
+      intelCards.push(trapCard);
+    }
+    $('#productIntel').replaceChildren(...intelCards);
   }
 
   function renderStudyHub() {
@@ -216,6 +264,24 @@
       }));
     }
 
+    const radar = E.computeStrategicRadar(manifest, taxonomy, bank, ps, state, ps.role || manifest.roles[0]?.id);
+    const hasRadar = Boolean(radar.topTopics?.length && (radar.scoringLeverage || radar.researchSummary));
+    $('#radarPanel').hidden = !hasRadar;
+    if (hasRadar) {
+      $('#radarKicker').textContent = `Raio-X ${radar.boardName} · Vantagem Estratégica`;
+      $('#radarTitle').textContent = `${radar.counts.highYield} questões de alta incidência · ${radar.counts.traps} pegadinhas`;
+      $('#radarSummary').textContent = radar.scoringLeverage || radar.researchSummary;
+      $('#radarTopics').replaceChildren(...radar.topTopics.slice(0, 3).map(t => {
+        const card = document.createElement('div');
+        card.className = 'layer-card';
+        card.innerHTML = `<div class="layer-head"><b>${t.label}<span class="tier-pill ${t.yieldTier === 'core' ? 'core' : ''}">${t.incidencePct}% incidência</span></b><span>${t.subject} · ${t.points} pts na prova</span></div>` +
+          (t.classicTrap ? `<div class="trap-box"><b>Pegadinha típica:</b> ${t.classicTrap}</div>` : '');
+        return card;
+      }));
+      $('#trainHighYield').disabled = radar.counts.highYield === 0;
+      $('#trainTraps').disabled = radar.counts.traps === 0;
+    }
+
     $('#startMock').textContent = `Simulado oficial (${manifest.exam.totalQuestions}q · ${manifest.exam.durationHours}h)`;
     renderSubjects();
     renderStats();
@@ -272,9 +338,11 @@
 
   function filtered() {
     const role = $('#role').value, subject = $('#subject').value, topic = $('#topic').value, difficulty = $('#difficulty').value;
+    const focus = $('#strategicFocus')?.value || '';
     const official = manifest?.roles?.find(item => item.id === role)?.subjects.map(item => item.name);
     return bank.filter(q => (!role || !q.roles?.length || q.roles.includes(role)) && (!official || official.includes(q.subject)) && (!subject || q.subject === subject) &&
-      (!topic || q.topic === topic) && (!difficulty || q.difficulty === difficulty));
+      (!topic || q.topic === topic) && (!difficulty || q.difficulty === difficulty) &&
+      (!focus || (focus === 'high_yield' ? q.highYield : (q.isTrap || q.shortcut?.type === 'ATENÇÃO'))));
   }
 
   function renderResume() {
@@ -1099,8 +1167,18 @@
   $('#role').addEventListener('change', () => { pState().role = $('#role').value; save(); renderSubjects(); renderReviewCount(); });
   $('#subject').addEventListener('change', renderTopics);
   $('#mode').addEventListener('change', () => { $('#customCountField').hidden = $('#mode').value !== 'custom'; });
-  $('#clear').addEventListener('click', () => { $('#subject').value = ''; renderTopics(); $('#topic').value = ''; $('#difficulty').value = ''; });
+  $('#clear').addEventListener('click', () => { $('#subject').value = ''; renderTopics(); $('#topic').value = ''; $('#difficulty').value = ''; if ($('#strategicFocus')) $('#strategicFocus').value = ''; });
   $('#apply').addEventListener('click', () => { $('#customize').hidden = true; toast('Filtros aplicados.'); });
+  $('#trainHighYield').addEventListener('click', () => {
+    $('#subject').value = ''; renderTopics(); $('#topic').value = ''; $('#difficulty').value = '';
+    if ($('#strategicFocus')) $('#strategicFocus').value = 'high_yield';
+    start();
+  });
+  $('#trainTraps').addEventListener('click', () => {
+    $('#subject').value = ''; renderTopics(); $('#topic').value = ''; $('#difficulty').value = '';
+    if ($('#strategicFocus')) $('#strategicFocus').value = 'traps';
+    start();
+  });
 
   $('#begin').addEventListener('click', start);
   $('#startMock').addEventListener('click', startOfficialMock);

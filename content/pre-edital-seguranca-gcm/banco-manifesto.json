@@ -196,5 +196,192 @@
     "step-by-step-and-shortcut-present",
     "substantive-official-sources",
     "full-60-question-mock-supported"
-  ]
+  ],
+  "boardIntelligence": {
+    "boardName": "Multibancas GCM (IGEDUC · IBFC · FGV · Cebraspe)",
+    "analyzedProfile": "Núcleo estatístico de concursos de Guarda Civil Municipal no Brasil (últimos 5 anos)",
+    "researchSummary": "O estudo pré-edital de alto rendimento prioriza os 20% dos tópicos que concentram cerca de 75% das questões das principais bancas de GCM: Português (interpretação/coesão/crase/concordância), Trânsito (CTB competências/infrações/medidas/crimes), Constitucional (arts. 5º, 37 e 144) e Penal/Administrativo (excludentes, crimes contra a Administração e Lei nº 13.022/2014).",
+    "questionStyle": [
+      "IBFC e IGEDUC: literalidade legal + casos curtos objetivos de fiscalização e conduta funcional.",
+      "FGV: enunciados contextualizados com reescrita, semântica e casos práticos mais exigentes.",
+      "Cebraspe: precisão conceitual extrema, exceções constitucionais/penais e jurisprudência consolidada do STF/STJ."
+    ],
+    "scoringLeverage": "Dominar primeiro a Camada 1 (Português + RLM + TIC) e os tópicos Core da Camada 2 (CTB, Art. 5º/144 CF e Lei 13.022/2014) garante base pronta para aproveitar em mais de 80% de qualquer edital de GCM que abrir.",
+    "commonTraps": [
+      {
+        "subject": "Legislação de Trânsito",
+        "trap": "Confundir medida administrativa aplicada pelo agente na via com penalidade aplicada pela autoridade de trânsito."
+      },
+      {
+        "subject": "Direito Constitucional",
+        "trap": "Trocar inviolabilidade domiciliar durante o dia (flagrante, desastre, socorro ou ordem judicial) por entrada noturna por ordem judicial."
+      },
+      {
+        "subject": "Direito Administrativo",
+        "trap": "Confundir anulação (vício de legalidade, efeito ex tunc) com revogação (conveniência e oportunidade sobre ato válido, efeito ex nunc)."
+      },
+      {
+        "subject": "Direito Penal",
+        "trap": "Trocar peculato culposo (admite extinção da punibilidade se reparar o dano antes da sentença) por peculato doloso."
+      }
+    ],
+    "topicIntelligence": {
+      "pre-pt-interpretacao": {
+        "incidencePct": 95,
+        "yieldTier": "core",
+        "boardPattern": "Ideia principal, inferência textual e valor lógico dos conectivos.",
+        "classicTrap": "Extrapolar além do texto."
+      },
+      "pre-pt-crase": {
+        "incidencePct": 86,
+        "yieldTier": "core",
+        "boardPattern": "Casos proibidos, obrigatórios e facultativos (antes de pronomes possessivos femininos e nomes próprios).",
+        "classicTrap": "Crase diante de verbo ou expressão no plural com \"a\" no singular."
+      },
+      "pre-pt-concordancia": {
+        "incidencePct": 84,
+        "yieldTier": "core",
+        "boardPattern": "Verbos impessoais, sujeito posposto e \"se\" apassivador.",
+        "classicTrap": "Flexionar verbo \"haver\" no sentido de existir."
+      },
+      "pre-pt-pontuacao-regencia": {
+        "incidencePct": 76,
+        "yieldTier": "high",
+        "boardPattern": "Vírgula em orações intercaladas/adverbiais e regência de verbos clássicos.",
+        "classicTrap": "Separar sujeito e predicado com vírgula."
+      },
+      "pre-rlm-logica": {
+        "incidencePct": 88,
+        "yieldTier": "core",
+        "boardPattern": "Equivalência e negação de conectivos e quantificadores.",
+        "classicTrap": "Negar \"Todo A é B\" com \"Nenhum A é B\"."
+      },
+      "pre-rlm-porcentagem": {
+        "incidencePct": 84,
+        "yieldTier": "high",
+        "boardPattern": "Variação percentual sucessiva, regra de três simples/composta e razão.",
+        "classicTrap": "Porcentagem reversa subtraindo direto do valor já majorado."
+      },
+      "pre-rlm-conjuntos": {
+        "incidencePct": 72,
+        "yieldTier": "medium",
+        "boardPattern": "Diagramas de Venn e probabilidade clássica.",
+        "classicTrap": "Contar a interseção duas vezes."
+      },
+      "pre-tic-seguranca": {
+        "incidencePct": 85,
+        "yieldTier": "high",
+        "boardPattern": "Malwares (worm, trojan, ransomware), phishing, firewall e backup.",
+        "classicTrap": "Confundir função de firewall com antivírus."
+      },
+      "pre-tic-office": {
+        "incidencePct": 76,
+        "yieldTier": "medium",
+        "boardPattern": "Fórmulas de planilha (MÉDIA, SE, $A$1) e formatos ODF vs OOXML.",
+        "classicTrap": "Esquecer que MÉDIA ignora texto."
+      },
+      "pre-tic-redes": {
+        "incidencePct": 72,
+        "yieldTier": "medium",
+        "boardPattern": "Intranet/extranet, protocolos de e-mail (SMTP/POP3/IMAP), HTTPS e DNS.",
+        "classicTrap": "Inverter SMTP (envio) com POP3/IMAP (recebimento)."
+      },
+      "pre-const-direitos": {
+        "incidencePct": 92,
+        "yieldTier": "core",
+        "boardPattern": "Art. 5º CF/88 (casa, prisão, remédios, crimes inafiançáveis).",
+        "classicTrap": "Permitir cumprimento de mandado judicial em domicílio à noite."
+      },
+      "pre-const-adm": {
+        "incidencePct": 82,
+        "yieldTier": "high",
+        "boardPattern": "Art. 37 a 41 CF/88 (LIMPE, cargos, acumulação e estabilidade em 3 anos).",
+        "classicTrap": "Achar que estabilidade se adquire em 2 anos."
+      },
+      "pre-const-seguranca": {
+        "incidencePct": 90,
+        "yieldTier": "core",
+        "boardPattern": "Art. 144 da CF/88, papel das GCMs e inserção no SUSP (ADPF 995).",
+        "classicTrap": "Atribuir função de polícia judiciária às GCMs."
+      },
+      "pre-penal-teoria": {
+        "incidencePct": 86,
+        "yieldTier": "core",
+        "boardPattern": "Excludentes de ilicitude (art. 23 CP), dolo/culpa e tentativa/consumação.",
+        "classicTrap": "Confundir erro de tipo com erro de proibição ou excesso punível."
+      },
+      "pre-penal-adm": {
+        "incidencePct": 88,
+        "yieldTier": "core",
+        "boardPattern": "Peculato, concussão, corrupção passiva/ativa, prevaricação e desacato.",
+        "classicTrap": "Trocar \"exigir\" (concussão) por \"solicitar/receber\" (corrupção passiva)."
+      },
+      "pre-penal-pessoa-patrimonio": {
+        "incidencePct": 78,
+        "yieldTier": "high",
+        "boardPattern": "Lesão corporal, furto vs roubo vs extorsão vs estelionato.",
+        "classicTrap": "Confundir roubo (violência/grave ameaça) com furto qualificado."
+      },
+      "pre-adm-principios-poderes": {
+        "incidencePct": 84,
+        "yieldTier": "high",
+        "boardPattern": "LIMPE, poder de polícia (autoexecutoriedade) e abuso de poder.",
+        "classicTrap": "Confundir poder disciplinar (vínculo funcional) com poder de polícia (particulares)."
+      },
+      "pre-adm-atos": {
+        "incidencePct": 80,
+        "yieldTier": "high",
+        "boardPattern": "Requisitos (COFIFOMOB), atributos (PATI), anulação e revogação.",
+        "classicTrap": "Dizer que o Judiciário revoga ato administrativo por mérito."
+      },
+      "pre-adm-estatuto-resp": {
+        "incidencePct": 90,
+        "yieldTier": "core",
+        "boardPattern": "Art. 37, § 6º CF/88 e Estatuto Geral das Guardas Municipais (Lei 13.022/2014).",
+        "classicTrap": "Achar que o guarda responde objetivamente na ação regressiva."
+      },
+      "pre-dh-teoria-dudh": {
+        "incidencePct": 82,
+        "yieldTier": "high",
+        "boardPattern": "Gerações/dimensões, status supralegal (STF) e literalidade da DUDH.",
+        "classicTrap": "Dizer que tratado de DH sem rito de 3/5 tem status de emenda."
+      },
+      "pre-dh-pacto": {
+        "incidencePct": 80,
+        "yieldTier": "high",
+        "boardPattern": "Audiência de custódia (art. 7º.5), prisão civil (alimentos) e Corte vs Comissão.",
+        "classicTrap": "Dizer que indivíduo aciona diretamente a Corte Interamericana."
+      },
+      "pre-dh-uso-forca": {
+        "incidencePct": 86,
+        "yieldTier": "core",
+        "boardPattern": "Lei 13.060/2014, SV 11 (algemas) e Lei de Abuso de Autoridade (13.869/2019).",
+        "classicTrap": "Admitir abuso de autoridade na modalidade culposa."
+      },
+      "pre-ctb-competencias": {
+        "incidencePct": 88,
+        "yieldTier": "core",
+        "boardPattern": "SNT e competências municipais do art. 24 do CTB.",
+        "classicTrap": "Atribuir registro/licenciamento de veículos ao município."
+      },
+      "pre-ctb-infracoes": {
+        "incidencePct": 92,
+        "yieldTier": "core",
+        "boardPattern": "Natureza e pontuação das infrações, suspensão e fatores multiplicadores.",
+        "classicTrap": "Errar pontuação (3/4/5/7) ou prazo de notificação/recurso."
+      },
+      "pre-ctb-medidas-sinalizacao": {
+        "incidencePct": 90,
+        "yieldTier": "core",
+        "boardPattern": "Medidas administrativas (retenção/remoção) e prevalência da ordem do agente.",
+        "classicTrap": "Confundir medida administrativa com penalidade."
+      },
+      "pre-ctb-crimes": {
+        "incidencePct": 85,
+        "yieldTier": "high",
+        "boardPattern": "Art. 302 a 312 do CTB (embriaguez, omissão de socorro, fuga, velocidade incompatível).",
+        "classicTrap": "Achar que reparar dano extingue crime de trânsito doloso."
+      }
+    }
+  }
 }

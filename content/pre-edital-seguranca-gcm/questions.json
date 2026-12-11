@@ -50,6 +50,8 @@
           "url": "https://download.inep.gov.br/educacao_basica/prova_brasil_saeb/menu_do_professor/prova_lingua_portuguesa/matrizes_lp_4a_serie/TopicoIV_LP_4a_serie_EF_PROF.pdf"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -114,6 +116,8 @@
           "url": "https://www2.academia.org.br/nossa-lingua/vocabulario-ortografico"
         }
       ],
+      "highYield": true,
+      "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -178,6 +182,8 @@
           "url": "https://download.inep.gov.br/educacao_basica/prova_brasil_saeb/menu_do_professor/prova_lingua_portuguesa/matrizes_lp_4a_serie/TopicoIV_LP_4a_serie_EF_PROF.pdf"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -242,6 +248,8 @@
           "url": "https://www2.academia.org.br/nossa-lingua/vocabulario-ortografico"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -306,6 +314,8 @@
           "url": "https://www2.academia.org.br/nossa-lingua/vocabulario-ortografico"
         }
       ],
+      "highYield": true,
+      "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -370,6 +380,8 @@
           "url": "https://www2.academia.org.br/nossa-lingua/vocabulario-ortografico"
         }
       ],
+      "highYield": true,
+      "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -434,6 +446,8 @@
           "url": "https://www2.academia.org.br/nossa-lingua/vocabulario-ortografico"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -498,6 +512,8 @@
           "url": "https://download.inep.gov.br/educacao_basica/prova_brasil_saeb/menu_do_professor/prova_lingua_portuguesa/matrizes_lp_4a_serie/TopicoIV_LP_4a_serie_EF_PROF.pdf"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -562,6 +578,8 @@
           "url": "https://www2.academia.org.br/nossa-lingua/vocabulario-ortografico"
         }
       ],
+      "highYield": true,
+      "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -626,6 +644,8 @@
           "url": "https://www2.academia.org.br/nossa-lingua/vocabulario-ortografico"
         }
       ],
+      "highYield": false,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -690,6 +710,8 @@
           "url": "https://download.inep.gov.br/educacao_basica/prova_brasil_saeb/menu_do_professor/prova_lingua_portuguesa/matrizes_lp_4a_serie/TopicoIV_LP_4a_serie_EF_PROF.pdf"
         }
       ],
+      "highYield": false,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -754,6 +776,8 @@
           "url": "https://download.inep.gov.br/educacao_basica/prova_brasil_saeb/menu_do_professor/prova_lingua_portuguesa/matrizes_lp_4a_serie/TopicoIV_LP_4a_serie_EF_PROF.pdf"
         }
       ],
+      "highYield": false,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -818,6 +842,8 @@
           "url": "https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a%3Alsat-prep-lessons/xdf35b2883be7178a%3Alsat-prep-logic-toolbox/a/logic-toolbox--article--conditional-reasoning-logical-equivalence"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -882,6 +908,8 @@
           "url": "https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a%3Alsat-prep-lessons/xdf35b2883be7178a%3Alsat-prep-logic-toolbox/a/logic-toolbox--article--conditional-reasoning-logical-equivalence"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -946,6 +974,8 @@
           "url": "https://www.khanacademy.org/test-prep/lsat-prep/xdf35b2883be7178a%3Alsat-prep-lessons/xdf35b2883be7178a%3Alsat-prep-logic-toolbox/a/logic-toolbox--article--conditional-reasoning-logical-equivalence"
         }
       ],
+      "highYield": true,
+      "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -1010,6 +1040,8 @@
           "url": "https://www.khanacademy.org/math/6th-grade-illustrative-math/unit-3-unit-rates-and-percentages/lesson-13-benchmark-percentages/v/common-percentages"
         }
       ],
+      "highYield": false,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -1074,6 +1106,8 @@
           "url": "https://www.khanacademy.org/math/pre-algebra/pre-algebra-ratios-rates/pre-algebra-rates/a/rate-review"
         }
       ],
+      "highYield": false,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -1138,6 +1172,8 @@
           "url": "https://openstax.org/books/intermediate-algebra/pages/2-2-use-a-problem-solving-strategy"
         }
       ],
+      "highYield": false,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -1202,6 +1238,8 @@
           "url": "https://openstax.org/books/prealgebra/pages/5-5-averages-and-probability"
         }
       ],
+      "highYield": false,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -1266,6 +1304,8 @@
           "url": "https://openstax.org/books/prealgebra/pages/5-5-averages-and-probability"
         }
       ],
+      "highYield": false,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -1330,6 +1370,8 @@
           "url": "https://cartilha.cert.br/golpes/"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -1394,6 +1436,8 @@
           "url": "https://cartilha.cert.br/malware/"
         }
       ],
+      "highYield": true,
+      "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -1458,6 +1502,8 @@
           "url": "https://cartilha.cert.br/conceitos/"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -1522,6 +1568,8 @@
           "url": "https://support.microsoft.com/pt-br/office/cont-se-fun%C3%A7%C3%A3o-cont-se-e0de10c6-f885-4e71-abb4-1f464816df34"
         }
       ],
+      "highYield": false,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -1586,6 +1634,8 @@
           "url": "https://support.microsoft.com/pt-br/excel"
         }
       ],
+      "highYield": false,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -1650,6 +1700,8 @@
           "url": "https://support.microsoft.com/pt-br/excel"
         }
       ],
+      "highYield": false,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -1714,6 +1766,8 @@
           "url": "https://cartilha.cert.br/uso-seguro/"
         }
       ],
+      "highYield": false,
+      "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -1778,6 +1832,8 @@
           "url": "https://cartilha.cert.br/redes/"
         }
       ],
+      "highYield": false,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -1842,6 +1898,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -1906,6 +1964,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
         }
       ],
+      "highYield": true,
+      "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -1970,6 +2030,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -2033,6 +2095,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
         }
       ],
+      "highYield": false,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -2097,6 +2161,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
         }
       ],
+      "highYield": false,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -2161,6 +2227,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
         }
       ],
+      "highYield": false,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -2225,6 +2293,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -2288,6 +2358,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -2352,6 +2424,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -2416,6 +2490,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -2480,6 +2556,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
         }
       ],
+      "highYield": true,
+      "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -2544,6 +2622,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -2608,6 +2688,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -2672,6 +2754,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -2736,6 +2820,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -2800,6 +2886,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
         }
       ],
+      "highYield": false,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -2864,6 +2952,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
         }
       ],
+      "highYield": false,
+      "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -2928,6 +3018,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
         }
       ],
+      "highYield": false,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -2992,6 +3084,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
         }
       ],
+      "highYield": false,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -3056,6 +3150,8 @@
           "url": "https://repositorio.enap.gov.br/bitstream/1/5592/10/analista_adm_area_1.pdf"
         }
       ],
+      "highYield": false,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -3120,6 +3216,8 @@
           "url": "https://repositorio.enap.gov.br/bitstream/1/5592/10/analista_adm_area_1.pdf"
         }
       ],
+      "highYield": false,
+      "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -3184,6 +3282,8 @@
           "url": "https://repositorio.enap.gov.br/bitstream/1/5592/10/analista_adm_area_1.pdf"
         }
       ],
+      "highYield": false,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -3248,6 +3348,8 @@
           "url": "https://repositorio.enap.gov.br/bitstream/1/5592/10/analista_adm_area_1.pdf"
         }
       ],
+      "highYield": false,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -3312,6 +3414,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
         }
       ],
+      "highYield": false,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -3376,6 +3480,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -3440,6 +3546,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13022.htm"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -3504,6 +3612,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13022.htm"
         }
       ],
+      "highYield": true,
+      "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -3568,6 +3678,8 @@
           "url": "https://www.unicef.org/brazil/declaracao-universal-dos-direitos-humanos"
         }
       ],
+      "highYield": false,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -3631,6 +3743,8 @@
           "url": "https://www.unicef.org/brazil/declaracao-universal-dos-direitos-humanos"
         }
       ],
+      "highYield": false,
+      "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -3695,6 +3809,8 @@
           "url": "https://www.oas.org/dil/port/tratados_B-32_Convencao_Americana_sobre_Direitos_Humanos.htm"
         }
       ],
+      "highYield": false,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -3759,6 +3875,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
         }
       ],
+      "highYield": false,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -3822,6 +3940,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13060.htm"
         }
       ],
+      "highYield": true,
+      "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -3886,6 +4006,8 @@
           "url": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26&sumula=1220"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -3950,6 +4072,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -4013,6 +4137,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -4076,6 +4202,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -4140,6 +4268,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
         }
       ],
+      "highYield": true,
+      "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -4203,6 +4333,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -4267,6 +4399,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -4331,6 +4465,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -4395,6 +4531,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -4458,6 +4596,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -4522,6 +4662,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
         }
       ],
+      "highYield": true,
+      "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",
@@ -4585,6 +4727,8 @@
           "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13060.htm"
         }
       ],
+      "highYield": true,
+      "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
         "factual": "passed",

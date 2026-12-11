@@ -21,6 +21,10 @@ for (const entry of catalog.products) {
     }
   }
 
+  if (!manifest.boardIntelligence || !manifest.boardIntelligence.researchSummary || !Array.isArray(manifest.boardIntelligence.commonTraps) || !manifest.boardIntelligence.commonTraps.length) {
+    throw new Error(`${entry.id}: manifesto sem boardIntelligence (Raio-X da Banca, estilo e pegadinhas).`);
+  }
+
   for (const role of manifest.roles) {
     for (const sub of role.subjects) {
       const count = questions.filter(q => q.subject === sub.name && q.roles.includes(role.id)).length;
