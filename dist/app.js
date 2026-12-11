@@ -40,9 +40,61 @@
     }
   }
 
+  let bgUseA = true, bgIdx = 0, bgTimer = null, currentView = 'home';
+
+  function bgPlaylistFor(viewId) {
+    if (viewId === 'quiz' || viewId === 'mockView') {
+      if (activeProductId === 'gcm-parnaiba-2026') return ['/assets/bg-quiz-arena.jpg', '/assets/bg-gcm-parnaiba.jpg'];
+      return ['/assets/bg-quiz-arena.jpg', '/assets/bg-arcade-hub.jpg'];
+    }
+    if (viewId !== 'home' && activeProductId === 'gcm-parnaiba-2026') {
+      return ['/assets/bg-gcm-parnaiba.jpg', '/assets/bg-quiz-arena.jpg'];
+    }
+    if (viewId !== 'home' && activeProductId === 'carreiras-bancarias-2026') {
+      return ['/assets/bg-arcade-hub.jpg', '/assets/bg-quiz-arena.jpg'];
+    }
+    return ['/assets/bg-arcade-hub.jpg', '/assets/bg-gcm-parnaiba.jpg', '/assets/bg-quiz-arena.jpg'];
+  }
+
+  function applyBgUrl(url) {
+    const a = $('#bgLayerA'), b = $('#bgLayerB');
+    if (!a || !b) return;
+    const incoming = bgUseA ? b : a;
+    const outgoing = bgUseA ? a : b;
+    if (outgoing.dataset.url === url) return;
+    incoming.style.backgroundImage = `url('${url}')`;
+    incoming.dataset.url = url;
+    incoming.classList.add('active');
+    outgoing.classList.remove('active');
+    bgUseA = !bgUseA;
+    if (currentView === 'home' && $('#heroArtImg')) {
+      $('#heroArtImg').style.opacity = '0.25';
+      setTimeout(() => {
+        if ($('#heroArtImg')) {
+          $('#heroArtImg').src = url;
+          $('#heroArtImg').style.opacity = '1';
+        }
+      }, 250);
+    }
+  }
+
+  function syncBgScene(viewId = currentView) {
+    currentView = viewId;
+    bgIdx = 0;
+    const list = bgPlaylistFor(viewId);
+    applyBgUrl(list[0]);
+    clearInterval(bgTimer);
+    bgTimer = setInterval(() => {
+      const activeList = bgPlaylistFor(currentView);
+      bgIdx = (bgIdx + 1) % activeList.length;
+      applyBgUrl(activeList[bgIdx]);
+    }, 9500);
+  }
+
   function show(id) {
     document.querySelectorAll('.view').forEach(el => el.classList.remove('active'));
     $(`#${id}`).classList.add('active');
+    syncBgScene(id);
     scrollTo(0, 0);
   }
 
@@ -137,6 +189,10 @@
       const ps = E.getProductState(state, entry.id);
       const acc = ps.done ? `${Math.round((ps.correct / ps.done) * 100)}%` : 'Novo';
 
+      const cardBg = document.createElement('div');
+      cardBg.className = 'card-bg';
+      cardBg.style.backgroundImage = `url('${entry.id === 'gcm-parnaiba-2026' ? '/assets/bg-gcm-parnaiba.jpg' : '/assets/bg-arcade-hub.jpg'}')`;
+
       const top = document.createElement('div');
       const topRow = document.createElement('div');
       topRow.className = 'card-top-row';
@@ -170,7 +226,7 @@
       meta.textContent = `${entry.boardLabel} · ${ps.done ? `${ps.done} resp. · ${acc}` : '1 clique para começar'}`;
       foot.append(cta, meta);
 
-      card.append(top, foot);
+      card.append(cardBg, top, foot);
       card.addEventListener('click', () => { sfx()?.click(); selectProduct(entry.id, true); });
       card.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sfx()?.click(); selectProduct(entry.id, true); } });
       return card;
@@ -496,6 +552,14 @@
     $('#progress').style.width = session.minutes ? `${Math.min(100, (sessionMs / (session.minutes * 60000)) * 100)}%` : `${(at / queue.length) * 100}%`;
     $('#qsubject').textContent = q.subject;
     $('#qtopic').textContent = q.topic;
+    if ($('#quizStageImg')) {
+      const isPhb = activeProductId === 'gcm-parnaiba-2026';
+      $('#quizStageImg').src = isPhb ? '/assets/bg-gcm-parnaiba.jpg' : '/assets/bg-arcade-hub.jpg';
+      $('#quizStageTitle').textContent = isPhb
+        ? '🚨 Missão GCM Parnaíba · IGEDUC'
+        : `🏦 Arena Bancária · ${manifest?.roles?.find(r => r.id === pState().role)?.shortName || 'Cesgranrio'}`;
+      $('#quizStageSub').textContent = `${q.subject} · Acerte em sequência para multiplicar seu XP`;
+    }
     if ($('#qcoverage')) {
       const covLabels = {
         common: '🟢 Cai nos 3 Bancos',
@@ -1361,6 +1425,7 @@
   window.addEventListener('pagehide', () => { if (session) persistSession(); });
   window.addEventListener('online', () => { if (dirty) syncProgress(); });
 
+  syncBgScene('home');
   initAuth();
   fetch(`/content/catalog.json?v=${Date.now()}`, { cache: 'no-store' })
     .then(r => { if (!r.ok) throw new Error('Catálogo indisponível'); return r.json(); })
@@ -1374,6 +1439,6 @@
     .catch(() => toast('Não foi possível carregar o catálogo de estudos.'));
 
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-06-v2').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-11-3d').then(r => r.update()).catch(() => {});
   }
 })();
