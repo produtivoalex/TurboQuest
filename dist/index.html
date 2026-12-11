@@ -3,279 +3,382 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#f5f5f7">
+  <meta name="theme-color" content="#f4f7ff">
   <link rel="manifest" href="/manifest.webmanifest">
   <title>TurboQuest</title>
   <style>
-    :root{--bg:#f5f5f7;--ink:#151517;--soft:#6e6e73;--line:#dedee3;--card:#fff;--blue:#1677ff;--green:#168b60;--red:#d93650;--amber:#b4690e;--shadow:0 24px 70px #15151712}
-    *{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
-    button,select,input{font:inherit}button{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible,.product-card:focus-visible{outline:3px solid #80baff;outline-offset:2px}
-    .shell{max-width:1120px;margin:auto;padding:22px 24px 70px}.nav{height:44px;display:flex;justify-content:space-between;align-items:center}.logo{font-weight:750;letter-spacing:-.03em;font-size:20px;cursor:pointer;display:flex;align-items:center}.logo span{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:8px;background:var(--ink);color:#fff;margin-right:8px;font-size:16px}.account{width:36px;height:36px;border:0;border-radius:50%;display:grid;place-items:center;background:#e2e2e7;font-weight:700;font-size:12px}
-    .intro{padding:56px 0 36px;max-width:720px}.kicker{text-transform:uppercase;letter-spacing:.14em;font-size:11px;color:var(--blue);font-weight:750}.intro h1{font-size:clamp(36px,5.6vw,64px);letter-spacing:-.055em;line-height:1.03;margin:12px 0}.intro p{font-size:18px;color:var(--soft);max-width:560px;margin:0}
-    .library-title{display:flex;justify-content:space-between;align-items:end;margin-bottom:15px;gap:12px;flex-wrap:wrap}.library-title h2{font-size:20px;letter-spacing:-.03em;margin:0}.library-title span{font-size:13px;color:var(--soft)}
+    :root{
+      --bg:#f4f7ff;--ink:#131826;--soft:#5e677a;--line:#dde4f0;--card:#fff;
+      --blue:#2563eb;--blue2:#4f46e5;--green:#10b981;--red:#ef4444;--amber:#f59e0b;--purple:#7c3aed;
+      --shadow:0 16px 40px #16285012
+    }
+    *{box-sizing:border-box}[hidden]{display:none!important}
+    body{margin:0;background:radial-gradient(circle at top right,#e8f0ff 0%,var(--bg) 42%,#f7f9ff 100%);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;min-height:100vh}
+    button,select,input{font:inherit}button{cursor:pointer;transition:transform .12s,box-shadow .15s,background .15s,border-color .15s}
+    button:active:not(:disabled){transform:translateY(1px) scale(.99)}
+    button:focus-visible,select:focus-visible,input:focus-visible,.product-card:focus-visible{outline:3px solid #93c5fd;outline-offset:2px}
+    .shell{max-width:1080px;margin:auto;padding:18px 20px 68px}
+
+    /* Top HUD */
+    .nav{min-height:52px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;background:#ffffffd9;backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:18px;padding:8px 14px;box-shadow:0 6px 20px #16285008}
+    .logo{font-weight:850;letter-spacing:-.03em;font-size:19px;cursor:pointer;display:flex;align-items:center;gap:8px}
+    .logo span{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:10px;background:linear-gradient(135deg,var(--blue),var(--purple));color:#fff;font-size:16px;box-shadow:0 4px 12px #2563eb40;animation:pulseGlow 2.8s infinite}
+    .hud-group{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+    .hud-pill{display:inline-flex;align-items:center;gap:6px;background:#f4f7ff;border:1px solid var(--line);border-radius:999px;padding:5px 11px;font-size:12px;font-weight:750;color:var(--ink)}
+    .hud-pill.streak{background:#fff7ed;border-color:#fed7aa;color:#c2410c}
+    .hud-pill.xp{background:#eef2ff;border-color:#c7d2fe;color:#3730a3}
+    .hud-xp-bar{width:54px;height:6px;background:#dbeafe;border-radius:999px;overflow:hidden}
+    .hud-xp-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--purple));border-radius:999px;transition:width .35s}
+    .hud-btn{width:36px;height:36px;border:1px solid var(--line);border-radius:12px;display:grid;place-items:center;background:#fff;font-size:16px}
+    .account{width:38px;height:38px;border:0;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#1e293b,#334155);color:#fff;font-weight:800;font-size:12px}
+
+    /* Hero Arcade */
+    .hero-wrap{display:grid;grid-template-columns:1.25fr .95fr;gap:20px;align-items:center;padding:28px 0 22px}
+    .kicker{text-transform:uppercase;letter-spacing:.12em;font-size:11px;color:var(--blue);font-weight:800}
+    .intro h1{font-size:clamp(30px,4.8vw,50px);letter-spacing:-.05em;line-height:1.05;margin:10px 0}
+    .intro p{font-size:16px;color:var(--soft);max-width:460px;margin:0}
+    .hero-art{background:linear-gradient(145deg,#172554,#1e3a8a 55%,#312e81);border-radius:26px;padding:22px;color:#fff;box-shadow:var(--shadow);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:14px}
+    .hero-art svg{flex:none;width:112px;height:112px;filter:drop-shadow(0 10px 18px #0004);animation:floatY 3.6s ease-in-out infinite}
+    .hero-quest{display:grid;gap:6px}
+    .hero-quest b{font-size:17px;letter-spacing:-.02em}
+    .hero-quest small{color:#cbd5e1;font-size:13px}
+    .quest-chip{display:inline-flex;align-items:center;gap:6px;background:#ffffff20;border:1px solid #ffffff30;border-radius:999px;padding:4px 10px;font-size:11px;font-weight:750;width:max-content}
+
+    /* Library Cards */
+    .library-title{display:flex;justify-content:space-between;align-items:end;margin:10px 0 12px;gap:12px;flex-wrap:wrap}
+    .library-title h2{font-size:19px;letter-spacing:-.03em;margin:0}
+    .library-title span{font-size:13px;color:var(--soft)}
     .library-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-    .product-card{background:var(--ink);color:#fff;border-radius:24px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;min-height:265px;box-shadow:var(--shadow);cursor:pointer;transition:transform .18s;position:relative;overflow:hidden}
-    .product-card.is-pre{background:linear-gradient(145deg,#132238,#1b3d6d 62%,#0f1a2d)}
-    .product-card.is-pos{background:linear-gradient(145deg,#151517,#222b3d 65%,#0d1b36)}
-    .product-card:hover{transform:translateY(-3px)}
-    .product-card .badge{display:inline-block;font-size:11px;font-weight:750;letter-spacing:.04em;background:#ffffff1f;color:#dce8ff;border-radius:999px;padding:5px 11px;align-self:flex-start}
-    .product-card h3{font-size:27px;letter-spacing:-.04em;line-height:1.1;margin:14px 0 8px}
-    .product-card p{color:#c4cad6;font-size:14px;margin:0 0 18px}
-    .product-card-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-    .hero-cta{display:inline-flex;align-items:center;gap:14px;background:#fff;color:#151517;border:0;border-radius:999px;padding:6px 6px 6px 18px;font-weight:750;font-size:14px}.cta-arrow{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#1677ff;color:#fff;font-size:16px}
-    .card-meta{font-size:12px;color:#aeb8c9}
-    .stats{display:flex;gap:10px;margin:20px 0 0}.stat{background:#fff;border:1px solid var(--line);border-radius:15px;padding:14px 18px;min-width:130px}.stat b{display:block;font-size:22px;letter-spacing:-.04em}.stat small,.quiet{color:var(--soft)}.quiet{font-size:13px}
-    .view{display:none}.view.active{display:block}
-    .study-head{display:flex;justify-content:space-between;align-items:flex-start;margin:34px 0 18px;gap:12px;flex-wrap:wrap}.study-head h2{margin:4px 0 0;font-size:27px;letter-spacing:-.04em}
-    .head-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-    .textbtn{background:none;border:0;color:var(--blue);font-weight:650;padding:8px 10px}
-    .panel,.customize,.daily{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;margin:15px 0;max-width:740px}
-    .daily{background:#fafcff}.daily-top{display:flex;justify-content:space-between;font-weight:650}.daily small{display:block;color:var(--soft);margin-top:8px}
-    .meter{height:7px;background:#e7eaf0;border-radius:99px;margin-top:11px;overflow:hidden}.meter i{display:block;height:100%;width:0;background:var(--blue);border-radius:99px;transition:width .3s}
-    .resume-panel{border-color:#c9dcff;background:#f8fbff}.resume-panel h3{font-size:20px;letter-spacing:-.03em;margin:6px 0 4px}.resume-panel p{color:var(--soft);margin:0}
-    .bridge-panel{border-color:#bfe3d2;background:#f2fbf6}.bridge-panel h3{margin:6px 0 6px;font-size:19px}
-    .radar-panel{border-color:#d4e3ff;background:#f7faff}.radar-panel h3{margin:6px 0 6px;font-size:19px}.trap-box{background:#fff8ea;border:1px solid #f4dfb4;border-radius:12px;padding:10px 12px;margin-top:8px;font-size:13px;color:#684509}.tier-pill{display:inline-block;font-size:10px;font-weight:750;padding:3px 8px;border-radius:999px;margin-left:6px;background:#e8f1ff;color:#1458b8}.tier-pill.core{background:#eaf9f2;color:#167e57}
-    .layer-list{display:grid;gap:10px;margin-top:14px}.layer-card{background:#f8f9fc;border:1px solid #e4e8f0;border-radius:14px;padding:13px 15px}.layer-head{display:flex;justify-content:space-between;gap:10px;align-items:baseline}.layer-head b{font-size:14px}.layer-head span{font-size:12px;color:var(--soft)}
-    .summary{max-width:740px;background:#eaf7f1;border:1px solid #c9e7d7;border-radius:18px;padding:18px;margin:16px 0;color:#1b4f3a}
-    .filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}.field{display:grid;gap:6px}.field label{font-size:11px;color:var(--soft);font-weight:700;letter-spacing:.04em}.field select,.field input{width:100%;border:1px solid var(--line);background:#fafafa;border-radius:10px;padding:10px 11px;color:var(--ink)}.field+.field{margin-top:14px}.filters .field+.field,.routine-grid .field+.field{margin-top:0}
-    .routine-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
-    .filter-actions{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap;align-items:center}
-    .blue{background:var(--blue);color:#fff;border:0;border-radius:999px;padding:11px 19px;font-weight:700}.blue:disabled{opacity:.45;cursor:default}
-    .darkbtn{background:var(--ink);color:#fff;border:0;border-radius:999px;padding:11px 19px;font-weight:700}
-    .outline{background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-weight:650;color:var(--ink)}
-    .outline.active{border-color:var(--blue);background:#eef5ff;color:#1458b8}
-    .quiz{max-width:800px;margin:28px auto 0}.quiz-top{display:flex;justify-content:space-between;align-items:center;color:var(--soft);font-size:13px;gap:12px;flex-wrap:wrap}.clocks{display:flex;gap:12px;align-items:center;font-variant-numeric:tabular-nums}.clock-label{font-size:11px;color:var(--soft)}#questionClock{color:var(--ink);font-weight:700}.progress{height:5px;background:#dedee3;border-radius:4px;margin:12px 0 22px}.progress i{display:block;height:100%;background:var(--blue);border-radius:4px}
-    .question-meta{display:flex;gap:7px;flex-wrap:wrap;align-items:center}.tag{font-size:11px;background:#e7f0ff;color:#2363ba;border-radius:99px;padding:5px 10px;font-weight:600}.tag.warn{background:#fff4df;color:#8a5300}
-    .quiz h2,.mock-shell h2{font-size:clamp(20px,3.2vw,27px);letter-spacing:-.03em;line-height:1.25;margin:16px 0 22px}
-    .answers{display:grid;gap:9px}
-    .answer-wrap{display:flex;gap:8px;align-items:stretch}
-    .answer{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 15px;text-align:left;display:flex;gap:12px;align-items:flex-start;transition:.14s;width:100%}.answer:hover:not(:disabled){border-color:#8bbcff;background:#fafdff}
-    .answer b{display:grid;place-items:center;width:26px;height:26px;border-radius:8px;background:#eef0f4;font-size:12px;flex:none}
-    .answer.selected{border-color:var(--blue);background:#eef5ff}.answer.selected b{background:var(--blue);color:#fff}
-    .answer.struck span{text-decoration:line-through;opacity:.48}
-    .strike-btn{flex:none;width:36px;border:1px solid var(--line);background:#fff;border-radius:12px;color:var(--soft);font-weight:700}.strike-btn.on{background:#fff1f3;border-color:#e898a7;color:var(--red)}
-    .answer.correct{background:#eaf9f2;border-color:#7ed0ab}.answer.correct b{background:var(--green);color:#fff}
-    .answer.wrong{background:#fff0f2;border-color:#e898a7}.answer.wrong b{background:var(--red);color:#fff}
+    .product-card{color:#fff;border-radius:24px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;min-height:230px;box-shadow:var(--shadow);cursor:pointer;position:relative;overflow:hidden;border:1px solid #ffffff1a}
+    .product-card.is-pre{background:linear-gradient(145deg,#0f172a,#1d4ed8 72%,#1e1b4b)}
+    .product-card.is-pos{background:linear-gradient(145deg,#111827,#0f766e 68%,#064e3b)}
+    .product-card:hover{transform:translateY(-4px)}
+    .card-top-row{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+    .card-art{width:54px;height:54px;border-radius:16px;background:#ffffff1c;display:grid;place-items:center;font-size:28px;flex:none;backdrop-filter:blur(4px)}
+    .product-card .badge{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.04em;background:#ffffff24;color:#fff;border-radius:999px;padding:5px 11px}
+    .product-card h3{font-size:23px;letter-spacing:-.03em;line-height:1.12;margin:12px 0 6px}
+    .product-card p{color:#e2e8f0;font-size:13px;margin:0 0 14px}
+    .product-card-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+    .hero-cta{display:inline-flex;align-items:center;gap:10px;background:#fff;color:#0f172a;border:0;border-radius:999px;padding:6px 6px 6px 16px;font-weight:800;font-size:13.5px;box-shadow:0 6px 14px #0002}
+    .cta-arrow{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--blue);color:#fff;font-size:15px}
+    .card-meta{font-size:12px;color:#e2e8f0;font-weight:650}
+
+    /* Quick stats */
+    .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0 0}
+    .stat{background:#fff;border:1px solid var(--line);border-bottom:3px solid #cfd8ea;border-radius:16px;padding:12px 16px;display:flex;align-items:center;gap:12px}
+    .stat-ico{width:38px;height:38px;border-radius:12px;background:#eff6ff;display:grid;place-items:center;font-size:19px;flex:none}
+    .stat b{display:block;font-size:21px;letter-spacing:-.04em}.stat small,.quiet{color:var(--soft)}.quiet{font-size:13px}
+
+    /* Views & Panels */
+    .view{display:none}.view.active{display:block;animation:fadeUp .2s ease}
+    .study-head{display:flex;justify-content:space-between;align-items:center;margin:22px 0 14px;gap:12px;flex-wrap:wrap}
+    .study-head h2{margin:3px 0 0;font-size:24px;letter-spacing:-.03em}
+    .head-actions{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+    .textbtn{background:#fff;border:1px solid var(--line);border-radius:999px;color:var(--ink);font-weight:700;padding:7px 12px;font-size:12.5px}
+    .panel,.customize,.daily{background:#fff;border:1px solid var(--line);border-bottom:3px solid #d5deee;border-radius:20px;padding:18px 20px;margin:12px 0;max-width:780px}
+    .daily{background:linear-gradient(135deg,#ffffff,#f0f7ff)}
+    .daily-top{display:flex;justify-content:space-between;align-items:center;font-weight:800;gap:10px;flex-wrap:wrap}
+    .urgency-pill{display:inline-flex;align-items:center;gap:5px;background:#fff1f2;color:#be123c;border:1px solid #fecdd3;border-radius:999px;padding:4px 10px;font-size:11.5px;font-weight:800}
+    .daily small{display:block;color:var(--soft);margin-top:8px}
+    .meter{height:10px;background:#e2e8f0;border-radius:99px;margin-top:10px;overflow:hidden}
+    .meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--green));border-radius:99px;transition:width .35s}
+    .resume-panel{border-color:#93c5fd;background:#eff6ff}.resume-panel h3{font-size:18px;letter-spacing:-.02em;margin:4px 0}.resume-panel p{color:var(--soft);margin:0}
+    .bridge-panel{border-color:#86efac;background:#f0fdf4}.bridge-panel h3{margin:4px 0;font-size:18px}
+    .radar-panel{border-color:#bfdbfe;background:linear-gradient(145deg,#ffffff,#eff6ff)}.radar-panel h3{margin:4px 0;font-size:18px}
+    .trap-box{background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:9px 11px;margin-top:7px;font-size:12.5px;color:#78350f}
+    .tier-pill{display:inline-block;font-size:10px;font-weight:800;padding:3px 8px;border-radius:999px;margin-left:6px;background:#dbeafe;color:#1d4ed8}
+    .tier-pill.core{background:#d1fae5;color:#047857}
+    .layer-list{display:grid;gap:9px;margin-top:12px}.layer-card{background:#f8fafc;border:1px solid #e2e8f0;border-radius:14px;padding:11px 13px}.layer-head{display:flex;justify-content:space-between;gap:10px;align-items:baseline}.layer-head b{font-size:13.5px}.layer-head span{font-size:12px;color:var(--soft)}
+    .summary{max-width:780px;background:linear-gradient(135deg,#ecfdf5,#eff6ff);border:2px solid #86efac;border-radius:20px;padding:20px;margin:14px 0;color:#065f46;box-shadow:var(--shadow)}
+
+    /* Controls & Arcade Buttons */
+    .filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}.field{display:grid;gap:5px}.field label{font-size:11px;color:var(--soft);font-weight:800;letter-spacing:.04em}.field select,.field input{width:100%;border:1px solid var(--line);background:#f8fafc;border-radius:12px;padding:10px 11px;color:var(--ink);font-weight:600}.field+.field{margin-top:12px}.filters .field+.field,.routine-grid .field+.field{margin-top:0}
+    .routine-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+    .filter-actions{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;align-items:center}
+    .blue{background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;border:0;border-bottom:3px solid #1e40af;border-radius:14px;padding:12px 20px;font-weight:800;box-shadow:0 8px 20px #2563eb30}.blue:disabled{opacity:.45;cursor:default;box-shadow:none}
+    .darkbtn{background:linear-gradient(135deg,#0f172a,#1e293b);color:#fff;border:0;border-bottom:3px solid #020617;border-radius:14px;padding:12px 20px;font-weight:800}
+    .outline{background:#fff;border:1px solid var(--line);border-bottom:2px solid #cfd8ea;border-radius:14px;padding:10px 15px;font-weight:700;color:var(--ink)}
+    .outline.active{border-color:var(--blue);background:#eff6ff;color:#1d4ed8}
+
+    /* Mission Trio */
+    .mission-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:780px;margin:12px 0}
+    .mission-card{background:#fff;border:1px solid var(--line);border-bottom:3px solid #d5deee;border-radius:18px;padding:14px;display:grid;gap:8px;align-content:space-between}
+    .mission-ico{font-size:24px;line-height:1}
+    .mission-card b{font-size:14px;display:block}
+    .mission-card small{font-size:12px;color:var(--soft);display:block}
+
+    /* Quiz Arcade */
+    .quiz{max-width:780px;margin:18px auto 0}.quiz-top{display:flex;justify-content:space-between;align-items:center;color:var(--soft);font-size:13px;gap:10px;flex-wrap:wrap}
+    .combo-pill{display:inline-flex;align-items:center;gap:5px;background:linear-gradient(135deg,#f59e0b,#ef4444);color:#fff;border-radius:999px;padding:4px 11px;font-size:12px;font-weight:850;box-shadow:0 4px 12px #f59e0b40;animation:popIn .25s ease}
+    .clocks{display:flex;gap:10px;align-items:center;font-variant-numeric:tabular-nums}.clock-label{font-size:11px;color:var(--soft)}#questionClock{color:var(--ink);font-weight:800}.progress{height:8px;background:#e2e8f0;border-radius:99px;margin:10px 0 18px;overflow:hidden}.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--blue),var(--green));border-radius:99px;transition:width .3s}
+    .question-meta{display:flex;gap:7px;flex-wrap:wrap;align-items:center}.tag{font-size:11px;background:#e0ecff;color:#1d4ed8;border-radius:99px;padding:5px 10px;font-weight:750}.tag.warn{background:#fef3c7;color:#92400e}
+    .quiz h2,.mock-shell h2{font-size:clamp(19px,3vw,24px);letter-spacing:-.025em;line-height:1.3;margin:14px 0 18px}
+    .answers{display:grid;gap:9px}.answer-wrap{display:flex;gap:8px;align-items:stretch}
+    .answer{background:#fff;border:1px solid var(--line);border-bottom:3px solid #d5deee;border-radius:15px;padding:13px 15px;text-align:left;display:flex;gap:12px;align-items:flex-start;width:100%}.answer:hover:not(:disabled){border-color:#60a5fa;background:#f8fbff;transform:translateY(-1px)}
+    .answer b{display:grid;place-items:center;width:28px;height:28px;border-radius:9px;background:#eef2f6;font-size:12px;flex:none;font-weight:800}
+    .answer.selected{border-color:var(--blue);background:#eff6ff}.answer.selected b{background:var(--blue);color:#fff}
+    .answer.struck span{text-decoration:line-through;opacity:.45}.strike-btn{flex:none;width:36px;border:1px solid var(--line);background:#fff;border-radius:12px;color:var(--soft);font-weight:800}.strike-btn.on{background:#fff1f2;border-color:#fda4af;color:var(--red)}
+    .answer.correct{background:#ecfdf5;border-color:#34d399;border-bottom-color:#10b981;animation:popIn .22s ease}.answer.correct b{background:var(--green);color:#fff}
+    .answer.wrong{background:#fef2f2;border-color:#fca5a5;border-bottom-color:#ef4444;animation:shakeX .32s ease}.answer.wrong b{background:var(--red);color:#fff}
     .answer:disabled{cursor:default;color:var(--ink)}
-    .theory-card{background:#f5f9ff;border:1px solid #cce0ff;border-radius:16px;padding:16px 18px;margin:14px 0}
-    .theory-card h4{margin:0 0 8px;font-size:15px;color:#144994}.theory-card ul{margin:8px 0;padding-left:20px;display:grid;gap:5px}.theory-watch{margin-top:8px;padding:9px 11px;background:#fff7e8;border-radius:10px;font-size:13px;color:#6d4908}
-    .learning-card{background:#fff;border:1px solid var(--line);border-radius:17px;padding:18px 20px;margin-top:14px;--learn:#258d69;border-top:3px solid var(--learn);box-shadow:0 8px 24px #15151708}
-    .learning-card.is-wrong{--learn:#cc5264}.learning-head{display:flex;align-items:center;gap:11px}.learning-icon{width:34px;height:34px;display:grid;place-items:center;flex:none;border-radius:11px;background:color-mix(in srgb,var(--learn) 12%,white);color:var(--learn);font-weight:800;font-size:17px}
+
+    .theory-card{background:#eff6ff;border:1px solid #bfdbfe;border-radius:16px;padding:15px 17px;margin:12px 0}.theory-card h4{margin:0 0 8px;font-size:15px;color:#1e40af}.theory-card ul{margin:8px 0;padding-left:20px;display:grid;gap:5px}.theory-watch{margin-top:8px;padding:9px 11px;background:#fef3c7;border-radius:10px;font-size:13px;color:#78350f}
+    .learning-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin-top:14px;--learn:#10b981;border-top:4px solid var(--learn);box-shadow:0 10px 24px #16285010}
+    .learning-card.is-wrong{--learn:#ef4444}.learning-head{display:flex;align-items:center;gap:11px}.learning-icon{width:36px;height:36px;display:grid;place-items:center;flex:none;border-radius:12px;background:color-mix(in srgb,var(--learn) 14%,white);color:var(--learn);font-weight:800;font-size:18px}
     .learning-head b,.learning-head small{display:block}.learning-head b{font-size:15px}.learning-head small{color:var(--soft);font-size:12px;margin-top:2px}
-    .answer-explanation,.beginner-guide{margin:12px 0 0;padding:12px 14px;background:#f6f8fb;border-radius:11px;color:#2b3542}
-    .beginner-title{display:block;color:#25496d;font-size:13px;margin-bottom:7px}.beginner-guide ol{margin:0;padding-left:20px;display:grid;gap:7px}
-    .whywrong-box{margin-top:12px;border:1px solid #e6e9f0;border-radius:12px;padding:12px 14px;background:#fcfcfd}
-    .whywrong-box summary{cursor:pointer;font-weight:650;font-size:13px;color:#334155}
-    .whywrong-list{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:7px}
-    .whywrong-item{font-size:13px;padding:7px 10px;border-radius:9px;background:#f7f8fa;color:#3b4454}
-    .whywrong-item.is-right{background:#eaf9f2;color:#165c40;font-weight:500}
-    .shortcut-block{margin-top:12px;padding:14px;background:#f4f8ff;border:1px solid #e2ebf8;border-radius:13px}.shortcut-head{display:flex;justify-content:space-between;align-items:center;gap:9px}.shortcut-head b{font-size:13px}.shortcut-badge{font-size:9px;font-weight:800;letter-spacing:.08em;color:#285da5;background:#e4efff;border-radius:99px;padding:5px 8px;white-space:nowrap}
-    .shortcut-text{margin:9px 0 0;font-size:14px}.shortcut-flow{display:flex;align-items:stretch;gap:7px;margin-top:10px}.shortcut-step{flex:1;min-width:0;padding:9px 10px;background:#fff;border:1px solid #e1e9f4;border-radius:10px;display:grid;gap:4px}.shortcut-step small{font-size:9px;letter-spacing:.08em;font-weight:800;color:#667b95}.shortcut-step>span{font-size:12.5px;color:#26374b}.shortcut-arrow{align-self:center;color:#8799ae;font-weight:750}
-    .tip-source{display:inline-block;margin-top:10px;font-size:12px;color:#476482;text-decoration:none}.tip-source:hover{text-decoration:underline}
-    .cause-box{margin-top:14px;padding:13px 15px;background:#fff9f0;border:1px solid #f4dfb9;border-radius:14px}.cause-box p{margin:0 0 8px;font-size:13px;font-weight:650;color:#6d4908}.cause-actions{display:flex;gap:7px;flex-wrap:wrap}.cause-actions .outline{padding:7px 12px;font-size:12.5px}
-    .confidence{margin-top:15px}.confidence p{font-size:13px;color:var(--soft);margin:0 0 8px}.confidence .outline{padding:9px 14px;margin-right:6px}.review-note{display:block;color:var(--soft);margin-top:10px;font-size:13px}
-    .quiz-actions{display:flex;justify-content:space-between;gap:10px;margin-top:20px;flex-wrap:wrap}
-    .mock-shell{max-width:960px;margin:20px auto 0;display:grid;grid-template-columns:1fr 250px;gap:20px;align-items:start}
-    .mock-nav-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px;position:sticky;top:16px}
+    .answer-explanation,.beginner-guide{margin:11px 0 0;padding:12px 14px;background:#f8fafc;border-radius:12px;color:#1e293b}
+    .beginner-title{display:block;color:#1e3a8a;font-size:13px;margin-bottom:7px}.beginner-guide ol{margin:0;padding-left:20px;display:grid;gap:6px}
+    .whywrong-box{margin-top:11px;border:1px solid #e2e8f0;border-radius:12px;padding:11px 13px;background:#fcfdff}
+    .whywrong-box summary{cursor:pointer;font-weight:750;font-size:13px;color:#334155}
+    .whywrong-list{margin:9px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+    .whywrong-item{font-size:13px;padding:7px 10px;border-radius:9px;background:#f8fafc;color:#334155}.whywrong-item.is-right{background:#ecfdf5;color:#065f46;font-weight:600}
+    .shortcut-block{margin-top:11px;padding:13px;background:#eff6ff;border:1px solid #dbeafe;border-radius:13px}.shortcut-head{display:flex;justify-content:space-between;align-items:center;gap:9px}.shortcut-head b{font-size:13px}.shortcut-badge{font-size:9px;font-weight:850;letter-spacing:.08em;color:#1d4ed8;background:#dbeafe;border-radius:99px;padding:5px 8px;white-space:nowrap}
+    .shortcut-text{margin:8px 0 0;font-size:14px}.shortcut-flow{display:flex;align-items:stretch;gap:7px;margin-top:9px}.shortcut-step{flex:1;min-width:0;padding:8px 10px;background:#fff;border:1px solid #dbeafe;border-radius:10px;display:grid;gap:3px}.shortcut-step small{font-size:9px;letter-spacing:.08em;font-weight:800;color:#64748b}.shortcut-step>span{font-size:12.5px;color:#1e293b}.shortcut-arrow{align-self:center;color:#94a3b8;font-weight:750}
+    .tip-source{display:inline-block;margin-top:9px;font-size:12px;color:#3b5998;text-decoration:none}.tip-source:hover{text-decoration:underline}
+    .cause-box{margin-top:12px;padding:12px 14px;background:#fffbeb;border:1px solid #fde68a;border-radius:14px}.cause-box p{margin:0 0 8px;font-size:13px;font-weight:750;color:#78350f}.cause-actions{display:flex;gap:7px;flex-wrap:wrap}.cause-actions .outline{padding:7px 12px;font-size:12.5px}
+    .confidence{margin-top:14px}.confidence p{font-size:13px;color:var(--soft);margin:0 0 8px}.confidence .outline{padding:9px 14px;margin-right:6px}.review-note{display:block;color:var(--soft);margin-top:9px;font-size:13px}
+    .quiz-actions{display:flex;justify-content:space-between;gap:10px;margin-top:18px;flex-wrap:wrap}
+
+    /* Mock & Dashboard */
+    .mock-shell{max-width:960px;margin:18px auto 0;display:grid;grid-template-columns:1fr 250px;gap:18px;align-items:start}
+    .mock-nav-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:15px;position:sticky;top:16px}
     .mock-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:12px}
-    .mock-cell{border:1px solid var(--line);background:#fff;border-radius:8px;padding:7px 0;font-size:12px;font-weight:650;text-align:center}
-    .mock-cell.answered{background:#e7f0ff;border-color:#93beff;color:#1458b8}
-    .mock-cell.flagged{background:#fff5df;border-color:#eab354;color:#8a5300}
-    .mock-cell.current{outline:2px solid var(--ink);outline-offset:1px}
-    .dashboard{max-width:820px}.metric-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:18px 0}.metric{border:1px solid var(--line);background:#fff;border-radius:15px;padding:14px}.metric b{display:block;font-size:22px;letter-spacing:-.04em}.metric small{color:var(--soft)}
-    .subject-list{display:grid;gap:9px}.subject-row{background:#fff;border:1px solid var(--line);border-radius:13px;padding:13px 15px}.subject-row strong{display:block}.subject-row small{color:var(--soft)}.subject-row .meter{margin-top:9px}
-    .mastery-pill{display:inline-block;font-size:10px;font-weight:750;padding:3px 8px;border-radius:999px;margin-left:8px;vertical-align:middle}
-    .m-not_started{background:#eee;color:#666}.m-building{background:#fff4df;color:#8a5300}.m-consolidated{background:#e7f0ff;color:#1458b8}.m-blindado{background:#eaf9f2;color:#168b60}
-    .insight{background:#fff8e8;border:1px solid #f4dfae;border-radius:14px;padding:14px 16px;margin:15px 0}
-    .insight.good{background:#eaf7f1;border-color:#bfe3d2;color:#184f39}
-    .auth-panel{max-width:530px}.auth-fields{display:grid;gap:12px;margin-top:15px}.auth-fields input{width:100%;border:1px solid var(--line);background:#fff;border-radius:10px;padding:11px}.auth-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}.auth-status{color:var(--soft);font-size:13px}.section-title{font-size:18px;letter-spacing:-.03em;margin:24px 0 10px}
-    .achievement-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:9px}.achievement{background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px;min-height:90px}.achievement.locked{opacity:.47}.achievement .icon{font-size:21px;color:var(--blue)}.achievement strong{display:block;font-size:13px}.achievement small{color:var(--soft)}
-    .mock-review-list{display:grid;gap:12px;margin-top:12px}.mock-review-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}.mock-review-card.is-wrong{border-left:4px solid var(--red)}.mock-review-card.is-blank{border-left:4px solid var(--amber)}.mock-review-card.is-right{border-left:4px solid var(--green)}.mock-review-head{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:8px}.mock-status-pill{font-size:11px;font-weight:750;padding:4px 9px;border-radius:999px}.mock-status-pill.ok{background:#eaf9f2;color:var(--green)}.mock-status-pill.bad{background:#fff0f2;color:var(--red)}.mock-status-pill.blank{background:#fff5df;color:var(--amber)}
-    .cutoff-bar{position:relative;height:8px;background:#e7eaf0;border-radius:99px;margin-top:10px;overflow:visible}.cutoff-fill{display:block;height:100%;border-radius:99px;background:var(--blue)}.cutoff-fill.passed{background:var(--green)}.cutoff-marker{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
-    .review-panel{background:#f8faff;border-color:#d8e4f7}.review-panel p{color:var(--soft);margin:7px 0 12px}.review-controls{display:flex;gap:9px;flex-wrap:wrap;align-items:center}.review-controls select{border:1px solid var(--line);border-radius:10px;padding:10px;background:#fff}.micro-progress{color:var(--soft);font-size:13px;margin:8px 0 0}
-    .product-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}.product-feature{padding:16px;background:#fff;border:1px solid var(--line);border-radius:15px}.product-feature p{margin:6px 0 0;color:var(--soft);font-size:13.5px}
-    .footer{color:#a0a0a7;font-size:12px;text-align:center;margin-top:55px}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#151517;color:#fff;padding:12px 17px;border-radius:999px;display:none;max-width:min(90vw,500px);text-align:center;z-index:20;box-shadow:0 9px 35px #0002}.toast.show{display:block}
-    @media(max-width:780px){.library-grid,.filters,.routine-grid,.product-grid{grid-template-columns:1fr}.mock-shell{grid-template-columns:1fr}.mock-nav-card{position:static}.metric-grid{grid-template-columns:repeat(2,1fr)}.shortcut-flow{flex-direction:column}.shortcut-arrow{transform:rotate(90deg);align-self:center}}
-    @media(max-width:460px){.shell{padding:16px 14px 45px}.stats{flex-direction:column}.stat{min-width:0}}
+    .mock-cell{border:1px solid var(--line);background:#fff;border-radius:8px;padding:7px 0;font-size:12px;font-weight:700;text-align:center}
+    .mock-cell.answered{background:#dbeafe;border-color:#93c5fd;color:#1d4ed8}.mock-cell.flagged{background:#fef3c7;border-color:#f59e0b;color:#92400e}.mock-cell.current{outline:2px solid var(--ink);outline-offset:1px}
+    .dashboard{max-width:820px}.metric-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:16px 0}.metric{border:1px solid var(--line);border-bottom:3px solid #d5deee;background:#fff;border-radius:15px;padding:14px}.metric b{display:block;font-size:22px;letter-spacing:-.04em}.metric small{color:var(--soft)}
+    .subject-list{display:grid;gap:9px}.subject-row{background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px 15px}.subject-row strong{display:block}.subject-row small{color:var(--soft)}.subject-row .meter{margin-top:9px}
+    .mastery-pill{display:inline-block;font-size:10px;font-weight:800;padding:3px 8px;border-radius:999px;margin-left:8px;vertical-align:middle}
+    .m-not_started{background:#f1f5f9;color:#64748b}.m-building{background:#fef3c7;color:#92400e}.m-consolidated{background:#dbeafe;color:#1d4ed8}.m-blindado{background:#d1fae5;color:#047857}
+    .insight{background:#fffbeb;border:1px solid #fde68a;border-radius:14px;padding:14px 16px;margin:14px 0}.insight.good{background:#ecfdf5;border-color:#a7f3d0;color:#065f46}
+    .auth-panel{max-width:530px}.auth-fields{display:grid;gap:12px;margin-top:14px}.auth-fields input{width:100%;border:1px solid var(--line);background:#fff;border-radius:10px;padding:11px}.auth-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}.auth-status{color:var(--soft);font-size:13px}.section-title{font-size:18px;letter-spacing:-.03em;margin:22px 0 10px}
+    .achievement-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:9px}.achievement{background:#fff;border:1px solid var(--line);border-bottom:3px solid #d5deee;border-radius:15px;padding:13px;min-height:90px}.achievement.locked{opacity:.48}.achievement .icon{font-size:22px}.achievement strong{display:block;font-size:13px}.achievement small{color:var(--soft)}
+    .mock-review-list{display:grid;gap:12px;margin-top:12px}.mock-review-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}.mock-review-card.is-wrong{border-left:4px solid var(--red)}.mock-review-card.is-blank{border-left:4px solid var(--amber)}.mock-review-card.is-right{border-left:4px solid var(--green)}.mock-review-head{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:8px}.mock-status-pill{font-size:11px;font-weight:800;padding:4px 9px;border-radius:999px}.mock-status-pill.ok{background:#d1fae5;color:#047857}.mock-status-pill.bad{background:#fee2e2;color:#b91c1c}.mock-status-pill.blank{background:#fef3c7;color:#92400e}
+    .cutoff-bar{position:relative;height:8px;background:#e2e8f0;border-radius:99px;margin-top:10px;overflow:visible}.cutoff-fill{display:block;height:100%;border-radius:99px;background:var(--blue)}.cutoff-fill.passed{background:var(--green)}.cutoff-marker{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
+    .review-panel{background:#f8faff;border-color:#c7d2fe}.review-panel p{color:var(--soft);margin:6px 0 10px}.review-controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.review-controls select{border:1px solid var(--line);border-radius:10px;padding:9px;background:#fff}.micro-progress{color:var(--soft);font-size:13px;margin:8px 0 0}
+    .footer{color:#94a3b8;font-size:12px;text-align:center;margin-top:48px}
+    .toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#0f172a;color:#fff;padding:12px 18px;border-radius:999px;display:none;max-width:min(90vw,500px);text-align:center;z-index:30;box-shadow:0 12px 35px #0003;font-weight:700}.toast.show{display:block;animation:popIn .2s ease}
+
+    /* Interactive FX */
+    .xp-float{position:fixed;transform:translate(-50%,-50%);pointer-events:none;font-weight:900;font-size:16px;color:#059669;text-shadow:0 2px 10px #fff;z-index:40;animation:xpRise .95s ease forwards}
+    .confetti-wrap{position:fixed;inset:0;pointer-events:none;z-index:45;overflow:hidden}
+    .confetti-bit{position:absolute;width:9px;height:9px;border-radius:3px;animation:confettiFly 1s ease-out forwards}
+    @keyframes xpRise{0%{opacity:1;transform:translate(-50%,0) scale(.9)}100%{opacity:0;transform:translate(-50%,-58px) scale(1.15)}}
+    @keyframes confettiFly{0%{opacity:1;transform:translate(0,0) rotate(0deg)}100%{opacity:0;transform:translate(var(--dx),var(--dy)) rotate(var(--rot))}}
+    @keyframes popIn{0%{transform:scale(.94);opacity:.7}100%{transform:scale(1);opacity:1}}
+    @keyframes shakeX{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+    @keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+    @keyframes pulseGlow{0%,100%{box-shadow:0 4px 12px #2563eb40}50%{box-shadow:0 4px 20px #7c3aed70}}
+    @keyframes fadeUp{0%{opacity:0;transform:translateY(6px)}100%{opacity:1;transform:translateY(0)}}
+
+    @media(max-width:820px){.hero-wrap,.library-grid,.mission-grid,.stats,.routine-grid{grid-template-columns:1fr}.mock-shell{grid-template-columns:1fr}.mock-nav-card{position:static}.metric-grid{grid-template-columns:repeat(2,1fr)}.shortcut-flow{flex-direction:column}.shortcut-arrow{transform:rotate(90deg);align-self:center}}
+    @media(max-width:460px){.shell{padding:12px 12px 42px}.nav{padding:8px 10px}}
   </style>
 </head>
 <body>
 <main class="shell">
   <nav class="nav">
     <div class="logo" id="logoHome" role="button" tabindex="0"><span>ϟ</span>TurboQuest</div>
-    <button class="account" id="openProfile" type="button" aria-label="Abrir perfil e progresso">EU</button>
+    <div class="hud-group">
+      <div class="hud-pill streak" title="Dias seguidos estudando">🔥 <span id="hudStreak">0d</span></div>
+      <div class="hud-pill xp" title="Nível e XP acumulado">⚡ <span id="hudLevel">Nv.1</span> <span class="hud-xp-bar"><i id="hudXpFill"></i></span> <span id="hudXpText">0 XP</span></div>
+      <button class="hud-btn" id="soundToggle" type="button" aria-label="Ativar ou silenciar sons">🔊</button>
+      <button class="account" id="openProfile" type="button" aria-label="Abrir perfil e conquistas">🏆</button>
+    </div>
   </nav>
 
   <section id="home" class="view active">
-    <div class="intro">
-      <div class="kicker">Estudo estratégico para concursos</div>
-      <h1>Menos ruído.<br>Mais pontos na prova.</h1>
-      <p>Construa base sólida no <strong>Pré-Edital</strong> e migre seu progresso automaticamente quando o <strong>Pós-Edital</strong> for publicado.</p>
+    <div class="hero-wrap">
+      <div class="intro">
+        <div class="kicker">⚡ Estudo estilo jogo · Zero enrolação</div>
+        <h1>Suba de nível.<br>Conquiste a vaga.</h1>
+        <p>Desafios curtos, combo de acertos, som interativo e foco cirúrgico no que mais cai.</p>
+      </div>
+      <div class="hero-art">
+        <div class="hero-quest">
+          <span class="quest-chip" id="homeUrgencyChip">🎯 Missão ativa</span>
+          <b id="homeHeroTitle">Sua jornada começa em 1 clique</b>
+          <small id="homeHeroSub">Escolha uma trilha abaixo, faça seu primeiro combo e ganhe XP.</small>
+        </div>
+        <svg viewBox="0 0 120 120" fill="none" aria-hidden="true">
+          <circle cx="60" cy="60" r="52" fill="#ffffff14"/>
+          <path d="M60 16L94 30V58C94 80 79 97 60 105C41 97 26 80 26 58V30L60 16Z" fill="#2563eb" stroke="#93c5fd" stroke-width="4"/>
+          <path d="M64 36L45 63H59L54 85L76 57H61L64 36Z" fill="#fde047"/>
+          <circle cx="96" cy="24" r="6" fill="#34d399"/>
+          <circle cx="24" cy="84" r="5" fill="#fbbf24"/>
+        </svg>
+      </div>
     </div>
+
     <div class="library-title">
-      <h2>Suas trilhas de estudo</h2>
+      <h2>🎮 Escolha sua missão</h2>
       <span id="catalogSummary">Carregando trilhas…</span>
     </div>
     <div class="library-grid" id="libraryCards"></div>
     <div class="stats">
-      <div class="stat"><b id="available">—</b><small>questões na trilha ativa</small></div>
-      <div class="stat"><b id="answered">0</b><small>respondidas na trilha</small></div>
-      <div class="stat"><b id="accuracy">—</b><small>aproveitamento</small></div>
+      <div class="stat"><div class="stat-ico">📚</div><div><b id="available">—</b><small>questões na trilha</small></div></div>
+      <div class="stat"><div class="stat-ico">⚡</div><div><b id="answered">0</b><small>respondidas</small></div></div>
+      <div class="stat"><div class="stat-ico">🎯</div><div><b id="accuracy">—</b><small>precisão</small></div></div>
     </div>
   </section>
 
   <section id="product" class="view dashboard">
     <div class="study-head">
       <div><div class="kicker" id="productKicker">Produto</div><h2 id="productTitle">Detalhes da trilha</h2></div>
-      <button class="textbtn" id="productBack" type="button">Voltar</button>
+      <button class="textbtn" id="productBack" type="button">← Voltar</button>
     </div>
     <div class="insight good" id="productAvailability" role="status"></div>
     <p class="quiet" id="productMeta"></p>
-    <h3 class="section-title">Matriz oficial e pesos</h3>
+    <h3 class="section-title">⚖️ Matriz oficial e pesos</h3>
     <div class="subject-list" id="productRoles"></div>
-    <h3 class="section-title">Raio-X Estratégico da Banca</h3>
+    <h3 class="section-title">🔎 Raio-X Estratégico da Banca</h3>
     <div class="subject-list" id="productIntel"></div>
     <div class="panel"><b id="productCoverageTitle">Cobertura editorial</b><p id="productCoverage" class="quiet"></p></div>
-    <div class="filter-actions"><button class="blue" id="productStart" type="button">Ir para o painel de estudo →</button></div>
+    <div class="filter-actions"><button class="blue" id="productStart" type="button">⚡ Ir para o painel →</button></div>
   </section>
 
   <section id="study" class="view">
     <div class="study-head">
-      <div><div class="kicker" id="studyKicker">Trilha</div><h2 id="studyTitle">Seu próximo treino</h2></div>
+      <div><div class="kicker" id="studyKicker">Trilha</div><h2 id="studyTitle">Painel de Missões</h2></div>
       <div class="head-actions">
-        <button class="textbtn" id="openProduct" type="button">Matriz e pesos</button>
-        <button class="textbtn" id="openTheoryHub" type="button">Base rápida (Micro-teoria)</button>
-        <button class="textbtn" id="toggleFilters" type="button">Filtrar</button>
-        <button class="outline" id="back" type="button">Trocar trilha</button>
+        <button class="textbtn" id="openProduct" type="button">📊 Raio-X & Pesos</button>
+        <button class="textbtn" id="openTheoryHub" type="button">💡 Base rápida</button>
+        <button class="textbtn" id="toggleFilters" type="button">🎛️ Filtrar</button>
+        <button class="outline" id="back" type="button">↩️ Trilhas</button>
       </div>
     </div>
 
+    <div class="daily">
+      <div class="daily-top">
+        <span>🔥 Missão de hoje: <span id="dailyCount">0 / 20</span></span>
+        <span class="urgency-pill" id="examCountdown">⏳ Foco total</span>
+      </div>
+      <div class="meter"><i id="dailyBar"></i></div>
+      <small id="dailyNote">Complete a meta diária para ganhar bônus de +50 XP!</small>
+      <small id="nextMilestone"></small>
+    </div>
+
+    <div class="panel resume-panel" id="resumePanel" hidden>
+      <div class="kicker">⏯️ Missão em andamento</div>
+      <h3 id="resumeTitle">Continue de onde parou</h3>
+      <p id="resumeDescription"></p>
+      <div class="filter-actions"><button class="blue" id="resume" type="button">⚡ Continuar agora →</button><button class="outline" id="endPaused" type="button">Encerrar</button></div>
+    </div>
+
+    <div class="summary" id="sessionSummary" hidden></div>
+
+    <div class="panel">
+      <div class="field" id="roleField"><label for="role">CARGO</label><select id="role"></select></div>
+      <div class="field"><label for="mode">⚡ MODO DE JOGO</label><select id="mode"><option value="count10">⚡ Sprint rápido (10 questões)</option><option value="count20">🔥 Missão padrão (20 questões)</option><option value="custom">🎛️ Personalizado (1 a 100)</option><option value="time15">⏱️ Desafio 15 minutos</option><option value="time30">⏱️ Desafio 30 minutos</option></select></div>
+      <div class="field" id="customCountField" hidden><label for="customCount">QUANTAS QUESTÕES?</label><input id="customCount" type="number" min="1" max="100" value="30" inputmode="numeric"></div>
+      <div class="filter-actions">
+        <button class="blue" id="begin" type="button">⚡ Jogar agora →</button>
+        <button class="darkbtn" id="startMock" type="button">🏆 Simulado oficial (60q · 4h)</button>
+      </div>
+    </div>
+
+    <div class="customize" id="customize" hidden>
+      <div class="filters">
+        <div class="field"><label for="subject">DISCIPLINA</label><select id="subject"><option value="">Todas</option></select></div>
+        <div class="field"><label for="topic">TÓPICO</label><select id="topic"><option value="">Todos</option></select></div>
+        <div class="field"><label for="difficulty">NÍVEL</label><select id="difficulty"><option value="">Todos</option><option value="easy">Fácil</option><option value="medium">Média</option><option value="hard">Difícil</option><option value="very-hard">Muito difícil</option></select></div>
+        <div class="field"><label for="strategicFocus">FOCO</label><select id="strategicFocus"><option value="">Todos</option><option value="high_yield">🎯 O que mais cai</option><option value="traps">💣 Só pegadinhas</option></select></div>
+      </div>
+      <div class="filter-actions"><button class="blue" id="apply" type="button">Aplicar</button><button class="outline" id="clear" type="button">Limpar</button></div>
+    </div>
+
     <div class="panel radar-panel" id="radarPanel" hidden>
-      <div class="kicker" id="radarKicker">Raio-X da Banca · Vantagem Estratégica</div>
+      <div class="kicker" id="radarKicker">🎯 Vantagem Desleal</div>
       <h3 id="radarTitle">Onde cada acerto vale mais pontos</h3>
       <p id="radarSummary" class="quiet"></p>
       <div id="radarTopics" class="layer-list"></div>
       <div class="filter-actions">
-        <button class="blue" id="trainHighYield" type="button">Treinar o que mais cai →</button>
-        <button class="outline" id="trainTraps" type="button">Treinar só pegadinhas ↗</button>
+        <button class="blue" id="trainHighYield" type="button">🎯 Treinar o que mais cai →</button>
+        <button class="outline" id="trainTraps" type="button">💣 Caçar pegadinhas ↗</button>
       </div>
     </div>
 
     <div class="panel bridge-panel" id="bridgePanel" hidden>
-      <div class="kicker">Transição Pré → Pós-Edital</div>
+      <div class="kicker">🌉 Bônus do Pré-Edital</div>
       <h3 id="bridgeTitle">Seu histórico do Pré-Edital foi aproveitado</h3>
       <p id="bridgeSummary" class="quiet"></p>
       <div id="bridgeDetails" class="layer-list"></div>
     </div>
 
     <div class="panel" id="preEditalPanel" hidden>
-      <div class="kicker">Plano Contínuo Pré-Edital</div>
-      <h3>Sua rotina e camadas de domínio</h3>
-      <p class="quiet">Até 30% da sessão mantém revisões espaçadas de longo prazo (3d → 7d → 15d → 30d → 60d); o restante avança na camada prioritária.</p>
+      <div class="kicker">🛡️ Evolução em 3 Camadas</div>
+      <h3>Sua rotina e domínio</h3>
+      <p class="quiet">Até 30% revisões de longo prazo; 70% avanço na camada prioritária.</p>
       <div class="routine-grid">
-        <div class="field"><label for="routineMinutes">TEMPO DISPONÍVEL POR DIA</label><select id="routineMinutes"><option value="30">30 min / dia (meta ~10 questões)</option><option value="60">1 hora / dia (meta ~20 questões)</option><option value="90">1h30 / dia (meta ~30 questões)</option><option value="120">2 horas / dia (meta ~40 questões)</option></select></div>
-        <div class="field"><label for="routineDays">FREQUÊNCIA SEMANAL</label><select id="routineDays"><option value="3">3 dias por semana</option><option value="4">4 dias por semana</option><option value="5">5 dias por semana</option><option value="6">6 dias por semana</option><option value="7">7 dias por semana</option></select></div>
+        <div class="field"><label for="routineMinutes">TEMPO / DIA</label><select id="routineMinutes"><option value="30">30 min (10q)</option><option value="60">1 hora (20q)</option><option value="90">1h30 (30q)</option><option value="120">2 horas (40q)</option></select></div>
+        <div class="field"><label for="routineDays">DIAS / SEMANA</label><select id="routineDays"><option value="3">3 dias</option><option value="4">4 dias</option><option value="5">5 dias</option><option value="6">6 dias</option><option value="7">7 dias</option></select></div>
       </div>
       <div class="layer-list" id="layerProgressList"></div>
     </div>
 
-    <div class="daily">
-      <div class="daily-top"><span>Meta de hoje</span><span id="dailyCount">0 / 20</span></div>
-      <div class="meter"><i id="dailyBar"></i></div>
-      <small id="dailyNote">Comece com uma sessão curta. Sem pressão.</small>
-      <small id="nextMilestone"></small>
-    </div>
-
-    <div class="panel resume-panel" id="resumePanel" hidden>
-      <div class="kicker">Sessão pausada</div>
-      <h3 id="resumeTitle">Continue de onde parou</h3>
-      <p id="resumeDescription"></p>
-      <div class="filter-actions"><button class="blue" id="resume" type="button">Continuar sessão →</button><button class="outline" id="endPaused" type="button">Encerrar sessão</button></div>
-    </div>
-
-    <div class="summary" id="sessionSummary" hidden></div>
-
-    <div class="panel">
-      <div class="field" id="roleField"><label for="role">CARGO / OBJETIVO</label><select id="role"></select></div>
-      <div class="field"><label for="mode">TREINO GUIADO (COM EXPLICAÇÃO E ATALHO IMEDIATO)</label><select id="mode"><option value="count10">10 questões</option><option value="count20">20 questões</option><option value="custom">Escolher quantidade (1 a 100)</option><option value="time15">Por 15 minutos</option><option value="time30">Por 30 minutos</option></select></div>
-      <div class="field" id="customCountField" hidden><label for="customCount">QUANTAS QUESTÕES? (1 A 100)</label><input id="customCount" type="number" min="1" max="100" value="30" inputmode="numeric"></div>
-      <div class="filter-actions">
-        <button class="blue" id="begin" type="button">Iniciar treino guiado →</button>
-        <button class="darkbtn" id="startMock" type="button">Simulado oficial (60q · 4h)</button>
-      </div>
-    </div>
-
-    <div class="customize" id="customize" hidden>
-      <div class="filters">
-        <div class="field"><label for="subject">DISCIPLINA</label><select id="subject"><option value="">Todas as disciplinas</option></select></div>
-        <div class="field"><label for="topic">TÓPICO</label><select id="topic"><option value="">Todos os tópicos</option></select></div>
-        <div class="field"><label for="difficulty">DIFICULDADE</label><select id="difficulty"><option value="">Todas</option><option value="easy">Fácil</option><option value="medium">Média</option><option value="hard">Difícil</option><option value="very-hard">Muito difícil</option></select></div>
-        <div class="field"><label for="strategicFocus">FOCO ESTRATÉGICO</label><select id="strategicFocus"><option value="">Todos os focos</option><option value="high_yield">Alta incidência (o que mais cai)</option><option value="traps">Só pegadinhas da banca</option></select></div>
-      </div>
-      <div class="filter-actions"><button class="blue" id="apply" type="button">Aplicar filtros</button><button class="outline" id="clear" type="button">Limpar</button></div>
-    </div>
-
     <div class="panel review-panel">
-      <div class="kicker">Caderno de Erros & Dúvidas</div>
-      <h3>Revisar agora</h3>
-      <p id="reviewCount">Seus erros e dúvidas ficam aqui, mesmo antes da revisão agendada.</p>
+      <div class="kicker">🔄 Recuperação de XP</div>
+      <h3>Caderno de Erros & Dúvidas</h3>
+      <p id="reviewCount">Seus erros e dúvidas ficam aqui para virar acertos.</p>
       <div class="review-controls">
         <select id="reviewKind" aria-label="Tipo de revisão"><option value="all">Erros e dúvidas</option><option value="wrong">Só erros</option><option value="hard">Só dúvidas</option></select>
         <select id="reviewAmount" aria-label="Quantidade para revisar"><option value="10">Até 10</option><option value="20">Até 20</option><option value="1000">Todas</option></select>
-        <button class="outline" id="reviewNow" type="button">Revisar agora ↗</button>
+        <button class="outline" id="reviewNow" type="button">🔄 Revisar agora ↗</button>
       </div>
     </div>
   </section>
 
   <section id="theoryHub" class="view dashboard">
-    <div class="study-head"><div><div class="kicker">Aprender antes de travar</div><h2>Cartões de Base Rápida (Micro-teoria)</h2></div><button class="textbtn" id="theoryBack" type="button">Voltar ao treino</button></div>
-    <p class="quiet">Leia a regra essencial em 2 minutos antes de partir para as questões do tópico.</p>
+    <div class="study-head"><div><div class="kicker">💡 Flashcards de Base</div><h2>Base Rápida (Micro-teoria)</h2></div><button class="textbtn" id="theoryBack" type="button">← Voltar</button></div>
+    <p class="quiet">Leia a regra essencial em 1 minuto antes de partir para as questões.</p>
     <div id="theoryList" class="subject-list"></div>
   </section>
 
   <section id="quiz" class="view quiz">
     <div class="quiz-top">
-      <span id="counter"></span>
-      <div class="clocks"><span class="clock-label">Nesta questão</span><span id="questionClock">00:00</span><span id="sessionClock" hidden></span></div>
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+        <span id="counter"></span>
+        <span class="combo-pill" id="comboBadge" hidden>🔥 COMBO 2x</span>
+      </div>
+      <div class="clocks"><span class="clock-label">⏱️</span><span id="questionClock">00:00</span><span id="sessionClock" hidden></span></div>
     </div>
     <div class="progress"><i id="progress"></i></div>
     <div class="question-meta">
       <span class="tag" id="qsubject"></span>
       <span class="tag" id="qtopic"></span>
-      <button class="outline" id="toggleTopicTheory" type="button" style="padding:4px 11px;font-size:11px">Ver base rápida do tópico</button>
+      <button class="outline" id="toggleTopicTheory" type="button" style="padding:4px 11px;font-size:11px">💡 Dica do tópico</button>
     </div>
     <div class="theory-card" id="inlineTheoryCard" hidden></div>
     <h2 id="statement"></h2>
     <div class="answers" id="answers"></div>
     <div id="explain" aria-live="polite"></div>
     <div class="cause-box" id="errorCauseBox" hidden>
-      <p>O que causou o erro aqui? (ajuda a calibrar sua revisão)</p>
+      <p>🎯 Por que errou? (1 toque para calibrar):</p>
       <div class="cause-actions">
-        <button class="outline" type="button" data-cause="base">Não sabia a base</button>
-        <button class="outline" type="button" data-cause="trap">Pegadinha da banca</button>
-        <button class="outline" type="button" data-cause="attention">Desatenção / Leitura</button>
-        <button class="outline" type="button" data-cause="time">Falta de tempo</button>
+        <button class="outline" type="button" data-cause="base">📘 Falta de base</button>
+        <button class="outline" type="button" data-cause="trap">💣 Pegadinha</button>
+        <button class="outline" type="button" data-cause="attention">👀 Desatenção</button>
+        <button class="outline" type="button" data-cause="time">⏱️ Tempo</button>
       </div>
     </div>
     <div class="confidence" id="confidence" hidden>
-      <p>Como foi para você? Se avançar sem escolher, entra como dúvida.</p>
-      <button class="outline" id="easy" type="button">Foi fácil</button>
-      <button class="outline" id="hard" type="button">Tive dúvida</button>
+      <p>Como sentiu essa?</p>
+      <button class="outline" id="easy" type="button">😎 Foi fácil</button>
+      <button class="outline" id="hard" type="button">🤔 Tive dúvida</button>
     </div>
-    <div class="quiz-actions"><button class="outline" id="quit" type="button">Pausar e sair</button><button class="blue" id="next" type="button" disabled>Próxima →</button></div>
+    <div class="quiz-actions"><button class="outline" id="quit" type="button">⏸️ Pausar</button><button class="blue" id="next" type="button" disabled>Próxima →</button></div>
   </section>
 
   <section id="mockView" class="view">
     <div class="study-head">
-      <div><div class="kicker" id="mockKicker">Simulado Oficial</div><h2 id="mockTitle">Prova Objetiva Simulada</h2></div>
-      <div class="clocks"><span class="tag warn" id="mockClock">04:00:00</span><button class="outline" id="mockAbort" type="button">Sair sem finalizar</button></div>
+      <div><div class="kicker" id="mockKicker">🏆 Simulado Oficial</div><h2 id="mockTitle">Prova Objetiva Simulada</h2></div>
+      <div class="clocks"><span class="tag warn" id="mockClock">04:00:00</span><button class="outline" id="mockAbort" type="button">Sair</button></div>
     </div>
     <div class="mock-shell">
       <div>
         <div class="question-meta">
           <span class="tag" id="mockSubject"></span>
           <span class="tag" id="mockWeight"></span>
-          <button class="outline" id="mockFlagBtn" type="button" style="padding:4px 11px;font-size:11px">⚑ Marcar para revisão</button>
+          <button class="outline" id="mockFlagBtn" type="button" style="padding:4px 11px;font-size:11px">⚑ Marcar</button>
         </div>
         <h2 id="mockStatement"></h2>
         <div class="answers" id="mockAnswers"></div>
@@ -286,64 +389,63 @@
       </div>
       <aside class="mock-nav-card">
         <div style="display:flex;justify-content:space-between;align-items:center">
-          <b>Cartão de Questões</b>
+          <b>Cartão</b>
           <small id="mockAnsweredCount" class="quiet">0/60</small>
         </div>
         <div class="mock-grid" id="mockGrid"></div>
-        <div class="filter-actions"><button class="darkbtn" id="mockFinishBtn" type="button" style="width:100%">Finalizar e corrigir</button></div>
+        <div class="filter-actions"><button class="darkbtn" id="mockFinishBtn" type="button" style="width:100%">🏁 Finalizar prova</button></div>
       </aside>
     </div>
   </section>
 
   <section id="mockResultView" class="view dashboard">
     <div class="study-head">
-      <div><div class="kicker">Boletim Oficial do Simulado</div><h2 id="mockResultHeadline">Resultado</h2></div>
-      <button class="blue" id="mockResultBack" type="button">Voltar ao painel</button>
+      <div><div class="kicker">🏆 Boletim Oficial</div><h2 id="mockResultHeadline">Resultado</h2></div>
+      <button class="blue" id="mockResultBack" type="button">← Voltar ao painel</button>
     </div>
     <div class="insight" id="mockResultBanner"></div>
     <div class="metric-grid" id="mockResultMetrics"></div>
-    <h3 class="section-title">Desempenho por disciplina e peso</h3>
+    <h3 class="section-title">📊 Desempenho por disciplina e peso</h3>
     <div class="subject-list" id="mockResultSubjects"></div>
-    <h3 class="section-title">Onde 1 hora de estudo rende mais pontos agora</h3>
+    <h3 class="section-title">🚀 Onde ganhar mais pontos agora</h3>
     <div class="subject-list" id="mockResultGains"></div>
-    <h3 class="section-title">Revisão comentada questão a questão</h3>
+    <h3 class="section-title">📝 Revisão questão a questão</h3>
     <div class="review-controls" id="mockReviewControls">
       <button class="outline active" type="button" data-mock-filter="wrong">Erros e em branco</button>
-      <button class="outline" type="button" data-mock-filter="flagged">Marcadas para revisão</button>
+      <button class="outline" type="button" data-mock-filter="flagged">Marcadas</button>
       <button class="outline" type="button" data-mock-filter="all">Todas</button>
     </div>
     <div class="mock-review-list" id="mockReviewList"></div>
   </section>
 
   <section id="profile" class="view dashboard">
-    <div class="study-head"><div><div class="kicker">Seu progresso</div><h2>Visão clara do seu estudo</h2></div><button class="textbtn" id="profileBack" type="button">Voltar</button></div>
-    <div class="metric-grid"><div class="metric"><b id="profileDone">0</b><small>respondidas</small></div><div class="metric"><b id="profileCorrect">0</b><small>acertos</small></div><div class="metric"><b id="profileWrong">0</b><small>erros</small></div><div class="metric"><b id="profileTime">0 min</b><small>tempo de estudo</small></div></div>
+    <div class="study-head"><div><div class="kicker">🏆 Seu Perfil & Prêmios</div><h2>Conquistas e Evolução</h2></div><button class="textbtn" id="profileBack" type="button">← Voltar</button></div>
+    <div class="metric-grid"><div class="metric"><b id="profileDone">0</b><small>respondidas</small></div><div class="metric"><b id="profileCorrect">0</b><small>acertos</small></div><div class="metric"><b id="profileWrong">0</b><small>erros</small></div><div class="metric"><b id="profileTime">0 min</b><small>tempo</small></div></div>
     <div class="insight" id="profileInsight"></div>
-    <h3 class="section-title">Diagnóstico de causas de erro</h3>
-    <div class="metric-grid" id="errorCauseGrid"></div>
-    <h3 class="section-title">Histórico de simulados oficiais</h3>
-    <p class="quiet">Evolução da sua nota ponderada em relação à linha de corte do edital.</p>
-    <div class="subject-list" id="mockHistoryList"></div>
-    <h3 class="section-title">Domínio por tópico (Rota de Estudo)</h3>
-    <p class="quiet">Estágios: Não iniciado → Em construção → Consolidado (≥75%) → Blindado (revisado após 14+ dias).</p>
-    <div class="subject-list" id="studyPath"></div>
-    <h3 class="section-title">Conquistas</h3>
+    <h3 class="section-title">🏅 Medalhas & Conquistas</h3>
     <p class="micro-progress" id="achievementProgress"></p>
     <div class="achievement-grid" id="achievementGrid"></div>
-    <h3 class="section-title">Por disciplina</h3>
+    <h3 class="section-title">🎯 Diagnóstico de erros</h3>
+    <div class="metric-grid" id="errorCauseGrid"></div>
+    <h3 class="section-title">📈 Histórico de simulados</h3>
+    <div class="subject-list" id="mockHistoryList"></div>
+    <h3 class="section-title">🗺️ Rota de domínio por tópico</h3>
+    <div class="subject-list" id="studyPath"></div>
+    <h3 class="section-title">📚 Por disciplina</h3>
     <div class="subject-list" id="profileSubjects"></div>
-    <h3 class="section-title">Salvar e mesclar em todos os dispositivos</h3>
+    <h3 class="section-title">☁️ Salvar progresso na nuvem</h3>
     <div class="panel auth-panel">
       <p id="authStatus" class="auth-status">Verificando sincronização…</p>
       <form id="authForm" class="auth-fields"><input id="authEmail" type="email" autocomplete="email" placeholder="Seu e-mail" required><input id="authPassword" type="password" autocomplete="current-password" minlength="6" placeholder="Senha" required><div class="auth-actions"><button class="blue" id="signIn" type="submit">Entrar</button><button class="outline" id="signUp" type="button">Criar conta</button></div></form>
       <button class="outline" id="signOut" type="button" hidden>Sair da conta</button>
-      <p class="quiet">Com conta, o progresso local e o da nuvem são mesclados automaticamente sem sobrescrever respostas.</p>
+      <p class="quiet">Com conta, seu XP e respostas ficam salvos em qualquer dispositivo.</p>
     </div>
   </section>
 
-  <div class="footer" id="footerStatus">TurboQuest · Pré-Edital & Pós-Edital com revisão espaçada</div>
+  <div class="footer" id="footerStatus">⚡ TurboQuest · Estudo gamificado com revisão inteligente</div>
 </main>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="/sfx.js" defer></script>
 <script src="/engine.js" defer></script>
 <script src="/app.js" defer></script>
 </body>

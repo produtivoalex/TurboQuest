@@ -89,41 +89,88 @@
     if (openStudyAfter) show('study');
   }
 
+  function sfx() {
+    return window.TurboSfx || null;
+  }
+
+  function computePlayerHud() {
+    const products = Object.values(state.products || {});
+    let totalDone = 0, totalCorrect = 0, totalMocks = 0;
+    for (const p of products) {
+      totalDone += p.done || 0;
+      totalCorrect += p.correct || 0;
+      totalMocks += (p.mockHistory || []).length;
+    }
+    const unlockedCount = Object.keys(state.achievements || {}).length;
+    const totalXp = totalCorrect * 15 + (totalDone - totalCorrect) * 5 + totalMocks * 50 + unlockedCount * 30;
+    const level = Math.floor(totalXp / 150) + 1;
+    const levelXp = totalXp % 150;
+    const ctx = E.achievementContext(state, Date.now());
+    return { totalXp, level, levelXp, levelPct: Math.round((levelXp / 150) * 100), streak: ctx.streak || 0 };
+  }
+
+  function renderHud() {
+    const hud = computePlayerHud();
+    if ($('#hudStreak')) $('#hudStreak').textContent = `${hud.streak}d`;
+    if ($('#hudLevel')) $('#hudLevel').textContent = `Nv.${hud.level}`;
+    if ($('#hudXpFill')) $('#hudXpFill').style.width = `${hud.levelPct}%`;
+    if ($('#hudXpText')) $('#hudXpText').textContent = `${hud.totalXp} XP`;
+    if ($('#soundToggle')) $('#soundToggle').textContent = sfx()?.isMuted() ? '🔇' : '🔊';
+    if ($('#homeUrgencyChip')) {
+      $('#homeUrgencyChip').textContent = hud.streak > 0 ? `🔥 Ofensiva de ${hud.streak} dia(s)` : '🎯 Missão ativa';
+    }
+    if ($('#homeHeroTitle') && hud.totalXp > 0) {
+      $('#homeHeroTitle').textContent = `Nível ${hud.level} · ${hud.totalXp} XP acumulados`;
+      $('#homeHeroSub').textContent = `Faltam ${150 - hud.levelXp} XP para o Nível ${hud.level + 1}. Bora manter o ritmo!`;
+    }
+  }
+
   function renderHome() {
     if (!catalog) return;
-    $('#catalogSummary').textContent = `${catalog.products.length} trilhas ativas (Pré-Edital e Pós-Edital)`;
+    renderHud();
+    $('#catalogSummary').textContent = `${catalog.products.length} trilhas prontas para jogar`;
     $('#libraryCards').replaceChildren(...catalog.products.map(entry => {
       const card = document.createElement('article');
       card.className = `product-card ${entry.mode === 'pre_edital' ? 'is-pre' : 'is-pos'}`;
       card.tabIndex = 0;
 
       const ps = E.getProductState(state, entry.id);
-      const acc = ps.done ? `${Math.round((ps.correct / ps.done) * 100)}% acerto` : 'Novo';
+      const acc = ps.done ? `${Math.round((ps.correct / ps.done) * 100)}%` : 'Novo';
 
       const top = document.createElement('div');
+      const topRow = document.createElement('div');
+      topRow.className = 'card-top-row';
       const badge = document.createElement('span');
       badge.className = 'badge';
       badge.textContent = entry.badge;
+      const art = document.createElement('div');
+      art.className = 'card-art';
+      art.setAttribute('aria-hidden', 'true');
+      art.textContent = entry.mode === 'pre_edital' ? '🛡️' : '🚨';
+      topRow.append(badge, art);
+
       const h3 = document.createElement('h3');
       h3.textContent = entry.title;
       const p = document.createElement('p');
-      p.textContent = entry.subtitle;
-      top.append(badge, h3, p);
+      p.textContent = entry.mode === 'pre_edital'
+        ? 'Base contínua em 3 camadas · Evolução de longo prazo'
+        : '480 questões IGEDUC · Pesos reais + Simulado 100 pts';
+      top.append(topRow, h3, p);
 
       const foot = document.createElement('div');
       foot.className = 'product-card-foot';
       const cta = document.createElement('button');
       cta.type = 'button';
       cta.className = 'hero-cta';
-      cta.innerHTML = `<span>${ps.activeSession ? 'Retomar sessão' : entry.mode === 'pre_edital' ? 'Estudar Pré-Edital' : 'Estudar Edital'}</span><span class="cta-arrow" aria-hidden="true">↗</span>`;
+      cta.innerHTML = `<span>${ps.activeSession ? '⏯️ Continuar' : entry.mode === 'pre_edital' ? '🛡️ Jogar Pré-Edital' : '⚡ Jogar Edital'}</span><span class="cta-arrow" aria-hidden="true">→</span>`;
       const meta = document.createElement('span');
       meta.className = 'card-meta';
-      meta.textContent = `${entry.boardLabel} · ${ps.done ? `${ps.done} resp. · ${acc}` : 'Começar agora'}`;
+      meta.textContent = `${entry.boardLabel} · ${ps.done ? `${ps.done} resp. · ${acc}` : '1 clique para começar'}`;
       foot.append(cta, meta);
 
       card.append(top, foot);
-      card.addEventListener('click', () => selectProduct(entry.id, true));
-      card.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); selectProduct(entry.id, true); } });
+      card.addEventListener('click', () => { sfx()?.click(); selectProduct(entry.id, true); });
+      card.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sfx()?.click(); selectProduct(entry.id, true); } });
       return card;
     }));
 
@@ -282,7 +329,16 @@
       $('#trainTraps').disabled = radar.counts.traps === 0;
     }
 
-    $('#startMock').textContent = `Simulado oficial (${manifest.exam.totalQuestions}q · ${manifest.exam.durationHours}h)`;
+    $('#startMock').textContent = `🏆 Simulado oficial (${manifest.exam.totalQuestions}q · ${manifest.exam.durationHours}h)`;
+    if ($('#examCountdown')) {
+      if (manifest.exam.examDate) {
+        const daysLeft = Math.max(0, Math.ceil((new Date(`${manifest.exam.examDate}T08:00:00`).getTime() - Date.now()) / 86400000));
+        $('#examCountdown').textContent = daysLeft > 0 ? `⏳ Faltam ${daysLeft} dias para a prova` : '🔥 Reta final da prova!';
+      } else {
+        $('#examCountdown').textContent = '🛡️ Trilha contínua';
+      }
+    }
+    renderHud();
     renderSubjects();
     renderStats();
     renderResume();
@@ -591,7 +647,33 @@
 
     const unlocked = E.unlockAchievements(state, now);
     sessionResult.awards.push(...unlocked.map(a => a.id));
-    if (oldDone < dailyGoal() && day.done >= dailyGoal()) toast('Meta de hoje concluída. Excelente constância!');
+
+    if (ok) {
+      sessionResult.combo = (sessionResult.combo || 0) + 1;
+      const xpGain = 15 + Math.min(20, (sessionResult.combo - 1) * 5);
+      sfx()?.correct(sessionResult.combo);
+      const chosenBtn = $('#answers')?.querySelectorAll('.answer')?.[index];
+      sfx()?.popXp(chosenBtn, sessionResult.combo > 1 ? `+${xpGain} XP 🔥 ${sessionResult.combo}x` : `+${xpGain} XP`);
+      if (sessionResult.combo >= 3 && $('#comboBadge')) {
+        $('#comboBadge').hidden = false;
+        $('#comboBadge').textContent = `🔥 COMBO ${sessionResult.combo}x`;
+      }
+    } else {
+      sessionResult.combo = 0;
+      if ($('#comboBadge')) $('#comboBadge').hidden = true;
+      sfx()?.wrong();
+    }
+
+    renderHud();
+    if (unlocked.length > 0) {
+      sfx()?.levelUp();
+      sfx()?.burstConfetti(30);
+      toast(`🏅 Conquista desbloqueada! (+30 XP)`);
+    } else if (oldDone < dailyGoal() && day.done >= dailyGoal()) {
+      sfx()?.levelUp();
+      sfx()?.burstConfetti(34);
+      toast('🎉 Meta diária concluída! +50 XP de bônus!');
+    }
   }
 
   function setConfidence(level) {
@@ -668,7 +750,8 @@
     session = { minutes, kind };
     sessionMs = 0;
     at = 0;
-    sessionResult = { done: 0, correct: 0, totalMs: 0, subjects: {}, awards: [] };
+    sessionResult = { done: 0, correct: 0, combo: 0, totalMs: 0, subjects: {}, awards: [] };
+    if ($('#comboBadge')) $('#comboBadge').hidden = true;
     $('#sessionSummary').hidden = true;
     $('#sessionClock').textContent = minutes ? `${minutes}:00 restantes` : '';
     $('#sessionClock').hidden = !minutes;
@@ -1150,7 +1233,15 @@
   }
 
   // --- EVENTS ---
-  $('#logoHome').addEventListener('click', () => { if (session) pause(); show('home'); });
+  if ($('#soundToggle')) {
+    $('#soundToggle').addEventListener('click', () => {
+      const m = sfx()?.toggleMute();
+      $('#soundToggle').textContent = m ? '🔇' : '🔊';
+      toast(m ? 'Sons silenciados.' : 'Sons interativos ativados!');
+    });
+  }
+
+  $('#logoHome').addEventListener('click', () => { sfx()?.click(); if (session) pause(); show('home'); });
   $('#openProduct').addEventListener('click', () => { renderProductDetails(); show('product'); });
   $('#productBack').addEventListener('click', () => show('study'));
   $('#productStart').addEventListener('click', () => show('study'));
