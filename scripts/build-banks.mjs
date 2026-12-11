@@ -19,7 +19,10 @@ import { LOTE4_RLM } from './data-phb-lote4-rlm.mjs';
 import { LOTE4_TIC } from './data-phb-lote4-tic.mjs';
 import { LOTE5_REG } from './data-phb-lote5-reg.mjs';
 import { LOTE5_LEGMUN } from './data-phb-lote5-legmun.mjs';
-import { PARNAIBA_BOARD_INTELLIGENCE, PRE_EDITAL_BOARD_INTELLIGENCE } from './data-board-intelligence.mjs';
+import { PARNAIBA_BOARD_INTELLIGENCE } from './data-board-intelligence.mjs';
+import { BANCARIAS_MANIFEST, BANCARIAS_TOPICS } from './data-bancarias-manifest.mjs';
+import { BANCARIAS_CB_QUESTIONS } from './data-bancarias-part1.mjs';
+import { BANCARIAS_OTHER_QUESTIONS } from './data-bancarias-part2.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -101,6 +104,8 @@ function writeProduct(dirName, manifest, topics, questions, intelligence) {
         subject: t.subject,
         label: t.label,
         layer: t.layer || '',
+        coverageTag: t.coverageTag || '',
+        coverageLabel: t.coverageLabel || '',
         incidencePct: meta.incidencePct || 70,
         yieldTier: meta.yieldTier || 'medium',
         boardPattern: meta.boardPattern || '',
@@ -118,11 +123,10 @@ function writeProduct(dirName, manifest, topics, questions, intelligence) {
   console.log(`${dirName}: ${enrichedQuestions.length} questões, ${topics.length} tópicos com micro-teoria.`);
 }
 
-const preTopics = [...PRE_EDITAL_TOPICS_PART1, ...PRE_EDITAL_TOPICS_PART2A, ...PRE_EDITAL_TOPICS_PART2B];
-const preQuestions = [...PRE_EDITAL_PART1_QUESTIONS, ...PRE_EDITAL_PART2A_QUESTIONS, ...PRE_EDITAL_PART2B_QUESTIONS, EXTRA_PRE_DH_QUESTION];
+const bancariasQuestions = [...BANCARIAS_CB_QUESTIONS, ...BANCARIAS_OTHER_QUESTIONS];
 
 const phbTopics = [...PARNAIBA_TOPICS_PART1, ...PARNAIBA_TOPICS_PART2];
 const phbQuestions = [...PARNAIBA_PART1_QUESTIONS, ...PARNAIBA_PART2_QUESTIONS, ...PARNAIBA_PART3_QUESTIONS, ...LOTE1_CTB_A, ...LOTE1_CTB_B, ...LOTE1_CONST, ...LOTE2_PT_A, ...LOTE2_PT_B, ...LOTE2_PENAL, ...LOTE3_ADM, ...LOTE3_DH, ...LOTE4_RLM, ...LOTE4_TIC, ...LOTE5_REG, ...LOTE5_LEGMUN];
 
-writeProduct('pre-edital-seguranca-gcm', PRE_EDITAL_MANIFEST, preTopics, preQuestions, PRE_EDITAL_BOARD_INTELLIGENCE);
+writeProduct('carreiras-bancarias-2026', BANCARIAS_MANIFEST, BANCARIAS_TOPICS, bancariasQuestions, BANCARIAS_MANIFEST.boardIntelligence);
 writeProduct('gcm-parnaiba-2026', PARNAIBA_MANIFEST, phbTopics, phbQuestions, PARNAIBA_BOARD_INTELLIGENCE);

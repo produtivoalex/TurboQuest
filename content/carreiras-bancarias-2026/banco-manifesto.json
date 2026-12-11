@@ -1,0 +1,388 @@
+{
+  "id": "carreiras-bancarias-2026",
+  "title": "Carreiras Bancárias · Pré-Edital (BNB · BB · Caixa)",
+  "mode": "pre_edital",
+  "area": "carreiras_bancarias",
+  "status": "published",
+  "catalogAuditDate": "2026-12-11",
+  "saleReadiness": {
+    "status": "ready",
+    "blockers": [],
+    "audioIncluded": false,
+    "note": "Trilha pré-edital integrada para Banco do Nordeste (BNB), Banco do Brasil (BB) e Caixa Econômica Federal (CEF) no padrão Cesgranrio, com núcleo comum compartilhado e desempenho separado por banco."
+  },
+  "ownerOnlyPublishing": true,
+  "productScope": {
+    "saleUnit": "career_pre_edital",
+    "cargoSelection": "inside_product",
+    "typeLabel": "Pré-Edital · Bancos",
+    "positioning": "Estude uma vez o núcleo comum (~75% dos 3 editais) e acompanhe seu desempenho, pesos reais da Cesgranrio e tópicos exclusivos separados para BNB, Banco do Brasil e Caixa.",
+    "bridgeTargets": []
+  },
+  "exam": {
+    "board": "Fundação Cesgranrio",
+    "category": "pre_edital_carreira",
+    "categoryLabel": "Pré-Edital · Carreiras Bancárias",
+    "notice": "Matriz integrada BNB (Analista Bancário) · BB (Escriturário) · Caixa (Técnico Bancário)",
+    "totalQuestions": 60,
+    "alternatives": 5,
+    "pointsPerQuestion": 1,
+    "totalPoints": 100,
+    "minimumTotalPoints": 50,
+    "minimumPerSubjectPoint": 0,
+    "durationHours": 4,
+    "examDate": null,
+    "examTime": "Simulado calibrado pelo banco alvo selecionado"
+  },
+  "layers": [
+    {
+      "id": "base",
+      "order": 1,
+      "name": "Camada 1 · Núcleo Comum dos 3 Bancos",
+      "description": "Língua Portuguesa, Matemática Financeira/RLM e Conhecimentos Bancários essenciais — aproveitados no BNB, BB e Caixa.",
+      "unlockThreshold": 0.65,
+      "subjects": [
+        "Língua Portuguesa",
+        "Matemática Financeira e RLM",
+        "Conhecimentos Bancários"
+      ]
+    },
+    {
+      "id": "nucleo",
+      "order": 2,
+      "name": "Camada 2 · Vendas, TI e Mercado Financeiro",
+      "description": "Atendimento, Vendas e Ética Bancária, Tecnologia da Informação e Atualidades/Inglês conforme o alvo.",
+      "unlockThreshold": 0.65,
+      "subjects": [
+        "Atendimento, Vendas e Ética Bancária",
+        "Tecnologia da Informação e Comunicação",
+        "Atualidades do Mercado Financeiro",
+        "Língua Inglesa"
+      ]
+    },
+    {
+      "id": "banca",
+      "order": 3,
+      "name": "Camada 3 · Exclusivos & Pegadinhas Cesgranrio",
+      "description": "FNE/Crediamigo (BNB), FGTS/Habitação (Caixa), cálculos de Taxas/Price/SAC e armadilhas clássicas da Cesgranrio.",
+      "unlockThreshold": 0.75,
+      "subjects": [
+        "Conhecimentos Bancários",
+        "Matemática Financeira e RLM",
+        "Atendimento, Vendas e Ética Bancária"
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "id": "bnb",
+      "name": "🎯 Banco do Nordeste (BNB · Analista Bancário)",
+      "shortName": "BNB",
+      "vacancies": 0,
+      "subjects": [
+        {
+          "name": "Conhecimentos Bancários",
+          "questions": 40,
+          "points": 80,
+          "pointsPerQuestion": 2,
+          "layer": "base"
+        },
+        {
+          "name": "Língua Portuguesa",
+          "questions": 10,
+          "points": 10,
+          "pointsPerQuestion": 1,
+          "layer": "base"
+        },
+        {
+          "name": "Matemática Financeira e RLM",
+          "questions": 10,
+          "points": 10,
+          "pointsPerQuestion": 1,
+          "layer": "base"
+        }
+      ]
+    },
+    {
+      "id": "bb",
+      "name": "🟡 Banco do Brasil (BB · Escriturário)",
+      "shortName": "BB",
+      "vacancies": 0,
+      "subjects": [
+        {
+          "name": "Atendimento, Vendas e Ética Bancária",
+          "questions": 15,
+          "points": 22.5,
+          "pointsPerQuestion": 1.5,
+          "layer": "nucleo"
+        },
+        {
+          "name": "Tecnologia da Informação e Comunicação",
+          "questions": 15,
+          "points": 22.5,
+          "pointsPerQuestion": 1.5,
+          "layer": "nucleo"
+        },
+        {
+          "name": "Conhecimentos Bancários",
+          "questions": 10,
+          "points": 15,
+          "pointsPerQuestion": 1.5,
+          "layer": "base"
+        },
+        {
+          "name": "Língua Portuguesa",
+          "questions": 10,
+          "points": 15,
+          "pointsPerQuestion": 1.5,
+          "layer": "base"
+        },
+        {
+          "name": "Matemática Financeira e RLM",
+          "questions": 10,
+          "points": 15,
+          "pointsPerQuestion": 1.5,
+          "layer": "base"
+        },
+        {
+          "name": "Atualidades do Mercado Financeiro",
+          "questions": 5,
+          "points": 5,
+          "pointsPerQuestion": 1,
+          "layer": "nucleo"
+        },
+        {
+          "name": "Língua Inglesa",
+          "questions": 5,
+          "points": 5,
+          "pointsPerQuestion": 1,
+          "layer": "nucleo"
+        }
+      ]
+    },
+    {
+      "id": "cef",
+      "name": "🔵 Caixa Econômica Federal (CEF · Técnico Bancário)",
+      "shortName": "Caixa",
+      "vacancies": 0,
+      "subjects": [
+        {
+          "name": "Conhecimentos Bancários",
+          "questions": 15,
+          "points": 25,
+          "pointsPerQuestion": 1.67,
+          "layer": "base"
+        },
+        {
+          "name": "Tecnologia da Informação e Comunicação",
+          "questions": 15,
+          "points": 25,
+          "pointsPerQuestion": 1.67,
+          "layer": "nucleo"
+        },
+        {
+          "name": "Matemática Financeira e RLM",
+          "questions": 10,
+          "points": 16.6,
+          "pointsPerQuestion": 1.66,
+          "layer": "base"
+        },
+        {
+          "name": "Atendimento, Vendas e Ética Bancária",
+          "questions": 10,
+          "points": 16.7,
+          "pointsPerQuestion": 1.67,
+          "layer": "nucleo"
+        },
+        {
+          "name": "Língua Portuguesa",
+          "questions": 5,
+          "points": 8.35,
+          "pointsPerQuestion": 1.67,
+          "layer": "base"
+        },
+        {
+          "name": "Língua Inglesa",
+          "questions": 5,
+          "points": 8.35,
+          "pointsPerQuestion": 1.67,
+          "layer": "nucleo"
+        }
+      ]
+    },
+    {
+      "id": "nucleo-bancario",
+      "name": "🏦 Núcleo Comum (Cai nos 3 Bancos)",
+      "shortName": "Comum 3x",
+      "vacancies": 0,
+      "subjects": [
+        {
+          "name": "Conhecimentos Bancários",
+          "questions": 20,
+          "points": 50,
+          "pointsPerQuestion": 2.5,
+          "layer": "base"
+        },
+        {
+          "name": "Língua Portuguesa",
+          "questions": 10,
+          "points": 25,
+          "pointsPerQuestion": 2.5,
+          "layer": "base"
+        },
+        {
+          "name": "Matemática Financeira e RLM",
+          "questions": 10,
+          "points": 25,
+          "pointsPerQuestion": 2.5,
+          "layer": "base"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "bcb",
+      "type": "official_reference",
+      "title": "Banco Central do Brasil — Sistema Financeiro Nacional e PIX",
+      "url": "https://www.bcb.gov.br/",
+      "status": "current"
+    },
+    {
+      "id": "lei4595",
+      "type": "federal_statute",
+      "title": "Lei nº 4.595/1964 — Reforma Bancária e SFN",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l4595.htm",
+      "status": "current"
+    },
+    {
+      "id": "lei9613",
+      "type": "federal_statute",
+      "title": "Lei nº 9.613/1998 — Prevenção à Lavagem de Dinheiro",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9613.htm",
+      "status": "current"
+    },
+    {
+      "id": "lei7827",
+      "type": "federal_statute",
+      "title": "Lei nº 7.827/1989 — FNE (Fundo Constitucional do Nordeste)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l7827.htm",
+      "status": "current"
+    },
+    {
+      "id": "lei8036",
+      "type": "federal_statute",
+      "title": "Lei nº 8.036/1990 — FGTS (Caixa Econômica Federal)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm",
+      "status": "current"
+    }
+  ],
+  "boardIntelligence": {
+    "boardName": "Fundação Cesgranrio",
+    "analyzedProfile": "Provas recentes de BNB (2024), Banco do Brasil (2023) e Caixa Econômica Federal (2024)",
+    "researchSummary": "A Cesgranrio aplicou os três últimos grandes editais bancários com padrão bem definido: situações-problema reais de agência bancária, foco intenso em SFN/CMN/BACEN, Lavagem de Dinheiro, Open Finance/PIX, garantias e Matemática Financeira aplicada. No BNB, Conhecimentos Bancários (incluindo FNE e Crediamigo) vale 80% da prova; no BB, Vendas + TI + Bancários dominam; na Caixa, Bancários + TI + Atendimento/FGTS lideram.",
+    "questionStyle": [
+      "Situações-problema contextualizadas com personagens de agência (\"Um cliente procura o gerente...\", \"Determinado analista bancário...\").",
+      "5 alternativas (A–E) bem construídas, evitando \"todas as anteriores\" e cobrando aplicação prática da regra.",
+      "Em Matemática Financeira, cobra cálculos rápidos de juros compostos, taxas equivalentes/nominais, desconto racional/comercial e sistemas SAC vs Price.",
+      "Em Português, foco em interpretação, reescrita sem perda de sentido, crase, concordância e emprego de pronomes/conectivos."
+    ],
+    "scoringLeverage": "No BNB, 80% da nota está em Conhecimentos Bancários (cada questão vale 2x mais que Português/Matemática). Já no BB e na Caixa, Conhecimentos Bancários + TI + Vendas/Atendimento concentram ~70% dos pontos.",
+    "commonTraps": [
+      {
+        "subject": "Conhecimentos Bancários",
+        "trap": "Trocar competências normativas do CMN (órgão normativo máximo) pelas funções executivas/fiscalizadoras do Banco Central (BACEN)."
+      },
+      {
+        "subject": "Conhecimentos Bancários",
+        "trap": "Confundir fases da Lavagem de Dinheiro (Colocação -> Ocultação -> Integração) ou errar competência do COAF."
+      },
+      {
+        "subject": "BNB Exclusivo (FNE)",
+        "trap": "Achar que o FNE financia apenas grandes empresas — a Lei nº 7.827/1989 prioriza mini/pequenos produtores, microempresas e o semiárido nordestino."
+      },
+      {
+        "subject": "Caixa Exclusivo (FGTS/Habitação)",
+        "trap": "Confundir o papel da Caixa como Agente Operador do FGTS com o do Conselho Curador do FGTS."
+      },
+      {
+        "subject": "Matemática Financeira",
+        "trap": "Calcular taxa equivalente composta multiplicando a taxa mensal por 12 (isso vale só para juro simples ou taxa nominal)."
+      }
+    ],
+    "topicIntelligence": {
+      "bank-sfn-estrutura": {
+        "incidencePct": 96,
+        "yieldTier": "core",
+        "boardPattern": "CMN x BACEN x CVM x Bancos Comerciais/Múltiplos/Desenvolvimento em casos práticos.",
+        "classicTrap": "Atribuir emissão de moeda ou fiscalização bancária ao CMN em vez do BACEN."
+      },
+      "bank-produtos-garantias": {
+        "incidencePct": 92,
+        "yieldTier": "core",
+        "boardPattern": "CDB/RDB, LCI/LCA, Debêntures, FGC, aval vs fiança e alienação fiduciária.",
+        "classicTrap": "Dizer que debênture ou fundo de investimento tem cobertura do FGC."
+      },
+      "bank-lavagem-compliance": {
+        "incidencePct": 90,
+        "yieldTier": "core",
+        "boardPattern": "Etapas da lavagem (colocação, ocultação, integração), COAF e comunicações obrigatórias.",
+        "classicTrap": "Trocar ocultação (camadas/dificultar rastreio) por integração (reinserção formal)."
+      },
+      "bank-pix-open-cambio": {
+        "incidencePct": 88,
+        "yieldTier": "core",
+        "boardPattern": "PIX, Open Finance, Copom/Selic, câmbio e instrumentos de política monetária.",
+        "classicTrap": "Inverter efeito de aumento da taxa Selic ou do compulsório sobre a liquidez."
+      },
+      "bank-bnb-fne-microcredito": {
+        "incidencePct": 95,
+        "yieldTier": "core",
+        "boardPattern": "Exclusivo BNB: FNE (Lei 7.827/89), Crediamigo, Agroamigo, semiárido e desenvolvimento regional.",
+        "classicTrap": "Desviar a prioridade legal do FNE para grandes conglomerados fora do Nordeste/Norte de MG e ES."
+      },
+      "bank-cef-fgts-habitacao": {
+        "incidencePct": 90,
+        "yieldTier": "core",
+        "boardPattern": "Exclusivo Caixa: FGTS (Lei 8.036/90), PIS, Agente Operador e financiamento habitacional.",
+        "classicTrap": "Confundir Agente Operador (Caixa) com Conselho Curador (normativo)."
+      },
+      "bank-vendas-atendimento": {
+        "incidencePct": 92,
+        "yieldTier": "core",
+        "boardPattern": "Etapas da venda consultiva, cross-selling vs up-selling, CDC bancário e atendimento omnichannel.",
+        "classicTrap": "Confundir venda casada (proibida pelo CDC) com oferta consultiva legítima."
+      },
+      "bank-pt-cesgranrio": {
+        "incidencePct": 90,
+        "yieldTier": "core",
+        "boardPattern": "Interpretação, coesão, crase, concordância e colocação pronominal padrão Cesgranrio.",
+        "classicTrap": "Usar próclise após pausa/vírgula ou ênclise após palavra atrativa."
+      },
+      "bank-matfin-juros-sistemas": {
+        "incidencePct": 92,
+        "yieldTier": "core",
+        "boardPattern": "Juros simples vs compostos, taxas equivalentes/nominais/efetivas, SAC vs Price e desconto.",
+        "classicTrap": "Achar que na Tabela SAC as prestações são constantes (na SAC a amortização é constante; na Price a prestação é constante)."
+      },
+      "bank-ti-seguranca-dados": {
+        "incidencePct": 86,
+        "yieldTier": "high",
+        "boardPattern": "Segurança da informação, phishing/ransomware, nuvem, bancos de dados e LGPD.",
+        "classicTrap": "Confundir engenharia social com falha de criptografia."
+      },
+      "bank-atualidades-mercado": {
+        "incidencePct": 84,
+        "yieldTier": "high",
+        "boardPattern": "Open Finance, Drex (Real Digital), ESG bancário, fintechs e transformação digital.",
+        "classicTrap": "Tratar criptoativos voláteis privados como moeda de curso forçado."
+      },
+      "bank-ingles-instrumental": {
+        "incidencePct": 82,
+        "yieldTier": "high",
+        "boardPattern": "Leitura e interpretação de textos financeiros/corporativos em inglês.",
+        "classicTrap": "Falsos cognatos (actually, pretend, realize, policy)."
+      }
+    }
+  }
+}

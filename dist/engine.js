@@ -882,6 +882,77 @@
     };
   }
 
+  function computeMultiTargetComparison(manifest, taxonomy, bank, productState, fullState, activeRoleId = '') {
+    const roles = (manifest?.roles || []).filter(r => r.id !== 'nucleo-bancario');
+    const topics = taxonomy?.questionTopics || [];
+    return roles.map(role => {
+      const totalPoints = role.subjects.reduce((s, sub) => s + (Number(sub.points) || Number(sub.questions) || 1), 0) || 1;
+      const rolePool = bank.filter(q => !q.roles?.length || q.roles.includes(role.id));
+      let weightedReady = 0;
+      let weightedScoreSum = 0;
+      let attemptedWeight = 0;
+
+      for (const sub of role.subjects) {
+        const subWeight = Number(sub.points) || Number(sub.questions) || 1;
+        const subItems = rolePool.filter(q => q.subject === sub.name);
+        let attempts = 0, correct = 0;
+        for (const q of subItems) {
+          const rec = productState?.records?.[q.id];
+          if (rec) {
+            attempts += rec.attempts || 0;
+            correct += rec.correct || 0;
+          } else if (q.canonicalTopicId && fullState?.canonical?.[q.canonicalTopicId]?.attempts) {
+            const c = fullState.canonical[q.canonicalTopicId];
+            attempts += c.attempts || 0;
+            correct += c.correct || 0;
+          }
+        }
+        const acc = attempts ? correct / attempts : null;
+        if (acc !== null) {
+          weightedReady += subWeight * Math.min(1, acc / 0.8);
+          weightedScoreSum += subWeight * acc;
+          attemptedWeight += subWeight;
+        }
+      }
+
+      const roleTopics = topics.filter(t => {
+        const tItems = rolePool.filter(q => (q.topicId || q.topic) === t.id);
+        return tItems.length > 0;
+      });
+      let commonTotal = 0, commonDone = 0, exclTotal = 0, exclDone = 0;
+      for (const t of roleTopics) {
+        const items = rolePool.filter(q => (q.topicId || q.topic) === t.id);
+        const m = topicMastery(productState?.records || {}, items, fullState?.canonical || {});
+        const isExcl = t.coverageTag && t.coverageTag !== 'common';
+        if (isExcl) {
+          exclTotal++;
+          if (m.level === 'consolidated' || m.level === 'blindado') exclDone++;
+        } else {
+          commonTotal++;
+          if (m.level === 'consolidated' || m.level === 'blindado') commonDone++;
+        }
+      }
+
+      const topSub = [...role.subjects].sort((a, b) => (b.points || 0) - (a.points || 0))[0];
+      return {
+        id: role.id,
+        name: role.shortName || role.name,
+        fullName: role.name,
+        totalQuestions: role.subjects.reduce((s, x) => s + (x.questions || 0), 0),
+        totalPoints: Number(totalPoints.toFixed(1)),
+        readinessPct: Math.round((weightedReady / totalPoints) * 100),
+        estimatedPct: attemptedWeight ? Math.round((weightedScoreSum / attemptedWeight) * 100) : null,
+        bankCount: rolePool.length,
+        commonTotal,
+        commonDone,
+        exclTotal,
+        exclDone,
+        topSubject: topSub ? `${topSub.name} (${topSub.points} pts)` : '',
+        isActive: role.id === activeRoleId
+      };
+    });
+  }
+
   return {
     STORAGE_KEY,
     DEFAULT_DAILY_GOAL,
@@ -907,6 +978,7 @@
     scoreOfficialMock,
     computePostEditalBridge,
     computeStrategicRadar,
+    computeMultiTargetComparison,
     reviewQueue,
     ACHIEVEMENTS,
     achievementContext,

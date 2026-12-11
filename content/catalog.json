@@ -3,16 +3,16 @@
   "defaultProductId": "gcm-parnaiba-2026",
   "products": [
     {
-      "id": "pre-edital-seguranca-gcm",
+      "id": "carreiras-bancarias-2026",
       "mode": "pre_edital",
-      "area": "seguranca_publica",
-      "badge": "Pré-Edital · Carreira",
-      "title": "Segurança Pública & Guardas Municipais",
-      "subtitle": "Base sólida em 3 camadas antes do edital sair, com revisão espaçada de longo prazo e transição automática para editais da área.",
-      "boardLabel": "Multibancas (IGEDUC · IBFC · FGV · Cebraspe)",
-      "accent": "#1677ff",
-      "basePath": "/content/pre-edital-seguranca-gcm",
-      "bridgeTargets": ["gcm-parnaiba-2026"]
+      "area": "carreiras_bancarias",
+      "badge": "Pré-Edital · Bancos",
+      "title": "Carreiras Bancárias · BNB · BB · Caixa",
+      "subtitle": "Núcleo comum compartilhado + desempenho, pesos Cesgranrio e tópicos exclusivos separados para BNB, Banco do Brasil e Caixa.",
+      "boardLabel": "Fundação Cesgranrio · 3 Bancos",
+      "accent": "#2563eb",
+      "basePath": "/content/carreiras-bancarias-2026",
+      "bridgeTargets": []
     },
     {
       "id": "gcm-parnaiba-2026",
@@ -22,9 +22,8 @@
       "title": "GCM Parnaíba (PI) · Edital 001/2026",
       "subtitle": "Rota cirúrgica pela matriz oficial do Instituto IGEDUC (60 questões, 100 pontos com pesos reais, 25 vagas + 75 CR).",
       "boardLabel": "Instituto IGEDUC · Prova 11/04/2027",
-      "accent": "#0d47a1",
-      "basePath": "/content/gcm-parnaiba-2026",
-      "preEditalSource": "pre-edital-seguranca-gcm"
+      "accent": "#0f766e",
+      "basePath": "/content/gcm-parnaiba-2026"
     }
   ]
 }

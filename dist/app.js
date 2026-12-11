@@ -146,15 +146,17 @@
       const art = document.createElement('div');
       art.className = 'card-art';
       art.setAttribute('aria-hidden', 'true');
-      art.textContent = entry.mode === 'pre_edital' ? '🛡️' : '🚨';
+      art.textContent = entry.id.includes('bancarias') ? '🏦' : entry.mode === 'pre_edital' ? '🛡️' : '🚨';
       topRow.append(badge, art);
 
       const h3 = document.createElement('h3');
       h3.textContent = entry.title;
       const p = document.createElement('p');
-      p.textContent = entry.mode === 'pre_edital'
-        ? 'Base contínua em 3 camadas · Evolução de longo prazo'
-        : '480 questões IGEDUC · Pesos reais + Simulado 100 pts';
+      p.textContent = entry.id.includes('bancarias')
+        ? 'Núcleo comum (BNB · BB · Caixa) + desempenho separado por banco'
+        : entry.mode === 'pre_edital'
+          ? 'Base contínua em 3 camadas · Evolução de longo prazo'
+          : '480 questões IGEDUC · Pesos reais + Simulado 100 pts';
       top.append(topRow, h3, p);
 
       const foot = document.createElement('div');
@@ -162,7 +164,7 @@
       const cta = document.createElement('button');
       cta.type = 'button';
       cta.className = 'hero-cta';
-      cta.innerHTML = `<span>${ps.activeSession ? '⏯️ Continuar' : entry.mode === 'pre_edital' ? '🛡️ Jogar Pré-Edital' : '⚡ Jogar Edital'}</span><span class="cta-arrow" aria-hidden="true">→</span>`;
+      cta.innerHTML = `<span>${ps.activeSession ? '⏯️ Continuar' : entry.mode === 'pre_edital' ? '🏦 Jogar Pré-Edital' : '⚡ Jogar Edital'}</span><span class="cta-arrow" aria-hidden="true">→</span>`;
       const meta = document.createElement('span');
       meta.className = 'card-meta';
       meta.textContent = `${entry.boardLabel} · ${ps.done ? `${ps.done} resp. · ${acc}` : '1 clique para começar'}`;
@@ -312,6 +314,32 @@
     }
 
     const radar = E.computeStrategicRadar(manifest, taxonomy, bank, ps, state, ps.role || manifest.roles[0]?.id);
+    const hasMultiBank = (manifest.roles || []).length > 1;
+    if ($('#multiBankPanel')) {
+      $('#multiBankPanel').hidden = !hasMultiBank;
+      if (hasMultiBank) {
+        const comp = E.computeMultiTargetComparison(manifest, taxonomy, bank, ps, state, ps.role || manifest.roles[0]?.id);
+        $('#multiBankGrid').replaceChildren(...comp.map(item => {
+          const card = document.createElement('button');
+          card.type = 'button';
+          card.className = `bank-card${item.isActive ? ' active' : ''}`;
+          card.innerHTML = `<div class="bank-card-head"><b>${item.name}</b><span class="tag">${item.readinessPct}% pronto</span></div>` +
+            `<div class="meter"><i style="width:${item.readinessPct}%"></i></div>` +
+            `<small>${item.estimatedPct !== null ? `Acerto ponderado: ${item.estimatedPct}% · ` : ''}${item.totalQuestions}q · ${item.bankCount} no banco</small>` +
+            `<small>Comum: ${item.commonDone}/${item.commonTotal}${item.exclTotal ? ` · Exclusivo: ${item.exclDone}/${item.exclTotal}` : ''}</small>` +
+            (item.topSubject ? `<small><b>Maior peso:</b> ${item.topSubject}</small>` : '');
+          card.addEventListener('click', () => {
+            sfx()?.click();
+            ps.role = item.id;
+            save();
+            renderStudyHub();
+            toast(`Alvo alterado para ${item.name}`);
+          });
+          return card;
+        }));
+      }
+    }
+
     const hasRadar = Boolean(radar.topTopics?.length && (radar.scoringLeverage || radar.researchSummary));
     $('#radarPanel').hidden = !hasRadar;
     if (hasRadar) {
@@ -468,6 +496,22 @@
     $('#progress').style.width = session.minutes ? `${Math.min(100, (sessionMs / (session.minutes * 60000)) * 100)}%` : `${(at / queue.length) * 100}%`;
     $('#qsubject').textContent = q.subject;
     $('#qtopic').textContent = q.topic;
+    if ($('#qcoverage')) {
+      const covLabels = {
+        common: '🟢 Cai nos 3 Bancos',
+        bnb: '🟠 Exclusivo BNB',
+        cef: '🔵 Exclusivo Caixa',
+        bb: '🟡 Foco BB',
+        bb_cef: '🟣 BB + Caixa'
+      };
+      if (q.coverageTag && covLabels[q.coverageTag]) {
+        $('#qcoverage').hidden = false;
+        $('#qcoverage').className = `tag ${q.coverageTag}`;
+        $('#qcoverage').textContent = covLabels[q.coverageTag];
+      } else {
+        $('#qcoverage').hidden = true;
+      }
+    }
     $('#inlineTheoryCard').hidden = true;
     const tMeta = taxonomy?.questionTopics?.find(t => t.id === q.topicId || t.canonicalTopicId === q.canonicalTopicId);
     $('#inlineTheoryCard').innerHTML = renderTheoryCardContent(tMeta);
@@ -1255,7 +1299,7 @@
   $('#routineDays').addEventListener('change', () => { pState().routine.daysPerWeek = Number($('#routineDays').value); save(); });
 
   $('#toggleFilters').addEventListener('click', () => { $('#customize').hidden = !$('#customize').hidden; });
-  $('#role').addEventListener('change', () => { pState().role = $('#role').value; save(); renderSubjects(); renderReviewCount(); });
+  $('#role').addEventListener('change', () => { pState().role = $('#role').value; save(); renderStudyHub(); renderReviewCount(); });
   $('#subject').addEventListener('change', renderTopics);
   $('#mode').addEventListener('change', () => { $('#customCountField').hidden = $('#mode').value !== 'custom'; });
   $('#clear').addEventListener('click', () => { $('#subject').value = ''; renderTopics(); $('#topic').value = ''; $('#difficulty').value = ''; if ($('#strategicFocus')) $('#strategicFocus').value = ''; });

@@ -1,17 +1,22 @@
 const assert = require('node:assert/strict');
 const E = require('../dist/engine.js');
-const preManifest = require('../content/pre-edital-seguranca-gcm/banco-manifesto.json');
-const preBank = require('../content/pre-edital-seguranca-gcm/questions.json').questions.filter(q => q.status === 'approved');
+const bankManifest = require('../content/carreiras-bancarias-2026/banco-manifesto.json');
+const bankTax = require('../content/carreiras-bancarias-2026/taxonomia.json');
+const bankPool = require('../content/carreiras-bancarias-2026/questions.json').questions.filter(q => q.status === 'approved');
 const phbManifest = require('../content/gcm-parnaiba-2026/banco-manifesto.json');
 const phbTax = require('../content/gcm-parnaiba-2026/taxonomia.json');
 const phbBank = require('../content/gcm-parnaiba-2026/questions.json').questions.filter(q => q.status === 'approved');
 
 const now = Date.now();
 
-// 1. Official Mock (60 questions exact matrix) for both products
-const preMock = E.buildOfficialMock(preBank, preManifest, 'gcm-geral');
-assert.equal(preMock.length, 60, 'Pré-Edital monta simulado integrador de 60 questões');
-assert.equal(new Set(preMock.map(q => q.id)).size, 60, 'sem duplicatas no simulado Pré-Edital');
+// 1. Official Mock (60 questions exact matrix) for BNB, BB, Caixa and GCM Parnaíba
+const bnbMock = E.buildOfficialMock(bankPool, bankManifest, 'bnb');
+assert.equal(bnbMock.length, 60, 'BNB monta simulado de 60 questões');
+assert.equal(new Set(bnbMock.map(q => q.id)).size, 60, 'sem duplicatas no simulado BNB');
+const bbMock = E.buildOfficialMock(bankPool, bankManifest, 'bb');
+assert.equal(bbMock.length, 70, 'Banco do Brasil monta simulado de 70 questões');
+const cefMock = E.buildOfficialMock(bankPool, bankManifest, 'cef');
+assert.equal(cefMock.length, 60, 'Caixa monta simulado de 60 questões');
 
 const phbMock = E.buildOfficialMock(phbBank, phbManifest, 'gcm-parnaiba');
 assert.equal(phbMock.length, 60, 'GCM Parnaíba monta simulado oficial de 60 questões');
@@ -50,23 +55,33 @@ assert.equal(rec.retired, true, 'blinda questão após ciclo completo de longo p
 
 // 4. Pre-Edital 3-layer queue + 30% review cap
 const psPre = E.freshProductState();
-for (const q of preBank.slice(0, 12)) {
+for (const q of bankPool.filter(x => x.roles.includes('bnb')).slice(0, 12)) {
   psPre.records[q.id] = { attempts: 1, correct: 0, wrong: 1, lastOutcome: 'wrong', lastAt: now - 20 * 3600000, dueAt: now - 1000 };
 }
-const preQueue = E.buildPreEditalQueue(preBank, psPre, E.freshState(), preManifest, 'gcm-geral', 20, now);
+const preQueue = E.buildPreEditalQueue(bankPool, psPre, E.freshState(), bankManifest, 'bnb', 20, now);
 assert.equal(preQueue.length, 20);
 const reviewCountInQueue = preQueue.filter(q => psPre.records[q.id]).length;
 assert(reviewCountInQueue <= 6, `revisões limitadas a 30% da sessão (${reviewCountInQueue})`);
 
-// 5. Pre -> Pos-Edital Bridge (canonical topic mastery transfers!)
+// 5. Multi-Target Banking Comparison (BNB vs BB vs Caixa)
+const compState = E.freshState();
+const sfnQ = bankPool.find(q => q.id === 'bank-cb-001');
+const psBank = E.getProductState(compState, 'carreiras-bancarias-2026');
+psBank.records[sfnQ.id] = { attempts: 3, correct: 3, wrong: 0, lastOutcome: 'easy', intervalDays: 15, lastAt: now };
+E.updateCanonicalRecord(compState, sfnQ, true, 'easy', now);
+const comp = E.computeMultiTargetComparison(bankManifest, bankTax, bankPool, psBank, compState, 'bnb');
+assert.equal(comp.length, 3, 'comparativo lista BNB, BB e Caixa');
+assert(comp.find(c => c.id === 'bnb').readinessPct > comp.find(c => c.id === 'bb').readinessPct, 'peso de Conhecimentos Bancários no BNB reflete prontidão distinta do BB');
+
+// 5b. Pre -> Pos-Edital Bridge (canonical topic mastery transfers!)
 const stateWithCanonical = E.freshState();
-const ptQ = preBank.find(q => q.canonicalTopicId === 'pt-crase');
+const ptQ = phbBank.find(q => q.canonicalTopicId === 'pt-crase');
 for (let i = 0; i < 3; i++) {
   E.updateCanonicalRecord(stateWithCanonical, ptQ, true, 'easy', now + i * 1000);
 }
 const bridge = E.computePostEditalBridge(stateWithCanonical, phbManifest, phbTax, phbBank, 'gcm-parnaiba');
-assert(bridge.dominated.some(d => d.canonicalTopicId === 'pt-crase'), 'domínio de crase no Pré-Edital transfere para GCM Parnaíba');
-assert(bridge.readinessPct > 0, 'prontidão estimada é maior que 0% após estudo Pré-Edital');
+assert(bridge.dominated.some(d => d.canonicalTopicId === 'pt-crase'), 'domínio de crase transfere no bridge');
+assert(bridge.readinessPct > 0, 'prontidão estimada é maior que 0%');
 assert(bridge.newLocal.some(n => n.subject === 'Legislação Municipal'), 'tópicos locais inéditos aparecem como pendentes');
 
 // 6. Non-destructive cloud merge
