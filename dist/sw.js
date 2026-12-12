@@ -1,4 +1,4 @@
-const CACHE = 'turboquest-v28-pause-countdown';
+const CACHE = 'turboquest-v29-bottom-nav';
 const CORE = ['/', '/engine.js', '/sfx.js', '/app.js', '/manifest.webmanifest', '/assets/bg-arcade-hub.jpg', '/assets/bg-gcm-parnaiba.jpg', '/assets/bg-quiz-arena.jpg'];
 self.addEventListener('install', event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(CORE)).then(() => self.skipWaiting())));
 self.addEventListener('activate', event => event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key !== CACHE).map(key => caches.delete(key)))).then(() => self.clients.claim())));

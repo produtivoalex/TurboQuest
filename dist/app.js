@@ -69,10 +69,20 @@
     applyBgUrl(bgSceneFor(viewId));
   }
 
+  function syncBottomNav(id) {
+    const nav = $('#bottomNav');
+    if (!nav) return;
+    const hideNav = id === 'quiz' || id === 'mockView';
+    nav.hidden = hideNav;
+    const activeTab = id === 'profile' ? 'openProfile' : id === 'achievementsView' ? 'openAchievements' : 'navHome';
+    nav.querySelectorAll('.bnav-btn').forEach(btn => btn.classList.toggle('is-active', btn.id === activeTab));
+  }
+
   function show(id) {
     document.querySelectorAll('.view').forEach(el => el.classList.remove('active'));
     $(`#${id}`).classList.add('active');
     syncBgScene(id);
+    syncBottomNav(id);
     scrollTo(0, 0);
   }
 
@@ -214,6 +224,17 @@
     if ($('#available')) $('#available').textContent = bank.length || '—';
     if ($('#answered')) $('#answered').textContent = ps.done;
     if ($('#accuracy')) $('#accuracy').textContent = ps.done ? `${Math.round((ps.correct / ps.done) * 100)}%` : '—';
+
+    const activeEntry = catalog.products.find(p => p.id === (activeProductId || catalog.defaultProductId)) || catalog.products[0];
+    if (activeEntry) {
+      const aps = E.getProductState(state, activeEntry.id);
+      if ($('#continueMissionIcon')) $('#continueMissionIcon').textContent = activeEntry.id.includes('bancarias') ? '🏦' : activeEntry.mode === 'pre_edital' ? '🛡️' : '🚨';
+      if ($('#continueMissionSub')) {
+        $('#continueMissionSub').textContent = aps.activeSession
+          ? `${activeEntry.title} · ⏯️ Pausada`
+          : `${activeEntry.title} · ${aps.done ? `${aps.done} feitas` : 'Pronta para jogar'}`;
+      }
+    }
   }
 
   function renderProductDetails() {
@@ -1226,13 +1247,14 @@
         const m = bundle?.manifest;
         if (!m) continue;
         const row = document.createElement('div');
-        row.className = 'subject-row';
+        row.className = 'countdown-tile';
+        const ico = entry.id.includes('bancarias') ? '🏦' : '🚨';
         if (m.exam?.examDate) {
           const daysLeft = Math.max(0, Math.ceil((new Date(`${m.exam.examDate}T08:00:00`).getTime() - Date.now()) / 86400000));
           const dtBr = new Date(`${m.exam.examDate}T08:00:00`).toLocaleDateString('pt-BR');
-          row.innerHTML = `<div class="layer-head"><strong>${m.title}</strong><span class="urgency-pill">${daysLeft > 0 ? `⏳ Faltam ${daysLeft} dias` : '🔥 Prova hoje!'}</span></div><small>Prova prevista: ${dtBr} · Banca ${m.exam.board}</small>`;
+          row.innerHTML = `<div><b>${ico} ${m.title}</b><small>${dtBr} · ${m.exam.board}</small></div><span class="countdown-badge">${daysLeft > 0 ? `⏳ ${daysLeft}d` : '🔥 Hoje!'}</span>`;
         } else {
-          row.innerHTML = `<div class="layer-head"><strong>${m.title}</strong><span class="tag">Pré-Edital · Sem data fixa</span></div><small>Banca ${m.exam?.board || 'em preparação'} · Foco em base contínua</small>`;
+          row.innerHTML = `<div><b>${ico} ${m.title}</b><small>${m.exam?.board || 'Pré-Edital'}</small></div><span class="tag">Pré-Edital</span>`;
         }
         countdownCards.push(row);
       }
@@ -1322,25 +1344,31 @@
     const ctx = E.achievementContext(state);
     const hud = computePlayerHud();
     const unlockedCount = E.ACHIEVEMENTS.filter(a => awards[a.id]).length;
+    const achPct = Math.round((unlockedCount / Math.max(1, E.ACHIEVEMENTS.length)) * 100);
     if ($('#achievementsSummary')) {
-      $('#achievementsSummary').innerHTML = `<strong>Nível ${hud.level} · ${hud.totalXp} XP · ${unlockedCount}/${E.ACHIEVEMENTS.length} medalhas desbloqueadas</strong><br><small>Ofensiva atual: ${ctx.streak} dia(s) · Melhor combo: ${ctx.bestCombo}x · Simulados: ${ctx.mockCount}</small>`;
+      $('#achievementsSummary').textContent = `🏆 ${unlockedCount} / ${E.ACHIEVEMENTS.length} · Nv.${hud.level}`;
+    }
+    if ($('#achievementBar')) {
+      $('#achievementBar').style.width = `${achPct}%`;
     }
     if ($('#achievementGrid')) {
       $('#achievementGrid').replaceChildren(...E.ACHIEVEMENTS.map(a => {
         const card = document.createElement('div');
-        card.className = `achievement${awards[a.id] ? '' : ' locked'}`;
+        const unlocked = Boolean(awards[a.id]);
+        card.className = `achievement${unlocked ? '' : ' locked'}`;
         const cur = Math.min(a.target, a.value(ctx));
-        card.innerHTML = `<div class="icon">${a.icon}</div><strong>${a.title}</strong><small>${a.desc || ''}</small><small style="display:block;margin-top:4px;color:${awards[a.id] ? '#6ee7b7' : '#94a3b8'}">${awards[a.id] ? '✓ Conquistada (+30 XP)' : `${cur}/${a.target}`}</small>`;
+        const pct = Math.round((cur / Math.max(1, a.target)) * 100);
+        card.innerHTML = `<div class="icon">${a.icon}</div><strong>${a.title}</strong><small>${unlocked ? '✓ +30 XP' : `${cur}/${a.target}`}</small><div class="ach-bar"><i style="width:${unlocked ? 100 : pct}%"></i></div>`;
         return card;
       }));
     }
     const nextAward = E.ACHIEVEMENTS.find(a => !awards[a.id]);
     if ($('#achievementProgress')) {
-      $('#achievementProgress').textContent = nextAward ? `Próxima medalha: ${nextAward.title} (${Math.min(nextAward.target, nextAward.value(ctx))}/${nextAward.target})` : '🏆 Todas as 24 medalhas desbloqueadas!';
+      $('#achievementProgress').textContent = nextAward ? `Próxima: ${nextAward.icon} ${nextAward.title} (${Math.min(nextAward.target, nextAward.value(ctx))}/${nextAward.target})` : '🏆 Todas desbloqueadas!';
     }
     const savedPin = localStorage.getItem('tq-sync-pin') || '';
     if ($('#syncPinInput') && savedPin && !$('#syncPinInput').value) $('#syncPinInput').value = savedPin;
-    $('#footerStatus').textContent = savedPin ? `TurboQuest · ID de sincronização ${savedPin}` : 'TurboQuest · progresso salvo neste dispositivo';
+    $('#footerStatus').textContent = savedPin ? `⚡ TurboQuest · ID ${savedPin}` : '⚡ TurboQuest';
   }
 
   async function syncWithFourDigitPin(pinRaw) {
@@ -1479,6 +1507,12 @@
   }
 
   $('#logoHome').addEventListener('click', () => { sfx()?.click(); if (session) pause(); show('home'); });
+  if ($('#navHome')) $('#navHome').addEventListener('click', () => { sfx()?.click(); if (session) pause(); show('home'); });
+  if ($('#continueMissionBtn')) $('#continueMissionBtn').addEventListener('click', () => {
+    sfx()?.click();
+    const targetId = activeProductId || catalog?.defaultProductId;
+    if (targetId) selectProduct(targetId, true);
+  });
   $('#openProduct').addEventListener('click', () => { renderProductDetails(); show('product'); });
   $('#productBack').addEventListener('click', () => show('study'));
   $('#productStart').addEventListener('click', () => show('study'));
@@ -1596,6 +1630,6 @@
     .catch(() => toast('Não foi possível carregar o catálogo de estudos.'));
 
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-11-views').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-11-bottomnav').then(r => r.update()).catch(() => {});
   }
 })();
