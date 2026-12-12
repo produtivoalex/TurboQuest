@@ -211,8 +211,12 @@
     .metric.is-amber .metric-ico{background:rgba(245,158,11,0.16);border-color:rgba(251,191,36,0.35)}
     .metric b{display:block;font-size:21px;letter-spacing:-.04em;color:#fff;line-height:1.1}.metric small{color:var(--soft);font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
     .countdown-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
-    .countdown-tile{background:linear-gradient(135deg,rgba(19,28,49,0.94),rgba(23,37,84,0.88));border:1px solid rgba(96,165,250,0.32);border-radius:16px;padding:13px 15px;display:flex;justify-content:space-between;align-items:center;gap:10px}
-    .countdown-tile b{display:block;font-size:14px;color:#fff}.countdown-tile small{color:#94a3b8;font-size:12px}
+    .countdown-tile{background:linear-gradient(135deg,rgba(19,28,49,0.94),rgba(23,37,84,0.88));border:1px solid rgba(96,165,250,0.32);border-radius:16px;padding:12px 14px}
+    .countdown-tile summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:10px}
+    .countdown-tile summary::-webkit-details-marker,.progress-expand summary::-webkit-details-marker{display:none}
+    .countdown-tile b{display:block;font-size:14px;color:#fff}
+    .expand-sub{display:block;color:#94a3b8;font-size:12px;margin-top:8px;padding-top:8px;border-top:1px solid #26334d;line-height:1.45}
+    .progress-expand summary{list-style:none;cursor:pointer}
     .countdown-badge{background:rgba(244,63,94,0.18);border:1px solid rgba(251,113,133,0.4);color:#fda4af;border-radius:999px;padding:5px 10px;font-size:12px;font-weight:850;white-space:nowrap}
     .subject-list{display:grid;gap:9px}.subject-row{background:rgba(19,28,49,0.92);border:1px solid var(--line);border-radius:15px;padding:12px 14px}.subject-row strong{display:block;color:#f8fafc;font-size:13.5px}.subject-row small{color:var(--soft);font-size:12px}.subject-row .meter{margin-top:8px}
     .mastery-pill{display:inline-block;font-size:10px;font-weight:800;padding:3px 8px;border-radius:999px;margin-left:8px;vertical-align:middle}
@@ -254,6 +258,7 @@
     <div class="hud-group">
       <div class="hud-pill streak" id="streakPill" title="Dias seguidos estudando">🔥 <span id="hudStreak">0d</span><span class="streak-risk" id="streakRisk"></span></div>
       <div class="hud-pill xp" title="Nível e XP acumulado">⚡ <span id="hudLevel">Nv.1</span> <span class="hud-xp-bar"><i id="hudXpFill"></i></span> <span id="hudXpText">0 XP</span></div>
+      <button class="hud-btn" id="notifToggle" type="button" aria-label="Notificações inteligentes" title="Notificações inteligentes">🔔</button>
       <button class="hud-btn" id="soundToggle" type="button" aria-label="Ativar ou silenciar sons">🔊</button>
     </div>
   </nav>
@@ -502,19 +507,23 @@
       <div class="metric is-amber"><span class="metric-ico">⏱️</span><div><b id="profileTime">0m</b><small>Tempo</small></div></div>
       <div class="metric"><span class="metric-ico">📦</span><div><b id="profileRemainingTotal">—</b><small>Restam</small></div></div>
     </div>
-    <div class="insight" id="profileInsight"></div>
     <h3 class="section-title">⏳ Provas</h3>
     <div class="countdown-grid" id="progressCountdowns"></div>
     <h3 class="section-title">📚 Restantes</h3>
     <div class="subject-list" id="progressRemaining"></div>
-    <h3 class="section-title">🎯 Erros</h3>
-    <div class="metric-grid" id="errorCauseGrid"></div>
-    <h3 class="section-title">📈 Simulados</h3>
-    <div class="subject-list" id="mockHistoryList"></div>
-    <h3 class="section-title">🗺️ Tópicos</h3>
-    <div class="subject-list" id="studyPath"></div>
-    <h3 class="section-title">📊 Matérias</h3>
-    <div class="subject-list" id="profileSubjects"></div>
+
+    <details class="study-drawer" id="profileDetailsDrawer">
+      <summary>📊 Diagnóstico, Simulados &amp; Matérias</summary>
+      <div class="insight" id="profileInsight"></div>
+      <h3 class="section-title">🎯 Erros</h3>
+      <div class="metric-grid" id="errorCauseGrid"></div>
+      <h3 class="section-title">📈 Simulados</h3>
+      <div class="subject-list" id="mockHistoryList"></div>
+      <h3 class="section-title">🗺️ Tópicos</h3>
+      <div class="subject-list" id="studyPath"></div>
+      <h3 class="section-title">📊 Matérias</h3>
+      <div class="subject-list" id="profileSubjects"></div>
+    </details>
   </section>
 
   <section id="achievementsView" class="view dashboard">

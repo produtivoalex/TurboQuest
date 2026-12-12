@@ -1,7 +1,16 @@
-const CACHE = 'turboquest-v34-multi-mission-fx';
+const CACHE = 'turboquest-v35-smart-notif';
 const CORE = ['/', '/engine.js', '/sfx.js', '/app.js', '/manifest.webmanifest', '/assets/bg-arcade-hub.jpg', '/assets/bg-gcm-parnaiba.jpg', '/assets/bg-quiz-arena.jpg'];
 self.addEventListener('install', event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(CORE)).then(() => self.skipWaiting())));
 self.addEventListener('activate', event => event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key !== CACHE).map(key => caches.delete(key)))).then(() => self.clients.claim())));
+self.addEventListener('notificationclick', event => {
+  event.notification.close();
+  event.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then(list => {
+    for (const client of list) {
+      if ('focus' in client) return client.focus();
+    }
+    return self.clients.openWindow('/');
+  }));
+});
 self.addEventListener('fetch', event => {
   if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url), path = url.pathname;

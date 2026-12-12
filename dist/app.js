@@ -1391,15 +1391,15 @@
         const bundle = await loadProductBundle(entry).catch(() => null);
         const m = bundle?.manifest;
         if (!m) continue;
-        const row = document.createElement('div');
+        const row = document.createElement('details');
         row.className = 'countdown-tile';
         const ico = entry.id.includes('bancarias') ? '🏦' : '🚨';
         if (m.exam?.examDate) {
           const daysLeft = Math.max(0, Math.ceil((new Date(`${m.exam.examDate}T08:00:00`).getTime() - Date.now()) / 86400000));
           const dtBr = new Date(`${m.exam.examDate}T08:00:00`).toLocaleDateString('pt-BR');
-          row.innerHTML = `<div><b>${ico} ${m.title}</b><small>${dtBr} · ${m.exam.board}</small></div><span class="countdown-badge">${daysLeft > 0 ? `⏳ ${daysLeft}d` : '🔥 Hoje!'}</span>`;
+          row.innerHTML = `<summary><b>${ico} ${m.title}</b><span class="countdown-badge">${daysLeft > 0 ? `⏳ ${daysLeft}d` : '🔥 Hoje!'}</span></summary><small class="expand-sub">Prova: ${dtBr} · Banca ${m.exam.board}</small>`;
         } else {
-          row.innerHTML = `<div><b>${ico} ${m.title}</b><small>${m.exam?.board || 'Pré-Edital'}</small></div><span class="tag">Pré-Edital</span>`;
+          row.innerHTML = `<summary><b>${ico} ${m.title}</b><span class="tag">Pré-Edital</span></summary><small class="expand-sub">${m.exam?.board || 'Pré-Edital'} · Foco contínuo</small>`;
         }
         countdownCards.push(row);
       }
@@ -1428,9 +1428,9 @@
           `${name}: faltam <b>${info.total - info.done}</b>/${info.total}`
         ).join(' · ');
 
-        const card = document.createElement('div');
-        card.className = 'subject-row';
-        card.innerHTML = `<div class="layer-head"><strong>${entry.title}</strong><span class="tag">${doneQ}/${totalQ} feitas · faltam ${leftQ}</span></div><small>${subLines}</small><div class="meter"><i style="width:${pct}%"></i></div>`;
+        const card = document.createElement('details');
+        card.className = 'subject-row progress-expand';
+        card.innerHTML = `<summary><div class="layer-head"><strong>${entry.title}</strong><span class="tag">${doneQ}/${totalQ} · faltam ${leftQ}</span></div><div class="meter"><i style="width:${pct}%"></i></div></summary><small class="expand-sub">${subLines}</small>`;
         remCards.push(card);
       }
       $('#progressRemaining').replaceChildren(...remCards);
@@ -1643,6 +1643,80 @@
   }
 
   // --- EVENTS ---
+  const NOTIF_KEY = 'tq-notif-enabled';
+
+  function updateNotifBtn() {
+    const btn = $('#notifToggle');
+    if (!btn) return;
+    const supported = 'Notification' in window;
+    const active = supported && Notification.permission === 'granted' && localStorage.getItem(NOTIF_KEY) !== '0';
+    btn.textContent = active ? '🔔' : '🔕';
+    btn.style.opacity = active ? '1' : '.68';
+  }
+
+  async function sendSmartNotification(title, body, tag) {
+    if (!('Notification' in window) || Notification.permission !== 'granted' || localStorage.getItem(NOTIF_KEY) === '0') return;
+    try {
+      const reg = await navigator.serviceWorker?.getRegistration();
+      if (reg?.showNotification) {
+        await reg.showNotification(title, { body, tag, renotify: false });
+        return;
+      }
+      new Notification(title, { body, tag });
+    } catch {}
+  }
+
+  function runSmartNotifications() {
+    if (!catalog) return;
+    const todayKey = E.localDay();
+    const totalToday = Object.values(state.products || {}).reduce((acc, p) => acc + (p?.days?.[todayKey]?.done || 0), 0);
+    const ctx = E.achievementContext(state);
+    const hour = new Date().getHours();
+
+    if (ctx.streak > 0 && totalToday === 0 && hour >= 18 && localStorage.getItem('tq-notif-streak') !== todayKey) {
+      localStorage.setItem('tq-notif-streak', todayKey);
+      sendSmartNotification('🔥 Ofensiva em risco!', `Sua sequência de ${ctx.streak} dia(s) vence à meia-noite. Faça 5 questões!`, 'tq-streak');
+      return;
+    }
+
+    const ps = pState();
+    const dueCount = E.reviewQueue(bank, ps, ps.role, 'all', Infinity).length;
+    if (dueCount >= 3 && localStorage.getItem('tq-notif-review') !== todayKey) {
+      localStorage.setItem('tq-notif-review', todayKey);
+      sendSmartNotification('🔄 Revisão pronta no TurboQuest', `${dueCount} questões esperando para blindar sua memória.`, 'tq-review');
+      return;
+    }
+
+    if (manifest?.exam?.examDate && localStorage.getItem('tq-notif-exam') !== todayKey) {
+      const daysLeft = Math.ceil((new Date(`${manifest.exam.examDate}T08:00:00`).getTime() - Date.now()) / 86400000);
+      if (daysLeft > 0 && daysLeft <= 30) {
+        localStorage.setItem('tq-notif-exam', todayKey);
+        sendSmartNotification(`⏳ Faltam ${daysLeft} dias!`, `${manifest.title}: foco no que mais cai hoje.`, 'tq-exam');
+      }
+    }
+  }
+
+  if ($('#notifToggle')) {
+    updateNotifBtn();
+    $('#notifToggle').addEventListener('click', async () => {
+      sfx()?.click();
+      if (!('Notification' in window)) return toast('Seu navegador não suporta notificações.');
+      if (Notification.permission === 'denied') return toast('Permissão bloqueada no navegador.');
+      if (Notification.permission !== 'granted') {
+        const res = await Notification.requestPermission();
+        if (res !== 'granted') { updateNotifBtn(); return toast('Notificações não autorizadas.'); }
+        localStorage.setItem(NOTIF_KEY, '1');
+        updateNotifBtn();
+        sendSmartNotification('⚡ TurboQuest ativado!', 'Avisaremos apenas no momento certo para você não perder sua ofensiva.', 'tq-welcome');
+        return toast('🔔 Notificações inteligentes ativadas!');
+      }
+      const next = localStorage.getItem(NOTIF_KEY) === '0' ? '1' : '0';
+      localStorage.setItem(NOTIF_KEY, next);
+      updateNotifBtn();
+      toast(next === '1' ? '🔔 Notificações inteligentes ativadas!' : '🔕 Notificações silenciadas.');
+    });
+  }
+
   if ($('#soundToggle')) {
     $('#soundToggle').addEventListener('click', () => {
       const m = sfx()?.toggleMute();
@@ -1791,11 +1865,12 @@
         ? state.activeProductId
         : catalog.defaultProductId;
       await selectProduct(initialId, false);
+      runSmartNotifications();
     })
     .catch(() => toast('Não foi possível carregar o catálogo de estudos.'));
 
-  setInterval(updateStreakRisk, 60000);
+  setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-12-multimission').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-12-smartnotif').then(r => r.update()).catch(() => {});
   }
 })();
