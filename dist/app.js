@@ -226,14 +226,8 @@
     if ($('#accuracy')) $('#accuracy').textContent = ps.done ? `${Math.round((ps.correct / ps.done) * 100)}%` : '—';
 
     const activeEntry = catalog.products.find(p => p.id === (activeProductId || catalog.defaultProductId)) || catalog.products[0];
-    if (activeEntry) {
-      const aps = E.getProductState(state, activeEntry.id);
-      if ($('#continueMissionIcon')) $('#continueMissionIcon').textContent = activeEntry.id.includes('bancarias') ? '🏦' : activeEntry.mode === 'pre_edital' ? '🛡️' : '🚨';
-      if ($('#continueMissionSub')) {
-        $('#continueMissionSub').textContent = aps.activeSession
-          ? `${activeEntry.title} · ⏯️ Pausada`
-          : `${activeEntry.title} · ${aps.done ? `${aps.done} feitas` : 'Pronta para jogar'}`;
-      }
+    if (activeEntry && $('#continueMissionIcon')) {
+      $('#continueMissionIcon').textContent = activeEntry.id.includes('bancarias') ? '🏦' : activeEntry.mode === 'pre_edital' ? '🛡️' : '🚨';
     }
   }
 
@@ -1508,7 +1502,7 @@
 
   $('#logoHome').addEventListener('click', () => { sfx()?.click(); if (session) pause(); show('home'); });
   if ($('#navHome')) $('#navHome').addEventListener('click', () => { sfx()?.click(); if (session) pause(); show('home'); });
-  if ($('#continueMissionBtn')) $('#continueMissionBtn').addEventListener('click', () => {
+  if ($('#continueMissionBar')) $('#continueMissionBar').addEventListener('click', () => {
     sfx()?.click();
     const targetId = activeProductId || catalog?.defaultProductId;
     if (targetId) selectProduct(targetId, true);
@@ -1630,6 +1624,6 @@
     .catch(() => toast('Não foi possível carregar o catálogo de estudos.'));
 
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-11-bottomnav').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-11-continuecard').then(r => r.update()).catch(() => {});
   }
 })();
