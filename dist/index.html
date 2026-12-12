@@ -45,6 +45,7 @@
     .bnav-btn .bnav-ico{font-size:19px;line-height:1}
     .bnav-btn:hover{color:#e2e8f0;background:rgba(30,41,59,0.55)}
     .bnav-btn.is-active{background:linear-gradient(135deg,rgba(59,130,246,0.28),rgba(99,102,241,0.28));border-color:rgba(96,165,250,0.52);color:#fff;box-shadow:0 6px 18px #1d4ed833}
+    .bnav-btn.is-active .bnav-ico{animation:popIn .25s ease}
     .sync-discreet{margin-top:24px;border:1px solid #1e293b;background:rgba(15,23,42,0.55);border-radius:14px;padding:10px 14px;font-size:12.5px;color:var(--soft)}
     .sync-discreet summary{cursor:pointer;font-weight:700;color:#94a3b8;list-style:none}
     .sync-discreet-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
@@ -55,7 +56,10 @@
     .kicker{text-transform:uppercase;letter-spacing:.12em;font-size:11px;color:#60a5fa;font-weight:850}
     .intro h1{font-size:clamp(26px,4.2vw,42px);letter-spacing:-.045em;line-height:1.06;margin:6px 0;color:#fff}
     .intro p{font-size:14px;color:var(--soft);max-width:420px;margin:0}
-    .continue-bar{width:100%;text-align:left;background:linear-gradient(135deg,rgba(23,37,84,0.92),rgba(19,28,49,0.96));border:1px solid rgba(96,165,250,0.48);border-bottom:3px solid #1e3a8a;border-radius:18px;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;backdrop-filter:blur(10px);animation:pulseUrgent 2s ease-in-out infinite;color:#fff}
+    .active-missions{display:grid;gap:10px}
+    .continue-bar{position:relative;overflow:hidden;width:100%;text-align:left;background:linear-gradient(135deg,rgba(23,37,84,0.92),rgba(19,28,49,0.96));border:1px solid rgba(96,165,250,0.48);border-bottom:3px solid #1e3a8a;border-radius:18px;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;backdrop-filter:blur(10px);animation:pulseUrgent 2s ease-in-out infinite;color:#fff}
+    .continue-bar::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 25%,rgba(255,255,255,0.14) 50%,transparent 75%);transform:translateX(-100%);animation:sheenSweep 3.4s ease-in-out infinite;pointer-events:none}
+    @keyframes sheenSweep{0%,60%{transform:translateX(-100%)}100%{transform:translateX(120%)}}
     .continue-bar:hover{border-color:#93c5fd}
     .continue-bar b{font-size:15.5px;font-weight:850;color:#fff;letter-spacing:-.02em}
     .continue-ico{width:40px;height:40px;border-radius:12px;background:rgba(59,130,246,0.2);border:1px solid rgba(96,165,250,0.4);display:grid;place-items:center;font-size:21px;flex:none}
@@ -74,7 +78,12 @@
     .product-card.is-pos{background:linear-gradient(145deg,rgba(15,23,42,0.92),rgba(17,94,89,0.88))}
     .product-card:hover{transform:translateY(-3px);border-color:#60a5fa}
     .card-top-row{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
-    .card-art{width:48px;height:48px;border-radius:14px;background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.16);display:grid;place-items:center;font-size:24px;flex:none}
+    .card-art{width:48px;height:48px;border-radius:14px;background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.16);display:grid;place-items:center;font-size:24px;flex:none;animation:floatSlow 3.5s ease-in-out infinite}
+    @keyframes floatSlow{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+    .fx-overlay{position:fixed;top:84px;left:50%;transform:translate(-50%,-16px) scale(.92);opacity:0;pointer-events:none;z-index:60;background:linear-gradient(135deg,rgba(30,41,59,0.95),rgba(23,37,84,0.97));border:1.5px solid #60a5fa;border-radius:999px;padding:11px 22px;font-weight:900;font-size:16px;color:#fff;box-shadow:0 14px 40px #1d4ed866,0 0 30px #38bdf844;transition:transform .28s cubic-bezier(.2,.8,.2,1),opacity .28s ease;white-space:nowrap}
+    .fx-overlay.show{opacity:1;transform:translate(-50%,0) scale(1)}
+    .fx-overlay.is-gold{border-color:#fbbf24;color:#fde047;box-shadow:0 14px 40px #f59e0b55,0 0 32px #fbbf2444}
+    .fx-overlay.is-green{border-color:#34d399;color:#6ee7b7;box-shadow:0 14px 40px #10b98155,0 0 32px #34d39944}
     .product-card .badge{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.04em;background:rgba(255,255,255,0.14);color:#e2e8f0;border-radius:999px;padding:5px 11px}
     .product-card h3{font-size:22px;letter-spacing:-.03em;line-height:1.15;margin:12px 0 6px;color:#fff}
     .product-card p{color:#cbd5e1;font-size:13px;margin:0 0 14px}
@@ -252,19 +261,19 @@
   <section id="home" class="view active">
     <div class="hero-wrap">
       <div class="intro">
-        <div class="kicker">⚡ Estudo estilo jogo · Zero enrolação</div>
+        <div class="kicker">⚡ Arcade · Concursos</div>
         <h1>Suba de nível.<br>Conquiste a vaga.</h1>
-        <p>Desafios curtos, combo de acertos, som interativo e foco cirúrgico no que mais cai.</p>
       </div>
-      <button class="continue-bar" id="continueMissionBar" type="button">
-        <b>Continue sua missão</b>
-        <span class="continue-ico" id="continueMissionIcon" aria-hidden="true">🏦</span>
-      </button>
+      <div class="active-missions" id="activeMissionsList">
+        <button class="continue-bar" id="continueMissionBar" type="button">
+          <b>Continue sua missão</b>
+          <span class="continue-ico" id="continueMissionIcon" aria-hidden="true">🏦</span>
+        </button>
+      </div>
     </div>
 
     <div class="library-title">
-      <h2>🎮 Escolha sua missão</h2>
-      <span id="catalogSummary">Carregando trilhas…</span>
+      <h2>🎮 Missões</h2>
     </div>
     <div class="library-grid" id="libraryCards"></div>
   </section>
@@ -537,6 +546,7 @@
   <button class="bnav-btn" id="openProfile" type="button"><span class="bnav-ico">📊</span><span>Progresso</span></button>
   <button class="bnav-btn" id="openAchievements" type="button"><span class="bnav-ico">🏆</span><span>Conquistas</span></button>
 </nav>
+<div class="fx-overlay" id="fxOverlay" aria-hidden="true"></div>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 <script src="/sfx.js" defer></script>
 <script src="/engine.js" defer></script>

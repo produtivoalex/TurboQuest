@@ -232,6 +232,15 @@
     else if (combo >= 3) card.classList.add('turbo-3');
   }
 
+  function showOverlayFx(text, tone = '') {
+    const el = $('#fxOverlay');
+    if (!el) return;
+    el.textContent = text;
+    el.className = `fx-overlay show${tone ? ` is-${tone}` : ''}`;
+    clearTimeout(el.fxTimer);
+    el.fxTimer = setTimeout(() => el.classList.remove('show'), 2200);
+  }
+
   function flyXpToHud(fromEl, xpGain) {
     const target = document.querySelector('.hud-pill.xp');
     if (!fromEl || !target) return;
@@ -259,7 +268,7 @@
   function renderHome() {
     if (!catalog) return;
     renderHud();
-    $('#catalogSummary').textContent = `${catalog.products.length} trilhas prontas para jogar`;
+    if ($('#catalogSummary')) $('#catalogSummary').textContent = `${catalog.products.length} trilhas`;
     $('#libraryCards').replaceChildren(...catalog.products.map(entry => {
       const card = document.createElement('article');
       card.className = `product-card ${entry.mode === 'pre_edital' ? 'is-pre' : 'is-pos'}`;
@@ -286,23 +295,17 @@
 
       const h3 = document.createElement('h3');
       h3.textContent = entry.title;
-      const p = document.createElement('p');
-      p.textContent = entry.id.includes('bancarias')
-        ? 'Núcleo comum (BNB · BB · Caixa) + desempenho separado por banco'
-        : entry.mode === 'pre_edital'
-          ? 'Base contínua em 3 camadas · Evolução de longo prazo'
-          : '480 questões IGEDUC · Pesos reais + Simulado 100 pts';
-      top.append(topRow, h3, p);
+      top.append(topRow, h3);
 
       const foot = document.createElement('div');
       foot.className = 'product-card-foot';
       const cta = document.createElement('button');
       cta.type = 'button';
       cta.className = 'hero-cta';
-      cta.innerHTML = `<span>${ps.activeSession ? '⏯️ Continuar' : entry.mode === 'pre_edital' ? '🏦 Jogar Pré-Edital' : '⚡ Jogar Edital'}</span><span class="cta-arrow" aria-hidden="true">→</span>`;
+      cta.innerHTML = `<span>${ps.activeSession ? '⏯️ Continuar' : '⚡ Jogar'}</span><span class="cta-arrow" aria-hidden="true">→</span>`;
       const meta = document.createElement('span');
       meta.className = 'card-meta';
-      meta.textContent = `${entry.boardLabel} · ${ps.done ? `${ps.done} resp. · ${acc}` : '1 clique para começar'}`;
+      meta.textContent = ps.done ? `${ps.done} · ${acc}` : entry.boardLabel;
       foot.append(cta, meta);
 
       card.append(cardBg, top, foot);
@@ -316,9 +319,32 @@
     if ($('#answered')) $('#answered').textContent = ps.done;
     if ($('#accuracy')) $('#accuracy').textContent = ps.done ? `${Math.round((ps.correct / ps.done) * 100)}%` : '—';
 
-    const activeEntry = catalog.products.find(p => p.id === (activeProductId || catalog.defaultProductId)) || catalog.products[0];
-    if (activeEntry && $('#continueMissionIcon')) {
-      $('#continueMissionIcon').textContent = activeEntry.id.includes('bancarias') ? '🏦' : activeEntry.mode === 'pre_edital' ? '🛡️' : '🚨';
+    const listEl = $('#activeMissionsList');
+    if (listEl) {
+      const pausedEntries = catalog.products.filter(entry => {
+        const eps = E.getProductState(state, entry.id);
+        return Boolean(eps.activeSession);
+      });
+      const missions = pausedEntries.length
+        ? pausedEntries
+        : [catalog.products.find(p => p.id === (activeProductId || catalog.defaultProductId)) || catalog.products[0]].filter(Boolean);
+
+      listEl.replaceChildren(...missions.map((entry, idx) => {
+        const eps = E.getProductState(state, entry.id);
+        const ico = entry.id.includes('bancarias') ? '🏦' : entry.mode === 'pre_edital' ? '🛡️' : '🚨';
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'continue-bar';
+        if (idx === 0) btn.id = 'continueMissionBar';
+        btn.innerHTML = `<b>Continue sua missão</b><span class="continue-ico" aria-hidden="true">${ico}</span>`;
+        btn.addEventListener('click', async () => {
+          sfx()?.click();
+          await selectProduct(entry.id, false);
+          if (eps.activeSession) resume();
+          else beginSession(10, 'regular');
+        });
+        return btn;
+      }));
     }
   }
 
@@ -850,9 +876,10 @@
       lastMs: Math.round(questionMs),
       timeMs: (previous.timeMs || 0) + Math.round(questionMs)
     };
+    const oldHud = computePlayerHud();
     const mode = manifest?.mode || 'pos_edital';
-    ps.records[q.id] = ok ? record : E.schedule(record, false, null, now, mode);
-    if (!ok) E.updateCanonicalRecord(state, q, false, null, now);
+    ps.records[q.id] = ok ? E.schedule(record, true, 'good', now, mode) : E.schedule(record, false, null, now, mode);
+    E.updateCanonicalRecord(state, q, ok, ok ? 'good' : null, now);
 
     sessionResult.done++;
     if (ok) sessionResult.correct++;
@@ -866,8 +893,10 @@
     renderFeedback(index);
     persistSession();
     renderStats();
+    renderHome();
 
     const unlocked = E.unlockAchievements(state, now);
+    if (unlocked.length > 0) save();
     sessionResult.awards.push(...unlocked.map(a => a.id));
 
     if (ok) {
@@ -883,6 +912,9 @@
         $('#comboBadge').hidden = false;
         $('#comboBadge').textContent = `⚡ MODO TURBO ${sessionResult.combo}x`;
       }
+      if (sessionResult.combo === 3 || sessionResult.combo === 5 || sessionResult.combo === 10) {
+        showOverlayFx(`🔥 MODO TURBO ${sessionResult.combo}x!`, 'gold');
+      }
     } else {
       sessionResult.combo = 0;
       applyTurboCardClass(0);
@@ -897,14 +929,19 @@
     }
 
     renderHud();
-    if (unlocked.length > 0) {
+    const newHud = computePlayerHud();
+    if (newHud.level > oldHud.level) {
+      sfx()?.levelUp();
+      sfx()?.burstConfetti(36);
+      showOverlayFx(`⚡ SUBIU PARA O NÍVEL ${newHud.level}!`, 'gold');
+    } else if (unlocked.length > 0) {
       sfx()?.levelUp();
       sfx()?.burstConfetti(30);
-      toast(`🏅 Conquista desbloqueada! (+30 XP)`);
+      showOverlayFx(`🏅 ${unlocked[0].title}! (+30 XP)`, 'gold');
     } else if (oldDone < dailyGoal() && day.done >= dailyGoal()) {
       sfx()?.levelUp();
       sfx()?.burstConfetti(34);
-      toast('🎉 Meta diária concluída! +50 XP de bônus!');
+      showOverlayFx('🎉 META CONCLUÍDA! +50 XP', 'green');
     }
   }
 
@@ -1616,14 +1653,6 @@
 
   $('#logoHome').addEventListener('click', () => { sfx()?.click(); if (session) pause(); show('home'); });
   if ($('#navHome')) $('#navHome').addEventListener('click', () => { sfx()?.click(); if (session) pause(); show('home'); });
-  if ($('#continueMissionBar')) $('#continueMissionBar').addEventListener('click', async () => {
-    sfx()?.click();
-    const targetId = activeProductId || catalog?.defaultProductId;
-    if (!targetId) return;
-    await selectProduct(targetId, false);
-    if (pState().activeSession) resume();
-    else beginSession(10, 'regular');
-  });
   $('#openProduct').addEventListener('click', () => { renderProductDetails(); show('product'); });
   $('#productBack').addEventListener('click', () => show('study'));
   $('#productStart').addEventListener('click', () => show('study'));
@@ -1728,8 +1757,28 @@
     auth = null; syncReady = false; localStorage.removeItem(AUTH_KEY); setAuthUi(); authStatus('Você saiu. Progresso mantido neste aparelho.');
   });
 
-  document.addEventListener('visibilitychange', () => { if (document.hidden && session) persistSession(); lastTick = performance.now(); });
-  window.addEventListener('pagehide', () => { if (session) persistSession(); });
+  function flushPinSyncKeepalive() {
+    const savedPin = localStorage.getItem('tq-sync-pin') || '';
+    if (!/^\d{4}$/.test(savedPin)) return;
+    fetch('/api/sync', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ pin: savedPin, payload: state }),
+      keepalive: true
+    }).catch(() => {});
+  }
+
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) {
+      if (session) persistSession();
+      flushPinSyncKeepalive();
+    }
+    lastTick = performance.now();
+  });
+  window.addEventListener('pagehide', () => {
+    if (session) persistSession();
+    flushPinSyncKeepalive();
+  });
   window.addEventListener('online', () => { if (dirty) syncProgress(); });
 
   syncBgScene('home');
@@ -1747,6 +1796,6 @@
 
   setInterval(updateStreakRisk, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-12-etapa1').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-12-multimission').then(r => r.update()).catch(() => {});
   }
 })();
