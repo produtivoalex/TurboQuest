@@ -17,7 +17,39 @@
   let selectedAnswer = null, sessionResult = { done: 0, correct: 0, totalMs: 0, subjects: {}, awards: [] };
 
   let mockState = null, mockTimer = null, lastFinishedMock = null, mockReviewFilter = 'wrong';
-  let authConfig = null, auth = null, syncReady = false, syncTimer = null, syncing = false, dirty = false;
+  let authConfig = null, auth = null, syncReady = false, syncTimer = null, pinSyncTimer = null, syncing = false, dirty = false;
+
+  const BOARD_CAPS_RE = /\b(INCORRETA|INCORRETO|EXCETO|CORRETA|CORRETO|NÃO|VERDADEIRO|FALSO|VEDADO|VEDADA|OBRIGATÓRIO|OBRIGATÓRIA|PROIBIDO|PROIBIDA|SOMENTE|APENAS|EXCLUSIVAMENTE|NUNCA|SEMPRE|ERRADA|ERRADO|ASSINALE|JULGUE)\b/g;
+  const BOARD_TRAP_RE = /\b(incorreta|incorreto|exceto)\b/g;
+
+  function formatBoardHtml(raw, isStatement = false) {
+    const escaped = String(raw || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/\r\n?/g, '\n');
+
+    const tokens = [];
+    let out = escaped
+      .replace(/\*\*([^*]+)\*\*/g, (_, inner) => {
+        tokens.push(`<strong>${inner}</strong>`);
+        return `\u0000${tokens.length - 1}\u0000`;
+      })
+      .replace(/`([^`]+)`/g, (_, inner) => {
+        tokens.push(`<code class="q-code">${inner}</code>`);
+        return `\u0000${tokens.length - 1}\u0000`;
+      });
+
+    if (isStatement) {
+      out = out
+        .replace(BOARD_CAPS_RE, '<strong>$1</strong>')
+        .replace(BOARD_TRAP_RE, '<strong>$1</strong>');
+    }
+
+    return out
+      .replace(/\u0000(\d+)\u0000/g, (_, idx) => tokens[Number(idx)] || '')
+      .replace(/\n/g, '<br>');
+  }
 
   const pState = () => E.getProductState(state, activeProductId || 'default');
   const today = () => {
@@ -37,6 +69,17 @@
       dirty = true;
       clearTimeout(syncTimer);
       syncTimer = setTimeout(syncProgress, 1200);
+    }
+    const savedPin = localStorage.getItem('tq-sync-pin') || '';
+    if (/^\d{4}$/.test(savedPin)) {
+      clearTimeout(pinSyncTimer);
+      pinSyncTimer = setTimeout(() => {
+        fetch('/api/sync', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ pin: savedPin, payload: state })
+        }).catch(() => {});
+      }, 1500);
     }
   }
 
@@ -590,7 +633,7 @@
     $('#inlineTheoryCard').innerHTML = renderTheoryCardContent(tMeta);
     $('#toggleTopicTheory').hidden = !tMeta;
 
-    $('#statement').textContent = q.statement;
+    $('#statement').innerHTML = formatBoardHtml(q.statement, true);
     $('#explain').replaceChildren();
     $('#confidence').hidden = true;
     $('#errorCauseBox').hidden = true;
@@ -604,7 +647,7 @@
       const letter = document.createElement('b');
       letter.textContent = String.fromCharCode(65 + index);
       const label = document.createElement('span');
-      label.textContent = option;
+      label.innerHTML = formatBoardHtml(option, false);
       button.append(letter, label);
       button.addEventListener('click', () => answer(index));
       return button;
@@ -639,14 +682,14 @@
       title.className = 'beginner-title';
       title.textContent = 'Entenda do zero · passo a passo';
       const ol = document.createElement('ol');
-      q.stepByStep.forEach(s => { const li = document.createElement('li'); li.textContent = s; ol.append(li); });
+      q.stepByStep.forEach(s => { const li = document.createElement('li'); li.innerHTML = formatBoardHtml(s, false); ol.append(li); });
       guide.append(title, ol);
       learning.append(guide);
     }
 
     const exp = document.createElement('p');
     exp.className = 'answer-explanation';
-    exp.textContent = q.explanation;
+    exp.innerHTML = formatBoardHtml(q.explanation, false);
     learning.append(exp);
 
     if (Array.isArray(q.whyWrong) && q.whyWrong.length) {
@@ -660,7 +703,7 @@
       q.whyWrong.forEach((txt, i) => {
         const li = document.createElement('li');
         li.className = `whywrong-item${i === q.answer ? ' is-right' : ''}`;
-        li.textContent = `${String.fromCharCode(65 + i)}) ${txt}`;
+        li.innerHTML = `${String.fromCharCode(65 + i)}) ${formatBoardHtml(txt, false)}`;
         ul.append(li);
       });
       details.append(sum, ul);
@@ -1023,7 +1066,7 @@
     $('#mockSubject').textContent = `Questão ${mockState.at + 1}/${mockState.questions.length} · ${q.subject}`;
     $('#mockWeight').textContent = `Peso: ${ppq} pt(s)`;
     $('#mockFlagBtn').classList.toggle('active', mockState.flagged.has(q.id));
-    $('#mockStatement').textContent = q.statement;
+    $('#mockStatement').innerHTML = formatBoardHtml(q.statement, true);
 
     const struckSet = mockState.struck[q.id] || new Set();
     const chosen = mockState.answers[q.id];
@@ -1033,7 +1076,7 @@
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = `answer${chosen === idx ? ' selected' : ''}${struckSet.has(idx) ? ' struck' : ''}`;
-      btn.innerHTML = `<b>${String.fromCharCode(65 + idx)}</b><span>${opt}</span>`;
+      btn.innerHTML = `<b>${String.fromCharCode(65 + idx)}</b><span>${formatBoardHtml(opt, false)}</span>`;
       btn.addEventListener('click', () => {
         mockState.answers[q.id] = idx;
         renderMockQuestion();
@@ -1518,6 +1561,19 @@
   if ($('#openAchievements')) $('#openAchievements').addEventListener('click', () => { sfx()?.click(); if (session) pause(); renderAchievementsView(); show('achievementsView'); });
   if ($('#achievementsBack')) $('#achievementsBack').addEventListener('click', () => show(activeProductId ? 'study' : 'home'));
   if ($('#syncPinBtn')) $('#syncPinBtn').addEventListener('click', () => syncWithFourDigitPin($('#syncPinInput')?.value));
+  if ($('#syncPinInput')) {
+    $('#syncPinInput').addEventListener('input', e => {
+      const clean = String(e.target.value || '').replace(/\D/g, '').slice(0, 4);
+      if (e.target.value !== clean) e.target.value = clean;
+      if (/^\d{4}$/.test(clean)) syncWithFourDigitPin(clean);
+    });
+    $('#syncPinInput').addEventListener('keydown', e => {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        syncWithFourDigitPin(e.target.value);
+      }
+    });
+  }
   if ($('#genPinBtn')) $('#genPinBtn').addEventListener('click', () => {
     const pin = String(Math.floor(1000 + Math.random() * 9000));
     if ($('#syncPinInput')) $('#syncPinInput').value = pin;
@@ -1624,6 +1680,6 @@
     .catch(() => toast('Não foi possível carregar o catálogo de estudos.'));
 
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-11-continuecard').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-12-quiz-sync').then(r => r.update()).catch(() => {});
   }
 })();

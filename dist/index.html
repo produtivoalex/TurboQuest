@@ -129,17 +129,20 @@
     .tag.common{background:rgba(16,185,129,0.2);color:#6ee7b7}.tag.bnb{background:rgba(249,115,22,0.2);color:#fdba74}.tag.cef{background:rgba(59,130,246,0.2);color:#93c5fd}.tag.bb{background:rgba(234,179,8,0.2);color:#fde047}.tag.bb_cef{background:rgba(168,85,247,0.2);color:#d8b4fe}
 
     /* Quiz Arcade */
-    .quiz{max-width:780px;margin:16px auto 0}.quiz-top{display:flex;justify-content:space-between;align-items:center;color:var(--soft);font-size:13px;gap:10px;flex-wrap:wrap}
+    .quiz{max-width:780px;margin:14px auto 0}.quiz-top{display:flex;justify-content:space-between;align-items:center;color:var(--soft);font-size:13px;gap:10px;flex-wrap:wrap}
     .combo-pill{display:inline-flex;align-items:center;gap:5px;background:linear-gradient(135deg,#f59e0b,#ef4444);color:#fff;border-radius:999px;padding:4px 11px;font-size:12px;font-weight:850;box-shadow:0 4px 12px #f59e0b40;animation:popIn .25s ease}
-    .clocks{display:flex;gap:10px;align-items:center;font-variant-numeric:tabular-nums}.clock-label{font-size:11px;color:var(--soft)}#questionClock{color:#f8fafc;font-weight:800}.progress{height:8px;background:#1e293b;border-radius:99px;margin:10px 0 18px;overflow:hidden}.progress i{display:block;height:100%;background:linear-gradient(90deg,#38bdf8,#10b981);border-radius:99px;transition:width .3s}
+    .clocks{display:flex;gap:10px;align-items:center;font-variant-numeric:tabular-nums}.clock-label{font-size:11px;color:var(--soft)}#questionClock{color:#f8fafc;font-weight:800}.progress{height:9px;background:#0f172a;border:1px solid #26334d;border-radius:99px;margin:10px 0 16px;overflow:hidden}.progress i{display:block;height:100%;background:linear-gradient(90deg,#38bdf8,#10b981);border-radius:99px;transition:width .3s;box-shadow:0 0 12px #38bdf855}
+    .quiz-card{background:linear-gradient(160deg,rgba(19,28,49,0.95),rgba(15,23,42,0.97));border:1px solid rgba(96,165,250,0.28);border-bottom:3px solid #090e1a;border-radius:22px;padding:20px;box-shadow:0 18px 42px #02061780;backdrop-filter:blur(12px)}
     .question-meta{display:flex;gap:7px;flex-wrap:wrap;align-items:center}.tag{font-size:11px;background:rgba(59,130,246,0.2);color:#93c5fd;border-radius:99px;padding:5px 10px;font-weight:750}.tag.warn{background:rgba(245,158,11,0.2);color:#fde68a}
-    .quiz h2,.mock-shell h2{font-size:clamp(19px,3vw,23px);letter-spacing:-.02em;line-height:1.32;margin:14px 0 18px;color:#f8fafc}
-    .answers{display:grid;gap:9px}.answer-wrap{display:flex;gap:8px;align-items:stretch}
-    .quiz-stage-bar{display:flex;align-items:center;gap:10px;background:rgba(19,28,49,0.88);border:1px solid var(--line);border-radius:16px;padding:8px 12px;margin-bottom:10px;backdrop-filter:blur(8px)}
-    .quiz-stage-bar img{width:42px;height:42px;border-radius:10px;object-fit:cover;flex:none;border:1px solid #334155}
-    .quiz-stage-bar b{font-size:13px;display:block;color:#f8fafc}.quiz-stage-bar small{font-size:11.5px;color:var(--soft);display:block}
-    .answer{background:rgba(19,28,49,0.92);border:1px solid var(--line);border-bottom:3px solid #0f172a;border-radius:15px;padding:13px 15px;text-align:left;display:flex;gap:12px;align-items:flex-start;width:100%;color:#e2e8f0}.answer:hover:not(:disabled){border-color:#60a5fa;background:rgba(30,41,59,0.95);transform:translateY(-1px)}
-    .answer b{display:grid;place-items:center;width:28px;height:28px;border-radius:9px;background:#0f172a;border:1px solid #334155;color:#cbd5e1;font-size:12px;flex:none;font-weight:800}
+    .quiz h2,.mock-shell h2{font-size:clamp(18px,2.7vw,21.5px);letter-spacing:-.015em;line-height:1.48;margin:16px 0 18px;color:#f8fafc;font-weight:600}
+    .quiz h2 strong,.mock-shell h2 strong{color:#fde047;font-weight:850;text-decoration:underline;text-decoration-color:rgba(253,224,71,0.4);text-underline-offset:3px}
+    .q-code{background:rgba(59,130,246,0.16);color:#93c5fd;border:1px solid rgba(96,165,250,0.28);padding:1px 6px;border-radius:6px;font-family:inherit;font-size:.94em;font-weight:750}
+    .answers{display:grid;gap:10px}.answer-wrap{display:flex;gap:8px;align-items:stretch}
+    .quiz-stage-bar{display:flex;align-items:center;gap:12px;background:linear-gradient(135deg,rgba(23,37,84,0.88),rgba(19,28,49,0.92));border:1px solid rgba(96,165,250,0.32);border-radius:16px;padding:9px 13px;margin-bottom:12px;backdrop-filter:blur(8px)}
+    .quiz-stage-bar img{width:42px;height:42px;border-radius:11px;object-fit:cover;flex:none;border:1px solid rgba(96,165,250,0.4)}
+    .quiz-stage-bar b{font-size:13.5px;display:block;color:#f8fafc}.quiz-stage-bar small{font-size:11.5px;color:#93c5fd;display:block}
+    .answer{background:rgba(15,23,42,0.86);border:1.5px solid #26334d;border-bottom:3px solid #090e1a;border-radius:16px;padding:13px 15px;text-align:left;display:flex;gap:12px;align-items:flex-start;width:100%;color:#e2e8f0;line-height:1.45}.answer:hover:not(:disabled){border-color:#60a5fa;background:rgba(30,41,59,0.95);transform:translateY(-1px);box-shadow:0 8px 20px #1d4ed826}
+    .answer b{display:grid;place-items:center;width:30px;height:30px;border-radius:10px;background:#131c31;border:1px solid #334155;color:#cbd5e1;font-size:12.5px;flex:none;font-weight:850}
     .answer.selected{border-color:#60a5fa;background:rgba(37,99,235,0.22)}.answer.selected b{background:var(--blue);color:#fff;border-color:var(--blue)}
     .answer.struck span{text-decoration:line-through;opacity:.45}.strike-btn{flex:none;width:36px;border:1px solid var(--line);background:rgba(19,28,49,0.9);border-radius:12px;color:var(--soft);font-weight:800}.strike-btn.on{background:rgba(244,63,94,0.2);border-color:#fb7185;color:#fda4af}
     .answer.correct{background:rgba(16,185,129,0.2);border-color:#34d399;border-bottom-color:#059669;color:#ecfdf5;animation:popIn .22s ease}.answer.correct b{background:var(--green);color:#fff;border-color:var(--green)}
@@ -378,15 +381,17 @@
       <div class="clocks"><span class="clock-label">⏱️</span><span id="questionClock">00:00</span><span id="sessionClock" hidden></span></div>
     </div>
     <div class="progress"><i id="progress"></i></div>
-    <div class="question-meta">
-      <span class="tag" id="qsubject"></span>
-      <span class="tag" id="qtopic"></span>
-      <span class="tag" id="qcoverage" hidden></span>
-      <button class="outline" id="toggleTopicTheory" type="button" style="padding:4px 11px;font-size:11px">💡 Dica do tópico</button>
+    <div class="quiz-card">
+      <div class="question-meta">
+        <span class="tag" id="qsubject"></span>
+        <span class="tag" id="qtopic"></span>
+        <span class="tag" id="qcoverage" hidden></span>
+        <button class="outline" id="toggleTopicTheory" type="button" style="padding:4px 11px;font-size:11px">💡 Dica do tópico</button>
+      </div>
+      <div class="theory-card" id="inlineTheoryCard" hidden></div>
+      <h2 id="statement"></h2>
+      <div class="answers" id="answers"></div>
     </div>
-    <div class="theory-card" id="inlineTheoryCard" hidden></div>
-    <h2 id="statement"></h2>
-    <div class="answers" id="answers"></div>
     <div id="explain" aria-live="polite"></div>
     <div class="cause-box" id="errorCauseBox" hidden>
       <p>🎯 Por que errou? (1 toque para calibrar):</p>
