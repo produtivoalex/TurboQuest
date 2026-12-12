@@ -66,7 +66,8 @@
         "reviewedAt": "2026-12-06",
         "reviewer": "TurboQuest Editorial"
       },
-      "status": "approved"
+      "status": "approved",
+      "trapNote": "Pegadinha mais frequente da Cesgranrio em SFN."
     },
     {
       "id": "bank-cb-002",
@@ -611,7 +612,8 @@
         "reviewedAt": "2026-12-06",
         "reviewer": "TurboQuest Editorial"
       },
-      "status": "approved"
+      "status": "approved",
+      "trapNote": "Questão matemática/regulatória campeã de prova."
     },
     {
       "id": "bank-cb-010",
@@ -679,7 +681,8 @@
         "reviewedAt": "2026-12-06",
         "reviewer": "TurboQuest Editorial"
       },
-      "status": "approved"
+      "status": "approved",
+      "trapNote": "Os distratores quase sempre tentam enganar com LCI/LCA vs CRI/CRA/Debêntures."
     },
     {
       "id": "bank-cb-011",
@@ -1359,7 +1362,8 @@
         "reviewedAt": "2026-12-06",
         "reviewer": "TurboQuest Editorial"
       },
-      "status": "approved"
+      "status": "approved",
+      "trapNote": "Questão recorrente sobre conduta do bancário na agência."
     },
     {
       "id": "bank-cb-021",
@@ -2441,7 +2445,8 @@
         "reviewedAt": "2026-12-06",
         "reviewer": "TurboQuest Editorial"
       },
-      "status": "approved"
+      "status": "approved",
+      "trapNote": "A Cesgranrio adora testar se o candidato sabe da inclusão do norte de MG e ES."
     },
     {
       "id": "bank-cb-037",
@@ -2766,7 +2771,8 @@
         "reviewedAt": "2026-12-06",
         "reviewer": "TurboQuest Editorial"
       },
-      "status": "approved"
+      "status": "approved",
+      "trapNote": "Pegadinha clássica em provas da Caixa Econômica Federal."
     },
     {
       "id": "bank-cb-042",
@@ -2961,7 +2967,8 @@
         "reviewedAt": "2026-12-06",
         "reviewer": "TurboQuest Editorial"
       },
-      "status": "approved"
+      "status": "approved",
+      "trapNote": "Tema prático muito cobrado no atendimento da Caixa."
     },
     {
       "id": "bank-pt-001",
@@ -3098,7 +3105,8 @@
         "reviewedAt": "2026-12-06",
         "reviewer": "TurboQuest Editorial"
       },
-      "status": "approved"
+      "status": "approved",
+      "trapNote": "Dois tópicos favoritos da Cesgranrio na mesma questão."
     },
     {
       "id": "bank-pt-003",
@@ -3234,7 +3242,8 @@
         "reviewedAt": "2026-12-06",
         "reviewer": "TurboQuest Editorial"
       },
-      "status": "approved"
+      "status": "approved",
+      "trapNote": "Questão tradicional de colocação pronominal da Cesgranrio."
     },
     {
       "id": "bank-pt-005",
@@ -3370,7 +3379,8 @@
         "reviewedAt": "2026-12-06",
         "reviewer": "TurboQuest Editorial"
       },
-      "status": "approved"
+      "status": "approved",
+      "trapNote": "Regra número 1 de pontuação em concursos."
     },
     {
       "id": "bank-pt-007",
@@ -3574,7 +3584,8 @@
         "reviewedAt": "2026-12-06",
         "reviewer": "TurboQuest Editorial"
       },
-      "status": "approved"
+      "status": "approved",
+      "trapNote": "Erro clássico que a Cesgranrio adora explorar em pronomes relativos."
     },
     {
       "id": "bank-pt-010",
@@ -3642,7 +3653,8 @@
         "reviewedAt": "2026-12-06",
         "reviewer": "TurboQuest Editorial"
       },
-      "status": "approved"
+      "status": "approved",
+      "trapNote": "Mentalidade essencial para acertar interpretação na Cesgranrio."
     },
     {
       "id": "bank-pt-011",
@@ -3914,7 +3926,8 @@
         "reviewedAt": "2026-12-06",
         "reviewer": "TurboQuest Editorial"
       },
-      "status": "approved"
+      "status": "approved",
+      "trapNote": "Questão certa nas provas de BB, Caixa e BNB."
     },
     {
       "id": "bank-mf-003",
@@ -4050,7 +4063,8 @@
         "reviewedAt": "2026-12-06",
         "reviewer": "TurboQuest Editorial"
       },
-      "status": "approved"
+      "status": "approved",
+      "trapNote": "Questão clássica da Cesgranrio sobre taxa nominal vs efetiva."
     },
     {
       "id": "bank-mf-005",
@@ -4256,7 +4270,8 @@
         "reviewedAt": "2026-12-06",
         "reviewer": "TurboQuest Editorial"
       },
-      "status": "approved"
+      "status": "approved",
+      "trapNote": "A Cesgranrio cobra Fisher com números exatos como 1,155 ÷ 1,05!"
     },
     {
       "id": "bank-mf-008",
@@ -4528,7 +4543,8 @@
         "reviewedAt": "2026-12-06",
         "reviewer": "TurboQuest Editorial"
       },
-      "status": "approved"
+      "status": "approved",
+      "trapNote": "Clássica questão teórica de Matemática Financeira da Cesgranrio."
     },
     {
       "id": "bank-mf-012",
@@ -4596,7 +4612,8 @@
         "reviewedAt": "2026-12-06",
         "reviewer": "TurboQuest Editorial"
       },
-      "status": "approved"
+      "status": "approved",
+      "trapNote": "Percentual assimétrico é recorrente em matemática financeira."
     },
     {
       "id": "bank-vd-001",
@@ -4662,7 +4679,8 @@
         "reviewedAt": "2026-12-06",
         "reviewer": "TurboQuest Editorial"
       },
-      "status": "approved"
+      "status": "approved",
+      "trapNote": "Questão mais cobrada sobre ética e CDC bancário na Cesgranrio."
     },
     {
       "id": "bank-vd-002",
@@ -6246,7 +6264,8 @@
         "reviewedAt": "2026-12-06",
         "reviewer": "TurboQuest Editorial"
       },
-      "status": "approved"
+      "status": "approved",
+      "trapNote": "Pegadinha recorrente de Excel/Calc."
     },
     {
       "id": "bank-ti-010",
@@ -6378,7 +6397,8 @@
         "reviewedAt": "2026-12-06",
         "reviewer": "TurboQuest Editorial"
       },
-      "status": "approved"
+      "status": "approved",
+      "trapNote": "Pegadinha muito cobrada sobre navegação segura."
     },
     {
       "id": "bank-ti-012",
@@ -6642,7 +6662,8 @@
         "reviewedAt": "2026-12-06",
         "reviewer": "TurboQuest Editorial"
       },
-      "status": "approved"
+      "status": "approved",
+      "trapNote": "Comparação clássica de cópias de segurança."
     },
     {
       "id": "bank-ti-016",
@@ -7230,7 +7251,8 @@
         "reviewedAt": "2026-12-06",
         "reviewer": "TurboQuest Editorial"
       },
-      "status": "approved"
+      "status": "approved",
+      "trapNote": "A Cesgranrio cobra falsos cognatos em quase toda prova de Inglês."
     },
     {
       "id": "bank-in-003",
@@ -7492,6 +7514,3281 @@
         "kind": "original",
         "rightsStatus": "original",
         "reviewedAt": "2026-12-06",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved",
+      "trapNote": "Outro falso cognato sutil muito comum em manchetes financeiras."
+    },
+    {
+      "id": "bank-exp-001",
+      "topicId": "bank-sfn-estrutura",
+      "canonicalTopicId": "bank-sfn",
+      "roles": [
+        "bnb",
+        "bb",
+        "cef",
+        "nucleo-bancario"
+      ],
+      "subject": "Conhecimentos Bancários",
+      "topic": "Sistema Financeiro Nacional (CMN, BACEN, CVM e Bancos)",
+      "coverageTag": "common",
+      "difficulty": "medium",
+      "statement": "Com relação à composição atual do Conselho Monetário Nacional (CMN), assinale a alternativa CORRETA sobre seus membros integrantes.",
+      "options": [
+        "Ministro da Fazenda, Ministro do Planejamento e Orçamento e Presidente do Banco Central do Brasil.",
+        "Ministro da Fazenda, Presidente da CVM e Presidente do Banco do Brasil.",
+        "Ministro da Economia, Presidente da Caixa Econômica Federal e Presidente do BNDES.",
+        "Presidente da República, Ministro da Fazenda e Presidente do Tribunal de Contas da União.",
+        "Presidente do Banco Central, Presidente da SUSEP e Ministro da Justiça."
+      ],
+      "answer": 0,
+      "explanation": "Pela Lei nº 14.600/2023 e Lei nº 9.069/1995, o CMN é composto por três membros: Ministro de Estado da Fazenda (presidente), Ministro de Estado do Planejamento e Orçamento e Presidente do Banco Central do Brasil.",
+      "stepByStep": [
+        "Lembre que o CMN possui 3 cadeiras.",
+        "Inclui Fazenda, Planejamento e Orçamento e Presidente do BACEN.",
+        "Descarte bancos comerciais e demais autarquias como CVM e SUSEP."
+      ],
+      "whyWrong": [
+        "Correto: formação vigente do CMN após a reforma ministerial.",
+        "CVM e Banco do Brasil não possuem assento no CMN.",
+        "Caixa e BNDES são executores/operadores, não membros do CMN.",
+        "Presidente da República e TCU não integram o colegiado do CMN.",
+        "SUSEP e Justiça não fazem parte do CMN."
+      ],
+      "shortcut": {
+        "type": "ATENÇÃO",
+        "text": "CMN = Fazenda + Planejamento + Presidente do BACEN (3 membros).",
+        "flow": [
+          "Composição do CMN",
+          "3 autoridades",
+          "Fazenda + Planejamento + BACEN"
+        ],
+        "why": "A banca tenta incluir CVM, BNDES ou Banco do Brasil como membros do CMN."
+      },
+      "sources": [
+        {
+          "title": "Lei nº 4.595/1964 (SFN)",
+          "locator": "Arts. 3º a 10",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l4595.htm"
+        }
+      ],
+      "highYield": true,
+      "isTrap": true,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved",
+      "trapNote": "A banca tenta incluir CVM, BNDES ou Banco do Brasil como membros do CMN."
+    },
+    {
+      "id": "bank-exp-002",
+      "topicId": "bank-sfn-estrutura",
+      "canonicalTopicId": "bank-sfn",
+      "roles": [
+        "bnb",
+        "bb",
+        "cef",
+        "nucleo-bancario"
+      ],
+      "subject": "Conhecimentos Bancários",
+      "topic": "Sistema Financeiro Nacional (CMN, BACEN, CVM e Bancos)",
+      "coverageTag": "common",
+      "difficulty": "medium",
+      "statement": "Na estrutura do SFN, a autarquia federal vinculada ao Ministério da Fazenda responsável por fiscalizar companhias abertas, fundos de investimento e bolsas de valores é a:",
+      "options": [
+        "Comissão de Valores Mobiliários (CVM).",
+        "Superintendência Nacional de Previdência Complementar (PREVIC).",
+        "Superintendência de Seguros Privados (SUSEP).",
+        "Casa da Moeda do Brasil (CMB).",
+        "Associação Brasileira das Entidades dos Mercados Financeiro e de Capitais (ANBIMA)."
+      ],
+      "answer": 0,
+      "explanation": "A CVM (Lei nº 6.385/1976) disciplina e fiscaliza o mercado de valores mobiliários: ações, debêntures, fundos de investimento e companhias abertas.",
+      "stepByStep": [
+        "Identifique o mercado citado: companhias abertas, ações e bolsas.",
+        "Associe mercado de capitais à autarquia supervisora.",
+        "Confirme CVM."
+      ],
+      "whyWrong": [
+        "Correto: a CVM regula e fiscaliza o mercado de valores mobiliários.",
+        "A PREVIC fiscaliza entidades fechadas de previdência complementar (fundos de pensão).",
+        "A SUSEP supervisiona seguros, capitalização e previdência aberta.",
+        "A Casa da Moeda fabrica papel-moeda e moedas metálicas.",
+        "A ANBIMA é entidade autorreguladora privada, não autarquia federal."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "Ações, debêntures e fundos = CVM; Seguros = SUSEP; Fundos de pensão = PREVIC.",
+        "flow": [
+          "Valores mobiliários",
+          "Autarquia supervisora",
+          "CVM"
+        ],
+        "why": "Mapeamento direto dos supervisores do SFN."
+      },
+      "sources": [
+        {
+          "title": "Lei nº 4.595/1964 (SFN)",
+          "locator": "Arts. 3º a 10",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l4595.htm"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-003",
+      "topicId": "bank-produtos-garantias",
+      "canonicalTopicId": "bank-produtos",
+      "roles": [
+        "bnb",
+        "bb",
+        "cef",
+        "nucleo-bancario"
+      ],
+      "subject": "Conhecimentos Bancários",
+      "topic": "Produtos Bancários, FGC e Garantias (Aval, Fiança, Alienação)",
+      "coverageTag": "common",
+      "difficulty": "medium",
+      "statement": "Um investidor possui R$ 300.000,00 em CDB no Banco Alfa e R$ 200.000,00 em LCI no mesmo Banco Alfa. Em caso de liquidação extrajudicial da instituição, qual valor máximo o Fundo Garantidor de Créditos (FGC) cobrirá para esse CPF no Banco Alfa?",
+      "options": [
+        "R$ 250.000,00.",
+        "R$ 500.000,00.",
+        "R$ 450.000,00.",
+        "R$ 300.000,00.",
+        "R$ 1.000.000,00."
+      ],
+      "answer": 0,
+      "explanation": "O limite ordinário do FGC é de R$ 250.000,00 por CPF/CNPJ e por instituição financeira (ou conglomerado), somando todos os créditos elegíveis (CDB, LCI, LCA, poupança, conta corrente) naquela instituição.",
+      "stepByStep": [
+        "Some os produtos elegíveis no mesmo conglomerado: CDB + LCI = R$ 500 mil.",
+        "Aplique o teto por CPF por instituição: R$ 250.000,00.",
+        "Note que R$ 1 milhão é o teto global a cada 4 anos, não por banco."
+      ],
+      "whyWrong": [
+        "Correto: teto de R$ 250.000,00 por CPF por conglomerado financeiro.",
+        "Erro comum: somar o teto de R$ 250 mil separadamente para CDB e LCI no mesmo banco.",
+        "Valor sem respaldo nas regras do FGC.",
+        "R$ 300 mil excede o limite máximo por instituição.",
+        "R$ 1.000.000,00 é o teto global por CPF a cada 4 anos em bancos distintos."
+      ],
+      "shortcut": {
+        "type": "ATENÇÃO",
+        "text": "Mesmo banco/conglomerado = teto único de R$ 250 mil (não multiplica por produto!).",
+        "flow": [
+          "Mesmo conglomerado",
+          "Soma CDB + LCI",
+          "Teto R$ 250 mil"
+        ],
+        "why": "Pegadinha clássica da Cesgranrio em FGC."
+      },
+      "sources": [
+        {
+          "title": "Resolução CMN nº 4.222/2013 (FGC)",
+          "locator": "Anexo II",
+          "url": "https://www.bcb.gov.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": true,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved",
+      "trapNote": "Pegadinha clássica da Cesgranrio em FGC."
+    },
+    {
+      "id": "bank-exp-004",
+      "topicId": "bank-produtos-garantias",
+      "canonicalTopicId": "bank-produtos",
+      "roles": [
+        "bnb",
+        "bb",
+        "cef",
+        "nucleo-bancario"
+      ],
+      "subject": "Conhecimentos Bancários",
+      "topic": "Produtos Bancários, FGC e Garantias (Aval, Fiança, Alienação)",
+      "coverageTag": "common",
+      "difficulty": "hard",
+      "statement": "Sobre as garantias pessoais no crédito bancário, assinale a alternativa que diferencia CORRETAMENTE o aval da fiança.",
+      "options": [
+        "O aval aplica-se a títulos de crédito e gera obrigação autônoma, enquanto a fiança é contrato acessório que admite, em regra, benefício de ordem.",
+        "A fiança só pode ser prestada por pessoa jurídica, enquanto o aval exige escritura pública.",
+        "No aval, o avalista tem direito automático ao benefício de ordem antes de ser cobrado.",
+        "A fiança é garantia real sobre imóvel, ao passo que o aval recai sobre bens móveis.",
+        "O aval depende da assinatura de duas testemunhas para produzir efeitos cambiários."
+      ],
+      "answer": 0,
+      "explanation": "O aval é declaração unilateral em título de crédito (nota promissória, letra de câmbio, cheque) com responsabilidade solidária e autônoma. A fiança é contrato acessório (Código Civil) em que o fiador possui benefício de ordem, salvo renúncia.",
+      "stepByStep": [
+        "Diferencie título de crédito (aval) de contrato (fiança).",
+        "Lembre que o avalista é obrigado solidário sem benefício de ordem.",
+        "Confirme que a fiança é acessória e admite benefício de ordem."
+      ],
+      "whyWrong": [
+        "Correto: síntese jurídica precisa de aval versus fiança.",
+        "Pessoa física também pode prestar fiança, e o aval não exige escritura pública.",
+        "É o fiador quem possui benefício de ordem, não o avalista.",
+        "Ambas são garantias fidejussórias (pessoais), não garantias reais.",
+        "O aval se aperfeiçoa pela simples assinatura no título."
+      ],
+      "shortcut": {
+        "type": "ATENÇÃO",
+        "text": "Aval = Título de Crédito + Autônomo (sem benefício de ordem). Fiança = Contrato + Acessório.",
+        "flow": [
+          "Garantia pessoal",
+          "Título vs Contrato",
+          "Aval sem benefício de ordem"
+        ],
+        "why": "Cesgranrio cobra a troca entre benefício de ordem e autonomia."
+      },
+      "sources": [
+        {
+          "title": "Lei nº 4.595/1964 (SFN)",
+          "locator": "Arts. 3º a 10",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l4595.htm"
+        }
+      ],
+      "highYield": true,
+      "isTrap": true,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved",
+      "trapNote": "Cesgranrio cobra a troca entre benefício de ordem e autonomia."
+    },
+    {
+      "id": "bank-exp-005",
+      "topicId": "bank-lavagem-compliance",
+      "canonicalTopicId": "bank-lavagem",
+      "roles": [
+        "bnb",
+        "bb",
+        "cef",
+        "nucleo-bancario"
+      ],
+      "subject": "Conhecimentos Bancários",
+      "topic": "Prevenção à Lavagem de Dinheiro, COAF e Compliance",
+      "coverageTag": "common",
+      "difficulty": "medium",
+      "statement": "Conforme a Lei nº 9.613/1998 e normas do BACEN sobre Prevenção à Lavagem de Dinheiro (PLD/FT), ao identificar operação com sérios indícios de ilicitude, a instituição financeira deve comunicar o COAF:",
+      "options": [
+        "No prazo de 24 horas, abstendo-se de dar ciência de tal ato a qualquer pessoa, inclusive ao cliente envolvido.",
+        "No prazo de 30 dias úteis, após notificar formalmente o cliente para que apresente defesa prévia.",
+        "Somente após autorização judicial expressa para quebra de sigilo bancário.",
+        "Apenas quando o valor da transação superar R$ 100.000,00 em espécie.",
+        "Diretamente à Polícia Federal, sem envio prévio ao COAF."
+      ],
+      "answer": 0,
+      "explanation": "O art. 11, II, da Lei nº 9.613/1998 determina a comunicação ao COAF no prazo de 24 horas, sob sigilo absoluto, proibindo expressamente dar ciência ao cliente ou a terceiros (proibição de tipping-off).",
+      "stepByStep": [
+        "Lembre o prazo legal: 24 horas a partir da conclusão da análise.",
+        "Lembre a regra de sigilo: nunca avisar o cliente.",
+        "Não depende de ordem judicial prévia."
+      ],
+      "whyWrong": [
+        "Correto: 24 horas e sigilo absoluto sem ciência ao envolvido.",
+        "Notificar o cliente viola a lei e configura crime/infração grave.",
+        "A comunicação administrativa ao COAF independe de ordem judicial.",
+        "Operações suspeitas devem ser comunicadas independentemente de piso de R$ 100 mil.",
+        "O destinatário legal das comunicações de PLD é o COAF."
+      ],
+      "shortcut": {
+        "type": "ATENÇÃO",
+        "text": "COAF = 24 horas + SEM avisar o cliente + SEM ordem judicial.",
+        "flow": [
+          "Operação suspeita",
+          "Prazo 24h ao COAF",
+          "Sigilo total"
+        ],
+        "why": "Proibição de dar ciência ao cliente é pegadinha clássica."
+      },
+      "sources": [
+        {
+          "title": "Lei nº 9.613/1998 (Lavagem de Dinheiro)",
+          "locator": "Arts. 9º a 11",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9613.htm"
+        }
+      ],
+      "highYield": true,
+      "isTrap": true,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved",
+      "trapNote": "Proibição de dar ciência ao cliente é pegadinha clássica."
+    },
+    {
+      "id": "bank-exp-006",
+      "topicId": "bank-lavagem-compliance",
+      "canonicalTopicId": "bank-lavagem",
+      "roles": [
+        "bnb",
+        "bb",
+        "cef",
+        "nucleo-bancario"
+      ],
+      "subject": "Conhecimentos Bancários",
+      "topic": "Prevenção à Lavagem de Dinheiro, COAF e Compliance",
+      "coverageTag": "common",
+      "difficulty": "easy",
+      "statement": "No processo clássico de lavagem de dinheiro, a etapa em que o criminoso busca dissociar o dinheiro ilícito de sua origem por meio de múltiplas transferências, empresas de fachada e movimentações complexas denomina-se:",
+      "options": [
+        "Ocultação (ou estratificação / layering).",
+        "Colocação (placement).",
+        "Integração (integration).",
+        "Capitalização compulsória.",
+        "Securitização primária."
+      ],
+      "answer": 0,
+      "explanation": "As três fases da lavagem são: 1) Colocação (inserir no sistema); 2) Ocultação/Estratificação (embaralhar o rastro com múltiplas camadas); 3) Integração (reinserir na economia formal com aparência lícita).",
+      "stepByStep": [
+        "Identifique a ação descrita: múltiplas transferências para dificultar o rastreio.",
+        "Associe à segunda fase da lavagem de dinheiro.",
+        "Confirme Ocultação (estratificação)."
+      ],
+      "whyWrong": [
+        "Correto: ocultação/layering cria camadas para quebrar a trilha contábil.",
+        "Colocação é a entrada inicial do dinheiro sujo no sistema financeiro.",
+        "Integração é o retorno final como ativo aparentemente legítimo.",
+        "Termo estranho às fases da lavagem de dinheiro.",
+        "Securitização é operação legítima do mercado financeiro."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "1) Colocação (entra) → 2) Ocultação (embaralha) → 3) Integração (volta limpo).",
+        "flow": [
+          "3 fases PLD",
+          "Múltiplas transações",
+          "Ocultação"
+        ],
+        "why": "Ordem das 3 etapas cai em quase toda prova bancária."
+      },
+      "sources": [
+        {
+          "title": "Lei nº 9.613/1998 (Lavagem de Dinheiro)",
+          "locator": "Arts. 9º a 11",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9613.htm"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-007",
+      "topicId": "bank-pix-open-cambio",
+      "canonicalTopicId": "bank-politica-monetaria",
+      "roles": [
+        "bnb",
+        "bb",
+        "cef",
+        "nucleo-bancario"
+      ],
+      "subject": "Conhecimentos Bancários",
+      "topic": "Política Monetária (Copom/Selic), Câmbio, PIX e Open Finance",
+      "coverageTag": "common",
+      "difficulty": "medium",
+      "statement": "Para conter pressões inflacionárias e reduzir a liquidez na economia por meio da política monetária restritiva, o Banco Central pode adotar qual conjunto de medidas?",
+      "options": [
+        "Elevar a taxa Selic-meta, aumentar o recolhimento compulsório e vender títulos públicos no mercado aberto.",
+        "Reduzir a taxa Selic-meta, diminuir o compulsório e comprar títulos públicos.",
+        "Zerar a alíquota do compulsório e ampliar as linhas de redesconto subsidiado.",
+        "Comprar dólares no mercado à vista para injetar reais sem esterilização.",
+        "Reduzir a taxa de redesconto para estimular o crédito bancário imediato."
+      ],
+      "answer": 0,
+      "explanation": "Política monetária contracionista (restritiva) retira moeda de circulação e encarece o crédito: sobe a Selic, sobe o compulsório e o BC vende títulos (recebendo reais em troca).",
+      "stepByStep": [
+        "Objetivo: conter inflação = política restritiva (enxugar liquidez).",
+        "Verifique os 3 instrumentos clássicos: Selic (+), Compulsório (+), Open Market (vender títulos).",
+        "Marque a alternativa coerente."
+      ],
+      "whyWrong": [
+        "Correto: as três medidas enxugam liquidez e contêm a demanda.",
+        "Essas ações caracterizam política monetária expansionista.",
+        "Zerar compulsório expande a criação de moeda escritural.",
+        "Injetar reais sem esterilização aumenta a base monetária.",
+        "Reduzir redesconto facilita o empréstimo aos bancos, expandindo liquidez."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "Frear inflação = Vender títulos (entra papel, sai dinheiro) + Subir Selic e Compulsório.",
+        "flow": [
+          "Política restritiva",
+          "Enxugar reais",
+          "Vender títulos + ↑Selic"
+        ],
+        "why": "Lógica inversa de compra vs venda de títulos sempre cai."
+      },
+      "sources": [
+        {
+          "title": "Banco Central do Brasil",
+          "locator": "Política Monetária e PIX",
+          "url": "https://www.bcb.gov.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-008",
+      "topicId": "bank-pix-open-cambio",
+      "canonicalTopicId": "bank-politica-monetaria",
+      "roles": [
+        "bnb",
+        "bb",
+        "cef",
+        "nucleo-bancario"
+      ],
+      "subject": "Conhecimentos Bancários",
+      "topic": "Política Monetária (Copom/Selic), Câmbio, PIX e Open Finance",
+      "coverageTag": "common",
+      "difficulty": "easy",
+      "statement": "No regime de câmbio flutuante adotado no Brasil, uma forte entrada líquida de dólares por investimentos estrangeiros diretos tende a provocar, mantidos constantes os demais fatores:",
+      "options": [
+        "Apreciação (valorização) do real frente ao dólar, com queda da taxa de câmbio nominal.",
+        "Desvalorização imediata do real frente ao dólar.",
+        "Congelamento legal da taxa PTAX pelo CMN.",
+        "Extinção do mercado de câmbio turismo.",
+        "Aumento automático da alíquota do IOF para 25%."
+      ],
+      "answer": 0,
+      "explanation": "Maior oferta de dólares no mercado reduz o preço da moeda estrangeira em reais (ex.: de R$ 5,50 para R$ 5,20), o que significa apreciação/valorização do real.",
+      "stepByStep": [
+        "Mais dólares entrando = maior oferta de dólar.",
+        "Maior oferta derruba o preço do dólar em reais.",
+        "Dólar mais barato = real valorizado (apreciado)."
+      ],
+      "whyWrong": [
+        "Correto: excesso de oferta de divisas aprecia a moeda doméstica.",
+        "Desvalorização ocorre quando há saída líquida de dólares.",
+        "No câmbio flutuante a PTAX reflete médias de mercado, não congelamento.",
+        "Não há extinção do segmento de câmbio.",
+        "IOF não varia automaticamente por fluxo cambial."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "Entra dólar → sobra dólar → preço do dólar cai → Real valoriza!",
+        "flow": [
+          "Entrada de dólares",
+          "↑ Oferta de USD",
+          "Real se aprecia"
+        ],
+        "why": "Lei básica de oferta e demanda aplicada ao câmbio."
+      },
+      "sources": [
+        {
+          "title": "Banco Central do Brasil",
+          "locator": "Política Monetária e PIX",
+          "url": "https://www.bcb.gov.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-009",
+      "topicId": "bank-bnb-fne-microcredito",
+      "canonicalTopicId": "bank-bnb-regional",
+      "roles": [
+        "bnb",
+        "nucleo-bancario"
+      ],
+      "subject": "Conhecimentos Bancários",
+      "topic": "FNE, Crediamigo, Agroamigo e Desenvolvimento do Nordeste (BNB)",
+      "coverageTag": "bnb",
+      "difficulty": "medium",
+      "statement": "Sobre o Fundo Constitucional de Financiamento do Nordeste (FNE), administrado pelo Banco do Nordeste do Brasil (BNB), assinale a alternativa CORRETA.",
+      "options": [
+        "Destina-se ao financiamento de setores produtivos da Região Nordeste e parte dos estados de Minas Gerais e Espírito Santo abrangidos pela área da SUDENE.",
+        "Atende exclusivamente microempreendedores urbanos das capitais nordestinas, vedado ao agronegócio.",
+        "Tem seus recursos originados exclusivamente de depósitos em caderneta de poupança do BNB.",
+        "Não permite bônus de adimplência para produtores rurais que pagam em dia.",
+        "É gerido operacionalmente pelo BNDES sem participação do BNB."
+      ],
+      "answer": 0,
+      "explanation": "Nos termos da Lei nº 7.827/1989, o FNE financia empreendimentos produtivos na área de atuação da SUDENE (9 estados do Nordeste + norte de MG e norte do ES), com recursos oriundos da arrecadação de IR e IPI.",
+      "stepByStep": [
+        "Identifique a área de abrangência: Nordeste + norte de MG e ES (SUDENE).",
+        "Lembre a fonte: percentual de IR e IPI da União.",
+        "Confirme que o BNB é o banco operador do FNE."
+      ],
+      "whyWrong": [
+        "Correto: abrange toda a área da SUDENE, incluindo norte de MG e ES.",
+        "O FNE financia indústria, comércio, serviços, infraestrutura e agropecuária.",
+        "A fonte constitucional principal vem de repasses de IR e IPI (CF/88, art. 159).",
+        "O FNE prevê bônus de adimplência previstos em lei.",
+        "O BNB é o operador exclusivo do FNE."
+      ],
+      "shortcut": {
+        "type": "ATENÇÃO",
+        "text": "FNE = Área da SUDENE (Nordeste + Norte de MG e ES) · Fonte: IR + IPI.",
+        "flow": [
+          "FNE (BNB)",
+          "Área SUDENE",
+          "NE + N de MG/ES"
+        ],
+        "why": "A inclusão do norte de MG e ES na área do FNE é pegadinha clássica."
+      },
+      "sources": [
+        {
+          "title": "Lei nº 7.827/1989 (FNE) / BNB",
+          "locator": "Programas Regionais",
+          "url": "https://www.bnb.gov.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": true,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved",
+      "trapNote": "A inclusão do norte de MG e ES na área do FNE é pegadinha clássica."
+    },
+    {
+      "id": "bank-exp-010",
+      "topicId": "bank-bnb-fne-microcredito",
+      "canonicalTopicId": "bank-bnb-regional",
+      "roles": [
+        "bnb",
+        "nucleo-bancario"
+      ],
+      "subject": "Conhecimentos Bancários",
+      "topic": "FNE, Crediamigo, Agroamigo e Desenvolvimento do Nordeste (BNB)",
+      "coverageTag": "bnb",
+      "difficulty": "easy",
+      "statement": "No âmbito do microcrédito produtivo orientado operado pelo Banco do Nordeste (BNB), os programas Crediamigo e Agroamigo utilizam frequentemente qual mecanismo para viabilizar crédito a empreendedores sem garantias reais tradicionais?",
+      "options": [
+        "Aval solidário em grupo de empreendedores com acompanhamento de agente de microcrédito.",
+        "Alienação fiduciária obrigatória de imóvel urbano registrado em cartório.",
+        "Depósito caução equivalente a 100% do valor financiado.",
+        "Exigência de balanço patrimonial auditado por firma independente.",
+        "Hipoteca naval como garantia mínima."
+      ],
+      "answer": 0,
+      "explanation": "O Crediamigo (microcrédito urbano) e o Agroamigo (rural/Pronaf B) destacam-se pela metodologia do aval solidário e orientação presencial pelo agente de crédito.",
+      "stepByStep": [
+        "Associe Crediamigo/Agroamigo ao microcrédito produtivo orientado do BNB.",
+        "Lembre a garantia típica sem bens imóveis: aval solidário.",
+        "Confirme a alternativa A."
+      ],
+      "whyWrong": [
+        "Correto: aval solidário e orientação direta são marcas dos programas.",
+        "Justamente dispensa garantias reais complexas para incluir pequenos empreendedores.",
+        "Caução de 100% inviabilizaria o microcrédito.",
+        "Microempreendedores informais ou MEIs não precisam de auditoria contábil.",
+        "Hipoteca naval não tem relação com microcrédito."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "Crediamigo (urbano) e Agroamigo (rural) = Microcrédito Orientado + Aval Solidário.",
+        "flow": [
+          "BNB Microcrédito",
+          "Sem garantia real",
+          "Aval solidário"
+        ],
+        "why": "Conceito-chave dos programas de microcrédito do BNB."
+      },
+      "sources": [
+        {
+          "title": "Lei nº 7.827/1989 (FNE) / BNB",
+          "locator": "Programas Regionais",
+          "url": "https://www.bnb.gov.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-011",
+      "topicId": "bank-cef-fgts-habitacao",
+      "canonicalTopicId": "bank-cef-social",
+      "roles": [
+        "cef",
+        "nucleo-bancario"
+      ],
+      "subject": "Conhecimentos Bancários",
+      "topic": "FGTS, PIS, Habitação e Programas Sociais (Caixa)",
+      "coverageTag": "cef",
+      "difficulty": "medium",
+      "statement": "Na qualidade de agente operador do Fundo de Garantia do Tempo de Serviço (FGTS), compete à Caixa Econômica Federal:",
+      "options": [
+        "Centralizar os recursos do FGTS, manter as contas vinculadas em nome dos trabalhadores e expedir atos normativos operacionais.",
+        "Definir livremente a taxa de juros da Selic junto ao Copom.",
+        "Substituir o Conselho Curador do FGTS na aprovação do orçamento anual do fundo.",
+        "Permitir o saque integral do FGTS a qualquer empregado que pedir demissão imotivada.",
+        "Destinar os recursos do FGTS exclusivamente ao crédito pessoal rotativo."
+      ],
+      "answer": 0,
+      "explanation": "Conforme a Lei nº 8.036/1990, a Caixa é o Agente Operador do FGTS (centraliza, controla contas vinculadas e operacionaliza saques/aplicações), seguindo diretrizes do Conselho Curador do FGTS.",
+      "stepByStep": [
+        "Separe Conselho Curador (define diretrizes) de Caixa (Agente Operador).",
+        "Verifique as funções operacionais: centralizar recursos e gerir contas vinculadas.",
+        "Descarte pedido de demissão com saque integral (não é hipótese legal)."
+      ],
+      "whyWrong": [
+        "Correto: atribuições legais da Caixa como Agente Operador do FGTS.",
+        "Selic é definida pelo Copom/BACEN.",
+        "O orçamento e as diretrizes cabem ao Conselho Curador do FGTS.",
+        "Pedido de demissão, em regra, não autoriza saque integral imediato.",
+        "Recursos do FGTS financiam habitação, saneamento e infraestrutura."
+      ],
+      "shortcut": {
+        "type": "ATENÇÃO",
+        "text": "Conselho Curador = normas/orçamento · Caixa = Agente Operador (contas vinculadas).",
+        "flow": [
+          "FGTS",
+          "Papel da Caixa",
+          "Agente Operador"
+        ],
+        "why": "A banca confunde Conselho Curador com Agente Operador."
+      },
+      "sources": [
+        {
+          "title": "Lei nº 8.036/1990 (FGTS) / Caixa",
+          "locator": "Arts. 4º e 20",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm"
+        }
+      ],
+      "highYield": true,
+      "isTrap": true,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved",
+      "trapNote": "A banca confunde Conselho Curador com Agente Operador."
+    },
+    {
+      "id": "bank-exp-012",
+      "topicId": "bank-cef-fgts-habitacao",
+      "canonicalTopicId": "bank-cef-social",
+      "roles": [
+        "cef",
+        "nucleo-bancario"
+      ],
+      "subject": "Conhecimentos Bancários",
+      "topic": "FGTS, PIS, Habitação e Programas Sociais (Caixa)",
+      "coverageTag": "cef",
+      "difficulty": "easy",
+      "statement": "Qual programa social e de transferência de renda tem a Caixa Econômica Federal como principal agente pagador, além de operar o Seguro-Desemprego e o Abono Salarial (PIS)?",
+      "options": [
+        "Bolsa Família.",
+        "Fundo de Garantia de Operações de Crédito Educativo apenas para o exterior.",
+        "Programa Nacional de Desestatização de Rodovias.",
+        "Sistema de Compensação de Cheques Exclusivo Privado.",
+        "Fundo Soberano do Petróleo Estadual."
+      ],
+      "answer": 0,
+      "explanation": "A Caixa atua como braço social do Governo Federal na operacionalização e pagamento de programas como Bolsa Família, Abono Salarial (PIS) e Seguro-Desemprego.",
+      "stepByStep": [
+        "Identifique o papel social da Caixa como agente pagador do Governo Federal.",
+        "Associe aos principais benefícios: Bolsa Família, PIS e Seguro-Desemprego.",
+        "Marque Bolsa Família."
+      ],
+      "whyWrong": [
+        "Correto: a Caixa é o principal agente pagador do Bolsa Família.",
+        "Alternativa fictícia.",
+        "Não é programa de transferência de renda.",
+        "Compensação de cheques (Compe) não é programa social.",
+        "Alternativa sem relação com o enunciado."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "Caixa = Banco Social (FGTS, PIS, Seguro-Desemprego, Bolsa Família, MCMV).",
+        "flow": [
+          "Caixa Social",
+          "Agente pagador",
+          "Bolsa Família"
+        ],
+        "why": "Identidade institucional da Caixa."
+      },
+      "sources": [
+        {
+          "title": "Lei nº 8.036/1990 (FGTS) / Caixa",
+          "locator": "Arts. 4º e 20",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-013",
+      "topicId": "bank-produtos-garantias",
+      "canonicalTopicId": "bank-produtos",
+      "roles": [
+        "bnb",
+        "bb",
+        "cef",
+        "nucleo-bancario"
+      ],
+      "subject": "Conhecimentos Bancários",
+      "topic": "Produtos Bancários, FGC e Garantias (Aval, Fiança, Alienação)",
+      "coverageTag": "common",
+      "difficulty": "medium",
+      "statement": "Na alienação fiduciária de bem imóvel em garantia de financiamento habitacional, o devedor (comprador) permanece com:",
+      "options": [
+        "A posse direta do imóvel, transferindo a propriedade resolúvel ao credor fiduciário até a quitação da dívida.",
+        "A propriedade plena e irrevogável desde a assinatura do contrato, sem direito de retomada pelo banco.",
+        "Apenas o direito de alugar o bem sem nele residir.",
+        "A obrigação de entregar as chaves ao banco até pagar a última parcela.",
+        "Isenção de IPTU durante todo o financiamento."
+      ],
+      "answer": 0,
+      "explanation": "Na alienação fiduciária (Lei nº 9.514/1997), há desdobramento da posse e propriedade: o banco (credor fiduciário) fica com a propriedade resolúvel (posse indireta) e o comprador (devedor fiduciante) fica com a posse direta.",
+      "stepByStep": [
+        "Lembre quem mora no imóvel: o comprador = posse direta.",
+        "Lembre quem detém a propriedade resolúvel até quitar: o banco (credor fiduciário).",
+        "Marque a alternativa A."
+      ],
+      "whyWrong": [
+        "Correto: posse direta com o devedor e propriedade resolúvel com o credor.",
+        "A propriedade só se consolida em definitivo para o comprador após a quitação.",
+        "O comprador pode residir normalmente no imóvel.",
+        "O devedor tem a posse direta e usa o bem.",
+        "O IPTU continua devido pelo possuidor/contribuinte."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "Alienação fiduciária: Comprador = posse DIRETA · Banco = propriedade RESOLÚVEL.",
+        "flow": [
+          "Alienação fiduciária",
+          "Desdobramento",
+          "Posse direta c/ devedor"
+        ],
+        "why": "Diferença entre posse direta e propriedade resolúvel."
+      },
+      "sources": [
+        {
+          "title": "Lei nº 8.036/1990 (FGTS) / Caixa",
+          "locator": "Arts. 4º e 20",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-014",
+      "topicId": "bank-pix-open-cambio",
+      "canonicalTopicId": "bank-politica-monetaria",
+      "roles": [
+        "bb",
+        "cef",
+        "nucleo-bancario"
+      ],
+      "subject": "Conhecimentos Bancários",
+      "topic": "Política Monetária (Copom/Selic), Câmbio, PIX e Open Finance",
+      "coverageTag": "bb_cef",
+      "difficulty": "medium",
+      "statement": "Sobre o Open Finance no Brasil, regulamentado pelo Banco Central e pelo CMN, é CORRETO afirmar que:",
+      "options": [
+        "O compartilhamento de dados e serviços financeiros depende de consentimento prévio, expresso e revogável do cliente.",
+        "Os bancos compartilham automaticamente os dados de todos os clientes sem autorização prévia.",
+        "Apenas bancos públicos federais podem participar do ecossistema.",
+        "O cliente precisa pagar tarifa mensal obrigatória ao BACEN para compartilhar seus dados.",
+        "O Open Finance substitui a necessidade de senha ou autenticação forte no aplicativo."
+      ],
+      "answer": 0,
+      "explanation": "No Open Finance, o cliente é o titular dos dados: qualquer compartilhamento exige consentimento livre, informado, prévio, com finalidade e prazo determinados, podendo ser revogado a qualquer tempo sem custo.",
+      "stepByStep": [
+        "Identifique o princípio central do Open Finance: soberania do cliente sobre seus dados.",
+        "Verifique os requisitos: consentimento prévio e revogável, gratuito.",
+        "Descarte compartilhamento automático ou pago."
+      ],
+      "whyWrong": [
+        "Correto: consentimento prévio, expresso e revogável é pilar do Open Finance.",
+        "Compartilhar sem consentimento viola o sigilo bancário e a LGPD.",
+        "Bancos privados, fintechs, seguradoras e corretoras também participam.",
+        "O uso pelo cliente é gratuito.",
+        "A autenticação forte do cliente continua obrigatória."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "Open Finance = Dono dos dados é o CLIENTE (consentimento prévio, gratuito e revogável).",
+        "flow": [
+          "Open Finance",
+          "Titularidade",
+          "Consentimento revogável"
+        ],
+        "why": "Pilar regulatório do Open Finance."
+      },
+      "sources": [
+        {
+          "title": "Banco Central do Brasil",
+          "locator": "Política Monetária e PIX",
+          "url": "https://www.bcb.gov.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-015",
+      "topicId": "bank-pt-cesgranrio",
+      "canonicalTopicId": "pt-interpretacao-coesao",
+      "roles": [
+        "bnb",
+        "bb",
+        "cef",
+        "nucleo-bancario"
+      ],
+      "subject": "Língua Portuguesa",
+      "topic": "Português Padrão Cesgranrio (Interpretação, Crase, Concordância)",
+      "coverageTag": "common",
+      "difficulty": "medium",
+      "statement": "Assinale a opção em que o acento indicativo de crase está empregado de acordo com a norma-padrão da Língua Portuguesa.",
+      "options": [
+        "O atendimento prioritário destina-se àquela cliente que chegou primeiro.",
+        "A agência bancária passou à atender em horário estendido.",
+        "Entregamos os contratos à todas as empresas conveniadas.",
+        "O gerente referiu-se à um cliente antigo da carteira.",
+        "Daqui à duas semanas será divulgado o resultado."
+      ],
+      "answer": 0,
+      "explanation": "Ocorre crase em \"àquela\" porque o verbo \"destinar-se\" exige preposição \"a\" e o pronome demonstrativo \"aquela\" inicia-se por \"a\" (a + aquela = àquela).",
+      "stepByStep": [
+        "Teste cada opção buscando preposição \"a\" + artigo \"a\" ou pronome demonstrativo.",
+        "Elimine crase antes de verbo (\"à atender\"), pronome indefinido (\"à todas\"), artigo indefinido (\"à um\") e distância futura indeterminada (\"à duas semanas\").",
+        "Confirme \"destina-se a + aquela = àquela\"."
+      ],
+      "whyWrong": [
+        "Correto: regência de \"destinar-se a\" + \"aquela\" = \"àquela\".",
+        "Não há crase antes de verbo no infinitivo (\"atender\").",
+        "Não ocorre crase antes de pronome indefinido (\"todas\").",
+        "Não há crase antes de artigo indefinido masculino (\"um\").",
+        "Não há crase antes de numeral com \"a\" no singular (\"duas semanas\")."
+      ],
+      "shortcut": {
+        "type": "ATENÇÃO",
+        "text": "Verbo, indefinido (\"todas\", \"um\") e \"a\" singular antes de plural = PROIBIDO crase!",
+        "flow": [
+          "Crase Cesgranrio",
+          "Verbo / \"todas\" / \"um\"?",
+          "Crase só em \"àquela\""
+        ],
+        "why": "A Cesgranrio mistura \"àquela\" com casos proibidos clássicos."
+      },
+      "sources": [
+        {
+          "title": "Academia Brasileira de Letras / Acordo Ortográfico",
+          "locator": "Norma-padrão",
+          "url": "https://www.academia.org.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": true,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved",
+      "trapNote": "A Cesgranrio mistura \"àquela\" com casos proibidos clássicos."
+    },
+    {
+      "id": "bank-exp-016",
+      "topicId": "bank-pt-cesgranrio",
+      "canonicalTopicId": "pt-interpretacao-coesao",
+      "roles": [
+        "bnb",
+        "bb",
+        "cef",
+        "nucleo-bancario"
+      ],
+      "subject": "Língua Portuguesa",
+      "topic": "Português Padrão Cesgranrio (Interpretação, Crase, Concordância)",
+      "coverageTag": "common",
+      "difficulty": "medium",
+      "statement": "De acordo com a norma-padrão de concordância verbal aplicada a textos administrativos e bancários, assinale a frase inteiramente CORRETA.",
+      "options": [
+        "Faz dois anos que a cooperativa ampliou seu crédito rural.",
+        "Haviam muitos clientes aguardando a abertura da agência.",
+        "Aluga-se salas comerciais no térreo do edifício.",
+        "Existia vários motivos para renegociar a dívida.",
+        "Tratavam-se de operações financeiras de alto risco."
+      ],
+      "answer": 0,
+      "explanation": "O verbo \"fazer\" indicando tempo decorrido é impessoal, permanecendo na 3ª pessoa do singular (\"Faz dois anos que a cooperativa ampliou seu crédito rural\"). Verbos como \"haver\" (existir) e \"tratar-se de\" (VTI + se) também ficam no singular.",
+      "stepByStep": [
+        "Verifique verbos impessoais: \"haver\" (existir) e \"fazer\" (tempo) ficam no singular.",
+        "Verifique VTD + se (\"Alugam-se salas\") e VTI + se (\"Trata-se de\").",
+        "Confirme \"Faz dois anos\"."
+      ],
+      "whyWrong": [
+        "Correto: \"fazer\" de tempo decorrido é impessoal (singular).",
+        "\"Haver\" no sentido de existir é impessoal: o correto é \"Havia muitos clientes\".",
+        "\"Salas\" é sujeito paciente; o correto é \"Alugam-se salas\".",
+        "\"Existir\" é pessoal e concorda com o sujeito: \"Existiam vários motivos\".",
+        "\"Tratar-se de\" tem índice de indeterminação do sujeito: \"Tratava-se de\"."
+      ],
+      "shortcut": {
+        "type": "ATENÇÃO",
+        "text": "Fazer (tempo) e Haver (existir) = SEMPRE no singular! VTI + se (\"Trata-se de\") = singular!",
+        "flow": [
+          "Concordância",
+          "Verbo impessoal / VTI+se",
+          "Faz dois anos"
+        ],
+        "why": "Quarteto campeão de erros na Cesgranrio."
+      },
+      "sources": [
+        {
+          "title": "Academia Brasileira de Letras / Acordo Ortográfico",
+          "locator": "Norma-padrão",
+          "url": "https://www.academia.org.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": true,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved",
+      "trapNote": "Quarteto campeão de erros na Cesgranrio."
+    },
+    {
+      "id": "bank-exp-017",
+      "topicId": "bank-pt-cesgranrio",
+      "canonicalTopicId": "pt-interpretacao-coesao",
+      "roles": [
+        "bnb",
+        "bb",
+        "cef",
+        "nucleo-bancario"
+      ],
+      "subject": "Língua Portuguesa",
+      "topic": "Português Padrão Cesgranrio (Interpretação, Crase, Concordância)",
+      "coverageTag": "common",
+      "difficulty": "easy",
+      "statement": "No trecho \"O banco reduziu as tarifas; **contudo**, exigiu atualização cadastral\", a conjunção destacada estabelece relação lógica de:",
+      "options": [
+        "Adversidade (oposição/contraste).",
+        "Conclusão.",
+        "Explicação.",
+        "Alternância.",
+        "Condição."
+      ],
+      "answer": 0,
+      "explanation": "\"Contudo\" é conjunção coordenativa adversativa (equivalente a \"mas\", \"porém\", \"entretanto\", \"todavia\"), introduzindo ideia de contraste ou ressalva.",
+      "stepByStep": [
+        "Substitua mentalmente \"contudo\" por \"mas\" ou \"porém\".",
+        "Como mantém o mesmo sentido de oposição, trata-se de adversidade.",
+        "Marque a alternativa A."
+      ],
+      "whyWrong": [
+        "Correto: \"contudo\" = adversativa.",
+        "Conclusivas são \"portanto\", \"logo\", \"assim\".",
+        "Explicativas são \"pois\" (antes do verbo), \"porque\", \"porquanto\".",
+        "Alternativas são \"ou\", \"ora...ora\".",
+        "Condicionais são \"se\", \"caso\", \"desde que\"."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "Mas, porém, contudo, todavia, entretanto = ADVERSATIVAS.",
+        "flow": [
+          "Conectivo \"contudo\"",
+          "Equivale a \"mas\"",
+          "Adversidade"
+        ],
+        "why": "Valor semântico dos conectivos é questão certa."
+      },
+      "sources": [
+        {
+          "title": "Academia Brasileira de Letras / Acordo Ortográfico",
+          "locator": "Norma-padrão",
+          "url": "https://www.academia.org.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-018",
+      "topicId": "bank-pt-cesgranrio",
+      "canonicalTopicId": "pt-interpretacao-coesao",
+      "roles": [
+        "bnb",
+        "bb",
+        "cef",
+        "nucleo-bancario"
+      ],
+      "subject": "Língua Portuguesa",
+      "topic": "Português Padrão Cesgranrio (Interpretação, Crase, Concordância)",
+      "coverageTag": "common",
+      "difficulty": "medium",
+      "statement": "Assinale a alternativa em que a colocação pronominal respeita integralmente a norma-padrão.",
+      "options": [
+        "Não se esqueça de validar o token antes da transferência.",
+        "Me empreste o comprovante da operação, por favor.",
+        "Quando apresentou-se o balanço, as ações subiram.",
+        "Sempre ajudam-nos nos atendimentos mais complexos.",
+        "Jamais entregaria-lhe a senha do cartão."
+      ],
+      "answer": 0,
+      "explanation": "Palavras negativas (\"não\", \"jamais\"), advérbios (\"sempre\") e conjunções subordinativas (\"quando\") são fatores atrativos de próclise. Nunca se inicia frase com pronome oblíquo átono (\"Me\").",
+      "stepByStep": [
+        "Busque palavras atrativas: Não, Quando, Sempre, Jamais.",
+        "Todas exigem próclise (pronome antes do verbo).",
+        "Apenas \"Não se esqueça\" obedece à regra."
+      ],
+      "whyWrong": [
+        "Correto: \"Não\" atrai o pronome \"se\" para antes do verbo.",
+        "É proibido iniciar período com pronome oblíquo átono (\"Empreste-me\").",
+        "\"Quando\" atrai próclise: \"Quando se apresentou\".",
+        "\"Sempre\" atrai próclise: \"Sempre nos ajudam\".",
+        "\"Jamais\" atrai próclise e futuro do pretérito veda ênclise: \"Jamais lhe entregaria\"."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "Atrativo (Não, Nunca, Sempre, Quando) = Próclise obrigatória. Início de frase = nunca oblíquo átono.",
+        "flow": [
+          "Colocação pronominal",
+          "Palavra negativa \"Não\"",
+          "Próclise: Não se"
+        ],
+        "why": "Regra de ouro da colocação pronominal."
+      },
+      "sources": [
+        {
+          "title": "Academia Brasileira de Letras / Acordo Ortográfico",
+          "locator": "Norma-padrão",
+          "url": "https://www.academia.org.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-019",
+      "topicId": "bank-pt-cesgranrio",
+      "canonicalTopicId": "pt-interpretacao-coesao",
+      "roles": [
+        "bnb",
+        "bb",
+        "cef",
+        "nucleo-bancario"
+      ],
+      "subject": "Língua Portuguesa",
+      "topic": "Português Padrão Cesgranrio (Interpretação, Crase, Concordância)",
+      "coverageTag": "common",
+      "difficulty": "medium",
+      "statement": "Assinale a frase em que a pontuação está inteiramente CORRETA segundo a norma-padrão.",
+      "options": [
+        "Os analistas, após longa reunião, aprovaram o novo limite de crédito.",
+        "Os analistas aprovaram, o novo limite de crédito.",
+        "O diretor financeiro disse, que a meta foi batida.",
+        "Embora estivesse chovendo o cliente, foi à agência.",
+        "Todos os documentos exigidos pelo banco, foram digitalizados."
+      ],
+      "answer": 0,
+      "explanation": "Adjunto adverbial intercalado entre o sujeito e o verbo (\"após longa reunião\") deve ficar isolado por vírgulas. Não se separa sujeito de verbo nem verbo de complemento com vírgula única.",
+      "stepByStep": [
+        "Elimine vírgula separando sujeito de verbo (E) ou verbo de objeto (B, C).",
+        "Verifique se o adjunto intercalado tem vírgula abrindo e fechando.",
+        "Confirme a alternativa A."
+      ],
+      "whyWrong": [
+        "Correto: duas vírgulas isolam o adjunto adverbial intercalado.",
+        "Vírgula indevida entre verbo (\"aprovaram\") e objeto direto.",
+        "Vírgula indevida entre verbo (\"disse\") e oração objetiva direta.",
+        "Faltou vírgula após a oração adverbial (\"chovendo,\") e sobrou após o sujeito (\"cliente,\").",
+        "Vírgula única separando o sujeito (\"Todos os documentos...\") do verbo (\"foram\")."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "NUNCA separe Sujeito | Verbo | Complemento com uma vírgula. Intercalou termo? Use DUAS vírgulas.",
+        "flow": [
+          "Pontuação",
+          "Sujeito-Verbo intacto",
+          "Duas vírgulas no intercalado"
+        ],
+        "why": "Regra mais cobrada de pontuação em concursos."
+      },
+      "sources": [
+        {
+          "title": "Academia Brasileira de Letras / Acordo Ortográfico",
+          "locator": "Norma-padrão",
+          "url": "https://www.academia.org.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-020",
+      "topicId": "bank-pt-cesgranrio",
+      "canonicalTopicId": "pt-interpretacao-coesao",
+      "roles": [
+        "bnb",
+        "bb",
+        "cef",
+        "nucleo-bancario"
+      ],
+      "subject": "Língua Portuguesa",
+      "topic": "Português Padrão Cesgranrio (Interpretação, Crase, Concordância)",
+      "coverageTag": "common",
+      "difficulty": "medium",
+      "statement": "Quanto à regência verbal exigida pela norma-padrão da Língua Portuguesa em provas da banca Cesgranrio, assinale a opção inteiramente CORRETA.",
+      "options": [
+        "O cliente visava ao financiamento da casa própria com juros menores.",
+        "Todos os estagiários assistiram o vídeo de treinamento ontem.",
+        "O banco prefere mais a segurança digital do que o atendimento em papel.",
+        "Chegamos no banco antes da abertura das portas.",
+        "O gerente implicou com o sistema, mas obedeceu o regulamento."
+      ],
+      "answer": 0,
+      "explanation": "\"Visar\" no sentido de almejar/ter por objetivo é transitivo indireto e rege a preposição \"a\" (\"visava ao financiamento\").",
+      "stepByStep": [
+        "Analise a regência de cada verbo na norma culta.",
+        "\"Assistir\" (ver) exige \"a\" (assistiram ao vídeo); \"Preferir\" exige \"a\" sem \"mais/do que\"; \"Chegar\" exige \"a\"; \"Obedecer\" exige \"a\".",
+        "Confirme \"visava ao\"."
+      ],
+      "whyWrong": [
+        "Correto: visar (almejar) = VTI com preposição \"a\".",
+        "Assistir no sentido de ver exige preposição \"a\": \"assistiram ao vídeo\".",
+        "Preferir não admite \"mais\" nem \"do que\": \"prefere X a Y\".",
+        "Chegar exige preposição \"a\": \"Chegamos ao banco\".",
+        "Obedecer exige preposição \"a\": \"obedeceu ao regulamento\"."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "Visar (almejar), Assistir (ver), Obedecer e Chegar = preposição A!",
+        "flow": [
+          "Regência Cesgranrio",
+          "Visar = almejar",
+          "VTI com \"ao\""
+        ],
+        "why": "Verbos de regência clássica da banca."
+      },
+      "sources": [
+        {
+          "title": "Academia Brasileira de Letras / Acordo Ortográfico",
+          "locator": "Norma-padrão",
+          "url": "https://www.academia.org.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-021",
+      "topicId": "bank-pt-cesgranrio",
+      "canonicalTopicId": "pt-interpretacao-coesao",
+      "roles": [
+        "bnb",
+        "bb",
+        "cef",
+        "nucleo-bancario"
+      ],
+      "subject": "Língua Portuguesa",
+      "topic": "Português Padrão Cesgranrio (Interpretação, Crase, Concordância)",
+      "coverageTag": "common",
+      "difficulty": "hard",
+      "statement": "Assinale a alternativa em que o uso do \"porquê / porque / por quê / por que\" está INCORRETO.",
+      "options": [
+        "Não entendi o por que de tanta demora na compensação.",
+        "Por que a taxa de juros básicos subiu neste trimestre?",
+        "A conta foi bloqueada porque houve tentativa suspeita de acesso.",
+        "O sistema caiu e ninguém soube explicar por quê.",
+        "O motivo por que escolhi este banco foi a isenção de cesta."
+      ],
+      "answer": 0,
+      "explanation": "Quando substantivado (precedido do artigo \"o\", \"um\" ou pronome), escreve-se \"porquê\" junto e com acento circunflexo (\"o porquê de tanta demora\"). Nas demais frases, as formas \"por que\", \"porque\" e \"por quê\" estão corretas.",
+      "stepByStep": [
+        "Procure a alternativa INCORRETA.",
+        "Observe \"o por que\" precedido de artigo \"o\".",
+        "Com artigo antes, torna-se substantivo = \"o porquê\" (junto e com acento)."
+      ],
+      "whyWrong": [
+        "Incorreta (gabarito): precedido de artigo \"o\", deve ser \"o porquê\".",
+        "Correto: início de pergunta direta (\"por que\" separado sem acento).",
+        "Correto: conjunção explicativa (\"porque\" junto sem acento).",
+        "Correto: final de frase antes de ponto (\"por quê\" separado com acento).",
+        "Correto: equivale a \"pelo qual\" (\"o motivo por que\")."
+      ],
+      "shortcut": {
+        "type": "ATENÇÃO",
+        "text": "Tem artigo (\"o\", \"um\") antes? É substantivo: PORQUÊ (junto + acento)!",
+        "flow": [
+          "Uso dos porquês",
+          "Artigo \"o\" antes",
+          "O porquê (junto c/ acento)"
+        ],
+        "why": "Questão pede a INCORRETA sobre uso dos porquês."
+      },
+      "sources": [
+        {
+          "title": "Academia Brasileira de Letras / Acordo Ortográfico",
+          "locator": "Norma-padrão",
+          "url": "https://www.academia.org.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": true,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved",
+      "trapNote": "Questão pede a INCORRETA sobre uso dos porquês."
+    },
+    {
+      "id": "bank-exp-022",
+      "topicId": "bank-pt-cesgranrio",
+      "canonicalTopicId": "pt-interpretacao-coesao",
+      "roles": [
+        "bnb",
+        "bb",
+        "cef",
+        "nucleo-bancario"
+      ],
+      "subject": "Língua Portuguesa",
+      "topic": "Português Padrão Cesgranrio (Interpretação, Crase, Concordância)",
+      "coverageTag": "common",
+      "difficulty": "easy",
+      "statement": "Na frase \"Os **dados** bancários foram criptografados e **eles** permanecem protegidos no cofre digital\", o pronome **eles** exerce função coesiva:",
+      "options": [
+        "Anafórica, pois retoma o termo \"dados bancários\" já mencionado anteriormente.",
+        "Catafórica, pois antecipa uma informação que ainda aparecerá no fim da frase.",
+        "Dêitica espacial, indicando posição física fora do texto.",
+        "De elipse verbal, omitindo o sujeito da oração.",
+        "Exclusivamente conotativa."
+      ],
+      "answer": 0,
+      "explanation": "Anáfora é a retomada de um referente já citado no texto (\"dados bancários\" → \"eles\"). Catáfora ocorre quando o termo aponta para algo que ainda será dito.",
+      "stepByStep": [
+        "Verifique se \"eles\" aponta para trás (já dito) ou para frente (vai dizer).",
+        "Ele retoma \"dados bancários\" (anterior).",
+        "Retomada = Anáfora."
+      ],
+      "whyWrong": [
+        "Correto: retomar termo anterior é coesão anafórica.",
+        "Catáfora aponta para termo posterior.",
+        "Dêixis remete à situação extralinguística (aqui, agora, eu).",
+        "Não há omissão (elipse), e sim substituição pronominal.",
+        "O sentido é literal/denotativo."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "Anáfora = olha pra TRÁS (Antes). Catáfora = aponta pra FRENTE.",
+        "flow": [
+          "Coesão textual",
+          "\"eles\" retoma \"dados\"",
+          "Anafórica"
+        ],
+        "why": "Mnemônico clássico: Anáfora = Antes."
+      },
+      "sources": [
+        {
+          "title": "Academia Brasileira de Letras / Acordo Ortográfico",
+          "locator": "Norma-padrão",
+          "url": "https://www.academia.org.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-023",
+      "topicId": "bank-matfin-juros-sistemas",
+      "canonicalTopicId": "matfin-juros-descontos",
+      "roles": [
+        "bnb",
+        "bb",
+        "cef",
+        "nucleo-bancario"
+      ],
+      "subject": "Matemática Financeira e RLM",
+      "topic": "Juros, Taxas Equivalentes, Desconto, SAC e Price",
+      "coverageTag": "common",
+      "difficulty": "medium",
+      "statement": "Um capital de R$ 10.000,00 é aplicado a juros compostos à taxa de 10% ao mês durante 2 meses. Qual será o montante acumulado ao final do 2º mês?",
+      "options": [
+        "R$ 12.100,00.",
+        "R$ 12.000,00.",
+        "R$ 11.000,00.",
+        "R$ 12.200,00.",
+        "R$ 10.200,00."
+      ],
+      "answer": 0,
+      "explanation": "Nos juros compostos: M = C · (1 + i)^n = 10.000 · (1,10)^2 = 10.000 · 1,21 = R$ 12.100,00. (Note que R$ 12.000,00 seria juros simples!).",
+      "stepByStep": [
+        "1º mês: 10.000 + 10% = 11.000.",
+        "2º mês: 11.000 + 10% (1.100) = 12.100.",
+        "Alternativa A."
+      ],
+      "whyWrong": [
+        "Correto: 10.000 × 1,21 = R$ 12.100,00.",
+        "R$ 12.000,00 é o distrator de juros simples (2 × 10% = 20%).",
+        "R$ 11.000,00 corresponde a apenas 1 mês.",
+        "Erro de cálculo nos juros sobre juros.",
+        "Erro de casa decimal na taxa."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "10% por 2 períodos compostos = +21% (não 20%!).",
+        "flow": [
+          "Juros compostos",
+          "1,1 × 1,1 = 1,21",
+          "R$ 12.100,00"
+        ],
+        "why": "Fator 1,1² = 1,21 economiza conta na hora da prova."
+      },
+      "sources": [
+        {
+          "title": "Banco Central do Brasil",
+          "locator": "Política Monetária e PIX",
+          "url": "https://www.bcb.gov.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-024",
+      "topicId": "bank-matfin-juros-sistemas",
+      "canonicalTopicId": "matfin-juros-descontos",
+      "roles": [
+        "bnb",
+        "bb",
+        "cef",
+        "nucleo-bancario"
+      ],
+      "subject": "Matemática Financeira e RLM",
+      "topic": "Juros, Taxas Equivalentes, Desconto, SAC e Price",
+      "coverageTag": "common",
+      "difficulty": "medium",
+      "statement": "Uma taxa nominal de 24% ao ano, capitalizada mensalmente, corresponde a uma taxa efetiva mensal de:",
+      "options": [
+        "2% ao mês.",
+        "1,8% ao mês.",
+        "2,4% ao mês.",
+        "4% ao mês.",
+        "1,5% ao mês."
+      ],
+      "answer": 0,
+      "explanation": "Para converter uma taxa NOMINAL anual com capitalização mensal em taxa EFETIVA do período da capitalização (mensal), divide-se proporcionalmente pelo número de meses (12): 24% / 12 = 2% ao mês.",
+      "stepByStep": [
+        "Identifique o tipo de taxa dada: NOMINAL (24% a.a. cap. mensal).",
+        "Divida pela quantidade de capitalizações no ano (12 meses).",
+        "24% ÷ 12 = 2% ao mês efetiva."
+      ],
+      "whyWrong": [
+        "Correto: taxa nominal divide-se proporcionalmente pelo período de capitalização.",
+        "Não se extrai raiz 12ª de taxa nominal — apenas de taxa efetiva.",
+        "Divisão incorreta por 10 em vez de 12.",
+        "Divisão por 6 (semestre) em vez de 12.",
+        "Valor sem relação com 24% / 12."
+      ],
+      "shortcut": {
+        "type": "ATENÇÃO",
+        "text": "Taxa NOMINAL → divide direto (proporcional)! Taxa EFETIVA → potência/raiz (exponencial)!",
+        "flow": [
+          "Taxa nominal 24% a.a.",
+          "Cap. mensal (÷12)",
+          "2% a.m. efetiva"
+        ],
+        "why": "Confundir taxa nominal com efetiva é a maior armadilha de Matemática Financeira."
+      },
+      "sources": [
+        {
+          "title": "Banco Central do Brasil",
+          "locator": "Política Monetária e PIX",
+          "url": "https://www.bcb.gov.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": true,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved",
+      "trapNote": "Confundir taxa nominal com efetiva é a maior armadilha de Matemática Financeira."
+    },
+    {
+      "id": "bank-exp-025",
+      "topicId": "bank-matfin-juros-sistemas",
+      "canonicalTopicId": "matfin-juros-descontos",
+      "roles": [
+        "bnb",
+        "bb",
+        "cef",
+        "nucleo-bancario"
+      ],
+      "subject": "Matemática Financeira e RLM",
+      "topic": "Juros, Taxas Equivalentes, Desconto, SAC e Price",
+      "coverageTag": "common",
+      "difficulty": "medium",
+      "statement": "Um título com valor nominal de R$ 5.000,00 é descontado 3 meses antes do vencimento a uma taxa de desconto comercial (bancário) simples de 2% ao mês. Qual o valor do desconto e o valor líquido recebido?",
+      "options": [
+        "Desconto de R$ 300,00 e valor líquido de R$ 4.700,00.",
+        "Desconto de R$ 100,00 e valor líquido de R$ 4.900,00.",
+        "Desconto de R$ 309,00 e valor líquido de R$ 4.691,00.",
+        "Desconto de R$ 250,00 e valor líquido de R$ 4.750,00.",
+        "Desconto de R$ 600,00 e valor líquido de R$ 4.400,00."
+      ],
+      "answer": 0,
+      "explanation": "No desconto comercial simples (\"por fora\"): Dc = N · i · n = 5.000 · 0,02 · 3 = R$ 300,00. Valor atual/líquido: V = N - Dc = 5.000 - 300 = R$ 4.700,00.",
+      "stepByStep": [
+        "Aplique a fórmula do desconto comercial simples: Dc = N · i · n.",
+        "Dc = 5.000 × 2% × 3 = 5.000 × 6% = 300.",
+        "Subtraia do valor nominal: 5.000 - 300 = 4.700."
+      ],
+      "whyWrong": [
+        "Correto: Dc = R$ 300,00 e V = R$ 4.700,00.",
+        "Calculou apenas 1 mês (2%) em vez de 3 meses.",
+        "Aplicou juros compostos em vez de desconto simples.",
+        "Percentual incorreto (5% em vez de 6%).",
+        "Aplicou 12% em vez de 6%."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "Desconto Comercial (\"por fora\") = N × i × n direto sobre o Nominal!",
+        "flow": [
+          "Dc = N × i × n",
+          "5.000 × 6% = 300",
+          "Líquido = 4.700"
+        ],
+        "why": "Conta direta muito comum na Cesgranrio."
+      },
+      "sources": [
+        {
+          "title": "Banco Central do Brasil",
+          "locator": "Política Monetária e PIX",
+          "url": "https://www.bcb.gov.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-026",
+      "topicId": "bank-matfin-juros-sistemas",
+      "canonicalTopicId": "matfin-juros-descontos",
+      "roles": [
+        "bnb",
+        "bb",
+        "cef",
+        "nucleo-bancario"
+      ],
+      "subject": "Matemática Financeira e RLM",
+      "topic": "Juros, Taxas Equivalentes, Desconto, SAC e Price",
+      "coverageTag": "common",
+      "difficulty": "medium",
+      "statement": "Comparando os sistemas de amortização SAC e Tabela Price para um mesmo empréstimo, prazo e taxa de juros, é CORRETO afirmar que:",
+      "options": [
+        "No SAC, as amortizações são constantes e as prestações são decrescentes; na Price, as prestações são constantes e as amortizações são crescentes.",
+        "Na Tabela Price, as amortizações são constantes e os juros crescem a cada mês.",
+        "No SAC, a primeira prestação é menor do que a última prestação.",
+        "Em ambos os sistemas, o saldo devedor aumenta nos primeiros meses.",
+        "A Tabela Price gera menor soma total de juros que o SAC no mesmo prazo."
+      ],
+      "answer": 0,
+      "explanation": "No SAC (Sistema de Amortização Constante), a cota de amortização é fixa e os juros caem com o saldo devedor, logo as prestações caem. Na Price, a prestação (PMT) é fixa; como os juros caem, a amortização cresce.",
+      "stepByStep": [
+        "SAC = Amortização Constante → Juros caem → Prestação cai.",
+        "Price = Prestação Constante → Juros caem → Amortização sobe.",
+        "Como o SAC amortiza mais rápido no início, gera menos juros totais que a Price."
+      ],
+      "whyWrong": [
+        "Correto: comportamento clássico de SAC e Price.",
+        "Na Price, a prestação é constante, não a amortização.",
+        "No SAC, a primeira prestação é a MAIOR e vai diminuindo.",
+        "Em ambos, o saldo devedor diminui a cada parcela paga.",
+        "O SAC gera menor soma de juros totais porque amortiza mais rápido no início."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "SAC = Amortização fixa (prestação ↓). Price = Prestação fixa (amortização ↑).",
+        "flow": [
+          "SAC vs Price",
+          "O que é fixo?",
+          "SAC=Amort. | Price=PMT"
+        ],
+        "why": "Quadro comparativo mais cobrado em sistemas de amortização."
+      },
+      "sources": [
+        {
+          "title": "Lei nº 8.036/1990 (FGTS) / Caixa",
+          "locator": "Arts. 4º e 20",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-027",
+      "topicId": "bank-matfin-juros-sistemas",
+      "canonicalTopicId": "matfin-juros-descontos",
+      "roles": [
+        "bnb",
+        "bb",
+        "cef",
+        "nucleo-bancario"
+      ],
+      "subject": "Matemática Financeira e RLM",
+      "topic": "Juros, Taxas Equivalentes, Desconto, SAC e Price",
+      "coverageTag": "common",
+      "difficulty": "medium",
+      "statement": "Em um financiamento de R$ 120.000,00 pelo Sistema de Amortização Constante (SAC) em 60 parcelas mensais à taxa de 1% ao mês, qual será o valor da PRIMEIRA prestação?",
+      "options": [
+        "R$ 3.200,00.",
+        "R$ 2.000,00.",
+        "R$ 1.200,00.",
+        "R$ 2.800,00.",
+        "R$ 3.000,00."
+      ],
+      "answer": 0,
+      "explanation": "Amortização fixa: A = 120.000 / 60 = R$ 2.000,00. Juros do 1º mês sobre o saldo inicial: J1 = 1% de 120.000 = R$ 1.200,00. Prestação 1: P1 = A + J1 = 2.000 + 1.200 = R$ 3.200,00.",
+      "stepByStep": [
+        "Calcule a amortização fixa: 120.000 ÷ 60 = 2.000.",
+        "Calcule os juros do 1º mês: 1% de 120.000 = 1.200.",
+        "Some A + J1 = 2.000 + 1.200 = R$ 3.200,00."
+      ],
+      "whyWrong": [
+        "Correto: 2.000 (amortização) + 1.200 (juros) = R$ 3.200,00.",
+        "R$ 2.000,00 é apenas a cota de amortização (esqueceu os juros).",
+        "R$ 1.200,00 é apenas o juro da primeira parcela.",
+        "Soma incorreta.",
+        "Soma incorreta."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "1ª Parcela SAC = (Dívida ÷ n) + (Taxa × Dívida).",
+        "flow": [
+          "A = 120k/60 = 2k",
+          "J1 = 1%×120k = 1,2k",
+          "P1 = R$ 3.200"
+        ],
+        "why": "Questão numérica favorita da Cesgranrio em SAC."
+      },
+      "sources": [
+        {
+          "title": "Lei nº 8.036/1990 (FGTS) / Caixa",
+          "locator": "Arts. 4º e 20",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-028",
+      "topicId": "bank-matfin-juros-sistemas",
+      "canonicalTopicId": "matfin-juros-descontos",
+      "roles": [
+        "bnb",
+        "bb",
+        "cef",
+        "nucleo-bancario"
+      ],
+      "subject": "Matemática Financeira e RLM",
+      "topic": "Juros, Taxas Equivalentes, Desconto, SAC e Price",
+      "coverageTag": "common",
+      "difficulty": "easy",
+      "statement": "Um produto bancário custava R$ 200,00 de tarifa anual e sofreu dois aumentos sucessivos de 10%. Após os dois reajustes, o novo valor passou a ser:",
+      "options": [
+        "R$ 242,00.",
+        "R$ 240,00.",
+        "R$ 220,00.",
+        "R$ 221,00.",
+        "R$ 250,00."
+      ],
+      "answer": 0,
+      "explanation": "Aumentos percentuais sucessivos multiplicam os fatores de capitalização: 200 × 1,10 × 1,10 = 200 × 1,21 = R$ 242,00. O aumento acumulado real é de 21%, e não a soma simples de 10% + 10% = 20%.",
+      "stepByStep": [
+        "1º aumento de 10%: 200 + 20 = 220.",
+        "2º aumento de 10% sobre 220: 220 + 22 = 242.",
+        "Marque R$ 242,00."
+      ],
+      "whyWrong": [
+        "Correto: aumento acumulado de 21% sobre R$ 200,00.",
+        "Erro comum: somar 10% + 10% = 20% direto.",
+        "Considerou apenas um aumento de 10%.",
+        "Erro de conta.",
+        "Erro de conta."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "Dois aumentos de 10% = +21% (1,1 × 1,1 = 1,21).",
+        "flow": [
+          "200 × 1,1 = 220",
+          "220 × 1,1 = 242",
+          "R$ 242,00"
+        ],
+        "why": "Percentuais sucessivos não se somam."
+      },
+      "sources": [
+        {
+          "title": "Banco Central do Brasil",
+          "locator": "Política Monetária e PIX",
+          "url": "https://www.bcb.gov.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-029",
+      "topicId": "bank-matfin-juros-sistemas",
+      "canonicalTopicId": "matfin-juros-descontos",
+      "roles": [
+        "bb",
+        "cef",
+        "nucleo-bancario"
+      ],
+      "subject": "Matemática Financeira e RLM",
+      "topic": "Juros, Taxas Equivalentes, Desconto, SAC e Price",
+      "coverageTag": "bb_cef",
+      "difficulty": "hard",
+      "statement": "Na análise de investimentos, se a Taxa Interna de Retorno (TIR) de um projeto for MAIOR que a Taxa Mínima de Atratividade (TMA), conclui-se que:",
+      "options": [
+        "O Valor Presente Líquido (VPL) é positivo e o projeto é economicamente viável.",
+        "O Valor Presente Líquido (VPL) é negativo e o projeto deve ser rejeitado.",
+        "O VPL é exatamente igual a zero.",
+        "O payback descontado é infinito.",
+        "O projeto gera prejuízo operacional certo."
+      ],
+      "answer": 0,
+      "explanation": "A TIR é a taxa que zera o VPL. Se a rentabilidade do projeto (TIR) supera o custo de oportunidade/taxa exigida (TMA), então descontando à TMA o VPL será positivo (> 0) e o projeto é viável.",
+      "stepByStep": [
+        "Lembre: na TIR, o VPL = 0.",
+        "Se TIR > TMA, o retorno supera o mínimo exigido.",
+        "Logo, VPL > 0 e projeto viável."
+      ],
+      "whyWrong": [
+        "Correto: TIR > TMA ⇔ VPL > 0 (viável).",
+        "VPL negativo ocorre quando TIR < TMA.",
+        "VPL = 0 ocorre apenas quando TIR = TMA.",
+        "Se VPL > 0, o investimento se paga dentro do horizonte.",
+        "Pelo contrário, gera valor econômico positivo."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "TIR > TMA ⇔ VPL > 0 (ACEITA!). TIR < TMA ⇔ VPL < 0 (REJEITA!).",
+        "flow": [
+          "TIR > TMA",
+          "Retorno > Custo",
+          "VPL > 0 (Viável)"
+        ],
+        "why": "Relação fundamental entre TIR, TMA e VPL."
+      },
+      "sources": [
+        {
+          "title": "Banco Central do Brasil",
+          "locator": "Política Monetária e PIX",
+          "url": "https://www.bcb.gov.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-030",
+      "topicId": "bank-matfin-juros-sistemas",
+      "canonicalTopicId": "matfin-juros-descontos",
+      "roles": [
+        "bnb",
+        "bb",
+        "cef",
+        "nucleo-bancario"
+      ],
+      "subject": "Matemática Financeira e RLM",
+      "topic": "Juros, Taxas Equivalentes, Desconto, SAC e Price",
+      "coverageTag": "common",
+      "difficulty": "medium",
+      "statement": "Um cliente aplica R$ 4.000,00 a juros simples durante 5 meses e resgata R$ 4.600,00. Qual foi a taxa mensal de juros simples dessa aplicação?",
+      "options": [
+        "3% ao mês.",
+        "2,5% ao mês.",
+        "3,5% ao mês.",
+        "15% ao mês.",
+        "2% ao mês."
+      ],
+      "answer": 0,
+      "explanation": "Juros: J = 4.600 - 4.000 = R$ 600,00. Nos juros simples: J = C · i · n ⇒ 600 = 4.000 · i · 5 ⇒ 600 = 20.000 · i ⇒ i = 600 / 20.000 = 0,03 = 3% ao mês.",
+      "stepByStep": [
+        "Calcule os juros totais: 4.600 - 4.000 = 600.",
+        "Divida pelos 5 meses: 600 ÷ 5 = 120 por mês.",
+        "120 sobre 4.000 = 12/400 = 3% ao mês."
+      ],
+      "whyWrong": [
+        "Correto: R$ 120/mês ÷ R$ 4.000 = 3% a.m.",
+        "2,5% daria R$ 100/mês (total R$ 500).",
+        "3,5% daria R$ 140/mês (total R$ 700).",
+        "15% é a taxa acumulada dos 5 meses, não a mensal.",
+        "2% daria R$ 80/mês (total R$ 400)."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "Juros simples: divida o juro total pelos meses (600÷5=120) e veja quantos % é do capital (120/4000=3%).",
+        "flow": [
+          "J = 600 em 5m",
+          "120/mês ÷ 4.000",
+          "3% a.m."
+        ],
+        "why": "Cálculo mental rápido sem precisar decorar fórmula."
+      },
+      "sources": [
+        {
+          "title": "Banco Central do Brasil",
+          "locator": "Política Monetária e PIX",
+          "url": "https://www.bcb.gov.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-031",
+      "topicId": "bank-vendas-atendimento",
+      "canonicalTopicId": "bank-vendas",
+      "roles": [
+        "bb",
+        "cef"
+      ],
+      "subject": "Atendimento, Vendas e Ética Bancária",
+      "topic": "Vendas Consultivas, Atendimento Bancário, CDC e Ética",
+      "coverageTag": "common",
+      "difficulty": "easy",
+      "statement": "Um gerente condiciona a aprovação de um financiamento habitacional à contratação obrigatória de um seguro de vida e de um título de capitalização da mesma instituição. Segundo o Código de Defesa do Consumidor (CDC), essa prática configura:",
+      "options": [
+        "Venda casada, prática abusiva expressamente vedada pelo art. 39, I, do CDC.",
+        "Cross-selling legítimo e obrigatório para redução de risco bancário.",
+        "Fidelização permitida sempre que o cliente assinar o contrato.",
+        "Direito básico do fornecedor para cobrir custos operacionais.",
+        "Garantia real acessória regulada pelo Copom."
+      ],
+      "answer": 0,
+      "explanation": "O art. 39, I, do CDC proíbe condicionar o fornecimento de produto ou serviço ao fornecimento de outro produto ou serviço (venda casada). Ofertar adicionalmente (cross-selling) é permitido, mas condicionar/impor é ilegal.",
+      "stepByStep": [
+        "Observe a palavra-chave: \"condiciona a aprovação à contratação obrigatória\".",
+        "Diferencie oferta consultiva (cross-selling) de imposição (venda casada).",
+        "Marque venda casada (prática abusiva)."
+      ],
+      "whyWrong": [
+        "Correto: condicionar crédito à compra de outro produto é venda casada proibida.",
+        "Cross-selling é oferta opcional, nunca imposição condicionante.",
+        "Cláusula abusiva é nula mesmo se assinada pelo consumidor.",
+        "O CDC proíbe expressamente essa conduta.",
+        "Não tem relação com garantia real nem Copom."
+      ],
+      "shortcut": {
+        "type": "ATENÇÃO",
+        "text": "Ofertou sem obrigar = Cross-selling (OK). Condicionou/obrigou = VENDA CASADA (Ilegal, art. 39 CDC)!",
+        "flow": [
+          "Atendimento bancário",
+          "Condicionou outro produto?",
+          "Venda casada (vedada)"
+        ],
+        "why": "Diferença entre cross-selling e venda casada cai sempre."
+      },
+      "sources": [
+        {
+          "title": "Lei nº 8.078/1990 (CDC)",
+          "locator": "Arts. 6º, 39 e 52",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+        }
+      ],
+      "highYield": true,
+      "isTrap": true,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved",
+      "trapNote": "Diferença entre cross-selling e venda casada cai sempre."
+    },
+    {
+      "id": "bank-exp-032",
+      "topicId": "bank-vendas-atendimento",
+      "canonicalTopicId": "bank-vendas",
+      "roles": [
+        "bb",
+        "cef"
+      ],
+      "subject": "Atendimento, Vendas e Ética Bancária",
+      "topic": "Vendas Consultivas, Atendimento Bancário, CDC e Ética",
+      "coverageTag": "common",
+      "difficulty": "medium",
+      "statement": "Na venda consultiva bancária, antes de apresentar um produto financeiro ao cliente, qual etapa é fundamental para alinhar a solução às reais necessidades e ao perfil de risco do consumidor?",
+      "options": [
+        "Sondagem (levantamento de necessidades, objetivos, horizonte e perfil do cliente).",
+        "Fechamento imediato por pressão de meta antes de ouvir o cliente.",
+        "Envio automático de boleto sem aceite prévio.",
+        "Comparação pejorativa com bancos concorrentes.",
+        "Omissão das taxas de administração e carências."
+      ],
+      "answer": 0,
+      "explanation": "A venda consultiva baseia-se em escuta ativa e sondagem (perguntas abertas e fechadas) para diagnosticar o momento de vida e adequar o produto (suitability), gerando confiança sustentável.",
+      "stepByStep": [
+        "Identifique a essência da venda consultiva: diagnosticar antes de receitar.",
+        "Busque a etapa de descoberta das necessidades do cliente.",
+        "Confirme Sondagem."
+      ],
+      "whyWrong": [
+        "Correto: sondagem permite ofertar a solução adequada ao perfil.",
+        "Pressão sem diagnóstico gera cancelamentos e reclamações na Ouvidoria/BACEN.",
+        "Envio não solicitado é prática abusiva pelo CDC.",
+        "Desqualificar concorrentes fere a ética profissional.",
+        "Omitir custos viola o dever de transparência (CDC)."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "Venda consultiva = Primeiro SONDA (ouve e diagnostica), depois OFERTA.",
+        "flow": [
+          "Venda consultiva",
+          "Antes da oferta",
+          "Sondagem"
+        ],
+        "why": "Etapa central do funil de vendas consultivas."
+      },
+      "sources": [
+        {
+          "title": "Lei nº 8.078/1990 (CDC)",
+          "locator": "Arts. 6º, 39 e 52",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-033",
+      "topicId": "bank-vendas-atendimento",
+      "canonicalTopicId": "bank-vendas",
+      "roles": [
+        "bb",
+        "cef"
+      ],
+      "subject": "Atendimento, Vendas e Ética Bancária",
+      "topic": "Vendas Consultivas, Atendimento Bancário, CDC e Ética",
+      "coverageTag": "common",
+      "difficulty": "medium",
+      "statement": "De acordo com o CDC (art. 52), no fornecimento de produtos ou serviços que envolva outorga de crédito ou concessão de financiamento ao consumidor, o banco deve informá-lo prévia e adequadamente sobre:",
+      "options": [
+        "Preço em moeda corrente, montante de juros de mora e taxa efetiva anual de juros, acréscimos previstos, número/periodicidade das prestações e soma total a pagar.",
+        "Apenas o valor aproximado da primeira parcela, dispensando o Custo Efetivo Total (CET).",
+        "Somente a taxa nominal mensal, sem informar encargos nem soma total.",
+        "Apenas os dados sigilosos de outros clientes da mesma faixa de renda.",
+        "Exclusivamente o endereço da sede administrativa do banco."
+      ],
+      "answer": 0,
+      "explanation": "O art. 52 do CDC exige transparência prévia total nas operações de crédito: preço, juros, taxa efetiva anual, acréscimos legais, quantidade de parcelas e valor total a pagar (reforçado pelo CET do BACEN).",
+      "stepByStep": [
+        "Lembre o dever de transparência prévia no crédito (art. 52 CDC).",
+        "O cliente tem direito a saber taxa efetiva anual, parcelas e soma total a pagar.",
+        "Marque a alternativa completa."
+      ],
+      "whyWrong": [
+        "Correto: rol completo do art. 52 do CDC.",
+        "O CET e o custo total são informações obrigatórias.",
+        "Taxa nominal isolada sem encargos induz o consumidor a erro.",
+        "Viola o sigilo bancário e a LGPD.",
+        "Insuficiente diante das exigências do art. 52 do CDC."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "Crédito no CDC (art. 52) = Transparência prévia TOTAL (taxa anual + parcelas + total a pagar).",
+        "flow": [
+          "Art. 52 CDC",
+          "Outorga de crédito",
+          "Informação prévia completa"
+        ],
+        "why": "Proteção contra superendividamento e falta de clareza."
+      },
+      "sources": [
+        {
+          "title": "Lei nº 8.078/1990 (CDC)",
+          "locator": "Arts. 6º, 39 e 52",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-034",
+      "topicId": "bank-vendas-atendimento",
+      "canonicalTopicId": "bank-vendas",
+      "roles": [
+        "bb",
+        "cef"
+      ],
+      "subject": "Atendimento, Vendas e Ética Bancária",
+      "topic": "Vendas Consultivas, Atendimento Bancário, CDC e Ética",
+      "coverageTag": "common",
+      "difficulty": "easy",
+      "statement": "Em conformidade com a Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018), um atendente bancário que acessa o cadastro de um cliente famoso apenas por curiosidade pessoal, sem finalidade de atendimento ou base legal, comete:",
+      "options": [
+        "Violação ética e tratamento irregular de dados pessoais, sujeito a sanções disciplinares e legais.",
+        "Ato regular de exercício da função, pois todo empregado pode consultar qualquer CPF.",
+        "Procedimento de auditoria preventiva válido sem registro.",
+        "Compartilhamento permitido pelo Open Finance.",
+        "Acesso isento de responsabilidade por não envolver transferência financeira."
+      ],
+      "answer": 0,
+      "explanation": "Pelo princípio da finalidade e necessidade da LGPD, além dos códigos de ética bancários, o acesso a dados de clientes só é legítimo quando vinculado a estrita necessidade de serviço e finalidade específica.",
+      "stepByStep": [
+        "Avalie o princípio da finalidade na LGPD e o sigilo bancário.",
+        "Acesso por curiosidade não tem base legal nem finalidade de serviço.",
+        "Configura violação ética e legal."
+      ],
+      "whyWrong": [
+        "Correto: acesso imotivado fere a LGPD, o sigilo bancário e a ética.",
+        "Funcionário só pode acessar dados necessários ao atendimento em curso.",
+        "Auditoria exige ordem formal, nunca curiosidade pessoal.",
+        "Open Finance exige consentimento expresso do cliente.",
+        "O simples acesso não autorizado já viola o sigilo e a privacidade."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "LGPD + Sigilo Bancário: consultar cadastro sem finalidade de atendimento = INFRAÇÃO GRAVE.",
+        "flow": [
+          "Acesso por curiosidade",
+          "Sem finalidade legal",
+          "Violação ética e LGPD"
+        ],
+        "why": "Caso prático clássico de ética e LGPD nos bancos."
+      },
+      "sources": [
+        {
+          "title": "Lei nº 13.709/2018 (LGPD)",
+          "locator": "Arts. 5º e 7º",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l13709.htm"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-035",
+      "topicId": "bank-vendas-atendimento",
+      "canonicalTopicId": "bank-vendas",
+      "roles": [
+        "bb",
+        "cef"
+      ],
+      "subject": "Atendimento, Vendas e Ética Bancária",
+      "topic": "Vendas Consultivas, Atendimento Bancário, CDC e Ética",
+      "coverageTag": "common",
+      "difficulty": "medium",
+      "statement": "Sobre o papel da Ouvidoria nas instituições financeiras (normas do CMN/BACEN), é CORRETO afirmar que ela atua como:",
+      "options": [
+        "Canal de última instância dentro da instituição para demandas não solucionadas pelos canais habituais (SAC, agência), com independência e autonomia.",
+        "Primeiro canal obrigatório de atendimento para tirar dúvidas de saldo e senha.",
+        "Setor comercial responsável exclusivamente por vender seguros.",
+        "Órgão externo pertencente à Polícia Civil estadual.",
+        "Canal pago pelo cliente a cada reclamação registrada."
+      ],
+      "answer": 0,
+      "explanation": "A Ouvidoria (Resolução CMN nº 4.860/2020) é canal gratuito de última instância interna da instituição financeira para solucionar conflitos que não foram resolvidos pelo SAC ou agências.",
+      "stepByStep": [
+        "Diferencie SAC/agência (1º nível) de Ouvidoria (última instância interna).",
+        "Lembre que o atendimento é gratuito e independente.",
+        "Marque a alternativa A."
+      ],
+      "whyWrong": [
+        "Correto: última instância interna, gratuita e com autonomia.",
+        "Dúvidas de saldo e 1º contato são da agência/SAC/app.",
+        "A Ouvidoria trata reclamações e mediação, não vendas.",
+        "É componente organizacional da própria instituição financeira.",
+        "A Ouvidoria é sempre gratuita para o consumidor."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "SAC = 1º nível · Ouvidoria = última instância interna (gratuita e independente).",
+        "flow": [
+          "Canais de atendimento",
+          "Não resolveu no SAC",
+          "Ouvidoria"
+        ],
+        "why": "Hierarquia de atendimento regulada pelo CMN."
+      },
+      "sources": [
+        {
+          "title": "Banco Central do Brasil",
+          "locator": "Política Monetária e PIX",
+          "url": "https://www.bcb.gov.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-036",
+      "topicId": "bank-vendas-atendimento",
+      "canonicalTopicId": "bank-vendas",
+      "roles": [
+        "bb",
+        "cef"
+      ],
+      "subject": "Atendimento, Vendas e Ética Bancária",
+      "topic": "Vendas Consultivas, Atendimento Bancário, CDC e Ética",
+      "coverageTag": "common",
+      "difficulty": "easy",
+      "statement": "Ao utilizar o WhatsApp ou canais digitais corporativos para atender clientes, uma boa prática de etiqueta profissional e segurança bancária é:",
+      "options": [
+        "Usar exclusivamente canais oficiais verificados da instituição, com linguagem clara, cordial e sem solicitar senhas ou códigos de token.",
+        "Enviar mensagens em áudio informal com gírias pelo número pessoal do atendente.",
+        "Solicitar foto do cartão com CVV para agilizar o desbloqueio.",
+        "Responder reclamações com letras todas em maiúsculas para demonstrar urgência.",
+        "Compartilhar prints de conversas de clientes em grupos abertos."
+      ],
+      "answer": 0,
+      "explanation": "O atendimento digital bancário exige uso exclusivo de canais corporativos oficiais, comunicação objetiva e cordial, respeito ao sigilo e proibição absoluta de pedir senhas/CVV.",
+      "stepByStep": [
+        "Identifique os pilares: canal oficial + clareza + segurança.",
+        "Nunca pedir senha/CVV nem usar WhatsApp pessoal.",
+        "Marque a alternativa A."
+      ],
+      "whyWrong": [
+        "Correto: padrão profissional e seguro no atendimento digital.",
+        "Atendimento por número pessoal fere governança e auditoria.",
+        "Banco nunca solicita senha ou CVV por chat.",
+        "Escrever tudo em maiúsculas equivale a gritar na netiqueta.",
+        "Compartilhar prints viola sigilo bancário e LGPD."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "Atendimento Digital: Canal oficial + cordialidade + NUNCA pedir senha/CVV.",
+        "flow": [
+          "Canal digital",
+          "Segurança + Ética",
+          "Canal oficial sem senhas"
+        ],
+        "why": "Padrão de atendimento digital cobrado em provas recentes."
+      },
+      "sources": [
+        {
+          "title": "Lei nº 13.709/2018 (LGPD)",
+          "locator": "Arts. 5º e 7º",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l13709.htm"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-037",
+      "topicId": "bank-ti-seguranca-dados",
+      "canonicalTopicId": "tic-seguranca-informacao",
+      "roles": [
+        "bb",
+        "cef"
+      ],
+      "subject": "Tecnologia da Informação e Comunicação",
+      "topic": "Segurança Bancária, Nuvem, Dados e Sistemas (BB/Caixa)",
+      "coverageTag": "bb_cef",
+      "difficulty": "medium",
+      "statement": "Um cliente recebe um SMS aparentemente enviado pelo banco informando \"compra suspeita aprovada\" e solicitando que clique em um link para cancelar. Trata-se de um ataque conhecido especificamente como:",
+      "options": [
+        "Smishing (phishing via SMS).",
+        "DDoS (negação de serviço distribuída).",
+        "Ransomware de criptografia local.",
+        "Keylogger físico de hardware.",
+        "SQL Injection em banco relacional."
+      ],
+      "answer": 0,
+      "explanation": "Phishing por SMS é chamado de Smishing (SMS + phishing); por ligação telefônica de voz, Vishing (voice + phishing). Ambos usam engenharia social.",
+      "stepByStep": [
+        "Identifique o golpe: link falso de engenharia social enviado por SMS.",
+        "SMS + Phishing = Smishing.",
+        "Marque a alternativa A."
+      ],
+      "whyWrong": [
+        "Correto: Smishing é phishing aplicado via mensagens SMS.",
+        "DDoS visa derrubar disponibilidade de servidores por sobrecarga.",
+        "Ransomware sequestra arquivos exigindo resgate.",
+        "Keylogger captura teclas digitadas.",
+        "SQL Injection explora vulnerabilidade em consultas de banco de dados."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "E-mail = Phishing · SMS = Smishing · Voz/Ligação = Vishing.",
+        "flow": [
+          "Golpe por SMS",
+          "Engenharia social",
+          "Smishing"
+        ],
+        "why": "Família de golpes de engenharia social."
+      },
+      "sources": [
+        {
+          "title": "Banco Central do Brasil",
+          "locator": "Política Monetária e PIX",
+          "url": "https://www.bcb.gov.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-038",
+      "topicId": "bank-ti-seguranca-dados",
+      "canonicalTopicId": "tic-seguranca-informacao",
+      "roles": [
+        "bb",
+        "cef"
+      ],
+      "subject": "Tecnologia da Informação e Comunicação",
+      "topic": "Segurança Bancária, Nuvem, Dados e Sistemas (BB/Caixa)",
+      "coverageTag": "bb_cef",
+      "difficulty": "medium",
+      "statement": "Na segurança da informação aplicada a ambientes bancários, a tríade básica formada por Confidencialidade, Integridade e Disponibilidade (CID) garante, respectivamente, que a informação:",
+      "options": [
+        "Só seja acessada por pessoas autorizadas, não seja alterada indevidamente e esteja acessível quando necessária.",
+        "Seja pública a todos, possa ser editada livremente e fique offline à noite.",
+        "Tenha cópia em papel, use senha simples e seja apagada após 24 horas.",
+        "Seja criptografada sem chave, duplicada sem controle e bloqueada aos usuários legítimos.",
+        "Dispense autenticação, ignore backups e evite registro de logs."
+      ],
+      "answer": 0,
+      "explanation": "Confidencialidade protege contra acesso não autorizado; Integridade garante que os dados não sejam adulterados; Disponibilidade assegura acesso contínuo aos usuários autorizados.",
+      "stepByStep": [
+        "Associe C = sigilo (só autorizados); I = exatidão (sem adulteração); D = acesso no momento certo.",
+        "Compare com as alternativas.",
+        "Confirme A."
+      ],
+      "whyWrong": [
+        "Correto: definição exata dos três pilares da tríade CID.",
+        "Contradiz os três pilares.",
+        "Não corresponde aos conceitos de segurança da informação.",
+        "Bloquear usuários legítimos fere a disponibilidade.",
+        "Ignorar backups e logs compromete disponibilidade e rastreabilidade."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "CID: C = Só autorizados · I = Sem adulterar · D = Sempre acessível.",
+        "flow": [
+          "Tríade CID",
+          "C + I + D",
+          "Acesso, Exatidão, Prontidão"
+        ],
+        "why": "Base de toda questão de segurança da informação."
+      },
+      "sources": [
+        {
+          "title": "Lei nº 13.709/2018 (LGPD)",
+          "locator": "Arts. 5º e 7º",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l13709.htm"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-039",
+      "topicId": "bank-ti-seguranca-dados",
+      "canonicalTopicId": "tic-seguranca-informacao",
+      "roles": [
+        "bb",
+        "cef"
+      ],
+      "subject": "Tecnologia da Informação e Comunicação",
+      "topic": "Segurança Bancária, Nuvem, Dados e Sistemas (BB/Caixa)",
+      "coverageTag": "bb_cef",
+      "difficulty": "medium",
+      "statement": "Em computação em nuvem, quando um banco contrata servidores virtuais, armazenamento e rede sob demanda, mantendo sob sua própria responsabilidade o sistema operacional e as aplicações bancárias, esse modelo é classificado como:",
+      "options": [
+        "IaaS (Infrastructure as a Service / Infraestrutura como Serviço).",
+        "SaaS (Software as a Service / Software como Serviço).",
+        "PaaS (Platform as a Service / Plataforma como Serviço).",
+        "DaaS (Desktop as a Service) exclusivamente local.",
+        "Rede peer-to-peer doméstica."
+      ],
+      "answer": 0,
+      "explanation": "No modelo IaaS, o provedor entrega infraestrutura básica (VMs, disco, rede) e o contratante gerencia SO, middleware e aplicações. Em PaaS o provedor gerencia o SO/runtime; em SaaS entrega o software pronto.",
+      "stepByStep": [
+        "Identifique o que foi contratado: servidores virtuais, disco e rede.",
+        "Quem cuida do SO e apps é o cliente (banco).",
+        "Infraestrutura = IaaS."
+      ],
+      "whyWrong": [
+        "Correto: IaaS fornece infraestrutura computacional (VM, rede, storage).",
+        "SaaS entrega a aplicação final pronta (ex.: e-mail web).",
+        "PaaS entrega plataforma pronta para deploy de código sem gerir o SO.",
+        "DaaS é entrega de área de trabalho virtual.",
+        "Não é modelo de nuvem corporativa."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "IaaS = Infra (VM/Rede) · PaaS = Plataforma (Deploy) · SaaS = Software pronto.",
+        "flow": [
+          "Nuvem",
+          "VMs + Rede + Storage",
+          "IaaS"
+        ],
+        "why": "Diferenciação clássica dos modelos de serviço em nuvem."
+      },
+      "sources": [
+        {
+          "title": "Banco Central do Brasil",
+          "locator": "Política Monetária e PIX",
+          "url": "https://www.bcb.gov.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-040",
+      "topicId": "bank-ti-seguranca-dados",
+      "canonicalTopicId": "tic-seguranca-informacao",
+      "roles": [
+        "bb",
+        "cef"
+      ],
+      "subject": "Tecnologia da Informação e Comunicação",
+      "topic": "Segurança Bancária, Nuvem, Dados e Sistemas (BB/Caixa)",
+      "coverageTag": "bb_cef",
+      "difficulty": "easy",
+      "statement": "Em bancos de dados relacionais utilizando linguagem SQL, qual comando pertence à categoria DML (Data Manipulation Language) e serve para consultar registros de uma tabela de clientes?",
+      "options": [
+        "SELECT.",
+        "DROP TABLE.",
+        "CREATE DATABASE.",
+        "GRANT.",
+        "REVOKE."
+      ],
+      "answer": 0,
+      "explanation": "SELECT consulta dados (DML/DQL). CREATE e DROP são comandos DDL (definição de estrutura), enquanto GRANT e REVOKE são DCL (controle de permissões).",
+      "stepByStep": [
+        "Identifique a operação desejada: consultar registros.",
+        "SELECT busca dados; CREATE/DROP alteram estrutura; GRANT/REVOKE gerem permissões.",
+        "Marque SELECT."
+      ],
+      "whyWrong": [
+        "Correto: SELECT é o comando SQL de consulta de dados.",
+        "DROP TABLE apaga a estrutura da tabela (DDL).",
+        "CREATE DATABASE cria o banco (DDL).",
+        "GRANT concede permissões (DCL).",
+        "REVOKE revoga permissões (DCL)."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "SELECT = consulta · CREATE/DROP = estrutura (DDL) · GRANT/REVOKE = permissões (DCL).",
+        "flow": [
+          "SQL",
+          "Consultar registros",
+          "SELECT"
+        ],
+        "why": "Comando SQL mais cobrado em TI bancária."
+      },
+      "sources": [
+        {
+          "title": "Banco Central do Brasil",
+          "locator": "Política Monetária e PIX",
+          "url": "https://www.bcb.gov.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-041",
+      "topicId": "bank-atualidades-mercado",
+      "canonicalTopicId": "bank-atualidades",
+      "roles": [
+        "bb"
+      ],
+      "subject": "Atualidades do Mercado Financeiro",
+      "topic": "Open Finance, Drex, Fintechs, ESG e Transformação Digital",
+      "coverageTag": "bb",
+      "difficulty": "medium",
+      "statement": "Sobre o Drex (Real Digital), iniciativa em desenvolvimento pelo Banco Central do Brasil, assinale a alternativa CORRETA.",
+      "options": [
+        "Trata-se de moeda digital emitida pelo Banco Central (CBDC), com mesma equivalência de valor do real físico (1 Drex = R$ 1), voltada inicialmente a liquidações no atacado e ativos tokenizados.",
+        "É uma criptomoeda privada descentralizada sem lastro e com cotação flutuante diante do real.",
+        "Substituirá integralmente o PIX e extinguirá o papel-moeda imediatamente no lançamento.",
+        "É emitida exclusivamente por bancos comerciais privados sem supervisão do BACEN.",
+        "Funciona apenas para compras internacionais em dólar."
+      ],
+      "answer": 0,
+      "explanation": "O Drex é a CBDC (Central Bank Digital Currency) brasileira, emitida pelo BACEN em tecnologia DLT/blockchain regulada, mantendo paridade 1:1 com o Real e foco em contratos inteligentes e tokenização.",
+      "stepByStep": [
+        "Lembre: Drex = CBDC oficial do BACEN (não é cripto privada volátil!).",
+        "Mantém paridade 1:1 com o Real.",
+        "Convive com o PIX e com o dinheiro em espécie."
+      ],
+      "whyWrong": [
+        "Correto: CBDC regulada pelo BACEN com paridade 1:1.",
+        "Criptomoedas privadas (ex.: Bitcoin) têm cotação flutuante e não são emitidas pelo BC.",
+        "O Drex complementa o PIX e não extingue o papel-moeda.",
+        "A emissão soberana pertence ao Banco Central.",
+        "É a versão digital da moeda nacional (Real)."
+      ],
+      "shortcut": {
+        "type": "ATENÇÃO",
+        "text": "Drex = CBDC do BACEN (1:1 com Real) · NÃO é criptomoeda volátil nem acaba com o PIX!",
+        "flow": [
+          "Drex",
+          "CBDC oficial BACEN",
+          "Paridade 1:1 + tokenização"
+        ],
+        "why": "A banca tenta confundir Drex com Bitcoin ou fim do PIX."
+      },
+      "sources": [
+        {
+          "title": "Banco Central do Brasil",
+          "locator": "Política Monetária e PIX",
+          "url": "https://www.bcb.gov.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": true,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved",
+      "trapNote": "A banca tenta confundir Drex com Bitcoin ou fim do PIX."
+    },
+    {
+      "id": "bank-exp-042",
+      "topicId": "bank-atualidades-mercado",
+      "canonicalTopicId": "bank-atualidades",
+      "roles": [
+        "bb"
+      ],
+      "subject": "Atualidades do Mercado Financeiro",
+      "topic": "Open Finance, Drex, Fintechs, ESG e Transformação Digital",
+      "coverageTag": "bb",
+      "difficulty": "easy",
+      "statement": "No contexto de finanças sustentáveis adotado pelos bancos brasileiros (critérios ESG / ASG), as letras E, S e G representam, respectivamente:",
+      "options": [
+        "Ambiental (Environmental), Social e Governança (Governance).",
+        "Econômico, Salarial e Global.",
+        "Especulativo, Sazonal e Garantido.",
+        "Estatal, Sindical e Gerencial.",
+        "Energético, Sanitário e Geográfico."
+      ],
+      "answer": 0,
+      "explanation": "ESG (Environmental, Social and Governance) — ou ASG em português — mede práticas ambientais, responsabilidade social e governança corporativa das empresas e carteiras de crédito.",
+      "stepByStep": [
+        "Traduza a sigla: E = Environmental (Ambiental), S = Social, G = Governance (Governança).",
+        "Marque a alternativa A."
+      ],
+      "whyWrong": [
+        "Correto: Ambiental, Social e Governança.",
+        "Tradução incorreta da sigla.",
+        "Termos alheios ao padrão ESG.",
+        "Termos alheios ao padrão ESG.",
+        "Termos alheios ao padrão ESG."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "ESG / ASG = Ambiental · Social · Governança.",
+        "flow": [
+          "Critérios ESG",
+          "E + S + G",
+          "Ambiental, Social, Governança"
+        ],
+        "why": "Tema recorrente em Atualidades do Mercado Financeiro."
+      },
+      "sources": [
+        {
+          "title": "Banco Central do Brasil",
+          "locator": "Política Monetária e PIX",
+          "url": "https://www.bcb.gov.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-043",
+      "topicId": "bank-atualidades-mercado",
+      "canonicalTopicId": "bank-atualidades",
+      "roles": [
+        "bb"
+      ],
+      "subject": "Atualidades do Mercado Financeiro",
+      "topic": "Open Finance, Drex, Fintechs, ESG e Transformação Digital",
+      "coverageTag": "bb",
+      "difficulty": "medium",
+      "statement": "No ecossistema de pagamentos instantâneos do Banco Central, a funcionalidade do Pix que permite ao usuário autorizar previamente débitos recorrentes (como contas de luz, assinaturas e mensalidades) diretamente pelo app do banco é:",
+      "options": [
+        "Pix Automático.",
+        "Pix Saque.",
+        "Pix Troco.",
+        "TED Programada Interbancária.",
+        "DOC Noturno."
+      ],
+      "answer": 0,
+      "explanation": "O Pix Automático foi desenhado pelo BACEN para pagamentos recorrentes (assinaturas, concessionárias, escolas) com autorização prévia do pagador, ampliando a eficiência frente ao débito automático tradicional.",
+      "stepByStep": [
+        "Identifique a necessidade descrita: pagamentos recorrentes com autorização prévia.",
+        "Pix Saque/Troco são para dinheiro em espécie no varejo; DOC foi encerrado.",
+        "Confirme Pix Automático."
+      ],
+      "whyWrong": [
+        "Correto: Pix Automático viabiliza cobranças recorrentes autorizadas.",
+        "Pix Saque permite sacar dinheiro em estabelecimento comercial.",
+        "Pix Troco devolve a diferença em espécie após compra.",
+        "TED não é funcionalidade do arranjo Pix.",
+        "O DOC foi descontinuado pelo sistema bancário brasileiro."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "Recorrência (contas/assinaturas) no Pix = Pix Automático.",
+        "flow": [
+          "Pix recorrente",
+          "Autorização prévia",
+          "Pix Automático"
+        ],
+        "why": "Novidade de mercado muito cobrada em Atualidades."
+      },
+      "sources": [
+        {
+          "title": "Banco Central do Brasil",
+          "locator": "Política Monetária e PIX",
+          "url": "https://www.bcb.gov.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-044",
+      "topicId": "bank-atualidades-mercado",
+      "canonicalTopicId": "bank-atualidades",
+      "roles": [
+        "bb"
+      ],
+      "subject": "Atualidades do Mercado Financeiro",
+      "topic": "Open Finance, Drex, Fintechs, ESG e Transformação Digital",
+      "coverageTag": "bb",
+      "difficulty": "medium",
+      "statement": "Entre as fintechs de crédito reguladas pelo Banco Central, a Sociedade de Crédito Direto (SCD) caracteriza-se por:",
+      "options": [
+        "Realizar operações de empréstimo e financiamento exclusivamente por meio de plataforma eletrônica, utilizando recursos próprios (sem captar depósitos do público).",
+        "Captar recursos em caderneta de poupança do público em geral.",
+        "Atuar exclusivamente na intermediação entre investidores e tomadores sem usar capital próprio (função exclusiva da SEP).",
+        "Emitir papel-moeda nacional com lastro em ouro.",
+        "Operar apenas agências físicas presenciais sem canais digitais."
+      ],
+      "answer": 0,
+      "explanation": "Pela Resolução CMN nº 5.050/2022, a SCD empresta exclusivamente por plataforma eletrônica usando capital próprio (não capta depósitos do público), enquanto a SEP (Sociedade de Empréstimo entre Pessoas) intermedeia empréstimos peer-to-peer.",
+      "stepByStep": [
+        "Diferencie SCD (capital próprio, sem captar do público) de SEP (intermediação P2P).",
+        "Ambas operam exclusivamente por plataforma eletrônica.",
+        "Marque a alternativa A."
+      ],
+      "whyWrong": [
+        "Correto: SCD usa recursos próprios via plataforma eletrônica e não capta depósitos do público.",
+        "SCD não pode captar recursos do público.",
+        "Intermediação P2P é definição da SEP, não da SCD.",
+        "Emissão de moeda é monopólio da União via BACEN.",
+        "Fintechs de crédito operam por plataforma eletrônica."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "SCD = Capital PRÓPRIO (sem captar do público) · SEP = Intermediação P2P.",
+        "flow": [
+          "Fintechs BACEN",
+          "Capital próprio?",
+          "SCD"
+        ],
+        "why": "Distinção clássica entre SCD e SEP."
+      },
+      "sources": [
+        {
+          "title": "Banco Central do Brasil",
+          "locator": "Política Monetária e PIX",
+          "url": "https://www.bcb.gov.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-045",
+      "topicId": "bank-ingles-instrumental",
+      "canonicalTopicId": "ingles-instrumental",
+      "roles": [
+        "bb",
+        "cef"
+      ],
+      "subject": "Língua Inglesa",
+      "topic": "Inglês Instrumental Financeiro e Corporativo (BB/Caixa)",
+      "coverageTag": "bb_cef",
+      "difficulty": "easy",
+      "statement": "In banking reports, the sentence \"The central bank decided to raise the benchmark interest rate to curb inflation\" means that the institution decided to:",
+      "options": [
+        "Elevar a taxa básica de juros para conter (frear) a inflação.",
+        "Reduzir os impostos sobre importações agrícolas.",
+        "Cancelar todas as operações de crédito imobiliário.",
+        "Imprimir novas cédulas para estimular o consumo.",
+        "Zerar a taxa básica de juros imediatamente."
+      ],
+      "answer": 0,
+      "explanation": "\"Raise\" = elevar/aumentar; \"benchmark interest rate\" = taxa básica de juros (referência); \"to curb inflation\" = conter/frear a inflação.",
+      "stepByStep": [
+        "Traduza os termos-chave: raise (elevar), interest rate (taxa de juros), curb (conter/frear).",
+        "Una o sentido econômico da frase.",
+        "Confirme a alternativa A."
+      ],
+      "whyWrong": [
+        "Correto: tradução fiel de \"raise\", \"benchmark interest rate\" e \"curb inflation\".",
+        "Não menciona impostos nem agricultura.",
+        "Não menciona crédito imobiliário.",
+        "\"Raise interest rate\" é política restritiva, não impressão de moeda.",
+        "\"Raise\" significa elevar, não zerar."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "Raise = subir · Benchmark rate = taxa básica · Curb = conter/frear.",
+        "flow": [
+          "Inglês financeiro",
+          "Raise + Curb",
+          "Elevar juros p/ conter inflação"
+        ],
+        "why": "Vocabulário de alta recorrência na Cesgranrio."
+      },
+      "sources": [
+        {
+          "title": "Banco Central do Brasil",
+          "locator": "Política Monetária e PIX",
+          "url": "https://www.bcb.gov.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-046",
+      "topicId": "bank-ingles-instrumental",
+      "canonicalTopicId": "ingles-instrumental",
+      "roles": [
+        "bb",
+        "cef"
+      ],
+      "subject": "Língua Inglesa",
+      "topic": "Inglês Instrumental Financeiro e Corporativo (BB/Caixa)",
+      "coverageTag": "bb_cef",
+      "difficulty": "medium",
+      "statement": "In the clause \"Although digital transactions surged last year, branch visits remained steady\", the linking word **Although** introduces an idea of:",
+      "options": [
+        "Concessão / contraste (embora).",
+        "Causa (porque).",
+        "Consequência (portanto).",
+        "Finalidade (a fim de).",
+        "Condição (desde que)."
+      ],
+      "answer": 0,
+      "explanation": "\"Although\" equivale a \"embora / ainda que\" (conjunção concessiva), indicando contraste entre o salto nas transações digitais e a estabilidade das visitas às agências.",
+      "stepByStep": [
+        "Identifique o conectivo: \"Although\" = Embora.",
+        "Embora indica concessão/contraste.",
+        "Marque A."
+      ],
+      "whyWrong": [
+        "Correto: \"although\" expressa concessão/contraste.",
+        "Causa seria \"because\", \"since\", \"as\".",
+        "Consequência seria \"therefore\", \"so\", \"thus\".",
+        "Finalidade seria \"in order to\", \"so that\".",
+        "Condição seria \"if\", \"provided that\", \"unless\"."
+      ],
+      "shortcut": {
+        "type": "ATENÇÃO",
+        "text": "Although / Even though / Though = EMBORA (Concessão/Contraste).",
+        "flow": [
+          "Linking word",
+          "Although",
+          "Concessão (Embora)"
+        ],
+        "why": "Linking words são o tópico nº 1 de Inglês na Cesgranrio."
+      },
+      "sources": [
+        {
+          "title": "Academia Brasileira de Letras / Acordo Ortográfico",
+          "locator": "Norma-padrão",
+          "url": "https://www.academia.org.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": true,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved",
+      "trapNote": "Linking words são o tópico nº 1 de Inglês na Cesgranrio."
+    },
+    {
+      "id": "bank-exp-047",
+      "topicId": "bank-ingles-instrumental",
+      "canonicalTopicId": "ingles-instrumental",
+      "roles": [
+        "bb",
+        "cef"
+      ],
+      "subject": "Língua Inglesa",
+      "topic": "Inglês Instrumental Financeiro e Corporativo (BB/Caixa)",
+      "coverageTag": "bb_cef",
+      "difficulty": "medium",
+      "statement": "In corporate finance, the terms **assets**, **liabilities**, and **equity** correspond in Portuguese, respectively, to:",
+      "options": [
+        "Ativos, passivos e patrimônio líquido.",
+        "Despesas, receitas e impostos.",
+        "Empréstimos, multas e tarifas.",
+        "Ações, títulos públicos e dividendos.",
+        "Juros, descontos e amortizações."
+      ],
+      "answer": 0,
+      "explanation": "Na contabilidade internacional (IFRS): Assets = Ativos; Liabilities = Passivos (obrigações); Shareholders’ Equity = Patrimônio Líquido.",
+      "stepByStep": [
+        "Lembre a equação contábil em inglês: Assets = Liabilities + Equity.",
+        "Traduza: Ativo = Passivo + Patrimônio Líquido.",
+        "Marque A."
+      ],
+      "whyWrong": [
+        "Correto: correspondência contábil exata.",
+        "Despesas = expenses; receitas = revenues.",
+        "Empréstimos = loans; tarifas = fees.",
+        "Dividendos = dividends; títulos = bonds.",
+        "Juros = interest."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "Assets = Ativos · Liabilities = Passivos · Equity = Patrimônio Líquido.",
+        "flow": [
+          "Contabilidade EN",
+          "Assets / Liabilities / Equity",
+          "Ativo / Passivo / PL"
+        ],
+        "why": "Trinca fundamental de relatórios financeiros em inglês."
+      },
+      "sources": [
+        {
+          "title": "Banco Central do Brasil",
+          "locator": "Política Monetária e PIX",
+          "url": "https://www.bcb.gov.br/"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
+        "reviewer": "TurboQuest Editorial"
+      },
+      "status": "approved"
+    },
+    {
+      "id": "bank-exp-048",
+      "topicId": "bank-ingles-instrumental",
+      "canonicalTopicId": "ingles-instrumental",
+      "roles": [
+        "bb",
+        "cef"
+      ],
+      "subject": "Língua Inglesa",
+      "topic": "Inglês Instrumental Financeiro e Corporativo (BB/Caixa)",
+      "coverageTag": "bb_cef",
+      "difficulty": "medium",
+      "statement": "In a bank compliance policy, the sentence \"Employees must report any suspicious transaction **regardless of** the amount involved\" means that employees must report it:",
+      "options": [
+        "Independentemente do valor envolvido.",
+        "Apenas se o valor envolvido for muito alto.",
+        "Em substituição ao relatório anual.",
+        "Somente após confirmação do cliente.",
+        "De acordo com a preferência da agência."
+      ],
+      "answer": 0,
+      "explanation": "A locução \"regardless of\" significa \"independentemente de / sem importar\". Assim, qualquer transação suspeita deve ser reportada independentemente do valor.",
+      "stepByStep": [
+        "Traduza \"regardless of\": independentemente de.",
+        "Confirme o sentido de compliance PLD.",
+        "Marque A."
+      ],
+      "whyWrong": [
+        "Correto: \"regardless of\" = independentemente de.",
+        "\"Regardless of\" exclui qualquer limite mínimo.",
+        "Não significa substituição.",
+        "Comunicação suspeita independe de confirmação do cliente.",
+        "O dever é obrigatório, não opcional."
+      ],
+      "shortcut": {
+        "type": "EXATO",
+        "text": "Regardless of = Independentemente de (sem depender do valor).",
+        "flow": [
+          "Locução \"regardless of\"",
+          "Tradução direta",
+          "Independentemente de"
+        ],
+        "why": "Expressão muito comum em textos de compliance em inglês."
+      },
+      "sources": [
+        {
+          "title": "Lei nº 9.613/1998 (Lavagem de Dinheiro)",
+          "locator": "Arts. 9º a 11",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9613.htm"
+        }
+      ],
+      "highYield": true,
+      "isTrap": false,
+      "topicCrosswalkStatus": "reviewed",
+      "editorialReview": {
+        "factual": "passed",
+        "answer": "passed",
+        "distractors": "passed"
+      },
+      "provenance": {
+        "kind": "original",
+        "rightsStatus": "original",
+        "reviewedAt": "2026-12-12",
         "reviewer": "TurboQuest Editorial"
       },
       "status": "approved"

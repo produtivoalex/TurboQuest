@@ -1579,14 +1579,6 @@
     if ($('#syncPinInput')) $('#syncPinInput').value = pin;
     syncWithFourDigitPin(pin);
   });
-  if ($('#exportCodeBtn')) $('#exportCodeBtn').addEventListener('click', async () => {
-    try {
-      await navigator.clipboard.writeText(JSON.stringify(state));
-      toast('Backup copiado para a área de transferência!');
-    } catch {
-      toast('Não foi possível copiar automaticamente.');
-    }
-  });
 
   $('#routineMinutes').addEventListener('change', () => { pState().routine.minutesPerDay = Number($('#routineMinutes').value); save(); renderStats(); });
   $('#routineDays').addEventListener('change', () => { pState().routine.daysPerWeek = Number($('#routineDays').value); save(); });
@@ -1680,6 +1672,6 @@
     .catch(() => toast('Não foi possível carregar o catálogo de estudos.'));
 
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-12-quiz-sync').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-12-questions').then(r => r.update()).catch(() => {});
   }
 })();
