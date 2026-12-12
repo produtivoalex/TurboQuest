@@ -672,24 +672,48 @@
   }
 
   const ACHIEVEMENTS = [
-    { id: 'first', icon: '✦', title: 'Primeiro passo', target: 1, value: ctx => ctx.totalDone },
-    { id: 'ten', icon: '⚡', title: 'Dez resolvidas', target: 10, value: ctx => ctx.totalDone },
-    { id: 'fifty', icon: '✹', title: '50 resolvidas', target: 50, value: ctx => ctx.totalDone },
-    { id: 'hundred', icon: '★', title: 'Centena', target: 100, value: ctx => ctx.totalDone },
-    { id: 'firstReview', icon: '↻', title: 'Primeira revisão', target: 1, value: ctx => ctx.totalReviewed },
-    { id: 'tenReviews', icon: '◎', title: 'Dez revisões', target: 10, value: ctx => ctx.totalReviewed },
-    { id: 'recovered', icon: '↗', title: 'Aprendeu com o erro', target: 1, value: ctx => ctx.recoveredCount },
-    { id: 'threeDays', icon: '☀', title: 'Três dias de estudo', target: 3, value: ctx => ctx.studyDays },
-    { id: 'firstMock', icon: '◷', title: 'Primeiro simulado', target: 1, value: ctx => ctx.mockCount },
-    { id: 'consolidated3', icon: '◆', title: 'Base consolidada', target: 3, value: ctx => ctx.consolidatedCanonical }
+    { id: 'first', icon: '⚡', cat: 'Volume', title: 'Primeiro Passo', desc: 'Responda sua 1ª questão', target: 1, value: ctx => ctx.totalDone },
+    { id: 'ten', icon: '🔥', cat: 'Volume', title: 'Aquecimento', desc: '10 questões resolvidas', target: 10, value: ctx => ctx.totalDone },
+    { id: 'q25', icon: '🚀', cat: 'Volume', title: 'Ritmo Forte', desc: '25 questões resolvidas', target: 25, value: ctx => ctx.totalDone },
+    { id: 'fifty', icon: '✹', cat: 'Volume', title: 'Meia Centena', desc: '50 questões resolvidas', target: 50, value: ctx => ctx.totalDone },
+    { id: 'hundred', icon: '★', cat: 'Volume', title: 'Centurião', desc: '100 questões resolvidas', target: 100, value: ctx => ctx.totalDone },
+    { id: 'q250', icon: '💎', cat: 'Volume', title: 'Incansável', desc: '250 questões resolvidas', target: 250, value: ctx => ctx.totalDone },
+    { id: 'q500', icon: '👑', cat: 'Volume', title: 'Elite 500', desc: '500 questões resolvidas', target: 500, value: ctx => ctx.totalDone },
+    { id: 'q1000', icon: '🐉', cat: 'Volume', title: 'Lenda 1.000', desc: '1.000 questões resolvidas', target: 1000, value: ctx => ctx.totalDone },
+
+    { id: 'combo5', icon: '🎯', cat: 'Combo & Precisão', title: 'Na Mosca', desc: 'Combo de 5 acertos seguidos', target: 5, value: ctx => ctx.bestCombo },
+    { id: 'combo10', icon: '🏹', cat: 'Combo & Precisão', title: 'Sniper', desc: 'Combo de 10 acertos seguidos', target: 10, value: ctx => ctx.bestCombo },
+    { id: 'combo20', icon: '☄️', cat: 'Combo & Precisão', title: 'Imbatível', desc: 'Combo de 20 acertos seguidos', target: 20, value: ctx => ctx.bestCombo },
+    { id: 'sniper80', icon: '🧠', cat: 'Combo & Precisão', title: 'Cirúrgico', desc: '80%+ de acerto (mín. 30q)', target: 80, value: ctx => ctx.totalDone >= 30 ? ctx.accuracyPct : 0 },
+
+    { id: 'firstReview', icon: '↻', cat: 'Revisão & Erro', title: 'Primeira Revisão', desc: 'Revise 1 questão agendada', target: 1, value: ctx => ctx.totalReviewed },
+    { id: 'tenReviews', icon: '◎', cat: 'Revisão & Erro', title: 'MemóriaBlindada', desc: '10 revisões concluídas', target: 10, value: ctx => ctx.totalReviewed },
+    { id: 'recovered', icon: '↗', cat: 'Revisão & Erro', title: 'Volta por Cima', desc: 'Domine uma questão que errou', target: 1, value: ctx => ctx.recoveredCount },
+    { id: 'recovered10', icon: '🛡️', cat: 'Revisão & Erro', title: 'Zero Lacunas', desc: 'Recupere 10 erros antigos', target: 10, value: ctx => ctx.recoveredCount },
+
+    { id: 'threeDays', icon: '☀️', cat: 'Constância', title: '3 Dias de Foco', desc: 'Estude em 3 dias diferentes', target: 3, value: ctx => ctx.studyDays },
+    { id: 'streak7', icon: '🔥', cat: 'Constância', title: 'Semana Invicta', desc: '7 dias de estudo', target: 7, value: ctx => ctx.studyDays },
+    { id: 'streak14', icon: '⚔️', cat: 'Constância', title: 'Hábito de Aço', desc: '14 dias de estudo', target: 14, value: ctx => ctx.studyDays },
+    { id: 'time60', icon: '⏱️', cat: 'Constância', title: 'Maratona 1h+', desc: '60+ min de estudo líquido', target: 60, value: ctx => ctx.totalMinutes },
+
+    { id: 'firstMock', icon: '📝', cat: 'Simulados & Domínio', title: 'Batismo de Fogo', desc: 'Conclua 1 simulado oficial', target: 1, value: ctx => ctx.mockCount },
+    { id: 'mockPass', icon: '🏆', cat: 'Simulados & Domínio', title: 'Acima do Corte', desc: 'Passe no corte do simulado', target: 1, value: ctx => ctx.passedMocks },
+    { id: 'consolidated3', icon: '◆', cat: 'Simulados & Domínio', title: 'Base Consolidada', desc: '3 tópicos consolidados (75%+)', target: 3, value: ctx => ctx.consolidatedCanonical },
+    { id: 'multiTrack', icon: '🗺️', cat: 'Simulados & Domínio', title: 'Estrategista', desc: 'Pratique em 2 trilhas/concursos', target: 2, value: ctx => ctx.productsStudied }
   ];
 
-  function achievementContext(state) {
-    let totalDone = 0, totalReviewed = 0, recoveredCount = 0, mockCount = 0;
+  function achievementContext(state, now = Date.now()) {
+    let totalDone = 0, totalCorrect = 0, totalReviewed = 0, recoveredCount = 0, mockCount = 0, passedMocks = 0, totalStudyMs = 0, productsStudied = 0;
     const daysSet = new Set();
     for (const p of Object.values(state.products || {})) {
+      if ((p.done || 0) > 0) productsStudied++;
       totalDone += p.done || 0;
-      mockCount += (p.mockHistory || []).length;
+      totalCorrect += p.correct || 0;
+      totalStudyMs += p.totalStudyMs || 0;
+      for (const mh of (p.mockHistory || [])) {
+        mockCount++;
+        if (mh.passed) passedMocks++;
+      }
       for (const [dayKey, day] of Object.entries(p.days || {})) {
         if ((day.done || 0) > 0) daysSet.add(dayKey);
         totalReviewed += day.reviewed || 0;
@@ -698,9 +722,30 @@
         if (r.wrong && r.lastOutcome === 'easy') recoveredCount++;
       }
     }
+    let streak = 0;
+    for (let offset = 0; offset < 365; offset++) {
+      const k = localDay(now - offset * DAY_MS);
+      if (daysSet.has(k)) streak++;
+      else if (offset === 0) continue;
+      else break;
+    }
     const consolidatedCanonical = Object.values(state.canonical || {})
       .filter(c => (c.attempts || 0) >= 3 && (c.correct / c.attempts) >= 0.75).length;
-    return { totalDone, totalReviewed, recoveredCount, studyDays: daysSet.size, mockCount, consolidatedCanonical };
+    return {
+      totalDone,
+      totalCorrect,
+      accuracyPct: totalDone ? Math.round((totalCorrect / totalDone) * 100) : 0,
+      bestCombo: Number(state.bestCombo || 0),
+      totalReviewed,
+      recoveredCount,
+      studyDays: daysSet.size,
+      streak,
+      totalMinutes: Math.floor(totalStudyMs / 60000),
+      mockCount,
+      passedMocks,
+      consolidatedCanonical,
+      productsStudied
+    };
   }
 
   function unlockAchievements(state, now = Date.now()) {

@@ -211,9 +211,9 @@
     }));
 
     const ps = pState();
-    $('#available').textContent = bank.length || '—';
-    $('#answered').textContent = ps.done;
-    $('#accuracy').textContent = ps.done ? `${Math.round((ps.correct / ps.done) * 100)}%` : '—';
+    if ($('#available')) $('#available').textContent = bank.length || '—';
+    if ($('#answered')) $('#answered').textContent = ps.done;
+    if ($('#accuracy')) $('#accuracy').textContent = ps.done ? `${Math.round((ps.correct / ps.done) * 100)}%` : '—';
   }
 
   function renderProductDetails() {
@@ -410,8 +410,8 @@
     const ps = pState();
     const goal = dailyGoal();
     const day = today();
-    $('#answered').textContent = ps.done;
-    $('#accuracy').textContent = ps.done ? `${Math.round((ps.correct / ps.done) * 100)}%` : '—';
+    if ($('#answered')) $('#answered').textContent = ps.done;
+    if ($('#accuracy')) $('#accuracy').textContent = ps.done ? `${Math.round((ps.correct / ps.done) * 100)}%` : '—';
     $('#dailyCount').textContent = `${Math.min(goal, day.done)} / ${goal}`;
     $('#dailyBar').style.width = `${Math.min(100, (day.done / goal) * 100)}%`;
     $('#dailyNote').textContent = day.done >= goal
@@ -736,6 +736,7 @@
 
     if (ok) {
       sessionResult.combo = (sessionResult.combo || 0) + 1;
+      state.bestCombo = Math.max(state.bestCombo || 0, sessionResult.combo);
       const xpGain = 15 + Math.min(20, (sessionResult.combo - 1) * 5);
       sfx()?.correct(sessionResult.combo);
       const chosenBtn = $('#answers')?.querySelectorAll('.answer')?.[index];
@@ -1162,12 +1163,65 @@
     }));
   }
 
-  function renderProfile() {
+  async function renderProfile() {
     const ps = pState();
     $('#profileDone').textContent = ps.done;
     $('#profileCorrect').textContent = ps.correct;
     $('#profileWrong').textContent = Math.max(0, ps.done - ps.correct);
+    if ($('#profileAccuracy')) $('#profileAccuracy').textContent = ps.done ? `${Math.round((ps.correct / ps.done) * 100)}%` : '—';
     $('#profileTime').textContent = E.formatDuration(ps.totalStudyMs || 0);
+    const uniqueSolved = bank.filter(q => ps.records?.[q.id]?.attempts > 0).length;
+    if ($('#profileRemainingTotal')) $('#profileRemainingTotal').textContent = `${Math.max(0, bank.length - uniqueSolved)} de ${bank.length}`;
+
+    if ($('#progressCountdowns') && catalog?.products) {
+      const countdownCards = [];
+      for (const entry of catalog.products) {
+        const bundle = await loadProductBundle(entry).catch(() => null);
+        const m = bundle?.manifest;
+        if (!m) continue;
+        const row = document.createElement('div');
+        row.className = 'subject-row';
+        if (m.exam?.examDate) {
+          const daysLeft = Math.max(0, Math.ceil((new Date(`${m.exam.examDate}T08:00:00`).getTime() - Date.now()) / 86400000));
+          const dtBr = new Date(`${m.exam.examDate}T08:00:00`).toLocaleDateString('pt-BR');
+          row.innerHTML = `<div class="layer-head"><strong>${m.title}</strong><span class="urgency-pill">${daysLeft > 0 ? `⏳ Faltam ${daysLeft} dias` : '🔥 Prova hoje!'}</span></div><small>Prova prevista: ${dtBr} · Banca ${m.exam.board}</small>`;
+        } else {
+          row.innerHTML = `<div class="layer-head"><strong>${m.title}</strong><span class="tag">Pré-Edital · Sem data fixa</span></div><small>Banca ${m.exam?.board || 'em preparação'} · Foco em base contínua</small>`;
+        }
+        countdownCards.push(row);
+      }
+      $('#progressCountdowns').replaceChildren(...countdownCards);
+    }
+
+    if ($('#progressRemaining') && catalog?.products) {
+      const remCards = [];
+      for (const entry of catalog.products) {
+        const bundle = await loadProductBundle(entry).catch(() => null);
+        if (!bundle) continue;
+        const eps = E.getProductState(state, entry.id);
+        const totalQ = bundle.bank.length;
+        const doneQ = bundle.bank.filter(q => eps.records?.[q.id]?.attempts > 0).length;
+        const leftQ = Math.max(0, totalQ - doneQ);
+        const pct = totalQ ? Math.round((doneQ / totalQ) * 100) : 0;
+
+        const subjectsMap = new Map();
+        for (const q of bundle.bank) {
+          const s = subjectsMap.get(q.subject) || { total: 0, done: 0 };
+          s.total++;
+          if (eps.records?.[q.id]?.attempts > 0) s.done++;
+          subjectsMap.set(q.subject, s);
+        }
+        const subLines = [...subjectsMap.entries()].map(([name, info]) =>
+          `${name}: faltam <b>${info.total - info.done}</b>/${info.total}`
+        ).join(' · ');
+
+        const card = document.createElement('div');
+        card.className = 'subject-row';
+        card.innerHTML = `<div class="layer-head"><strong>${entry.title}</strong><span class="tag">${doneQ}/${totalQ} feitas · faltam ${leftQ}</span></div><small>${subLines}</small><div class="meter"><i style="width:${pct}%"></i></div>`;
+        remCards.push(card);
+      }
+      $('#progressRemaining').replaceChildren(...remCards);
+    }
 
     const rows = E.subjectReport(ps, bank);
     $('#profileSubjects').replaceChildren(...(rows.length ? rows.map(row => {
@@ -1214,26 +1268,77 @@
     $('#profileInsight').textContent = weakest
       ? `Maior oportunidade de ganho nesta trilha: ${weakest.subject} (${Math.round((weakest.correct / weakest.done) * 100)}% em ${weakest.done} questões).`
       : 'Responda pelo menos 2 questões por disciplina para gerar seu diagnóstico.';
+    renderAchievementsView();
+  }
 
+  function renderAchievementsView() {
     const awards = state.achievements || {};
     const ctx = E.achievementContext(state);
-    $('#achievementGrid').replaceChildren(...E.ACHIEVEMENTS.map(a => {
-      const card = document.createElement('div');
-      card.className = `achievement${awards[a.id] ? '' : ' locked'}`;
-      card.innerHTML = `<div class="icon">${a.icon}</div><strong>${a.title}</strong><small>${awards[a.id] ? 'Conquistada' : `${Math.min(a.target, a.value(ctx))}/${a.target}`}</small>`;
-      return card;
-    }));
+    const hud = computePlayerHud();
+    const unlockedCount = E.ACHIEVEMENTS.filter(a => awards[a.id]).length;
+    if ($('#achievementsSummary')) {
+      $('#achievementsSummary').innerHTML = `<strong>Nível ${hud.level} · ${hud.totalXp} XP · ${unlockedCount}/${E.ACHIEVEMENTS.length} medalhas desbloqueadas</strong><br><small>Ofensiva atual: ${ctx.streak} dia(s) · Melhor combo: ${ctx.bestCombo}x · Simulados: ${ctx.mockCount}</small>`;
+    }
+    if ($('#achievementGrid')) {
+      $('#achievementGrid').replaceChildren(...E.ACHIEVEMENTS.map(a => {
+        const card = document.createElement('div');
+        card.className = `achievement${awards[a.id] ? '' : ' locked'}`;
+        const cur = Math.min(a.target, a.value(ctx));
+        card.innerHTML = `<div class="icon">${a.icon}</div><strong>${a.title}</strong><small>${a.desc || ''}</small><small style="display:block;margin-top:4px;color:${awards[a.id] ? '#6ee7b7' : '#94a3b8'}">${awards[a.id] ? '✓ Conquistada (+30 XP)' : `${cur}/${a.target}`}</small>`;
+        return card;
+      }));
+    }
     const nextAward = E.ACHIEVEMENTS.find(a => !awards[a.id]);
-    $('#achievementProgress').textContent = nextAward ? `Próxima: ${nextAward.title} · ${Math.min(nextAward.target, nextAward.value(ctx))}/${nextAward.target}` : 'Todas as conquistas atuais liberadas!';
-    $('#footerStatus').textContent = auth && syncReady ? 'TurboQuest · progresso mesclado e sincronizado na nuvem' : 'TurboQuest · progresso salvo neste dispositivo';
+    if ($('#achievementProgress')) {
+      $('#achievementProgress').textContent = nextAward ? `Próxima medalha: ${nextAward.title} (${Math.min(nextAward.target, nextAward.value(ctx))}/${nextAward.target})` : '🏆 Todas as 24 medalhas desbloqueadas!';
+    }
+    const savedPin = localStorage.getItem('tq-sync-pin') || '';
+    if ($('#syncPinInput') && savedPin && !$('#syncPinInput').value) $('#syncPinInput').value = savedPin;
+    $('#footerStatus').textContent = savedPin ? `TurboQuest · ID de sincronização ${savedPin}` : 'TurboQuest · progresso salvo neste dispositivo';
+  }
+
+  async function syncWithFourDigitPin(pinRaw) {
+    const pin = String(pinRaw || '').trim();
+    const statusEl = $('#syncPinStatus');
+    if (!/^\d{4}$/.test(pin)) {
+      if (statusEl) statusEl.textContent = 'Digite exatamente 4 números (ex: 4829).';
+      return;
+    }
+    localStorage.setItem('tq-sync-pin', pin);
+    if (statusEl) statusEl.textContent = `Sincronizando ID ${pin}…`;
+    try {
+      const getRes = await fetch(`/api/sync?pin=${encodeURIComponent(pin)}`, { cache: 'no-store' });
+      const getJson = await getRes.json().catch(() => null);
+      if (getRes.status === 501 || getJson?.reason === 'kv_not_configured') {
+        if (statusEl) statusEl.textContent = `ID ${pin} salvo neste aparelho. Para nuvem entre dispositivos, vincule o KV "TQ_SYNC" no Cloudflare Pages (ou use "Copiar backup").`;
+        return;
+      }
+      if (!getRes.ok) throw new Error(getJson?.error || `Erro ${getRes.status}`);
+      if (getJson?.found && getJson?.payload?.products) {
+        const merged = E.mergeStates(state, getJson.payload);
+        Object.assign(state, merged);
+        localStorage.setItem(E.STORAGE_KEY, JSON.stringify(state));
+      }
+      const postRes = await fetch('/api/sync', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ pin, payload: state })
+      });
+      if (!postRes.ok) throw new Error('Falha ao salvar na nuvem.');
+      renderHud();
+      renderProfile();
+      if (statusEl) statusEl.textContent = `✓ ID ${pin} sincronizado na nuvem! Use o mesmo ID em qualquer dispositivo.`;
+      toast(`☁️ Progresso sincronizado (ID ${pin})`);
+    } catch (err) {
+      if (statusEl) statusEl.textContent = `Erro ao sincronizar: ${err.message}`;
+    }
   }
 
   // --- SUPABASE NON-DESTRUCTIVE SYNC ---
-  function authStatus(message) { $('#authStatus').textContent = message; }
+  function authStatus(message) { if ($('#authStatus')) $('#authStatus').textContent = message; }
   function setAuthUi() {
-    $('#authForm').hidden = !!auth;
-    $('#signOut').hidden = !auth;
-    $('#openProfile').textContent = auth?.user?.email ? auth.user.email.slice(0, 2).toUpperCase() : 'EU';
+    if ($('#authForm')) $('#authForm').hidden = !!auth;
+    if ($('#signOut')) $('#signOut').hidden = !auth;
     renderProfile();
   }
   async function supabase(path, options = {}, token = auth?.access_token) {
@@ -1291,7 +1396,7 @@
       authConfig = await fetch('/api/config', { cache: 'no-store' }).then(r => r.json());
       if (!authConfig.supabaseUrl || !authConfig.supabaseAnonKey) {
         authStatus('Sincronização na nuvem não configurada. Seu progresso continua salvo neste aparelho.');
-        $('#authForm').hidden = true;
+  if ($('#authForm')) $('#authForm').hidden = true;
         return;
       }
       auth = JSON.parse(localStorage.getItem(AUTH_KEY) || 'null');
@@ -1334,8 +1439,24 @@
   $('#openTheoryHub').addEventListener('click', openTheoryHub);
   $('#theoryBack').addEventListener('click', () => show('study'));
   $('#back').addEventListener('click', () => show('home'));
-  $('#openProfile').addEventListener('click', () => { if (session) pause(); renderProfile(); show('profile'); });
+  $('#openProfile').addEventListener('click', () => { sfx()?.click(); if (session) pause(); renderProfile(); show('profile'); });
   $('#profileBack').addEventListener('click', () => show(activeProductId ? 'study' : 'home'));
+  if ($('#openAchievements')) $('#openAchievements').addEventListener('click', () => { sfx()?.click(); if (session) pause(); renderAchievementsView(); show('achievementsView'); });
+  if ($('#achievementsBack')) $('#achievementsBack').addEventListener('click', () => show(activeProductId ? 'study' : 'home'));
+  if ($('#syncPinBtn')) $('#syncPinBtn').addEventListener('click', () => syncWithFourDigitPin($('#syncPinInput')?.value));
+  if ($('#genPinBtn')) $('#genPinBtn').addEventListener('click', () => {
+    const pin = String(Math.floor(1000 + Math.random() * 9000));
+    if ($('#syncPinInput')) $('#syncPinInput').value = pin;
+    syncWithFourDigitPin(pin);
+  });
+  if ($('#exportCodeBtn')) $('#exportCodeBtn').addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(JSON.stringify(state));
+      toast('Backup copiado para a área de transferência!');
+    } catch {
+      toast('Não foi possível copiar automaticamente.');
+    }
+  });
 
   $('#routineMinutes').addEventListener('change', () => { pState().routine.minutesPerDay = Number($('#routineMinutes').value); save(); renderStats(); });
   $('#routineDays').addEventListener('change', () => { pState().routine.daysPerWeek = Number($('#routineDays').value); save(); });
@@ -1392,9 +1513,9 @@
     });
   });
 
-  $('#authForm').addEventListener('submit', e => { e.preventDefault(); submitAuth('signin'); });
-  $('#signUp').addEventListener('click', () => submitAuth('signup'));
-  $('#signOut').addEventListener('click', async () => {
+  if ($('#authForm')) $('#authForm').addEventListener('submit', e => { e.preventDefault(); submitAuth('signin'); });
+  if ($('#signUp')) $('#signUp').addEventListener('click', () => submitAuth('signup'));
+  if ($('#signOut')) $('#signOut').addEventListener('click', async () => {
     if (dirty) await syncProgress();
     auth = null; syncReady = false; localStorage.removeItem(AUTH_KEY); setAuthUi(); authStatus('Você saiu. Progresso mantido neste aparelho.');
   });
@@ -1417,6 +1538,6 @@
     .catch(() => toast('Não foi possível carregar o catálogo de estudos.'));
 
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-11-dark').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-11-views').then(r => r.update()).catch(() => {});
   }
 })();
