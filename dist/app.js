@@ -502,6 +502,26 @@
     renderResume();
   }
 
+  function examBudgetMs() {
+    if (!session) return 0;
+    if (session.minutes) return session.minutes * 60000;
+    const roleDef = manifest?.roles?.find(r => r.id === pState().role) || manifest?.roles?.[0];
+    const totalQ = roleDef?.subjects?.reduce((s, x) => s + (x.questions || 0), 0) || manifest?.exam?.totalQuestions || 60;
+    const totalMs = (manifest?.exam?.durationHours || 4) * 3600000;
+    const perQ = totalMs / Math.max(1, totalQ);
+    return Math.round((queue.length || 10) * perQ);
+  }
+
+  function renderSessionCountdown() {
+    if (!session || !$('#sessionClock')) return;
+    const budget = examBudgetMs();
+    const remaining = Math.max(0, budget - sessionMs);
+    $('#sessionClock').hidden = false;
+    $('#sessionClock').className = `tag ${remaining <= budget * 0.2 ? 'warn' : ''}`;
+    $('#sessionClock').textContent = `⏳ Prova: ${E.formatClock(remaining)}`;
+    if (session.minutes && remaining <= 0) finish();
+  }
+
   function tick() {
     if (!session || document.hidden) { lastTick = performance.now(); return; }
     const now = performance.now(), delta = Math.max(0, now - lastTick); lastTick = now;
@@ -510,11 +530,7 @@
     if (!answered) questionMs += delta;
     if (Math.floor(sessionMs / 15000) !== Math.floor((sessionMs - delta) / 15000)) persistSession();
     $('#questionClock').textContent = E.formatClock(questionMs);
-    if (session.minutes) {
-      const remaining = session.minutes * 60000 - sessionMs;
-      $('#sessionClock').textContent = `${E.formatClock(remaining)} restantes`;
-      if (remaining <= 0) finish();
-    }
+    renderSessionCountdown();
   }
 
   function draw(snapshot = null) {
@@ -837,13 +853,13 @@
     session = { minutes, kind };
     sessionMs = 0;
     at = 0;
+    lastTick = performance.now();
     sessionResult = { done: 0, correct: 0, combo: 0, totalMs: 0, subjects: {}, awards: [] };
     if ($('#comboBadge')) $('#comboBadge').hidden = true;
     $('#sessionSummary').hidden = true;
-    $('#sessionClock').textContent = minutes ? `${minutes}:00 restantes` : '';
-    $('#sessionClock').hidden = !minutes;
     show('quiz');
     draw();
+    renderSessionCountdown();
     persistSession();
     clearInterval(timer);
     timer = setInterval(tick, 250);
@@ -884,10 +900,11 @@
     at = saved.at;
     session = { minutes: saved.minutes || 0, kind: saved.kind || 'regular' };
     sessionMs = saved.sessionMs || 0;
-    sessionResult = saved.result || { done: 0, correct: 0, totalMs: 0, subjects: {}, awards: [] };
-    $('#sessionClock').hidden = !session.minutes;
+    lastTick = performance.now();
+    sessionResult = saved.result || { done: 0, correct: 0, combo: 0, totalMs: 0, subjects: {}, awards: [] };
     show('quiz');
     draw(saved);
+    renderSessionCountdown();
     renderResume();
     clearInterval(timer);
     timer = setInterval(tick, 250);
@@ -916,6 +933,34 @@
 
   // --- OFFICIAL EXAM SIMULATOR ---
   function startOfficialMock() {
+    if (!bank.length) return toast('Banco ainda carregando.');
+    const ps = pState();
+    if (ps.pausedMock?.questionIds?.length) {
+      const byId = new Map(bank.map(q => [q.id, q]));
+      const qs = ps.pausedMock.questionIds.map(id => byId.get(id)).filter(Boolean);
+      if (qs.length === ps.pausedMock.questionIds.length && confirm(`Você tem um simulado pausado na questão ${ps.pausedMock.at + 1}/${qs.length} (${E.formatClock(ps.pausedMock.remainingMs)} restantes). Deseja retomar?`)) {
+        mockState = {
+          questions: qs,
+          role: ps.pausedMock.role || ps.role || manifest.roles[0]?.id,
+          at: ps.pausedMock.at || 0,
+          answers: ps.pausedMock.answers || {},
+          flagged: new Set(ps.pausedMock.flagged || []),
+          struck: {},
+          timeByQ: ps.pausedMock.timeByQ || {},
+          remainingMs: ps.pausedMock.remainingMs,
+          lastTick: performance.now()
+        };
+        $('#mockKicker').textContent = `${manifest.exam.board} · Simulado Oficial`;
+        $('#mockTitle').textContent = manifest.title;
+        show('mockView');
+        renderMockQuestion();
+        clearInterval(mockTimer);
+        mockTimer = setInterval(tickMock, 250);
+        return;
+      }
+      ps.pausedMock = null;
+      save();
+    }
     const role = $('#role').value || manifest.roles[0]?.id;
     const questions = E.buildOfficialMock(bank, manifest, role);
     if (!questions.length) return toast('Banco insuficiente para montar o simulado.');
@@ -1018,6 +1063,7 @@
     const result = E.scoreOfficialMock(mockState.questions, mockState.answers, mockState.timeByQ, manifest, mockState.role);
 
     const ps = pState(), now = Date.now(), dayKey = E.localDay(now);
+    ps.pausedMock = null;
     ps.days[dayKey] ||= { done: 0, correct: 0, reviewed: 0 };
     for (const q of mockState.questions) {
       const ans = mockState.answers[q.id];
@@ -1501,9 +1547,21 @@
   });
   $('#mockFinishBtn').addEventListener('click', () => finishOfficialMock(false));
   $('#mockAbort').addEventListener('click', () => {
-    if (confirm('Sair do simulado sem finalizar? As respostas desta tentativa não serão contabilizadas.')) {
-      clearInterval(mockTimer); mockTimer = null; mockState = null; show('study');
-    }
+    if (!mockState) return show('study');
+    const ps = pState();
+    ps.pausedMock = {
+      questionIds: mockState.questions.map(q => q.id),
+      role: mockState.role,
+      at: mockState.at,
+      answers: mockState.answers,
+      flagged: [...mockState.flagged],
+      timeByQ: mockState.timeByQ,
+      remainingMs: mockState.remainingMs
+    };
+    save();
+    clearInterval(mockTimer); mockTimer = null; mockState = null;
+    show('study');
+    toast('Simulado pausado na questão e tempo exatos.');
   });
   $('#mockResultBack').addEventListener('click', () => show('study'));
   document.querySelectorAll('#mockReviewControls button').forEach(btn => {
