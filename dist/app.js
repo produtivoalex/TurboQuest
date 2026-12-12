@@ -40,20 +40,12 @@
     }
   }
 
-  let bgUseA = true, bgIdx = 0, bgTimer = null, currentView = 'home';
+  let bgUseA = true, currentView = 'home';
 
-  function bgPlaylistFor(viewId) {
-    if (viewId === 'quiz' || viewId === 'mockView') {
-      if (activeProductId === 'gcm-parnaiba-2026') return ['/assets/bg-quiz-arena.jpg', '/assets/bg-gcm-parnaiba.jpg'];
-      return ['/assets/bg-quiz-arena.jpg', '/assets/bg-arcade-hub.jpg'];
-    }
-    if (viewId !== 'home' && activeProductId === 'gcm-parnaiba-2026') {
-      return ['/assets/bg-gcm-parnaiba.jpg', '/assets/bg-quiz-arena.jpg'];
-    }
-    if (viewId !== 'home' && activeProductId === 'carreiras-bancarias-2026') {
-      return ['/assets/bg-arcade-hub.jpg', '/assets/bg-quiz-arena.jpg'];
-    }
-    return ['/assets/bg-arcade-hub.jpg', '/assets/bg-gcm-parnaiba.jpg', '/assets/bg-quiz-arena.jpg'];
+  function bgSceneFor(viewId) {
+    if (viewId === 'quiz' || viewId === 'mockView') return '/assets/bg-quiz-arena.jpg';
+    if (viewId !== 'home' && activeProductId === 'gcm-parnaiba-2026') return '/assets/bg-gcm-parnaiba.jpg';
+    return '/assets/bg-arcade-hub.jpg';
   }
 
   function applyBgUrl(url) {
@@ -68,27 +60,13 @@
     outgoing.classList.remove('active');
     bgUseA = !bgUseA;
     if (currentView === 'home' && $('#heroArtImg')) {
-      $('#heroArtImg').style.opacity = '0.25';
-      setTimeout(() => {
-        if ($('#heroArtImg')) {
-          $('#heroArtImg').src = url;
-          $('#heroArtImg').style.opacity = '1';
-        }
-      }, 250);
+      $('#heroArtImg').src = url;
     }
   }
 
   function syncBgScene(viewId = currentView) {
     currentView = viewId;
-    bgIdx = 0;
-    const list = bgPlaylistFor(viewId);
-    applyBgUrl(list[0]);
-    clearInterval(bgTimer);
-    bgTimer = setInterval(() => {
-      const activeList = bgPlaylistFor(currentView);
-      bgIdx = (bgIdx + 1) % activeList.length;
-      applyBgUrl(activeList[bgIdx]);
-    }, 9500);
+    applyBgUrl(bgSceneFor(viewId));
   }
 
   function show(id) {
@@ -1439,6 +1417,6 @@
     .catch(() => toast('Não foi possível carregar o catálogo de estudos.'));
 
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-11-3d').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-11-dark').then(r => r.update()).catch(() => {});
   }
 })();
