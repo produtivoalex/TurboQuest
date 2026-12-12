@@ -32,9 +32,13 @@
     .hud-group{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
     .hud-pill{display:inline-flex;align-items:center;gap:6px;background:rgba(30,41,59,0.9);border:1px solid #334155;border-radius:12px;padding:6px 11px;font-size:12px;font-weight:800;color:#e2e8f0}
     .hud-pill.streak{background:rgba(249,115,22,0.14);border-color:rgba(251,146,60,0.38);color:#fdba74}
-    .hud-pill.xp{background:rgba(99,102,241,0.16);border-color:rgba(129,140,248,0.38);color:#c7d2fe}
+    .hud-pill.streak.is-risk{animation:streakPulse 2.2s ease-in-out infinite;border-color:rgba(251,113,133,0.55)}
+    .streak-risk{font-size:10.5px;color:#fda4af;font-weight:800;margin-left:2px}
+    .hud-pill.xp{background:rgba(99,102,241,0.16);border-color:rgba(129,140,248,0.38);color:#c7d2fe;transition:box-shadow .25s,transform .25s}
+    .hud-pill.xp.xp-flash{box-shadow:0 0 22px #38bdf899;transform:scale(1.06);border-color:#38bdf8}
     .hud-xp-bar{width:54px;height:6px;background:#0f172a;border-radius:999px;overflow:hidden;border:1px solid #334155}
-    .hud-xp-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#38bdf8,#818cf8);border-radius:999px;transition:width .35s}
+    .hud-xp-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#38bdf8,#818cf8);border-radius:999px;transition:width .35s;position:relative;overflow:hidden}
+    @keyframes streakPulse{0%,100%{box-shadow:0 0 0 0 rgba(251,113,133,0.35)}50%{box-shadow:0 0 0 6px rgba(251,113,133,0)}}
     .hud-btn{width:36px;height:36px;border:1px solid #334155;border-radius:11px;display:grid;place-items:center;background:rgba(30,41,59,0.9);color:#e2e8f0;font-size:15px}
     .bottom-nav{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);width:min(520px,calc(100vw - 24px));z-index:25;display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:6px;background:rgba(11,17,32,0.92);backdrop-filter:blur(16px);border:1px solid #26334d;border-radius:22px;box-shadow:0 18px 45px #020617cc}
     .bnav-btn{border:1px solid transparent;background:transparent;color:#94a3b8;border-radius:16px;padding:8px 6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:11px;font-weight:800;letter-spacing:.01em}
@@ -99,7 +103,13 @@
     .urgency-pill{display:inline-flex;align-items:center;gap:5px;background:rgba(244,63,94,0.16);color:#fda4af;border:1px solid rgba(251,113,133,0.38);border-radius:999px;padding:4px 10px;font-size:11.5px;font-weight:800}
     .daily small{display:block;color:var(--soft);margin-top:8px}
     .meter{height:9px;background:#0f172a;border-radius:99px;margin-top:10px;overflow:hidden;border:1px solid #26334d}
-    .meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,#38bdf8,#10b981);border-radius:99px;transition:width .35s}
+    .meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,#38bdf8,#10b981);border-radius:99px;transition:width .35s;position:relative;overflow:hidden}
+    .progress i::after,.hud-xp-bar i::after,.meter i::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.35),transparent);transform:translateX(-100%);animation:shimmer 2.4s infinite}
+    @keyframes shimmer{100%{transform:translateX(100%)}}
+    .study-drawer{margin:14px 0;max-width:780px;border:1px solid var(--line);background:rgba(15,23,42,0.68);border-radius:18px;padding:10px 14px}
+    .study-drawer>summary{cursor:pointer;font-weight:800;font-size:14px;color:#93c5fd;list-style:none;display:flex;align-items:center;justify-content:space-between;padding:4px 2px}
+    .study-drawer>summary::after{content:"▾";font-size:14px;color:#64748b;transition:transform .2s}
+    .study-drawer[open]>summary::after{transform:rotate(180deg)}
     .resume-panel{border-color:rgba(96,165,250,0.45);background:rgba(23,37,84,0.85)}.resume-panel h3{font-size:18px;letter-spacing:-.02em;margin:4px 0;color:#fff}.resume-panel p{color:#cbd5e1;margin:0}
     .bridge-panel{border-color:rgba(52,211,153,0.4);background:rgba(6,78,59,0.35)}.bridge-panel h3{margin:4px 0;font-size:18px;color:#ecfdf5}
     .radar-panel{border-color:rgba(96,165,250,0.4);background:linear-gradient(145deg,rgba(19,28,49,0.94),rgba(30,41,59,0.92))}.radar-panel h3{margin:4px 0;font-size:18px;color:#fff}
@@ -131,8 +141,18 @@
     /* Quiz Arcade */
     .quiz{max-width:780px;margin:14px auto 0}.quiz-top{display:flex;justify-content:space-between;align-items:center;color:var(--soft);font-size:13px;gap:10px;flex-wrap:wrap}
     .combo-pill{display:inline-flex;align-items:center;gap:5px;background:linear-gradient(135deg,#f59e0b,#ef4444);color:#fff;border-radius:999px;padding:4px 11px;font-size:12px;font-weight:850;box-shadow:0 4px 12px #f59e0b40;animation:popIn .25s ease}
-    .clocks{display:flex;gap:10px;align-items:center;font-variant-numeric:tabular-nums}.clock-label{font-size:11px;color:var(--soft)}#questionClock{color:#f8fafc;font-weight:800}.progress{height:9px;background:#0f172a;border:1px solid #26334d;border-radius:99px;margin:10px 0 16px;overflow:hidden}.progress i{display:block;height:100%;background:linear-gradient(90deg,#38bdf8,#10b981);border-radius:99px;transition:width .3s;box-shadow:0 0 12px #38bdf855}
-    .quiz-card{background:linear-gradient(160deg,rgba(19,28,49,0.95),rgba(15,23,42,0.97));border:1px solid rgba(96,165,250,0.28);border-bottom:3px solid #090e1a;border-radius:22px;padding:20px;box-shadow:0 18px 42px #02061780;backdrop-filter:blur(12px)}
+    .clocks{display:flex;gap:10px;align-items:center;font-variant-numeric:tabular-nums}.clock-label{font-size:11px;color:var(--soft)}#questionClock{color:#f8fafc;font-weight:800}.progress{height:9px;background:#0f172a;border:1px solid #26334d;border-radius:99px;margin:10px 0 16px;overflow:hidden}.progress i{display:block;height:100%;background:linear-gradient(90deg,#38bdf8,#10b981);border-radius:99px;transition:width .3s;box-shadow:0 0 12px #38bdf855;position:relative;overflow:hidden}
+    .quiz-card{background:linear-gradient(160deg,rgba(19,28,49,0.95),rgba(15,23,42,0.97));border:1.5px solid rgba(96,165,250,0.28);border-bottom:3px solid #090e1a;border-radius:22px;padding:22px;box-shadow:0 18px 42px #02061780;backdrop-filter:blur(12px);transition:border-color .25s,box-shadow .25s}
+    .quiz-card.turbo-3{border-color:#38bdf8;box-shadow:0 0 28px rgba(56,189,248,0.28)}
+    .quiz-card.turbo-5{border-color:#fbbf24;box-shadow:0 0 34px rgba(251,191,36,0.34)}
+    .quiz-card.turbo-10{border-color:#c084fc;box-shadow:0 0 40px rgba(192,132,252,0.42)}
+    .quiz-card.shake-hit{animation:shakeX .36s ease;border-color:#fb7185;box-shadow:0 0 28px rgba(244,63,94,0.35)}
+    .quiz-card.slide-next{animation:slideNext .24s ease}
+    @keyframes slideNext{0%{opacity:.55;transform:translateX(14px)}100%{opacity:1;transform:translateX(0)}}
+    .explain-drawer{margin-top:12px;border-top:1px solid #26334d;padding-top:10px}
+    .explain-drawer>summary{cursor:pointer;font-weight:800;font-size:13px;color:#93c5fd;list-style:none;display:inline-flex;align-items:center;gap:6px;padding:6px 12px;background:rgba(30,41,59,0.8);border:1px solid #334155;border-radius:999px}
+    .learning-quick{margin:10px 0 0;font-size:15.5px;font-weight:700;color:#f8fafc;line-height:1.4}
+    .xp-fly{position:fixed;z-index:50;pointer-events:none;font-weight:900;font-size:14px;color:#38bdf8;background:rgba(15,23,42,0.92);border:1px solid #38bdf8;border-radius:999px;padding:4px 10px;box-shadow:0 0 18px #38bdf888;transition:transform .62s cubic-bezier(.2,.8,.2,1),opacity .62s ease}
     .question-meta{display:flex;gap:7px;flex-wrap:wrap;align-items:center}.tag{font-size:11px;background:rgba(59,130,246,0.2);color:#93c5fd;border-radius:99px;padding:5px 10px;font-weight:750}.tag.warn{background:rgba(245,158,11,0.2);color:#fde68a}
     .quiz h2,.mock-shell h2{font-size:clamp(18px,2.7vw,21.5px);letter-spacing:-.015em;line-height:1.48;margin:16px 0 18px;color:#f8fafc;font-weight:600}
     .quiz h2 strong,.mock-shell h2 strong{color:#fde047;font-weight:850;text-decoration:underline;text-decoration-color:rgba(253,224,71,0.4);text-underline-offset:3px}
@@ -223,7 +243,7 @@
   <nav class="nav">
     <div class="logo" id="logoHome" role="button" tabindex="0"><span>ϟ</span>TurboQuest</div>
     <div class="hud-group">
-      <div class="hud-pill streak" title="Dias seguidos estudando">🔥 <span id="hudStreak">0d</span></div>
+      <div class="hud-pill streak" id="streakPill" title="Dias seguidos estudando">🔥 <span id="hudStreak">0d</span><span class="streak-risk" id="streakRisk"></span></div>
       <div class="hud-pill xp" title="Nível e XP acumulado">⚡ <span id="hudLevel">Nv.1</span> <span class="hud-xp-bar"><i id="hudXpFill"></i></span> <span id="hudXpText">0 XP</span></div>
       <button class="hud-btn" id="soundToggle" type="button" aria-label="Ativar ou silenciar sons">🔊</button>
     </div>
@@ -314,52 +334,55 @@
       <div class="filter-actions"><button class="blue" id="apply" type="button">Aplicar</button><button class="outline" id="clear" type="button">Limpar</button></div>
     </div>
 
-    <div class="panel" id="multiBankPanel" hidden>
-      <div class="kicker">🏦 Desempenho Separado por Concurso</div>
-      <h3>Comparativo BNB × Banco do Brasil × Caixa</h3>
-      <p class="quiet">Toque em qualquer banco para trocar pesos, Raio-X e simulado na hora. O núcleo comum vale nos 3!</p>
-      <div id="multiBankGrid" class="bank-compare-grid"></div>
-    </div>
-
-    <div class="panel radar-panel" id="radarPanel" hidden>
-      <div class="kicker" id="radarKicker">🎯 Vantagem Desleal</div>
-      <h3 id="radarTitle">Onde cada acerto vale mais pontos</h3>
-      <p id="radarSummary" class="quiet"></p>
-      <div id="radarTopics" class="layer-list"></div>
-      <div class="filter-actions">
-        <button class="blue" id="trainHighYield" type="button">🎯 Treinar o que mais cai →</button>
-        <button class="outline" id="trainTraps" type="button">💣 Caçar pegadinhas ↗</button>
+    <details class="study-drawer" id="studyMoreDrawer">
+      <summary>🎛️ Raio-X, Estratégia &amp; Revisão</summary>
+      <div class="panel" id="multiBankPanel" hidden>
+        <div class="kicker">🏦 Desempenho Separado por Concurso</div>
+        <h3>Comparativo BNB × Banco do Brasil × Caixa</h3>
+        <p class="quiet">Toque em qualquer banco para trocar pesos, Raio-X e simulado na hora. O núcleo comum vale nos 3!</p>
+        <div id="multiBankGrid" class="bank-compare-grid"></div>
       </div>
-    </div>
 
-    <div class="panel bridge-panel" id="bridgePanel" hidden>
-      <div class="kicker">🌉 Bônus do Pré-Edital</div>
-      <h3 id="bridgeTitle">Seu histórico do Pré-Edital foi aproveitado</h3>
-      <p id="bridgeSummary" class="quiet"></p>
-      <div id="bridgeDetails" class="layer-list"></div>
-    </div>
-
-    <div class="panel" id="preEditalPanel" hidden>
-      <div class="kicker">🛡️ Evolução em 3 Camadas</div>
-      <h3>Sua rotina e domínio</h3>
-      <p class="quiet">Até 30% revisões de longo prazo; 70% avanço na camada prioritária.</p>
-      <div class="routine-grid">
-        <div class="field"><label for="routineMinutes">TEMPO / DIA</label><select id="routineMinutes"><option value="30">30 min (10q)</option><option value="60">1 hora (20q)</option><option value="90">1h30 (30q)</option><option value="120">2 horas (40q)</option></select></div>
-        <div class="field"><label for="routineDays">DIAS / SEMANA</label><select id="routineDays"><option value="3">3 dias</option><option value="4">4 dias</option><option value="5">5 dias</option><option value="6">6 dias</option><option value="7">7 dias</option></select></div>
+      <div class="panel radar-panel" id="radarPanel" hidden>
+        <div class="kicker" id="radarKicker">🎯 Vantagem Desleal</div>
+        <h3 id="radarTitle">Onde cada acerto vale mais pontos</h3>
+        <p id="radarSummary" class="quiet"></p>
+        <div id="radarTopics" class="layer-list"></div>
+        <div class="filter-actions">
+          <button class="blue" id="trainHighYield" type="button">🎯 Treinar o que mais cai →</button>
+          <button class="outline" id="trainTraps" type="button">💣 Caçar pegadinhas ↗</button>
+        </div>
       </div>
-      <div class="layer-list" id="layerProgressList"></div>
-    </div>
 
-    <div class="panel review-panel">
-      <div class="kicker">🔄 Recuperação de XP</div>
-      <h3>Caderno de Erros & Dúvidas</h3>
-      <p id="reviewCount">Seus erros e dúvidas ficam aqui para virar acertos.</p>
-      <div class="review-controls">
-        <select id="reviewKind" aria-label="Tipo de revisão"><option value="all">Erros e dúvidas</option><option value="wrong">Só erros</option><option value="hard">Só dúvidas</option></select>
-        <select id="reviewAmount" aria-label="Quantidade para revisar"><option value="10">Até 10</option><option value="20">Até 20</option><option value="1000">Todas</option></select>
-        <button class="outline" id="reviewNow" type="button">🔄 Revisar agora ↗</button>
+      <div class="panel bridge-panel" id="bridgePanel" hidden>
+        <div class="kicker">🌉 Bônus do Pré-Edital</div>
+        <h3 id="bridgeTitle">Seu histórico do Pré-Edital foi aproveitado</h3>
+        <p id="bridgeSummary" class="quiet"></p>
+        <div id="bridgeDetails" class="layer-list"></div>
       </div>
-    </div>
+
+      <div class="panel" id="preEditalPanel" hidden>
+        <div class="kicker">🛡️ Evolução em 3 Camadas</div>
+        <h3>Sua rotina e domínio</h3>
+        <p class="quiet">Até 30% revisões de longo prazo; 70% avanço na camada prioritária.</p>
+        <div class="routine-grid">
+          <div class="field"><label for="routineMinutes">TEMPO / DIA</label><select id="routineMinutes"><option value="30">30 min (10q)</option><option value="60">1 hora (20q)</option><option value="90">1h30 (30q)</option><option value="120">2 horas (40q)</option></select></div>
+          <div class="field"><label for="routineDays">DIAS / SEMANA</label><select id="routineDays"><option value="3">3 dias</option><option value="4">4 dias</option><option value="5">5 dias</option><option value="6">6 dias</option><option value="7">7 dias</option></select></div>
+        </div>
+        <div class="layer-list" id="layerProgressList"></div>
+      </div>
+
+      <div class="panel review-panel">
+        <div class="kicker">🔄 Recuperação de XP</div>
+        <h3>Caderno de Erros &amp; Dúvidas</h3>
+        <p id="reviewCount">Seus erros e dúvidas ficam aqui para virar acertos.</p>
+        <div class="review-controls">
+          <select id="reviewKind" aria-label="Tipo de revisão"><option value="all">Erros e dúvidas</option><option value="wrong">Só erros</option><option value="hard">Só dúvidas</option></select>
+          <select id="reviewAmount" aria-label="Quantidade para revisar"><option value="10">Até 10</option><option value="20">Até 20</option><option value="1000">Todas</option></select>
+          <button class="outline" id="reviewNow" type="button">🔄 Revisar agora ↗</button>
+        </div>
+      </div>
+    </details>
   </section>
 
   <section id="theoryHub" class="view dashboard">

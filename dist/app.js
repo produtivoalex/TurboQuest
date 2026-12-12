@@ -192,6 +192,27 @@
     return { totalXp, level, levelXp, levelPct: Math.round((levelXp / 150) * 100), streak: ctx.streak || 0 };
   }
 
+  function updateStreakRisk() {
+    const riskEl = $('#streakRisk');
+    const pill = $('#streakPill');
+    if (!riskEl || !pill) return;
+    const totalToday = Object.values(state.products || {}).reduce((acc, p) => acc + (p?.days?.[E.localDay()]?.done || 0), 0);
+    if (totalToday > 0) {
+      riskEl.textContent = ' ✓';
+      riskEl.style.color = '#6ee7b7';
+      pill.classList.remove('is-risk');
+      return;
+    }
+    const now = new Date();
+    const midnight = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 0, 0, 0);
+    const diffMin = Math.max(1, Math.floor((midnight.getTime() - now.getTime()) / 60000));
+    const h = String(Math.floor(diffMin / 60)).padStart(2, '0');
+    const m = String(diffMin % 60).padStart(2, '0');
+    riskEl.textContent = ` · ⏳${h}h${m}m`;
+    riskEl.style.color = '#fda4af';
+    pill.classList.add('is-risk');
+  }
+
   function renderHud() {
     const hud = computePlayerHud();
     if ($('#hudStreak')) $('#hudStreak').textContent = `${hud.streak}d`;
@@ -199,13 +220,40 @@
     if ($('#hudXpFill')) $('#hudXpFill').style.width = `${hud.levelPct}%`;
     if ($('#hudXpText')) $('#hudXpText').textContent = `${hud.totalXp} XP`;
     if ($('#soundToggle')) $('#soundToggle').textContent = sfx()?.isMuted() ? '🔇' : '🔊';
-    if ($('#homeUrgencyChip')) {
-      $('#homeUrgencyChip').textContent = hud.streak > 0 ? `🔥 Ofensiva de ${hud.streak} dia(s)` : '🎯 Missão ativa';
-    }
-    if ($('#homeHeroTitle') && hud.totalXp > 0) {
-      $('#homeHeroTitle').textContent = `Nível ${hud.level} · ${hud.totalXp} XP acumulados`;
-      $('#homeHeroSub').textContent = `Faltam ${150 - hud.levelXp} XP para o Nível ${hud.level + 1}. Bora manter o ritmo!`;
-    }
+    updateStreakRisk();
+  }
+
+  function applyTurboCardClass(combo = 0) {
+    const card = document.querySelector('#quiz .quiz-card');
+    if (!card) return;
+    card.classList.remove('turbo-3', 'turbo-5', 'turbo-10');
+    if (combo >= 10) card.classList.add('turbo-10');
+    else if (combo >= 5) card.classList.add('turbo-5');
+    else if (combo >= 3) card.classList.add('turbo-3');
+  }
+
+  function flyXpToHud(fromEl, xpGain) {
+    const target = document.querySelector('.hud-pill.xp');
+    if (!fromEl || !target) return;
+    const fromRect = fromEl.getBoundingClientRect();
+    const toRect = target.getBoundingClientRect();
+    const badge = document.createElement('div');
+    badge.className = 'xp-fly';
+    badge.textContent = `+${xpGain} XP`;
+    badge.style.left = `${fromRect.left + fromRect.width / 2}px`;
+    badge.style.top = `${fromRect.top + fromRect.height / 2}px`;
+    document.body.append(badge);
+    requestAnimationFrame(() => {
+      const dx = (toRect.left + toRect.width / 2) - (fromRect.left + fromRect.width / 2);
+      const dy = (toRect.top + toRect.height / 2) - (fromRect.top + fromRect.height / 2);
+      badge.style.transform = `translate(${dx}px, ${dy}px) scale(0.7)`;
+      badge.style.opacity = '0';
+    });
+    setTimeout(() => {
+      badge.remove();
+      target.classList.add('xp-flash');
+      setTimeout(() => target.classList.remove('xp-flash'), 350);
+    }, 620);
   }
 
   function renderHome() {
@@ -654,6 +702,13 @@
     }));
 
     if (Number.isInteger(snapshot?.answeredIndex)) renderFeedback(snapshot.answeredIndex, true);
+    const quizCard = document.querySelector('#quiz .quiz-card');
+    if (quizCard) {
+      quizCard.classList.remove('slide-next', 'shake-hit');
+      void quizCard.offsetWidth;
+      quizCard.classList.add('slide-next');
+      applyTurboCardClass(sessionResult.combo || 0);
+    }
     lastTick = performance.now();
   }
 
@@ -667,13 +722,25 @@
       if (i === index && !ok) button.classList.add('wrong');
     });
 
+    const shortcut = E.studyShortcut(q);
     const learning = document.createElement('section');
     learning.className = `learning-card ${ok ? 'is-correct' : 'is-wrong'}`;
 
     const head = document.createElement('div');
     head.className = 'learning-head';
-    head.innerHTML = `<span class="learning-icon" aria-hidden="true">${ok ? '✓' : '↗'}</span><div><b>${ok ? 'Resposta correta' : 'Vamos aprender com essa'}</b><small>${ok ? 'Veja o passo a passo e um atalho rápido para a prova.' : 'Entenda o passo a passo, cada distrator e o atalho.'}</small></div>`;
+    head.innerHTML = `<span class="learning-icon" aria-hidden="true">${ok ? '✓' : '↗'}</span><div><b>${ok ? 'Acertou!' : 'Atenção à regra'}</b><small>${shortcut.type}</small></div>`;
     learning.append(head);
+
+    const quick = document.createElement('p');
+    quick.className = 'learning-quick';
+    quick.innerHTML = formatBoardHtml(shortcut.text, false);
+    learning.append(quick);
+
+    const drawer = document.createElement('details');
+    drawer.className = 'explain-drawer';
+    const dSum = document.createElement('summary');
+    dSum.textContent = '📖 Ver explicação completa';
+    drawer.append(dSum);
 
     if (Array.isArray(q.stepByStep) && q.stepByStep.length) {
       const guide = document.createElement('div');
@@ -684,18 +751,17 @@
       const ol = document.createElement('ol');
       q.stepByStep.forEach(s => { const li = document.createElement('li'); li.innerHTML = formatBoardHtml(s, false); ol.append(li); });
       guide.append(title, ol);
-      learning.append(guide);
+      drawer.append(guide);
     }
 
     const exp = document.createElement('p');
     exp.className = 'answer-explanation';
     exp.innerHTML = formatBoardHtml(q.explanation, false);
-    learning.append(exp);
+    drawer.append(exp);
 
     if (Array.isArray(q.whyWrong) && q.whyWrong.length) {
       const details = document.createElement('details');
       details.className = 'whywrong-box';
-      details.open = !ok;
       const sum = document.createElement('summary');
       sum.textContent = 'Análise alternativa por alternativa (A–E)';
       const ul = document.createElement('ul');
@@ -707,10 +773,9 @@
         ul.append(li);
       });
       details.append(sum, ul);
-      learning.append(details);
+      drawer.append(details);
     }
 
-    const shortcut = E.studyShortcut(q);
     const tip = document.createElement('div');
     tip.className = 'shortcut-block';
     const tipHead = document.createElement('div');
@@ -734,10 +799,6 @@
       });
       tip.append(flow);
     }
-    const pText = document.createElement('p');
-    pText.className = 'shortcut-text';
-    pText.textContent = shortcut.text;
-    tip.append(pText);
     if (shortcut.source) {
       const a = document.createElement('a');
       a.className = 'tip-source';
@@ -747,7 +808,8 @@
       a.textContent = `Fonte: ${shortcut.source[0]} ↗`;
       tip.append(a);
     }
-    learning.append(tip);
+    drawer.append(tip);
+    learning.append(drawer);
 
     $('#explain').replaceChildren(learning);
     $('#confidence').hidden = !ok || confidenceSaved;
@@ -815,12 +877,21 @@
       sfx()?.correct(sessionResult.combo);
       const chosenBtn = $('#answers')?.querySelectorAll('.answer')?.[index];
       sfx()?.popXp(chosenBtn, sessionResult.combo > 1 ? `+${xpGain} XP 🔥 ${sessionResult.combo}x` : `+${xpGain} XP`);
+      flyXpToHud(chosenBtn, xpGain);
+      applyTurboCardClass(sessionResult.combo);
       if (sessionResult.combo >= 3 && $('#comboBadge')) {
         $('#comboBadge').hidden = false;
-        $('#comboBadge').textContent = `🔥 COMBO ${sessionResult.combo}x`;
+        $('#comboBadge').textContent = `⚡ MODO TURBO ${sessionResult.combo}x`;
       }
     } else {
       sessionResult.combo = 0;
+      applyTurboCardClass(0);
+      const quizCard = document.querySelector('#quiz .quiz-card');
+      if (quizCard) {
+        quizCard.classList.remove('shake-hit');
+        void quizCard.offsetWidth;
+        quizCard.classList.add('shake-hit');
+      }
       if ($('#comboBadge')) $('#comboBadge').hidden = true;
       sfx()?.wrong();
     }
@@ -1545,10 +1616,13 @@
 
   $('#logoHome').addEventListener('click', () => { sfx()?.click(); if (session) pause(); show('home'); });
   if ($('#navHome')) $('#navHome').addEventListener('click', () => { sfx()?.click(); if (session) pause(); show('home'); });
-  if ($('#continueMissionBar')) $('#continueMissionBar').addEventListener('click', () => {
+  if ($('#continueMissionBar')) $('#continueMissionBar').addEventListener('click', async () => {
     sfx()?.click();
     const targetId = activeProductId || catalog?.defaultProductId;
-    if (targetId) selectProduct(targetId, true);
+    if (!targetId) return;
+    await selectProduct(targetId, false);
+    if (pState().activeSession) resume();
+    else beginSession(10, 'regular');
   });
   $('#openProduct').addEventListener('click', () => { renderProductDetails(); show('product'); });
   $('#productBack').addEventListener('click', () => show('study'));
@@ -1671,7 +1745,8 @@
     })
     .catch(() => toast('Não foi possível carregar o catálogo de estudos.'));
 
+  setInterval(updateStreakRisk, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-12-questions').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-12-etapa1').then(r => r.update()).catch(() => {});
   }
 })();
