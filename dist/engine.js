@@ -1079,12 +1079,14 @@
   function buildCampaignDeck(bank, manifest, role, productState, fullState) {
     const official = manifest?.roles?.find(r => r.id === role)?.subjects?.map(s => s.name);
     const pool = (bank || []).filter(q => (!role || !q.roles?.length || q.roles.includes(role)) && (!official || official.includes(q.subject)));
-    const weights = examWeights(manifest, role);
+    const subjects = [...new Set(pool.map(q => q.subject))];
+    const weights = examWeights(manifest, role, subjects);
     const highTopics = new Set((manifest?.boardIntelligence?.highYieldTopics || []).map(t => t.topicId));
+    const avgW = 1 / Math.max(1, subjects.length);
 
     function tierFor(q) {
-      const w = weights[q.subject] || 1;
-      const isHighImp = Boolean(q.highYield || highTopics.has(q.topicId) || w >= 1.25);
+      const w = weights[q.subject] || avgW;
+      const isHighImp = Boolean(q.highYield || highTopics.has(q.topicId) || w >= avgW * 1.15);
       const isEasy = q.difficulty === 'easy';
       const isHard = q.difficulty === 'hard' || q.difficulty === 'very-hard';
       if (isHighImp && isEasy) return 1;
