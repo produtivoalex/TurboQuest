@@ -242,20 +242,34 @@
     @keyframes shakeX{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
     @keyframes fadeUp{0%{opacity:0;transform:translateY(6px)}100%{opacity:1;transform:translateY(0)}}
 
-    /* Duolingo Trail, Flashcards, Survival, Modals & Leagues */
-    .trail-wrap{background:rgba(19,28,49,0.92);border:1px solid var(--line);border-bottom:3px solid #0f172a;border-radius:20px;padding:16px 18px;margin:12px 0;max-width:780px}
-    .trail-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
-    .trail-head b{font-size:15px;color:#fff}.trail-head small{font-size:12px;color:#93c5fd}
-    .trail-path{display:flex;flex-direction:column;gap:14px;align-items:center;position:relative;padding:6px 0}
-    .trail-node-row{width:100%;display:flex;justify-content:center;transition:transform .2s}
-    .trail-node-row.off-left{transform:translateX(-42px)}.trail-node-row.off-right{transform:translateX(42px)}
-    .trail-node{position:relative;min-width:210px;max-width:260px;width:100%;display:flex;align-items:center;gap:12px;padding:11px 14px;border-radius:18px;border:1.5px solid #26334d;border-bottom:4px solid #090e1a;background:rgba(15,23,42,0.9);color:#e2e8f0;text-align:left}
-    .trail-node.is-done{border-color:#34d399;background:rgba(6,78,59,0.45);color:#ecfdf5}
-    .trail-node.is-active{border-color:#60a5fa;background:linear-gradient(135deg,rgba(37,99,235,0.34),rgba(79,70,229,0.32));box-shadow:0 0 24px rgba(59,130,246,0.35);animation:pulseUrgent 2.2s ease-in-out infinite}
-    .trail-node.is-locked{opacity:.48;cursor:not-allowed}
-    .trail-ico{width:40px;height:40px;border-radius:13px;background:rgba(255,255,255,0.1);display:grid;place-items:center;font-size:20px;flex:none}
-    .trail-node b{display:block;font-size:13.5px;color:#fff}.trail-node small{display:block;font-size:11px;color:#93c5fd}
-    .trail-avatar{position:absolute;top:-16px;right:14px;width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#fbbf24,#f97316);border:2px solid #fff;display:grid;place-items:center;font-size:16px;box-shadow:0 6px 16px #0008;animation:floatSlow 2s ease-in-out infinite}
+    /* Duolingo 3D Trail, Flashcards, Survival, Modals & Leagues */
+    .trail-wrap{background:linear-gradient(165deg,rgba(19,28,49,0.95),rgba(11,17,32,0.98));border:1px solid rgba(96,165,250,0.3);border-bottom:3px solid #090e1a;border-radius:24px;padding:18px;margin:12px 0;max-width:780px;box-shadow:0 18px 42px #02061780;position:relative;overflow:hidden}
+    .trail-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+    .trail-head b{font-size:16px;color:#fff;letter-spacing:-.02em}.trail-head small{font-size:12px;color:#93c5fd;font-weight:750}
+    .blitz-bar{background:rgba(15,23,42,0.75);border:1px solid #26334d;border-radius:14px;padding:9px 12px;margin-bottom:16px}
+    .blitz-top{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;font-weight:800;color:#fde047;margin-bottom:5px}
+    .trail-stage{position:relative;max-width:340px;margin:8px auto 4px;padding:12px 0}
+    .trail-svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+    .trail-path{display:flex;flex-direction:column;gap:26px;align-items:center;position:relative;z-index:1}
+    .trail-node-row{width:100%;display:flex;flex-direction:column;align-items:center;position:relative}
+    .trail-node-row.off-left{transform:translateX(-58px)}.trail-node-row.off-right{transform:translateX(58px)}
+    .duo-node{position:relative;width:76px;height:76px;border-radius:50%;border:2px solid rgba(255,255,255,0.22);display:grid;place-items:center;font-size:30px;color:#fff;background:linear-gradient(160deg,#1e293b,#0f172a);box-shadow:0 7px 0 #090e1a,0 12px 24px #02061780;transition:transform .14s,box-shadow .14s}
+    .duo-node:active:not(:disabled){transform:translateY(4px);box-shadow:0 3px 0 #090e1a}
+    .duo-node.is-done{background:linear-gradient(160deg,#10b981,#059669);border-color:#6ee7b7;box-shadow:0 7px 0 #065f46,0 12px 24px rgba(16,185,129,0.35)}
+    .duo-node.is-active{background:linear-gradient(160deg,#3b82f6,#4f46e5);border-color:#93c5fd;box-shadow:0 7px 0 #1e3a8a,0 0 28px rgba(59,130,246,0.55);animation:pulseUrgent 2s ease-in-out infinite}
+    .duo-node.is-boss.is-active{background:linear-gradient(160deg,#f59e0b,#dc2626);border-color:#fde047;box-shadow:0 7px 0 #7f1d1d,0 0 30px rgba(245,158,11,0.55)}
+    .duo-node.is-locked{opacity:.48;cursor:not-allowed;filter:grayscale(.4)}
+    .duo-bubble{position:absolute;top:-34px;left:50%;transform:translateX(-50%);background:#fff;color:#1e3a8a;font-size:10.5px;font-weight:900;letter-spacing:.06em;padding:4px 10px;border-radius:999px;white-space:nowrap;box-shadow:0 6px 16px #0008;animation:bubbleBob 1.5s ease-in-out infinite}
+    .duo-bubble::after{content:"";position:absolute;bottom:-5px;left:50%;transform:translateX(-50%);border-left:5px solid transparent;border-right:5px solid transparent;border-top:6px solid #fff}
+    @keyframes bubbleBob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,-5px)}}
+    .duo-avatar{position:absolute;right:-44px;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#fbbf24,#f97316);border:2.5px solid #fff;display:grid;place-items:center;font-size:21px;box-shadow:0 8px 20px #0009;animation:floatSlow 2.2s ease-in-out infinite}
+    .duo-label{margin-top:8px;text-align:center;display:grid;gap:2px}
+    .duo-label b{font-size:12.5px;color:#f8fafc}.duo-label small{font-size:10.5px;color:#93c5fd;font-weight:750}
+    .phases-drawer{margin-top:14px;border-top:1px solid #26334d;padding-top:10px}
+    .phases-drawer summary{cursor:pointer;font-size:12px;font-weight:800;color:#93c5fd;list-style:none;text-align:center}
+    .phases-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:6px;margin-top:10px}
+    .phase-chip{background:rgba(15,23,42,0.85);border:1px solid #26334d;border-radius:10px;padding:7px 9px;font-size:11px;color:#94a3b8;display:flex;justify-content:space-between;align-items:center}
+    .phase-chip.is-done{border-color:#34d399;color:#6ee7b7}.phase-chip.is-now{border-color:#60a5fa;color:#fff;background:rgba(37,99,235,0.22);font-weight:800}
     .lives-pill{display:inline-flex;align-items:center;gap:3px;background:rgba(244,63,94,0.18);border:1px solid rgba(251,113,133,0.4);border-radius:999px;padding:4px 10px;font-size:12px;font-weight:850;color:#fda4af}
     .q-tool-btn{padding:4px 10px;font-size:11.5px;border-radius:999px;border:1px solid #334155;background:rgba(15,23,42,0.85);color:#cbd5e1;font-weight:750}
     .q-tool-btn.is-fav{border-color:#fbbf24;color:#fde047;background:rgba(245,158,11,0.18)}
@@ -376,7 +390,18 @@
         <b id="phaseTitle">🗺️ Fase 1 · Portões da Banca</b>
         <small id="trailProgressText">0 / 5 missões</small>
       </div>
-      <div class="trail-path" id="trailMap"></div>
+      <div class="blitz-bar" id="weeklyBlitzBar">
+        <div class="blitz-top"><span>⚡ Missão Semanal Relâmpago</span><span id="blitzCount">0 / 25 · +80 🪙</span></div>
+        <div class="meter" style="margin:0;height:7px"><i id="blitzFill"></i></div>
+      </div>
+      <div class="trail-stage">
+        <svg class="trail-svg" id="trailSvg" viewBox="0 0 340 520" preserveAspectRatio="none" aria-hidden="true"></svg>
+        <div class="trail-path" id="trailMap"></div>
+      </div>
+      <details class="phases-drawer" id="phasesDrawer">
+        <summary>🗺️ Ver todas as Fases da Campanha</summary>
+        <div class="phases-grid" id="phasesGrid"></div>
+      </details>
     </div>
 
     <div class="portal-grid" id="portalGrid">

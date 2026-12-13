@@ -345,9 +345,8 @@
         btn.innerHTML = `<b>Continue sua missão</b><span class="continue-ico" aria-hidden="true">${ico}</span>`;
         btn.addEventListener('click', async () => {
           sfx()?.click();
-          await selectProduct(entry.id, false);
+          await selectProduct(entry.id, !eps.activeSession);
           if (eps.activeSession) resume();
-          else beginSession(10, 'regular');
         });
         return btn;
       }));
@@ -555,25 +554,60 @@
     if ($('#trailProgressText')) $('#trailProgressText').textContent = `${phase.completedMissions}/${phase.totalMissions} missões`;
     const avatarIcon = (E.AVATARS?.find(a => a.id === state.avatar)?.icon) || (activeProductId === 'gcm-parnaiba-2026' ? '🧑‍✈️' : '🏦');
 
+    if ($('#blitzCount') && $('#blitzFill')) {
+      const weekDone = Math.min(25, E.computeLeague ? E.computeLeague(state).weekXp / 10 | 0 : 0);
+      const qWeek = Math.min(25, Object.values(ps.days || {}).reduce((s, d) => s + (d.done || 0), 0));
+      const blitzVal = Math.max(weekDone, Math.min(25, qWeek));
+      $('#blitzCount').textContent = blitzVal >= 25 ? '✓ Concluída! +80 🪙' : `${blitzVal} / 25 · +80 🪙`;
+      $('#blitzFill').style.width = `${Math.min(100, Math.round((blitzVal / 25) * 100))}%`;
+    }
+
+    const offsets = [0, 58, 0, -58, 0];
+    if ($('#trailSvg')) {
+      const pts = phase.missions.map((_, i) => ({ x: 170 + (offsets[i] || 0), y: 46 + i * 116 }));
+      let paths = '';
+      for (let i = 0; i < pts.length - 1; i++) {
+        const a = pts[i], b = pts[i + 1], midY = (a.y + b.y) / 2;
+        const doneSeg = phase.missions[i].status === 'done';
+        paths += `<path d="M ${a.x} ${a.y} C ${a.x} ${midY}, ${b.x} ${midY}, ${b.x} ${b.y}" fill="none" stroke="${doneSeg ? '#34d399' : '#334155'}" stroke-width="6" stroke-linecap="round" ${doneSeg ? '' : 'stroke-dasharray="9 7"'} />`;
+      }
+      $('#trailSvg').innerHTML = paths;
+    }
+
     mapEl.replaceChildren(...phase.missions.map((m, idx) => {
       const row = document.createElement('div');
-      row.className = `trail-node-row ${idx % 2 === 1 ? 'off-right' : idx > 0 ? 'off-left' : ''}`;
+      row.className = `trail-node-row ${idx === 1 ? 'off-right' : idx === 3 ? 'off-left' : ''}`;
       const btn = document.createElement('button');
       btn.type = 'button';
-      btn.className = `trail-node is-${m.status}`;
+      btn.className = `duo-node is-${m.status}${m.isBoss ? ' is-boss' : ''}`;
       btn.disabled = m.status === 'locked';
-      const bonusMark = m.bonusDone ? ' · 💎 Bônus' : '';
       btn.innerHTML = `
-        <span class="trail-ico">${m.status === 'done' ? '✓' : m.status === 'locked' ? '🔒' : m.icon}</span>
-        <span><b>${m.title}</b><small>${m.condLabel}${bonusMark}</small></span>
-        ${m.status === 'active' ? `<span class="trail-avatar" title="Seu Avatar">${avatarIcon}</span>` : ''}
+        ${m.status === 'active' ? '<span class="duo-bubble">COMEÇAR!</span>' : ''}
+        <span>${m.status === 'done' ? '✓' : m.status === 'locked' ? '🔒' : m.icon}</span>
+        ${m.status === 'active' ? `<span class="duo-avatar" title="Seu Avatar">${avatarIcon}</span>` : ''}
       `;
       if (m.status !== 'locked') {
         btn.addEventListener('click', () => startTrailNode(m));
       }
-      row.append(btn);
+      const lbl = document.createElement('div');
+      lbl.className = 'duo-label';
+      lbl.innerHTML = `<b>${m.title}</b><small>+${m.rewardCoins}🪙${m.bonusDone ? ' · 💎 Bônus' : ''}</small>`;
+      row.append(btn, lbl);
       return row;
     }));
+
+    if ($('#phasesGrid')) {
+      const chips = [];
+      for (let p = 1; p <= phase.totalPhases; p++) {
+        const chip = document.createElement('div');
+        const isDone = p < phase.phaseNumber;
+        const isNow = p === phase.phaseNumber;
+        chip.className = `phase-chip${isDone ? ' is-done' : isNow ? ' is-now' : ''}`;
+        chip.innerHTML = `<span>Fase ${p}</span><span>${isDone ? '✓' : isNow ? '⚡' : '🔒'}</span>`;
+        chips.push(chip);
+      }
+      $('#phasesGrid').replaceChildren(...chips);
+    }
   }
 
   function startTrailNode(mission, isBonus = false) {
@@ -2315,6 +2349,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-13-campaign').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-13-wow').then(r => r.update()).catch(() => {});
   }
 })();
