@@ -3,7 +3,7 @@
   const $ = selector => document.querySelector(selector);
   const AUTH_KEY = 'tq-auth-v1';
 
-  const state = E.loadState(localStorage);
+  const state = E.ensureEconomyState ? E.ensureEconomyState(E.loadState(localStorage)) : E.loadState(localStorage);
   const productCache = new Map();
 
   let catalog = null;
@@ -13,10 +13,10 @@
   let bank = [];
 
   let queue = [], at = 0, session = null, timer = null;
-  let questionMs = 0, sessionMs = 0, lastTick = 0, answered = false, confidenceSaved = false, causeSaved = false, hintUsedThisQ = false;
+  let questionMs = 0, sessionMs = 0, lastTick = 0, answered = false, confidenceSaved = false, causeSaved = false, hintUsedThisQ = false, frozenQ = false;
   let selectedAnswer = null, sessionResult = { done: 0, correct: 0, totalMs: 0, subjects: {}, awards: [] };
   let noTimerMode = localStorage.getItem('tq-no-timer') === '1';
-  let flashcardIdx = 0, flashcardFlipped = false;
+  let flashcardIdx = 0, flashcardFlipped = false, lastVictoryMission = null;
 
   let mockState = null, mockTimer = null, lastFinishedMock = null, mockReviewFilter = 'wrong';
   let authConfig = null, auth = null, syncReady = false, syncTimer = null, pinSyncTimer = null, syncing = false, dirty = false;
@@ -216,8 +216,12 @@
   }
 
   function renderHud() {
+    if (E.ensureEconomyState) E.ensureEconomyState(state);
     const hud = computePlayerHud();
     if ($('#hudStreak')) $('#hudStreak').textContent = `${hud.streak}d`;
+    if ($('#hudCoins')) $('#hudCoins').textContent = state.coins || 0;
+    if ($('#hudShields')) $('#hudShields').textContent = state.shields || 0;
+    if ($('#hudBoost')) $('#hudBoost').hidden = !(state.xpBoostUntil > Date.now());
     if ($('#hudLevel')) $('#hudLevel').textContent = `Nv.${hud.level}`;
     if ($('#hudXpFill')) $('#hudXpFill').style.width = `${hud.levelPct}%`;
     if ($('#hudXpText')) $('#hudXpText').textContent = `${hud.totalXp} XP`;
@@ -543,50 +547,46 @@
 
   function renderTrailMap() {
     const mapEl = $('#trailMap');
-    if (!mapEl || !E.buildTrailNodes) return;
+    if (!mapEl || !E.getCampaignPhaseState) return;
     const ps = pState();
-    const nodes = E.buildTrailNodes(ps);
-    const doneCount = nodes.filter(n => n.status === 'done').length;
-    if ($('#trailProgressText')) $('#trailProgressText').textContent = `${doneCount} / ${nodes.length} etapas`;
-    const avatarIcon = activeProductId === 'gcm-parnaiba-2026' ? '🧑‍✈️' : '🏦';
+    const role = $('#role')?.value || manifest?.roles?.[0]?.id || '';
+    const phase = E.getCampaignPhaseState(bank, manifest, role, ps, state);
+    if ($('#phaseTitle')) $('#phaseTitle').textContent = `🗺️ Fase ${phase.phaseNumber} · ${phase.phaseTitle}`;
+    if ($('#trailProgressText')) $('#trailProgressText').textContent = `${phase.completedMissions}/${phase.totalMissions} missões`;
+    const avatarIcon = (E.AVATARS?.find(a => a.id === state.avatar)?.icon) || (activeProductId === 'gcm-parnaiba-2026' ? '🧑‍✈️' : '🏦');
 
-    mapEl.replaceChildren(...nodes.map((node, idx) => {
+    mapEl.replaceChildren(...phase.missions.map((m, idx) => {
       const row = document.createElement('div');
       row.className = `trail-node-row ${idx % 2 === 1 ? 'off-right' : idx > 0 ? 'off-left' : ''}`;
       const btn = document.createElement('button');
       btn.type = 'button';
-      btn.className = `trail-node is-${node.status}`;
-      btn.disabled = node.status === 'locked';
+      btn.className = `trail-node is-${m.status}`;
+      btn.disabled = m.status === 'locked';
+      const bonusMark = m.bonusDone ? ' · 💎 Bônus' : '';
       btn.innerHTML = `
-        <span class="trail-ico">${node.status === 'done' ? '✓' : node.status === 'locked' ? '🔒' : node.icon}</span>
-        <span><b>${node.title}</b><small>${node.condLabel}</small></span>
-        ${node.status === 'active' ? `<span class="trail-avatar" title="Você está aqui">${avatarIcon}</span>` : ''}
+        <span class="trail-ico">${m.status === 'done' ? '✓' : m.status === 'locked' ? '🔒' : m.icon}</span>
+        <span><b>${m.title}</b><small>${m.condLabel}${bonusMark}</small></span>
+        ${m.status === 'active' ? `<span class="trail-avatar" title="Seu Avatar">${avatarIcon}</span>` : ''}
       `;
-      if (node.status !== 'locked') {
-        btn.addEventListener('click', () => startTrailNode(node));
+      if (m.status !== 'locked') {
+        btn.addEventListener('click', () => startTrailNode(m));
       }
       row.append(btn);
       return row;
     }));
   }
 
-  function startTrailNode(node) {
+  function startTrailNode(mission, isBonus = false) {
     if (!bank.length) return toast('Banco ainda carregando.');
-    const ps = pState();
-    const role = $('#role')?.value || manifest?.roles?.[0]?.id;
-    const official = manifest?.roles?.find(item => item.id === role)?.subjects.map(item => item.name);
-    let pool = bank.filter(q => (!role || !q.roles?.length || q.roles.includes(role)) && (!official || official.includes(q.subject)));
-    if (node.filter === 'easy') pool = pool.filter(q => q.difficulty === 'easy');
-    else if (node.filter === 'high_yield') pool = pool.filter(q => q.highYield);
-    else if (node.filter === 'traps') pool = pool.filter(q => q.isTrap || q.shortcut?.type === 'ATENÇÃO');
-    else if (node.filter === 'hard_mix') pool = pool.filter(q => q.difficulty === 'hard' || q.difficulty === 'medium');
-
-    if (pool.length < node.count) {
-      pool = bank.filter(q => (!role || !q.roles?.length || q.roles.includes(role)) && (!official || official.includes(q.subject)));
-    }
-    queue = E.buildQueue(pool, ps, manifest, role, node.count, Date.now(), state);
-    if (!queue.length) return toast('Sem questões suficientes para esta etapa.');
-    beginSession(0, 'trail', { trailNode: node });
+    const qs = isBonus ? mission.bonusQuestions : mission.questions;
+    if (!qs?.length) return toast('Sem questões suficientes para esta missão.');
+    queue = qs;
+    beginSession(0, isBonus ? 'campaign_bonus' : 'campaign', {
+      campaignMission: mission,
+      isBonus,
+      bossHp: (!isBonus && mission.isBoss) ? 100 : undefined,
+      lives: (!isBonus && mission.isBoss) ? 3 : 0
+    });
   }
 
   function renderStats() {
@@ -734,7 +734,7 @@
   }
 
   function tick() {
-    if (!session || document.hidden) { lastTick = performance.now(); return; }
+    if (!session || document.hidden || frozenQ) { lastTick = performance.now(); return; }
     const now = performance.now(), delta = Math.max(0, now - lastTick); lastTick = now;
     sessionMs += delta;
     pState().totalStudyMs += delta;
@@ -744,15 +744,40 @@
     renderSessionCountdown();
   }
 
+  function renderPowerupBar() {
+    const pups = state.powerups || {};
+    if ($('#pupFiftyN')) $('#pupFiftyN').textContent = pups.fifty || 0;
+    if ($('#pupFreezeN')) $('#pupFreezeN').textContent = pups.freeze || 0;
+    if ($('#pupHintN')) $('#pupHintN').textContent = pups.hintFree || 0;
+    if ($('#pupHeartN')) $('#pupHeartN').textContent = pups.heart || 0;
+    if ($('#pupFifty')) $('#pupFifty').disabled = answered || !(pups.fifty > 0);
+    if ($('#pupFreeze')) $('#pupFreeze').disabled = answered || frozenQ || !(pups.freeze > 0);
+    if ($('#pupHint')) $('#pupHint').disabled = answered || !(pups.hintFree > 0);
+    if ($('#pupHeart')) $('#pupHeart').disabled = !(session?.lives > 0) || !(pups.heart > 0) || (session.livesLeft >= session.lives);
+  }
+
+  function renderBossBar() {
+    const wrap = $('#bossBarWrap');
+    if (!wrap) return;
+    if (session?.bossHp === undefined) { wrap.hidden = true; return; }
+    wrap.hidden = false;
+    const hp = Math.max(0, session.bossHp);
+    if ($('#bossHpText')) $('#bossHpText').textContent = `${hp} / 100 HP`;
+    if ($('#bossHpFill')) $('#bossHpFill').style.width = `${hp}%`;
+  }
+
   function draw(snapshot = null) {
     const q = queue[at];
     if (!q) return finish();
     questionMs = snapshot?.questionMs || 0;
     answered = false;
     hintUsedThisQ = false;
+    frozenQ = false;
     confidenceSaved = !!snapshot?.confidenceSaved;
     causeSaved = !!snapshot?.causeSaved;
     selectedAnswer = null;
+    renderBossBar();
+    renderPowerupBar();
     if ($('#livesPill')) {
       if (session?.lives > 0) {
         $('#livesPill').hidden = false;
@@ -1001,10 +1026,23 @@
       sessionResult.combo = (sessionResult.combo || 0) + 1;
       state.bestCombo = Math.max(state.bestCombo || 0, sessionResult.combo);
       const baseXp = 15 + Math.min(20, (sessionResult.combo - 1) * 5);
-      const xpGain = hintUsedThisQ ? Math.max(5, Math.round(baseXp * 0.5)) : baseXp;
+      const boostMult = state.xpBoostUntil > Date.now() ? 2 : 1;
+      const xpGain = (hintUsedThisQ ? Math.max(5, Math.round(baseXp * 0.5)) : baseXp) * boostMult;
+      const coinGain = session?.isBonus ? 8 : 4;
+      state.coins = (state.coins || 0) + coinGain;
+      sessionResult.coinsEarned = (sessionResult.coinsEarned || 0) + coinGain;
+      sessionResult.xpEarned = (sessionResult.xpEarned || 0) + xpGain;
+
+      if (session?.bossHp !== undefined) {
+        const dmg = sessionResult.combo >= 3 ? 40 : 20;
+        session.bossHp = Math.max(0, session.bossHp - dmg);
+        renderBossBar();
+        if (sessionResult.combo >= 3) showOverlayFx(`💥 CRÍTICO -${dmg} HP!`, 'gold');
+      }
+
       sfx()?.correct(sessionResult.combo);
       const chosenBtn = $('#answers')?.querySelectorAll('.answer')?.[index];
-      sfx()?.popXp(chosenBtn, sessionResult.combo > 1 ? `+${xpGain} XP 🔥 ${sessionResult.combo}x` : `+${xpGain} XP`);
+      sfx()?.popXp(chosenBtn, `+${xpGain} XP · +${coinGain}🪙`);
       flyXpToHud(chosenBtn, xpGain);
       applyTurboCardClass(sessionResult.combo);
       if (sessionResult.combo >= 3 && $('#comboBadge')) {
@@ -1034,7 +1072,8 @@
         }
       }
     }
-
+    renderPowerupBar();
+    save();
     renderHud();
     const newHud = computePlayerHud();
     if (newHud.level > oldHud.level) {
@@ -1046,7 +1085,7 @@
       sfx()?.burstConfetti(30);
       showOverlayFx(`🏅 ${unlocked[0].title}! (+30 XP)`, 'gold');
     } else if (oldDone < dailyGoal() && day.done >= dailyGoal()) {
-      openChestModal('🎉 Meta Diária Concluída!', 'Você ganhou +50 XP e +1 🛡️ Escudo de Ofensiva!', 50, 1);
+      openChestModal('🎉 Meta Diária Concluída!', 'Você ganhou +50 🪙 Moedas e +1 🛡️ Escudo!', 50, 1);
     }
   }
 
@@ -1131,14 +1170,16 @@
     session = {
       minutes,
       kind,
-      lives: opts.lives || opts.trailNode?.lives || 0,
-      livesLeft: opts.lives || opts.trailNode?.lives || 0,
-      trailNode: opts.trailNode || null
+      lives: opts.lives || 0,
+      livesLeft: opts.lives || 0,
+      bossHp: opts.bossHp,
+      campaignMission: opts.campaignMission || null,
+      isBonus: Boolean(opts.isBonus)
     };
     sessionMs = 0;
     at = 0;
     lastTick = performance.now();
-    sessionResult = { done: 0, correct: 0, combo: 0, totalMs: 0, subjects: {}, awards: [] };
+    sessionResult = { done: 0, correct: 0, combo: 0, totalMs: 0, coinsEarned: 0, xpEarned: 0, subjects: {}, awards: [] };
     if ($('#comboBadge')) $('#comboBadge').hidden = true;
     $('#sessionSummary').hidden = true;
     show('quiz');
@@ -1211,17 +1252,37 @@
       summary.innerHTML = `<h3>Sessão concluída</h3><p>${sessionResult.done} questões · ${sessionResult.correct} acertos · ${accPct}% de aproveitamento · ${E.formatClock(sessionMs)} estudados</p><p><b>Próximo foco sugerido:</b> ${rows[0]?.subject || '—'} (${rows[0]?.wrong || 0} erro(s)).</p>`;
       summary.hidden = false;
 
-      if (endedSession.trailNode) {
-        const tn = endedSession.trailNode;
-        const passedLives = !(tn.lives > 0 && (endedSession.livesLeft ?? 0) <= 0);
-        const passedAcc = acc >= (tn.minAcc || 0);
-        if (passedLives && passedAcc) {
-          ps.completedNodes ||= [];
-          if (!ps.completedNodes.includes(tn.id)) ps.completedNodes.push(tn.id);
-          showOverlayFx(`🗺️ ${tn.title} CONCLUÍDA!`, 'green');
-          if (tn.rewardChest) openChestModal('👑 Chefão Derrotado!', 'Você concluiu a trilha e ganhou um Baú Especial!', 60, 1);
+      if (endedSession.campaignMission) {
+        const m = endedSession.campaignMission;
+        const passedBoss = !(endedSession.lives > 0 && (endedSession.livesLeft ?? 0) <= 0);
+        if (endedSession.isBonus) {
+          ps.bonusDone ||= [];
+          if (!ps.bonusDone.includes(m.globalIdx)) ps.bonusDone.push(m.globalIdx);
+          const bonusCoins = 30;
+          state.coins = (state.coins || 0) + bonusCoins;
+          state.powerups.fifty = (state.powerups.fifty || 0) + 1;
+          sfx()?.burstConfetti(32);
+          showOverlayFx(`💎 +3 BÔNUS! +${bonusCoins} 🪙 + 1 ✂️!`, 'gold');
+        } else if (passedBoss) {
+          ps.campaignIndex = Math.max(ps.campaignIndex || 0, m.globalIdx + 1);
+          const perfBonus = accPct === 100 ? 15 : 0;
+          const totalCoins = (m.rewardCoins || 25) + perfBonus;
+          state.coins = (state.coins || 0) + totalCoins;
+          if (m.isBoss) state.shields = (state.shields || 0) + 1;
+          if (m.isMidChest || m.isBoss) state.powerups.freeze = (state.powerups.freeze || 0) + 1;
+          lastVictoryMission = m;
+          if ($('#victoryModal')) {
+            $('#victoryTitle').textContent = m.isBoss ? `👑 ${m.title} Derrotado!` : m.isMidChest ? '🎁 Baú Surpresa Aberto!' : `✓ ${m.title} Concluída!`;
+            $('#vicXp').textContent = `+${sessionResult.xpEarned || sessionResult.correct * 15}`;
+            $('#vicCoins').textContent = `+${totalCoins} 🪙`;
+            $('#vicAcc').textContent = `${accPct}%`;
+            if ($('#victoryBonusBtn')) $('#victoryBonusBtn').hidden = Boolean(m.bonusDone);
+            $('#victoryModal').hidden = false;
+            sfx()?.chestOpen?.();
+            sfx()?.burstConfetti(36);
+          }
         } else {
-          toast(`Quase! Para avançar na trilha: ${tn.condLabel}.`);
+          toast('💔 O Chefão resistiu! Tente novamente ou use ❤️ na Loja.');
         }
       }
     }
@@ -1232,8 +1293,8 @@
   }
 
   let pendingChest = null;
-  function openChestModal(title, desc, bonusXp = 50, shields = 1) {
-    pendingChest = { bonusXp, shields };
+  function openChestModal(title, desc, bonusCoins = 50, shields = 1) {
+    pendingChest = { bonusCoins, shields };
     if ($('#chestTitle')) $('#chestTitle').textContent = title;
     if ($('#chestDesc')) $('#chestDesc').textContent = desc;
     if ($('#chestModal')) $('#chestModal').hidden = false;
@@ -1242,13 +1303,15 @@
   function claimChest() {
     if (!$('#chestModal') || $('#chestModal').hidden) return;
     $('#chestModal').hidden = true;
-    const c = pendingChest || { bonusXp: 50, shields: 1 };
+    const c = pendingChest || { bonusCoins: 50, shields: 1 };
     pendingChest = null;
+    state.coins = (state.coins || 0) + (c.bonusCoins || 50);
     state.shields = (state.shields || 0) + (c.shields || 0);
     save();
+    renderHud();
     sfx()?.chestOpen?.();
     sfx()?.burstConfetti(42);
-    showOverlayFx(`🎁 +${c.bonusXp} XP · +${c.shields} 🛡️ Escudo!`, 'gold');
+    showOverlayFx(`🎁 +${c.bonusCoins || 50} 🪙 · +${c.shields} 🛡️ Escudo!`, 'gold');
     renderProfile();
   }
 
@@ -1540,11 +1603,20 @@
   }
 
   async function renderProfile() {
-    if (E.computeLeague && $('#leagueTitle')) {
-      const lg = E.computeLeague(state);
+    if (E.computeLeagueLeaderboard && $('#leagueTitle')) {
+      const lb = E.computeLeagueLeaderboard(state);
+      const lg = lb.league;
       $('#leagueTitle').textContent = `${lg.icon} Liga ${lg.name}`;
       if ($('#leagueMeta')) $('#leagueMeta').innerHTML = `${lg.weekXp}/${lg.nextMin} XP/sem · 🛡️ <span id="shieldCount">${state.shields || 0}</span>`;
       if ($('#leagueBar')) $('#leagueBar').style.width = `${lg.pct}%`;
+      if ($('#leagueBoard')) {
+        $('#leagueBoard').replaceChildren(...lb.rows.map(r => {
+          const row = document.createElement('div');
+          row.className = `league-row is-${r.zone}${r.isUser ? ' is-me' : ''}`;
+          row.innerHTML = `<span><b>#${r.rank}</b> ${r.icon} ${r.name}</span><span>${r.xp} XP</span>`;
+          return row;
+        }));
+      }
     }
     const ps = pState();
     $('#profileDone').textContent = ps.done;
@@ -2035,6 +2107,129 @@
     if (idx !== undefined && !answered) { e.preventDefault(); answer(idx); }
     else if (e.key === 'Enter' && answered && !$('#next').disabled) { e.preventDefault(); next(); }
   });
+  function renderShop() {
+    if (!E.SHOP_ITEMS || !E.AVATARS) return;
+    if ($('#shopCoins')) $('#shopCoins').textContent = state.coins || 0;
+    const rows = [];
+    for (const item of E.SHOP_ITEMS) {
+      const owned = item.kind === 'powerup' ? (state.powerups?.[item.id] || 0) : item.kind === 'shield' ? (state.shields || 0) : null;
+      const row = document.createElement('div');
+      row.className = 'shop-row';
+      row.innerHTML = `<div><b>${item.icon} ${item.name}${owned !== null ? ` (${owned})` : ''}</b><small>${item.desc}</small></div>`;
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'blue';
+      btn.style.padding = '7px 12px';
+      btn.textContent = `${item.price} 🪙`;
+      btn.disabled = (state.coins || 0) < item.price;
+      btn.addEventListener('click', () => {
+        if ((state.coins || 0) < item.price) return;
+        state.coins -= item.price;
+        if (item.kind === 'powerup') { state.powerups ||= {}; state.powerups[item.id] = (state.powerups[item.id] || 0) + 1; }
+        else if (item.kind === 'shield') state.shields = (state.shields || 0) + 1;
+        else if (item.kind === 'boost') state.xpBoostUntil = Date.now() + 15 * 60000;
+        save();
+        sfx()?.chestOpen?.();
+        renderHud();
+        renderShop();
+        renderPowerupBar();
+        toast(`✓ ${item.name} comprado!`);
+      });
+      row.append(btn);
+      rows.push(row);
+    }
+    for (const av of E.AVATARS) {
+      if (av.price === 0 && state.avatar === av.id) continue;
+      const owned = (state.ownedAvatars || []).includes(av.id);
+      const equipped = state.avatar === av.id;
+      const row = document.createElement('div');
+      row.className = 'shop-row';
+      row.innerHTML = `<div><b>${av.icon} Avatar ${av.name}</b><small>${equipped ? 'Equipado agora' : owned ? 'Desbloqueado' : 'Exclusivo da Trilha e Liga'}</small></div>`;
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = owned ? 'outline' : 'blue';
+      btn.style.padding = '7px 12px';
+      btn.textContent = equipped ? '✓ Ativo' : owned ? 'Equipar' : `${av.price} 🪙`;
+      btn.disabled = equipped || (!owned && (state.coins || 0) < av.price);
+      btn.addEventListener('click', () => {
+        if (!owned) {
+          if ((state.coins || 0) < av.price) return;
+          state.coins -= av.price;
+          state.ownedAvatars ||= ['default'];
+          state.ownedAvatars.push(av.id);
+        }
+        state.avatar = av.id;
+        save();
+        sfx()?.click();
+        renderHud();
+        renderTrailMap();
+        renderShop();
+        toast(`${av.icon} Avatar ${av.name} equipado!`);
+      });
+      row.append(btn);
+      rows.push(row);
+    }
+    if ($('#shopList')) $('#shopList').replaceChildren(...rows);
+  }
+
+  if ($('#openShopBtn')) $('#openShopBtn').addEventListener('click', () => { sfx()?.click(); renderShop(); if ($('#shopModal')) $('#shopModal').hidden = false; });
+  if ($('#closeShopBtn')) $('#closeShopBtn').addEventListener('click', () => { if ($('#shopModal')) $('#shopModal').hidden = true; });
+  if ($('#victoryBonusBtn')) $('#victoryBonusBtn').addEventListener('click', () => {
+    if ($('#victoryModal')) $('#victoryModal').hidden = true;
+    if (lastVictoryMission) startTrailNode(lastVictoryMission, true);
+  });
+  if ($('#victoryCloseBtn')) $('#victoryCloseBtn').addEventListener('click', () => { if ($('#victoryModal')) $('#victoryModal').hidden = true; });
+
+  document.querySelectorAll('#portalGrid .portal-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      sfx()?.click();
+      const kind = btn.dataset.portal;
+      const ps = pState();
+      const role = $('#role')?.value || manifest?.roles?.[0]?.id || '';
+      const official = manifest?.roles?.find(item => item.id === role)?.subjects.map(item => item.name);
+      let pool = bank.filter(q => (!role || !q.roles?.length || q.roles.includes(role)) && (!official || official.includes(q.subject)));
+      if (kind === 'unseen') pool = pool.filter(q => !(ps.records?.[q.id]?.attempts > 0));
+      else if (kind === 'wrong') pool = pool.filter(q => (ps.records?.[q.id]?.wrong > 0 || ps.records?.[q.id]?.lastOutcome === 'wrong'));
+      else if (kind === 'traps') pool = pool.filter(q => q.isTrap || q.shortcut?.type === 'ATENÇÃO');
+      else if (kind === 'high_yield') pool = pool.filter(q => q.highYield);
+      if (!pool.length) return toast('Nenhuma questão disponível neste portal agora.');
+      queue = E.buildQueue(pool, ps, manifest, role, 5, Date.now(), state);
+      beginSession(0, `portal_${kind}`);
+    });
+  });
+
+  if ($('#pupFifty')) $('#pupFifty').addEventListener('click', () => {
+    if (answered || !(state.powerups?.fifty > 0)) return;
+    const q = queue[at];
+    const btns = [...($('#answers')?.children || [])];
+    const wrongIdx = btns.map((_, i) => i).filter(i => i !== q.answer && !btns[i].disabled);
+    if (wrongIdx.length < 2) return;
+    state.powerups.fifty--;
+    wrongIdx.slice(0, 2).forEach(i => { btns[i].disabled = true; btns[i].style.opacity = '.32'; });
+    save(); renderPowerupBar(); sfx()?.click();
+  });
+  if ($('#pupFreeze')) $('#pupFreeze').addEventListener('click', () => {
+    if (answered || frozenQ || !(state.powerups?.freeze > 0)) return;
+    state.powerups.freeze--;
+    frozenQ = true;
+    save(); renderPowerupBar(); sfx()?.click();
+    toast('❄️ Relógio congelado nesta questão!');
+  });
+  if ($('#pupHint')) $('#pupHint').addEventListener('click', () => {
+    if (answered || !(state.powerups?.hintFree > 0)) return;
+    state.powerups.hintFree--;
+    $('#inlineTheoryCard').hidden = false;
+    hintUsedThisQ = false;
+    save(); renderPowerupBar(); sfx()?.click();
+  });
+  if ($('#pupHeart')) $('#pupHeart').addEventListener('click', () => {
+    if (!(session?.lives > 0) || !(state.powerups?.heart > 0) || session.livesLeft >= session.lives) return;
+    state.powerups.heart--;
+    session.livesLeft++;
+    if ($('#livesPill')) $('#livesPill').textContent = '❤️'.repeat(session.livesLeft);
+    save(); renderPowerupBar(); sfx()?.chestOpen?.();
+  });
+
   document.querySelectorAll('#errorCauseBox button').forEach(btn => btn.addEventListener('click', () => tagErrorCause(btn.dataset.cause)));
 
   $('#mockPrev').addEventListener('click', () => { if (mockState && mockState.at > 0) { mockState.at--; renderMockQuestion(); } });
@@ -2120,6 +2315,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-13-duotrail').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-13-campaign').then(r => r.update()).catch(() => {});
   }
 })();

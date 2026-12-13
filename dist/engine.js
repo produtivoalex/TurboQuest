@@ -1043,9 +1043,166 @@
     return { name: cur.name, icon: cur.icon, weekXp, nextMin: cur.next, pct, zone };
   }
 
+  const AVATARS = [
+    { id: 'default', icon: '⚡', name: 'Recruta', price: 0 },
+    { id: 'guard', icon: '🧑‍✈️', name: 'Agente', price: 80 },
+    { id: 'banker', icon: '🏦', name: 'Executivo', price: 80 },
+    { id: 'ninja', icon: '🥷', name: 'Sombra', price: 140 },
+    { id: 'fox', icon: '🦊', name: 'Estrategista', price: 180 },
+    { id: 'bot', icon: '🤖', name: 'Cibernético', price: 240 },
+    { id: 'lion', icon: '🦁', name: 'Soberano', price: 320 },
+    { id: 'dragon', icon: '🐉', name: 'Lenda', price: 500 }
+  ];
+
+  const SHOP_ITEMS = [
+    { id: 'fifty', icon: '✂️', name: '50/50', desc: 'Elimina 2 erradas', price: 30, kind: 'powerup' },
+    { id: 'freeze', icon: '❄️', name: 'Congelar', desc: 'Pausa o relógio na questão', price: 25, kind: 'powerup' },
+    { id: 'hintFree', icon: '💡', name: 'Dica Grátis', desc: 'Dica sem perder XP', price: 20, kind: 'powerup' },
+    { id: 'heart', icon: '❤️', name: '+1 Vida', desc: 'Recupera coração no Chefão', price: 35, kind: 'powerup' },
+    { id: 'xpBoost', icon: '⚡', name: 'Poção 2x XP', desc: 'XP dobrado por 15 min', price: 75, kind: 'boost' },
+    { id: 'shield', icon: '🛡️', name: 'Escudo', desc: 'Protege a ofensiva por 1 dia', price: 90, kind: 'shield' }
+  ];
+
+  function ensureEconomyState(state) {
+    if (!state || typeof state !== 'object') return state;
+    if (typeof state.coins !== 'number') state.coins = 60;
+    if (typeof state.shields !== 'number') state.shields = 1;
+    if (!state.powerups || typeof state.powerups !== 'object') {
+      state.powerups = { fifty: 2, freeze: 2, hintFree: 2, heart: 1 };
+    }
+    if (!state.avatar) state.avatar = 'default';
+    if (!Array.isArray(state.ownedAvatars)) state.ownedAvatars = ['default'];
+    if (typeof state.xpBoostUntil !== 'number') state.xpBoostUntil = 0;
+    return state;
+  }
+
+  function buildCampaignDeck(bank, manifest, role, productState, fullState) {
+    const official = manifest?.roles?.find(r => r.id === role)?.subjects?.map(s => s.name);
+    const pool = (bank || []).filter(q => (!role || !q.roles?.length || q.roles.includes(role)) && (!official || official.includes(q.subject)));
+    const weights = examWeights(manifest, role);
+    const highTopics = new Set((manifest?.boardIntelligence?.highYieldTopics || []).map(t => t.topicId));
+
+    function tierFor(q) {
+      const w = weights[q.subject] || 1;
+      const isHighImp = Boolean(q.highYield || highTopics.has(q.topicId) || w >= 1.25);
+      const isEasy = q.difficulty === 'easy';
+      const isHard = q.difficulty === 'hard' || q.difficulty === 'very-hard';
+      if (isHighImp && isEasy) return 1;
+      if (isHighImp && !isHard) return 2;
+      if (!isHighImp && !isHard) return 3;
+      return 4;
+    }
+
+    return [...pool].sort((a, b) => {
+      const ta = tierFor(a), tb = tierFor(b);
+      if (ta !== tb) return ta - tb;
+      const wa = weights[a.subject] || 1, wb = weights[b.subject] || 1;
+      if (wb !== wa) return wb - wa;
+      return a.id.localeCompare(b.id);
+    });
+  }
+
+  const PHASE_NAMES = [
+    'Portões da Banca', 'Base Blindada', 'Zona de Fogo', 'Radar Estratégico',
+    'Caça às Pegadinhas', 'Ritmo de Prova', 'Arena de Elite', 'Reta Final',
+    'Domínio Total', 'Campeão da Vaga'
+  ];
+
+  function getCampaignPhaseState(bank, manifest, role, productState, fullState) {
+    const deck = buildCampaignDeck(bank, manifest, role, productState, fullState);
+    const MISSION_SIZE = 5;
+    const MISSIONS_PER_PHASE = 5;
+    const totalMissions = Math.max(1, Math.ceil(deck.length / MISSION_SIZE));
+    const totalPhases = Math.max(1, Math.ceil(totalMissions / MISSIONS_PER_PHASE));
+    const idx = Math.min(totalMissions, Math.max(0, Number(productState?.campaignIndex || 0)));
+    const currentPhaseIdx = Math.min(totalPhases - 1, Math.floor(idx / MISSIONS_PER_PHASE));
+    const phaseStartMission = currentPhaseIdx * MISSIONS_PER_PHASE;
+    const bonusSet = new Set(productState?.bonusDone || []);
+
+    const missions = [];
+    for (let m = 0; m < MISSIONS_PER_PHASE; m++) {
+      const globalIdx = phaseStartMission + m;
+      if (globalIdx >= totalMissions) break;
+      const startQ = globalIdx * MISSION_SIZE;
+      const slice = deck.slice(startQ, startQ + MISSION_SIZE);
+      const isMidChest = m === 2;
+      const isBoss = m === MISSIONS_PER_PHASE - 1 || globalIdx === totalMissions - 1;
+      const status = globalIdx < idx ? 'done' : globalIdx === idx ? 'active' : 'locked';
+      missions.push({
+        globalIdx,
+        localIdx: m,
+        title: isBoss ? `Chefão Fase ${currentPhaseIdx + 1}` : isMidChest ? `Baú Surpresa` : `Missão ${m + 1}`,
+        icon: isBoss ? '👑' : isMidChest ? '🎁' : m === 0 ? '🌱' : m === 1 ? '⚡' : '🔥',
+        condLabel: isBoss ? '5q · Barra HP 100' : isMidChest ? '5q · Baú Médio' : '5q · +3 Bônus',
+        questions: slice,
+        bonusQuestions: deck.slice(startQ + MISSION_SIZE, startQ + MISSION_SIZE + 3).length >= 3
+          ? deck.slice(startQ + MISSION_SIZE, startQ + MISSION_SIZE + 3)
+          : deck.slice(0, 3),
+        isMidChest,
+        isBoss,
+        rewardCoins: isBoss ? 100 : isMidChest ? 50 : 25,
+        status,
+        bonusDone: bonusSet.has(globalIdx)
+      });
+    }
+
+    return {
+      deck,
+      totalQuestions: deck.length,
+      totalMissions,
+      totalPhases,
+      completedMissions: idx,
+      phaseNumber: currentPhaseIdx + 1,
+      phaseTitle: PHASE_NAMES[currentPhaseIdx % PHASE_NAMES.length],
+      missions
+    };
+  }
+
+  function computeLeagueLeaderboard(state, now = Date.now()) {
+    const lg = computeLeague(state, now);
+    const dt = new Date(now);
+    const dayOfWeek = (dt.getDay() + 6) % 7 + 1;
+    const tierMult = lg.name === 'Bronze' ? 1 : lg.name === 'Prata' ? 1.8 : lg.name === 'Ouro' ? 2.8 : lg.name === 'Diamante' ? 4.2 : 6;
+    const bots = [
+      { name: 'Ana Beatriz', icon: '🦊', pace: 18 },
+      { name: 'Lucas M.', icon: '🧑‍✈️', pace: 15 },
+      { name: 'Mariana S.', icon: '🏦', pace: 13 },
+      { name: 'Rafael Costa', icon: '🥷', pace: 11 },
+      { name: 'Camila Rocha', icon: '🤖', pace: 9 },
+      { name: 'Pedro Alves', icon: '🦁', pace: 7 },
+      { name: 'Juliana Lima', icon: '⚡', pace: 6 },
+      { name: 'Thiago N.', icon: '🛡️', pace: 5 },
+      { name: 'Larissa P.', icon: '🎯', pace: 4 },
+      { name: 'Bruno Silva', icon: '📘', pace: 2 }
+    ].map((b, i) => ({
+      name: b.name,
+      icon: b.icon,
+      isUser: false,
+      xp: Math.round(b.pace * dayOfWeek * tierMult + ((i * 7) % 11))
+    }));
+
+    const userAv = AVATARS.find(a => a.id === state?.avatar)?.icon || '⚡';
+    bots.push({ name: 'Você', icon: userAv, isUser: true, xp: lg.weekXp });
+    bots.sort((a, b) => b.xp - a.xp || (a.isUser ? -1 : 1));
+    return {
+      league: lg,
+      rows: bots.map((r, i) => ({
+        ...r,
+        rank: i + 1,
+        zone: i < 3 ? 'promo' : i >= bots.length - 3 ? 'risk' : 'safe'
+      }))
+    };
+  }
+
   return {
     STORAGE_KEY,
     DEFAULT_DAILY_GOAL,
+    AVATARS,
+    SHOP_ITEMS,
+    ensureEconomyState,
+    buildCampaignDeck,
+    getCampaignPhaseState,
+    computeLeagueLeaderboard,
     localDay,
     freshState,
     freshProductState,

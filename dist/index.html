@@ -271,6 +271,25 @@
     @keyframes chestShake{0%,100%{transform:rotate(0) scale(1)}25%{transform:rotate(-6deg) scale(1.06)}75%{transform:rotate(6deg) scale(1.06)}}
     .toggle-chip{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:rgba(15,23,42,0.85);color:#cbd5e1;font-size:12px;font-weight:750;cursor:pointer}
     .toggle-chip.is-on{border-color:#34d399;color:#6ee7b7;background:rgba(16,185,129,0.16)}
+    .hud-pill.coins{background:rgba(245,158,11,0.16);border-color:rgba(251,191,36,0.42);color:#fde047}
+    .hud-pill.boost{background:linear-gradient(135deg,#4f46e5,#9333ea);border-color:#c084fc;color:#fff;animation:pulseUrgent 1.8s infinite}
+    .portal-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0;max-width:780px}
+    .portal-btn{background:rgba(19,28,49,0.9);border:1px solid #26334d;border-bottom:3px solid #090e1a;border-radius:14px;padding:10px 8px;color:#e2e8f0;font-size:11.5px;font-weight:800;display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}
+    .portal-btn span{font-size:19px}.portal-btn:hover{border-color:#60a5fa;transform:translateY(-2px)}
+    .boss-wrap{background:rgba(127,29,29,0.35);border:1px solid rgba(248,113,113,0.45);border-radius:14px;padding:8px 12px;margin-bottom:10px}
+    .boss-head{display:flex;justify-content:space-between;font-size:12px;font-weight:850;color:#fecaca;margin-bottom:5px}
+    .boss-bar{height:9px;background:#0f172a;border-radius:99px;overflow:hidden;border:1px solid #7f1d1d}.boss-bar i{display:block;height:100%;background:linear-gradient(90deg,#ef4444,#f97316);transition:width .35s}
+    .powerup-bar{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 14px}
+    .pup-btn{border:1px solid #334155;background:rgba(15,23,42,0.88);color:#e2e8f0;border-radius:999px;padding:5px 10px;font-size:11.5px;font-weight:800;display:inline-flex;align-items:center;gap:4px}
+    .pup-btn:hover:not(:disabled){border-color:#60a5fa;color:#fff}.pup-btn:disabled{opacity:.4;cursor:default}
+    .shop-grid{display:grid;gap:8px;text-align:left;max-height:58vh;overflow-y:auto;padding-right:4px;margin:12px 0}
+    .shop-row{display:flex;justify-content:space-between;align-items:center;gap:10px;background:rgba(15,23,42,0.88);border:1px solid #26334d;border-radius:14px;padding:10px 12px}
+    .shop-row b{display:block;font-size:13px;color:#fff}.shop-row small{display:block;font-size:11px;color:#94a3b8}
+    .league-board{display:grid;gap:5px;margin-top:10px}
+    .league-row{display:flex;justify-content:space-between;align-items:center;padding:7px 10px;border-radius:10px;background:rgba(15,23,42,0.65);font-size:12.5px;border-left:3px solid transparent}
+    .league-row.is-promo{border-left-color:#34d399}.league-row.is-risk{border-left-color:#f43f5e}.league-row.is-me{background:rgba(59,130,246,0.24);border:1px solid #60a5fa;font-weight:850}
+    .victory-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}
+    .victory-stat{background:rgba(15,23,42,0.8);border:1px solid #26334d;border-radius:12px;padding:10px 6px}.victory-stat b{display:block;font-size:18px;color:#fff}.victory-stat small{font-size:10.5px;color:#94a3b8}
 
     @media(max-width:820px){.hero-wrap,.library-grid,.mission-grid,.stats,.routine-grid{grid-template-columns:1fr}.game-stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{border-right:0;border-bottom:1px solid var(--line)}.stat:last-child{border-bottom:0}.mock-shell{grid-template-columns:1fr}.mock-nav-card{position:static}.metric-grid{grid-template-columns:repeat(2,1fr)}.shortcut-flow{flex-direction:column}.shortcut-arrow{transform:rotate(90deg);align-self:center}}
     @media(max-width:460px){.shell{padding:12px 12px 96px}.nav{padding:8px 10px}}
@@ -287,7 +306,10 @@
     <div class="logo" id="logoHome" role="button" tabindex="0"><span>ϟ</span>TurboQuest</div>
     <div class="hud-group">
       <div class="hud-pill streak" id="streakPill" title="Dias seguidos estudando">🔥 <span id="hudStreak">0d</span><span class="streak-risk" id="streakRisk"></span></div>
+      <div class="hud-pill coins" title="Moedas e Escudos">🪙 <span id="hudCoins">0</span> · 🛡️ <span id="hudShields">0</span></div>
+      <div class="hud-pill boost" id="hudBoost" hidden>⚡ 2x</div>
       <div class="hud-pill xp" title="Nível e XP acumulado">⚡ <span id="hudLevel">Nv.1</span> <span class="hud-xp-bar"><i id="hudXpFill"></i></span> <span id="hudXpText">0 XP</span></div>
+      <button class="hud-btn" id="openShopBtn" type="button" aria-label="Abrir loja" title="Loja de Power-ups e Avatares">🛒</button>
       <button class="hud-btn" id="notifToggle" type="button" aria-label="Notificações inteligentes" title="Notificações inteligentes">🔔</button>
       <button class="hud-btn" id="soundToggle" type="button" aria-label="Ativar ou silenciar sons">🔊</button>
     </div>
@@ -351,10 +373,17 @@
 
     <div class="trail-wrap" id="trailMapCard">
       <div class="trail-head">
-        <b>🗺️ Trilha de Missões</b>
-        <small id="trailProgressText">0 / 5 etapas</small>
+        <b id="phaseTitle">🗺️ Fase 1 · Portões da Banca</b>
+        <small id="trailProgressText">0 / 5 missões</small>
       </div>
       <div class="trail-path" id="trailMap"></div>
+    </div>
+
+    <div class="portal-grid" id="portalGrid">
+      <button class="portal-btn" type="button" data-portal="unseen"><span>🆕</span>Inéditas</button>
+      <button class="portal-btn" type="button" data-portal="wrong"><span>❌</span>Erradas</button>
+      <button class="portal-btn" type="button" data-portal="traps"><span>💣</span>Pegadinhas</button>
+      <button class="portal-btn" type="button" data-portal="high_yield"><span>⚖️</span>Peso Máx</button>
     </div>
 
     <div class="panel resume-panel" id="resumePanel" hidden>
@@ -366,17 +395,20 @@
 
     <div class="summary" id="sessionSummary" hidden></div>
 
-    <div class="panel">
-      <div class="field" id="roleField"><label for="role">CARGO</label><select id="role"></select></div>
-      <div class="field"><label for="mode">⚡ MODO DE JOGO</label><select id="mode"><option value="count10">⚡ Sprint rápido (10 questões)</option><option value="count20">🔥 Missão padrão (20 questões)</option><option value="survival">❤️ Sobrevivência (3 Vidas)</option><option value="guided">🚀 Rota Guiada (Fácil → Média)</option><option value="custom">🎛️ Personalizado (1 a 100)</option><option value="time15">⏱️ Desafio 15 minutos</option><option value="time30">⏱️ Desafio 30 minutos</option></select></div>
-      <div class="field" id="customCountField" hidden><label for="customCount">QUANTAS QUESTÕES?</label><input id="customCount" type="number" min="1" max="100" value="30" inputmode="numeric"></div>
-      <div class="filter-actions">
-        <button class="blue" id="begin" type="button">⚡ Jogar agora →</button>
-        <button class="darkbtn" id="startMock" type="button">🏆 Simulado oficial (60q · 4h)</button>
-        <button class="outline" id="openFlashcardsBtn" type="button">🃏 Flashcards 1 min</button>
-        <button class="toggle-chip" id="noTimerToggle" type="button">⏳ Sem cronômetro</button>
+    <details class="study-drawer" id="manualPlayDrawer">
+      <summary>⚙️ Modo Livre, Simulado Oficial &amp; Flashcards</summary>
+      <div class="panel" style="margin-top:10px">
+        <div class="field" id="roleField"><label for="role">CARGO</label><select id="role"></select></div>
+        <div class="field"><label for="mode">⚡ MODO DE JOGO</label><select id="mode"><option value="count10">⚡ Sprint rápido (10 questões)</option><option value="count20">🔥 Missão padrão (20 questões)</option><option value="survival">❤️ Sobrevivência (3 Vidas)</option><option value="guided">🚀 Rota Guiada (Fácil → Média)</option><option value="custom">🎛️ Personalizado (1 a 100)</option><option value="time15">⏱️ Desafio 15 minutos</option><option value="time30">⏱️ Desafio 30 minutos</option></select></div>
+        <div class="field" id="customCountField" hidden><label for="customCount">QUANTAS QUESTÕES?</label><input id="customCount" type="number" min="1" max="100" value="30" inputmode="numeric"></div>
+        <div class="filter-actions">
+          <button class="blue" id="begin" type="button">⚡ Jogar agora →</button>
+          <button class="darkbtn" id="startMock" type="button">🏆 Simulado oficial (60q · 4h)</button>
+          <button class="outline" id="openFlashcardsBtn" type="button">🃏 Flashcards 1 min</button>
+          <button class="toggle-chip" id="noTimerToggle" type="button">⏳ Sem cronômetro</button>
+        </div>
       </div>
-    </div>
+    </details>
 
     <div class="customize" id="customize" hidden>
       <div class="filters">
@@ -466,6 +498,10 @@
       </div>
       <div class="clocks"><span class="clock-label">⏱️</span><span id="questionClock">00:00</span><span id="sessionClock" hidden></span></div>
     </div>
+    <div class="boss-wrap" id="bossBarWrap" hidden>
+      <div class="boss-head"><span>👑 CHEFÃO DA FASE</span><span id="bossHpText">100 / 100 HP</span></div>
+      <div class="boss-bar"><i id="bossHpFill" style="width:100%"></i></div>
+    </div>
     <div class="progress"><i id="progress"></i></div>
     <div class="quiz-card">
       <div class="question-meta">
@@ -475,6 +511,12 @@
         <button class="q-tool-btn" id="toggleTopicTheory" type="button">💡 Dica (-50% XP)</button>
         <button class="q-tool-btn" id="favBtn" type="button" aria-label="Favoritar questão">☆</button>
         <button class="q-tool-btn" id="noteBtn" type="button" aria-label="Anotação pessoal">📝</button>
+      </div>
+      <div class="powerup-bar" id="powerupBar">
+        <button class="pup-btn" id="pupFifty" type="button">✂️ 50/50 <span id="pupFiftyN">0</span></button>
+        <button class="pup-btn" id="pupFreeze" type="button">❄️ Congelar <span id="pupFreezeN">0</span></button>
+        <button class="pup-btn" id="pupHint" type="button">💡 Dica Grátis <span id="pupHintN">0</span></button>
+        <button class="pup-btn" id="pupHeart" type="button">❤️ +1 Vida <span id="pupHeartN">0</span></button>
       </div>
       <div class="note-box" id="noteBox" hidden>
         <textarea id="noteInput" placeholder="Sua anotação rápida sobre esta questão…"></textarea>
@@ -568,6 +610,7 @@
         <span id="leagueMeta">0 XP/sem · 🛡️ <span id="shieldCount">0</span></span>
       </div>
       <div class="meter" style="margin-top:8px"><i id="leagueBar"></i></div>
+      <div class="league-board" id="leagueBoard"></div>
     </div>
     <h3 class="section-title">⏳ Provas</h3>
     <div class="countdown-grid" id="progressCountdowns"></div>
@@ -617,6 +660,31 @@
   <button class="bnav-btn" id="openProfile" type="button"><span class="bnav-ico">📊</span><span>Progresso</span></button>
   <button class="bnav-btn" id="openAchievements" type="button"><span class="bnav-ico">🏆</span><span>Conquistas</span></button>
 </nav>
+<div class="modal-backdrop" id="victoryModal" hidden>
+  <div class="game-modal">
+    <span style="font-size:46px;display:block">🏆</span>
+    <h3 id="victoryTitle" style="margin:8px 0 4px;color:#fde047">Missão Concluída!</h3>
+    <div class="victory-stats">
+      <div class="victory-stat"><b id="vicXp">+0</b><small>XP</small></div>
+      <div class="victory-stat"><b id="vicCoins">+0 🪙</b><small>Moedas</small></div>
+      <div class="victory-stat"><b id="vicAcc">0%</b><small>Precisão</small></div>
+    </div>
+    <div style="display:grid;gap:10px">
+      <button class="blue" id="victoryBonusBtn" type="button" style="animation:pulseUrgent 2s infinite">⚡ Fazer +3 Bônus (2x Recompensa!)</button>
+      <button class="outline" id="victoryCloseBtn" type="button">Continuar na trilha</button>
+    </div>
+  </div>
+</div>
+<div class="modal-backdrop" id="shopModal" hidden>
+  <div class="game-modal" style="max-width:460px">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <h3 style="margin:0;color:#fde047">🛒 Loja TurboQuest</h3>
+      <span class="hud-pill coins">🪙 <span id="shopCoins">0</span></span>
+    </div>
+    <div class="shop-grid" id="shopList"></div>
+    <button class="outline" id="closeShopBtn" type="button" style="width:100%">Fechar loja</button>
+  </div>
+</div>
 <div class="modal-backdrop" id="chestModal" hidden>
   <div class="game-modal">
     <span class="chest-ico" id="openChestBtn" role="button" tabindex="0" aria-label="Abrir baú de recompensa">🧰</span>
