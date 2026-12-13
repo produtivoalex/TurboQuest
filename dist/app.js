@@ -13,8 +13,10 @@
   let bank = [];
 
   let queue = [], at = 0, session = null, timer = null;
-  let questionMs = 0, sessionMs = 0, lastTick = 0, answered = false, confidenceSaved = false, causeSaved = false;
+  let questionMs = 0, sessionMs = 0, lastTick = 0, answered = false, confidenceSaved = false, causeSaved = false, hintUsedThisQ = false;
   let selectedAnswer = null, sessionResult = { done: 0, correct: 0, totalMs: 0, subjects: {}, awards: [] };
+  let noTimerMode = localStorage.getItem('tq-no-timer') === '1';
+  let flashcardIdx = 0, flashcardFlipped = false;
 
   let mockState = null, mockTimer = null, lastFinishedMock = null, mockReviewFilter = 'wrong';
   let authConfig = null, auth = null, syncReady = false, syncTimer = null, pinSyncTimer = null, syncing = false, dirty = false;
@@ -533,9 +535,58 @@
       }
     }
     renderHud();
+    renderTrailMap();
     renderSubjects();
     renderStats();
     renderResume();
+  }
+
+  function renderTrailMap() {
+    const mapEl = $('#trailMap');
+    if (!mapEl || !E.buildTrailNodes) return;
+    const ps = pState();
+    const nodes = E.buildTrailNodes(ps);
+    const doneCount = nodes.filter(n => n.status === 'done').length;
+    if ($('#trailProgressText')) $('#trailProgressText').textContent = `${doneCount} / ${nodes.length} etapas`;
+    const avatarIcon = activeProductId === 'gcm-parnaiba-2026' ? '🧑‍✈️' : '🏦';
+
+    mapEl.replaceChildren(...nodes.map((node, idx) => {
+      const row = document.createElement('div');
+      row.className = `trail-node-row ${idx % 2 === 1 ? 'off-right' : idx > 0 ? 'off-left' : ''}`;
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = `trail-node is-${node.status}`;
+      btn.disabled = node.status === 'locked';
+      btn.innerHTML = `
+        <span class="trail-ico">${node.status === 'done' ? '✓' : node.status === 'locked' ? '🔒' : node.icon}</span>
+        <span><b>${node.title}</b><small>${node.condLabel}</small></span>
+        ${node.status === 'active' ? `<span class="trail-avatar" title="Você está aqui">${avatarIcon}</span>` : ''}
+      `;
+      if (node.status !== 'locked') {
+        btn.addEventListener('click', () => startTrailNode(node));
+      }
+      row.append(btn);
+      return row;
+    }));
+  }
+
+  function startTrailNode(node) {
+    if (!bank.length) return toast('Banco ainda carregando.');
+    const ps = pState();
+    const role = $('#role')?.value || manifest?.roles?.[0]?.id;
+    const official = manifest?.roles?.find(item => item.id === role)?.subjects.map(item => item.name);
+    let pool = bank.filter(q => (!role || !q.roles?.length || q.roles.includes(role)) && (!official || official.includes(q.subject)));
+    if (node.filter === 'easy') pool = pool.filter(q => q.difficulty === 'easy');
+    else if (node.filter === 'high_yield') pool = pool.filter(q => q.highYield);
+    else if (node.filter === 'traps') pool = pool.filter(q => q.isTrap || q.shortcut?.type === 'ATENÇÃO');
+    else if (node.filter === 'hard_mix') pool = pool.filter(q => q.difficulty === 'hard' || q.difficulty === 'medium');
+
+    if (pool.length < node.count) {
+      pool = bank.filter(q => (!role || !q.roles?.length || q.roles.includes(role)) && (!official || official.includes(q.subject)));
+    }
+    queue = E.buildQueue(pool, ps, manifest, role, node.count, Date.now(), state);
+    if (!queue.length) return toast('Sem questões suficientes para esta etapa.');
+    beginSession(0, 'trail', { trailNode: node });
   }
 
   function renderStats() {
@@ -589,10 +640,23 @@
   function filtered() {
     const role = $('#role').value, subject = $('#subject').value, topic = $('#topic').value, difficulty = $('#difficulty').value;
     const focus = $('#strategicFocus')?.value || '';
+    const ps = pState();
+    const favs = state.favorites || {};
     const official = manifest?.roles?.find(item => item.id === role)?.subjects.map(item => item.name);
-    return bank.filter(q => (!role || !q.roles?.length || q.roles.includes(role)) && (!official || official.includes(q.subject)) && (!subject || q.subject === subject) &&
-      (!topic || q.topic === topic) && (!difficulty || q.difficulty === difficulty) &&
-      (!focus || (focus === 'high_yield' ? q.highYield : (q.isTrap || q.shortcut?.type === 'ATENÇÃO'))));
+    return bank.filter(q => {
+      if (role && q.roles?.length && !q.roles.includes(role)) return false;
+      if (official && !official.includes(q.subject)) return false;
+      if (subject && q.subject !== subject) return false;
+      if (topic && q.topic !== topic) return false;
+      if (difficulty && q.difficulty !== difficulty) return false;
+      if (!focus) return true;
+      if (focus === 'unseen') return !(ps.records?.[q.id]?.attempts > 0);
+      if (focus === 'wrong') return (ps.records?.[q.id]?.wrong > 0 || ps.records?.[q.id]?.lastOutcome === 'wrong');
+      if (focus === 'favorites') return Boolean(favs[q.id]);
+      if (focus === 'high_yield') return Boolean(q.highYield);
+      if (focus === 'traps') return Boolean(q.isTrap || q.shortcut?.type === 'ATENÇÃO');
+      return true;
+    });
   }
 
   function renderResume() {
@@ -611,8 +675,23 @@
     return `<h4>Base rápida · ${topicMeta.label}</h4><p>${topicMeta.summary}</p><ul>${rules}</ul>${topicMeta.watchOut ? `<div class="theory-watch"><b>Pegadinha clássica:</b> ${topicMeta.watchOut}</div>` : ''}`;
   }
 
+  function renderFlashcard() {
+    const topics = taxonomy?.questionTopics || [];
+    if (!topics.length || !$('#fcFront')) return;
+    const t = topics[((flashcardIdx % topics.length) + topics.length) % topics.length];
+    $('#fcTag').textContent = `${t.subject} · ${flashcardIdx % topics.length + 1}/${topics.length} (toque para virar)`;
+    $('#fcFront').textContent = t.label;
+    const rule = (t.keyRules || [])[0] || t.summary || '';
+    const trap = t.watchOut ? `💣 Pegadinha: ${t.watchOut}` : '';
+    $('#fcBack').innerHTML = `${formatBoardHtml(rule, false)}${trap ? `<br><br><span style="color:#fde68a">${formatBoardHtml(trap, false)}</span>` : ''}`;
+    $('#fcBack').hidden = !flashcardFlipped;
+  }
+
   function openTheoryHub() {
     const topics = taxonomy?.questionTopics || [];
+    flashcardIdx = 0;
+    flashcardFlipped = false;
+    renderFlashcard();
     $('#theoryList').replaceChildren(...topics.map(t => {
       const card = document.createElement('div');
       card.className = 'theory-card';
@@ -637,21 +716,21 @@
   function examBudgetMs() {
     if (!session) return 0;
     if (session.minutes) return session.minutes * 60000;
-    const roleDef = manifest?.roles?.find(r => r.id === pState().role) || manifest?.roles?.[0];
-    const totalQ = roleDef?.subjects?.reduce((s, x) => s + (x.questions || 0), 0) || manifest?.exam?.totalQuestions || 60;
-    const totalMs = (manifest?.exam?.durationHours || 4) * 3600000;
-    const perQ = totalMs / Math.max(1, totalQ);
-    return Math.round((queue.length || 10) * perQ);
+    return (queue.length || 10) * 90000;
   }
 
   function renderSessionCountdown() {
     if (!session || !$('#sessionClock')) return;
+    if (noTimerMode) {
+      $('#sessionClock').hidden = true;
+      return;
+    }
     const budget = examBudgetMs();
     const remaining = Math.max(0, budget - sessionMs);
     $('#sessionClock').hidden = false;
     $('#sessionClock').className = `tag ${remaining <= budget * 0.2 ? 'warn' : ''}`;
     $('#sessionClock').textContent = `⏳ Prova: ${E.formatClock(remaining)}`;
-    if (session.minutes && remaining <= 0) finish();
+    if ((session.minutes || remaining <= 0) && remaining <= 0) finish();
   }
 
   function tick() {
@@ -670,9 +749,28 @@
     if (!q) return finish();
     questionMs = snapshot?.questionMs || 0;
     answered = false;
+    hintUsedThisQ = false;
     confidenceSaved = !!snapshot?.confidenceSaved;
     causeSaved = !!snapshot?.causeSaved;
     selectedAnswer = null;
+    if ($('#livesPill')) {
+      if (session?.lives > 0) {
+        $('#livesPill').hidden = false;
+        $('#livesPill').textContent = '❤️'.repeat(Math.max(0, session.livesLeft ?? session.lives)) || '💔';
+      } else {
+        $('#livesPill').hidden = true;
+      }
+    }
+    if ($('#favBtn')) {
+      const isFav = Boolean(state.favorites?.[q.id]);
+      $('#favBtn').textContent = isFav ? '⭐' : '☆';
+      $('#favBtn').classList.toggle('is-fav', isFav);
+    }
+    if ($('#noteBox')) {
+      $('#noteBox').hidden = true;
+      if ($('#noteInput')) $('#noteInput').value = state.notes?.[q.id] || '';
+      if ($('#noteBtn')) $('#noteBtn').classList.toggle('is-fav', Boolean(state.notes?.[q.id]));
+    }
     $('#questionClock').textContent = E.formatClock(questionMs);
     $('#counter').textContent = session.minutes ? `Questão ${at + 1}` : `${at + 1} / ${queue.length}`;
     $('#progress').style.width = session.minutes ? `${Math.min(100, (sessionMs / (session.minutes * 60000)) * 100)}%` : `${(at / queue.length) * 100}%`;
@@ -902,7 +1000,8 @@
     if (ok) {
       sessionResult.combo = (sessionResult.combo || 0) + 1;
       state.bestCombo = Math.max(state.bestCombo || 0, sessionResult.combo);
-      const xpGain = 15 + Math.min(20, (sessionResult.combo - 1) * 5);
+      const baseXp = 15 + Math.min(20, (sessionResult.combo - 1) * 5);
+      const xpGain = hintUsedThisQ ? Math.max(5, Math.round(baseXp * 0.5)) : baseXp;
       sfx()?.correct(sessionResult.combo);
       const chosenBtn = $('#answers')?.querySelectorAll('.answer')?.[index];
       sfx()?.popXp(chosenBtn, sessionResult.combo > 1 ? `+${xpGain} XP 🔥 ${sessionResult.combo}x` : `+${xpGain} XP`);
@@ -926,6 +1025,14 @@
       }
       if ($('#comboBadge')) $('#comboBadge').hidden = true;
       sfx()?.wrong();
+      if (session?.lives > 0) {
+        session.livesLeft = Math.max(0, (session.livesLeft ?? session.lives) - 1);
+        if ($('#livesPill')) $('#livesPill').textContent = '❤️'.repeat(session.livesLeft) || '💔';
+        if (session.livesLeft <= 0) {
+          toast('💔 Vidas esgotadas! Fim da rodada de sobrevivência.');
+          setTimeout(() => finish(), 900);
+        }
+      }
     }
 
     renderHud();
@@ -939,9 +1046,7 @@
       sfx()?.burstConfetti(30);
       showOverlayFx(`🏅 ${unlocked[0].title}! (+30 XP)`, 'gold');
     } else if (oldDone < dailyGoal() && day.done >= dailyGoal()) {
-      sfx()?.levelUp();
-      sfx()?.burstConfetti(34);
-      showOverlayFx('🎉 META CONCLUÍDA! +50 XP', 'green');
+      openChestModal('🎉 Meta Diária Concluída!', 'Você ganhou +50 XP e +1 🛡️ Escudo de Ofensiva!', 50, 1);
     }
   }
 
@@ -1008,15 +1113,28 @@
     const minutes = modeVal === 'time15' ? 15 : modeVal === 'time30' ? 30 : 0;
     const count = modeVal === 'custom' ? Math.max(1, Math.min(100, Number($('#customCount').value) || 10)) : modeVal === 'count20' ? 20 : 10;
     const pool = filtered();
-    queue = manifest?.mode === 'pre_edital'
-      ? E.buildPreEditalQueue(pool, ps, state, manifest, role, minutes ? 80 : count, Date.now())
-      : E.buildQueue(pool, ps, manifest, role, minutes ? 80 : count, Date.now(), state);
+    if (modeVal === 'guided') {
+      const easy = pool.filter(q => q.difficulty === 'easy').slice(0, 5);
+      const med = pool.filter(q => q.difficulty === 'medium').slice(0, 5);
+      queue = [...easy, ...med];
+      if (!queue.length) queue = E.buildQueue(pool, ps, manifest, role, 10, Date.now(), state);
+    } else {
+      queue = manifest?.mode === 'pre_edital'
+        ? E.buildPreEditalQueue(pool, ps, state, manifest, role, minutes ? 80 : count, Date.now())
+        : E.buildQueue(pool, ps, manifest, role, minutes ? 80 : count, Date.now(), state);
+    }
     if (!queue.length) return toast('Nenhuma questão disponível agora com esses filtros.');
-    beginSession(minutes, 'regular');
+    beginSession(minutes, modeVal, modeVal === 'survival' ? { lives: 3 } : {});
   }
 
-  function beginSession(minutes, kind) {
-    session = { minutes, kind };
+  function beginSession(minutes, kind, opts = {}) {
+    session = {
+      minutes,
+      kind,
+      lives: opts.lives || opts.trailNode?.lives || 0,
+      livesLeft: opts.lives || opts.trailNode?.lives || 0,
+      trailNode: opts.trailNode || null
+    };
     sessionMs = 0;
     at = 0;
     lastTick = performance.now();
@@ -1079,6 +1197,7 @@
   function finish() {
     if (!session) return;
     const ps = pState();
+    const endedSession = session;
     if (answered && !confidenceSaved && !$('#confidence').hidden) setConfidence('hard');
     clearInterval(timer);
     timer = null;
@@ -1086,10 +1205,25 @@
     ps.activeSession = null;
     const summary = $('#sessionSummary');
     if (sessionResult.done) {
-      const acc = Math.round((sessionResult.correct / sessionResult.done) * 100);
+      const acc = sessionResult.correct / sessionResult.done;
+      const accPct = Math.round(acc * 100);
       const rows = Object.values(sessionResult.subjects).sort((a, b) => a.correct / a.done - b.correct / b.done);
-      summary.innerHTML = `<h3>Sessão concluída</h3><p>${sessionResult.done} questões · ${sessionResult.correct} acertos · ${acc}% de aproveitamento · ${E.formatClock(sessionMs)} estudados</p><p><b>Próximo foco sugerido:</b> ${rows[0]?.subject || '—'} (${rows[0]?.wrong || 0} erro(s)).</p>`;
+      summary.innerHTML = `<h3>Sessão concluída</h3><p>${sessionResult.done} questões · ${sessionResult.correct} acertos · ${accPct}% de aproveitamento · ${E.formatClock(sessionMs)} estudados</p><p><b>Próximo foco sugerido:</b> ${rows[0]?.subject || '—'} (${rows[0]?.wrong || 0} erro(s)).</p>`;
       summary.hidden = false;
+
+      if (endedSession.trailNode) {
+        const tn = endedSession.trailNode;
+        const passedLives = !(tn.lives > 0 && (endedSession.livesLeft ?? 0) <= 0);
+        const passedAcc = acc >= (tn.minAcc || 0);
+        if (passedLives && passedAcc) {
+          ps.completedNodes ||= [];
+          if (!ps.completedNodes.includes(tn.id)) ps.completedNodes.push(tn.id);
+          showOverlayFx(`🗺️ ${tn.title} CONCLUÍDA!`, 'green');
+          if (tn.rewardChest) openChestModal('👑 Chefão Derrotado!', 'Você concluiu a trilha e ganhou um Baú Especial!', 60, 1);
+        } else {
+          toast(`Quase! Para avançar na trilha: ${tn.condLabel}.`);
+        }
+      }
     }
     save();
     renderStudyHub();
@@ -1097,36 +1231,47 @@
     show('study');
   }
 
+  let pendingChest = null;
+  function openChestModal(title, desc, bonusXp = 50, shields = 1) {
+    pendingChest = { bonusXp, shields };
+    if ($('#chestTitle')) $('#chestTitle').textContent = title;
+    if ($('#chestDesc')) $('#chestDesc').textContent = desc;
+    if ($('#chestModal')) $('#chestModal').hidden = false;
+  }
+
+  function claimChest() {
+    if (!$('#chestModal') || $('#chestModal').hidden) return;
+    $('#chestModal').hidden = true;
+    const c = pendingChest || { bonusXp: 50, shields: 1 };
+    pendingChest = null;
+    state.shields = (state.shields || 0) + (c.shields || 0);
+    save();
+    sfx()?.chestOpen?.();
+    sfx()?.burstConfetti(42);
+    showOverlayFx(`🎁 +${c.bonusXp} XP · +${c.shields} 🛡️ Escudo!`, 'gold');
+    renderProfile();
+  }
+
   // --- OFFICIAL EXAM SIMULATOR ---
-  function startOfficialMock() {
-    if (!bank.length) return toast('Banco ainda carregando.');
+  function persistMockSnapshot() {
+    if (!mockState) return;
     const ps = pState();
-    if (ps.pausedMock?.questionIds?.length) {
-      const byId = new Map(bank.map(q => [q.id, q]));
-      const qs = ps.pausedMock.questionIds.map(id => byId.get(id)).filter(Boolean);
-      if (qs.length === ps.pausedMock.questionIds.length && confirm(`Você tem um simulado pausado na questão ${ps.pausedMock.at + 1}/${qs.length} (${E.formatClock(ps.pausedMock.remainingMs)} restantes). Deseja retomar?`)) {
-        mockState = {
-          questions: qs,
-          role: ps.pausedMock.role || ps.role || manifest.roles[0]?.id,
-          at: ps.pausedMock.at || 0,
-          answers: ps.pausedMock.answers || {},
-          flagged: new Set(ps.pausedMock.flagged || []),
-          struck: {},
-          timeByQ: ps.pausedMock.timeByQ || {},
-          remainingMs: ps.pausedMock.remainingMs,
-          lastTick: performance.now()
-        };
-        $('#mockKicker').textContent = `${manifest.exam.board} · Simulado Oficial`;
-        $('#mockTitle').textContent = manifest.title;
-        show('mockView');
-        renderMockQuestion();
-        clearInterval(mockTimer);
-        mockTimer = setInterval(tickMock, 250);
-        return;
-      }
-      ps.pausedMock = null;
-      save();
-    }
+    ps.pausedMock = {
+      role: mockState.role,
+      at: mockState.at,
+      remainingMs: mockState.remainingMs,
+      questionIds: mockState.questions.map(q => q.id),
+      answers: { ...mockState.answers },
+      flagged: [...mockState.flagged],
+      timeByQ: { ...mockState.timeByQ }
+    };
+    save();
+  }
+
+  function launchNewOfficialMock() {
+    const ps = pState();
+    ps.pausedMock = null;
+    save();
     const role = $('#role').value || manifest.roles[0]?.id;
     const questions = E.buildOfficialMock(bank, manifest, role);
     if (!questions.length) return toast('Banco insuficiente para montar o simulado.');
@@ -1148,6 +1293,23 @@
     renderMockQuestion();
     clearInterval(mockTimer);
     mockTimer = setInterval(tickMock, 500);
+  }
+
+  function startOfficialMock() {
+    if (!bank.length) return toast('Banco ainda carregando.');
+    const ps = pState();
+    if (ps.pausedMock?.questionIds?.length) {
+      const byId = new Map(bank.map(q => [q.id, q]));
+      const qs = ps.pausedMock.questionIds.map(id => byId.get(id)).filter(Boolean);
+      if (qs.length === ps.pausedMock.questionIds.length && $('#mockResumeModal')) {
+        $('#mockResumeDesc').textContent = `Questão ${ps.pausedMock.at + 1}/${qs.length} · ${E.formatClock(ps.pausedMock.remainingMs)} restantes`;
+        $('#mockResumeModal').hidden = false;
+        return;
+      }
+      ps.pausedMock = null;
+      save();
+    }
+    launchNewOfficialMock();
   }
 
   function tickMock() {
@@ -1187,6 +1349,7 @@
       btn.innerHTML = `<b>${String.fromCharCode(65 + idx)}</b><span>${formatBoardHtml(opt, false)}</span>`;
       btn.addEventListener('click', () => {
         mockState.answers[q.id] = idx;
+        persistMockSnapshot();
         renderMockQuestion();
       });
       const strike = document.createElement('button');
@@ -1261,7 +1424,8 @@
     $('#mockResultSubjects').replaceChildren(...result.subjects.map(s => {
       const row = document.createElement('div');
       row.className = 'subject-row';
-      row.innerHTML = `<strong>${s.name} — ${s.points.toFixed(1)} / ${s.maxPoints.toFixed(1)} pts</strong><small>${s.correct}/${s.questions} acertos (${Math.round(s.accuracy * 100)}%) · peso ${s.pointsPerQuestion} pt/q · ${E.formatClock(s.timeMs)}</small><div class="meter"><i style="width:${Math.round(s.accuracy * 100)}%"></i></div>`;
+      const avgMs = Math.round((s.timeMs || 0) / Math.max(1, s.questions));
+      row.innerHTML = `<strong>${s.name} — ${s.points.toFixed(1)} / ${s.maxPoints.toFixed(1)} pts</strong><small>${s.correct}/${s.questions} acertos (${Math.round(s.accuracy * 100)}%) · peso ${s.pointsPerQuestion} pt/q · ${E.formatClock(avgMs)}/q</small><div class="meter"><i style="width:${Math.round(s.accuracy * 100)}%"></i></div>`;
       return row;
     }));
     $('#mockResultGains').replaceChildren(...(result.bestGainSubjects.slice(0, 4).map(s => {
@@ -1376,6 +1540,12 @@
   }
 
   async function renderProfile() {
+    if (E.computeLeague && $('#leagueTitle')) {
+      const lg = E.computeLeague(state);
+      $('#leagueTitle').textContent = `${lg.icon} Liga ${lg.name}`;
+      if ($('#leagueMeta')) $('#leagueMeta').innerHTML = `${lg.weekXp}/${lg.nextMin} XP/sem · 🛡️ <span id="shieldCount">${state.shields || 0}</span>`;
+      if ($('#leagueBar')) $('#leagueBar').style.width = `${lg.pct}%`;
+    }
     const ps = pState();
     $('#profileDone').textContent = ps.done;
     $('#profileCorrect').textContent = ps.correct;
@@ -1787,7 +1957,84 @@
   $('#next').addEventListener('click', next);
   $('#easy').addEventListener('click', () => setConfidence('easy'));
   $('#hard').addEventListener('click', () => setConfidence('hard'));
-  $('#toggleTopicTheory').addEventListener('click', () => { $('#inlineTheoryCard').hidden = !$('#inlineTheoryCard').hidden; });
+  $('#toggleTopicTheory').addEventListener('click', () => {
+    $('#inlineTheoryCard').hidden = !$('#inlineTheoryCard').hidden;
+    if (!$('#inlineTheoryCard').hidden && !answered) hintUsedThisQ = true;
+  });
+  if ($('#favBtn')) $('#favBtn').addEventListener('click', () => {
+    const q = queue[at];
+    if (!q) return;
+    state.favorites ||= {};
+    if (state.favorites[q.id]) delete state.favorites[q.id];
+    else state.favorites[q.id] = Date.now();
+    save();
+    const isFav = Boolean(state.favorites[q.id]);
+    $('#favBtn').textContent = isFav ? '⭐' : '☆';
+    $('#favBtn').classList.toggle('is-fav', isFav);
+    toast(isFav ? '⭐ Salva nos favoritos!' : 'Removida dos favoritos.');
+  });
+  if ($('#noteBtn')) $('#noteBtn').addEventListener('click', () => {
+    if ($('#noteBox')) $('#noteBox').hidden = !$('#noteBox').hidden;
+  });
+  if ($('#saveNoteBtn')) $('#saveNoteBtn').addEventListener('click', () => {
+    const q = queue[at];
+    if (!q) return;
+    state.notes ||= {};
+    const txt = String($('#noteInput')?.value || '').trim();
+    if (txt) state.notes[q.id] = txt;
+    else delete state.notes[q.id];
+    save();
+    if ($('#noteBox')) $('#noteBox').hidden = true;
+    if ($('#noteBtn')) $('#noteBtn').classList.toggle('is-fav', Boolean(txt));
+    toast(txt ? '📝 Anotação salva!' : 'Anotação removida.');
+  });
+  if ($('#openFlashcardsBtn')) $('#openFlashcardsBtn').addEventListener('click', () => { sfx()?.click(); openTheoryHub(); });
+  if ($('#flashcardBox')) $('#flashcardBox').addEventListener('click', () => { flashcardFlipped = !flashcardFlipped; renderFlashcard(); });
+  if ($('#fcPrev')) $('#fcPrev').addEventListener('click', () => { flashcardIdx--; flashcardFlipped = false; renderFlashcard(); });
+  if ($('#fcNext')) $('#fcNext').addEventListener('click', () => { flashcardIdx++; flashcardFlipped = false; renderFlashcard(); });
+  if ($('#noTimerToggle')) {
+    $('#noTimerToggle').classList.toggle('is-on', noTimerMode);
+    $('#noTimerToggle').addEventListener('click', () => {
+      noTimerMode = !noTimerMode;
+      localStorage.setItem('tq-no-timer', noTimerMode ? '1' : '0');
+      $('#noTimerToggle').classList.toggle('is-on', noTimerMode);
+      toast(noTimerMode ? '⏳ Cronômetro oculto (modo sem pressão).' : '⏱️ Cronômetro desafiador ativado!');
+    });
+  }
+  if ($('#openChestBtn')) $('#openChestBtn').addEventListener('click', claimChest);
+  if ($('#claimChestBtn')) $('#claimChestBtn').addEventListener('click', claimChest);
+  if ($('#mockResumeContinueBtn')) $('#mockResumeContinueBtn').addEventListener('click', () => {
+    $('#mockResumeModal').hidden = true;
+    const ps = pState();
+    const byId = new Map(bank.map(q => [q.id, q]));
+    const qs = (ps.pausedMock?.questionIds || []).map(id => byId.get(id)).filter(Boolean);
+    if (!qs.length) return launchNewOfficialMock();
+    mockState = {
+      questions: qs, role: ps.pausedMock.role || ps.role || manifest.roles[0]?.id,
+      at: ps.pausedMock.at || 0, answers: ps.pausedMock.answers || {},
+      flagged: new Set(ps.pausedMock.flagged || []), struck: {},
+      timeByQ: ps.pausedMock.timeByQ || {}, remainingMs: ps.pausedMock.remainingMs,
+      lastTick: performance.now()
+    };
+    $('#mockKicker').textContent = `${manifest.exam.board} · Simulado Oficial`;
+    $('#mockTitle').textContent = manifest.title;
+    show('mockView');
+    renderMockQuestion();
+    clearInterval(mockTimer);
+    mockTimer = setInterval(tickMock, 250);
+  });
+  if ($('#mockResumeNewBtn')) $('#mockResumeNewBtn').addEventListener('click', () => {
+    $('#mockResumeModal').hidden = true;
+    launchNewOfficialMock();
+  });
+  document.addEventListener('keydown', e => {
+    if (!$('#quiz')?.classList.contains('active')) return;
+    if (/INPUT|TEXTAREA|SELECT/i.test(document.activeElement?.tagName)) return;
+    const keyMap = { '1': 0, '2': 1, '3': 2, '4': 3, '5': 4, a: 0, b: 1, c: 2, d: 3, e: 4 };
+    const idx = keyMap[String(e.key || '').toLowerCase()];
+    if (idx !== undefined && !answered) { e.preventDefault(); answer(idx); }
+    else if (e.key === 'Enter' && answered && !$('#next').disabled) { e.preventDefault(); next(); }
+  });
   document.querySelectorAll('#errorCauseBox button').forEach(btn => btn.addEventListener('click', () => tagErrorCause(btn.dataset.cause)));
 
   $('#mockPrev').addEventListener('click', () => { if (mockState && mockState.at > 0) { mockState.at--; renderMockQuestion(); } });
@@ -1865,12 +2112,14 @@
         ? state.activeProductId
         : catalog.defaultProductId;
       await selectProduct(initialId, false);
+      const savedPin = localStorage.getItem('tq-sync-pin') || '';
+      if (/^\d{4}$/.test(savedPin)) syncWithFourDigitPin(savedPin);
       runSmartNotifications();
     })
     .catch(() => toast('Não foi possível carregar o catálogo de estudos.'));
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-12-smartnotif').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-13-duotrail').then(r => r.update()).catch(() => {});
   }
 })();

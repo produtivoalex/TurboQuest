@@ -242,6 +242,36 @@
     @keyframes shakeX{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
     @keyframes fadeUp{0%{opacity:0;transform:translateY(6px)}100%{opacity:1;transform:translateY(0)}}
 
+    /* Duolingo Trail, Flashcards, Survival, Modals & Leagues */
+    .trail-wrap{background:rgba(19,28,49,0.92);border:1px solid var(--line);border-bottom:3px solid #0f172a;border-radius:20px;padding:16px 18px;margin:12px 0;max-width:780px}
+    .trail-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
+    .trail-head b{font-size:15px;color:#fff}.trail-head small{font-size:12px;color:#93c5fd}
+    .trail-path{display:flex;flex-direction:column;gap:14px;align-items:center;position:relative;padding:6px 0}
+    .trail-node-row{width:100%;display:flex;justify-content:center;transition:transform .2s}
+    .trail-node-row.off-left{transform:translateX(-42px)}.trail-node-row.off-right{transform:translateX(42px)}
+    .trail-node{position:relative;min-width:210px;max-width:260px;width:100%;display:flex;align-items:center;gap:12px;padding:11px 14px;border-radius:18px;border:1.5px solid #26334d;border-bottom:4px solid #090e1a;background:rgba(15,23,42,0.9);color:#e2e8f0;text-align:left}
+    .trail-node.is-done{border-color:#34d399;background:rgba(6,78,59,0.45);color:#ecfdf5}
+    .trail-node.is-active{border-color:#60a5fa;background:linear-gradient(135deg,rgba(37,99,235,0.34),rgba(79,70,229,0.32));box-shadow:0 0 24px rgba(59,130,246,0.35);animation:pulseUrgent 2.2s ease-in-out infinite}
+    .trail-node.is-locked{opacity:.48;cursor:not-allowed}
+    .trail-ico{width:40px;height:40px;border-radius:13px;background:rgba(255,255,255,0.1);display:grid;place-items:center;font-size:20px;flex:none}
+    .trail-node b{display:block;font-size:13.5px;color:#fff}.trail-node small{display:block;font-size:11px;color:#93c5fd}
+    .trail-avatar{position:absolute;top:-16px;right:14px;width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#fbbf24,#f97316);border:2px solid #fff;display:grid;place-items:center;font-size:16px;box-shadow:0 6px 16px #0008;animation:floatSlow 2s ease-in-out infinite}
+    .lives-pill{display:inline-flex;align-items:center;gap:3px;background:rgba(244,63,94,0.18);border:1px solid rgba(251,113,133,0.4);border-radius:999px;padding:4px 10px;font-size:12px;font-weight:850;color:#fda4af}
+    .q-tool-btn{padding:4px 10px;font-size:11.5px;border-radius:999px;border:1px solid #334155;background:rgba(15,23,42,0.85);color:#cbd5e1;font-weight:750}
+    .q-tool-btn.is-fav{border-color:#fbbf24;color:#fde047;background:rgba(245,158,11,0.18)}
+    .note-box{margin-top:10px;padding:10px;background:rgba(15,23,42,0.85);border:1px solid #334155;border-radius:12px;display:grid;gap:8px}
+    .note-box textarea{width:100%;min-height:60px;background:#0b1120;border:1px solid #26334d;border-radius:8px;color:#f1f5f9;padding:8px;font:inherit;font-size:13px;resize:vertical}
+    .flashcard-box{background:linear-gradient(145deg,rgba(23,37,84,0.92),rgba(19,28,49,0.96));border:1.5px solid rgba(96,165,250,0.4);border-radius:20px;padding:22px;margin:14px 0;text-align:center;cursor:pointer;min-height:170px;display:grid;place-items:center;gap:10px;box-shadow:var(--shadow)}
+    .flashcard-box b{font-size:18px;color:#fff}.flashcard-box small{color:#93c5fd;font-size:12px}
+    .league-card{background:linear-gradient(135deg,rgba(30,41,59,0.94),rgba(49,46,129,0.88));border:1px solid rgba(129,140,248,0.4);border-radius:18px;padding:14px 16px;margin:12px 0}
+    .league-head{display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:850;color:#fff}
+    .modal-backdrop{position:fixed;inset:0;z-index:70;background:rgba(2,6,23,0.78);backdrop-filter:blur(6px);display:grid;place-items:center;padding:16px}
+    .game-modal{max-width:390px;width:100%;background:linear-gradient(160deg,#131c31,#0f172a);border:1.5px solid rgba(251,191,36,0.5);border-radius:24px;padding:24px;text-align:center;box-shadow:0 24px 60px #000b;animation:popIn .24s ease}
+    .chest-ico{font-size:64px;display:inline-block;animation:chestShake 1.2s ease-in-out infinite;cursor:pointer}
+    @keyframes chestShake{0%,100%{transform:rotate(0) scale(1)}25%{transform:rotate(-6deg) scale(1.06)}75%{transform:rotate(6deg) scale(1.06)}}
+    .toggle-chip{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:rgba(15,23,42,0.85);color:#cbd5e1;font-size:12px;font-weight:750;cursor:pointer}
+    .toggle-chip.is-on{border-color:#34d399;color:#6ee7b7;background:rgba(16,185,129,0.16)}
+
     @media(max-width:820px){.hero-wrap,.library-grid,.mission-grid,.stats,.routine-grid{grid-template-columns:1fr}.game-stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{border-right:0;border-bottom:1px solid var(--line)}.stat:last-child{border-bottom:0}.mock-shell{grid-template-columns:1fr}.mock-nav-card{position:static}.metric-grid{grid-template-columns:repeat(2,1fr)}.shortcut-flow{flex-direction:column}.shortcut-arrow{transform:rotate(90deg);align-self:center}}
     @media(max-width:460px){.shell{padding:12px 12px 96px}.nav{padding:8px 10px}}
   </style>
@@ -319,6 +349,14 @@
       <small id="nextMilestone"></small>
     </div>
 
+    <div class="trail-wrap" id="trailMapCard">
+      <div class="trail-head">
+        <b>🗺️ Trilha de Missões</b>
+        <small id="trailProgressText">0 / 5 etapas</small>
+      </div>
+      <div class="trail-path" id="trailMap"></div>
+    </div>
+
     <div class="panel resume-panel" id="resumePanel" hidden>
       <div class="kicker">⏯️ Missão em andamento</div>
       <h3 id="resumeTitle">Continue de onde parou</h3>
@@ -330,11 +368,13 @@
 
     <div class="panel">
       <div class="field" id="roleField"><label for="role">CARGO</label><select id="role"></select></div>
-      <div class="field"><label for="mode">⚡ MODO DE JOGO</label><select id="mode"><option value="count10">⚡ Sprint rápido (10 questões)</option><option value="count20">🔥 Missão padrão (20 questões)</option><option value="custom">🎛️ Personalizado (1 a 100)</option><option value="time15">⏱️ Desafio 15 minutos</option><option value="time30">⏱️ Desafio 30 minutos</option></select></div>
+      <div class="field"><label for="mode">⚡ MODO DE JOGO</label><select id="mode"><option value="count10">⚡ Sprint rápido (10 questões)</option><option value="count20">🔥 Missão padrão (20 questões)</option><option value="survival">❤️ Sobrevivência (3 Vidas)</option><option value="guided">🚀 Rota Guiada (Fácil → Média)</option><option value="custom">🎛️ Personalizado (1 a 100)</option><option value="time15">⏱️ Desafio 15 minutos</option><option value="time30">⏱️ Desafio 30 minutos</option></select></div>
       <div class="field" id="customCountField" hidden><label for="customCount">QUANTAS QUESTÕES?</label><input id="customCount" type="number" min="1" max="100" value="30" inputmode="numeric"></div>
       <div class="filter-actions">
         <button class="blue" id="begin" type="button">⚡ Jogar agora →</button>
         <button class="darkbtn" id="startMock" type="button">🏆 Simulado oficial (60q · 4h)</button>
+        <button class="outline" id="openFlashcardsBtn" type="button">🃏 Flashcards 1 min</button>
+        <button class="toggle-chip" id="noTimerToggle" type="button">⏳ Sem cronômetro</button>
       </div>
     </div>
 
@@ -343,7 +383,7 @@
         <div class="field"><label for="subject">DISCIPLINA</label><select id="subject"><option value="">Todas</option></select></div>
         <div class="field"><label for="topic">TÓPICO</label><select id="topic"><option value="">Todos</option></select></div>
         <div class="field"><label for="difficulty">NÍVEL</label><select id="difficulty"><option value="">Todos</option><option value="easy">Fácil</option><option value="medium">Média</option><option value="hard">Difícil</option><option value="very-hard">Muito difícil</option></select></div>
-        <div class="field"><label for="strategicFocus">FOCO</label><select id="strategicFocus"><option value="">Todos</option><option value="high_yield">🎯 O que mais cai</option><option value="traps">💣 Só pegadinhas</option></select></div>
+        <div class="field"><label for="strategicFocus">STATUS &amp; FOCO</label><select id="strategicFocus"><option value="">Todas</option><option value="unseen">🆕 Só inéditas</option><option value="wrong">❌ Só erradas</option><option value="favorites">⭐ Só favoritas</option><option value="high_yield">🎯 O que mais cai</option><option value="traps">💣 Só pegadinhas</option></select></div>
       </div>
       <div class="filter-actions"><button class="blue" id="apply" type="button">Aplicar</button><button class="outline" id="clear" type="button">Limpar</button></div>
     </div>
@@ -400,8 +440,16 @@
   </section>
 
   <section id="theoryHub" class="view dashboard">
-    <div class="study-head"><div><div class="kicker">💡 Flashcards de Base</div><h2>Base Rápida (Micro-teoria)</h2></div><button class="textbtn" id="theoryBack" type="button">← Voltar</button></div>
-    <p class="quiet">Leia a regra essencial em 1 minuto antes de partir para as questões.</p>
+    <div class="study-head"><div><div class="kicker">💡 Flashcards de Base</div><h2>Base Rápida (1 min)</h2></div><button class="textbtn" id="theoryBack" type="button">← Voltar</button></div>
+    <div class="flashcard-box" id="flashcardBox" role="button" tabindex="0">
+      <small id="fcTag">FLASHCARD · TOQUE PARA VIRAR</small>
+      <b id="fcFront">Carregando card…</b>
+      <span id="fcBack" hidden style="color:#a7f3d0;font-size:14.5px;line-height:1.45"></span>
+    </div>
+    <div class="filter-actions" style="margin-bottom:14px">
+      <button class="outline" id="fcPrev" type="button">← Anterior</button>
+      <button class="blue" id="fcNext" type="button">Próximo card →</button>
+    </div>
     <div id="theoryList" class="subject-list"></div>
   </section>
 
@@ -413,6 +461,7 @@
     <div class="quiz-top">
       <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
         <span id="counter"></span>
+        <span class="lives-pill" id="livesPill" hidden>❤️❤️❤️</span>
         <span class="combo-pill" id="comboBadge" hidden>🔥 COMBO 2x</span>
       </div>
       <div class="clocks"><span class="clock-label">⏱️</span><span id="questionClock">00:00</span><span id="sessionClock" hidden></span></div>
@@ -423,7 +472,13 @@
         <span class="tag" id="qsubject"></span>
         <span class="tag" id="qtopic"></span>
         <span class="tag" id="qcoverage" hidden></span>
-        <button class="outline" id="toggleTopicTheory" type="button" style="padding:4px 11px;font-size:11px">💡 Dica do tópico</button>
+        <button class="q-tool-btn" id="toggleTopicTheory" type="button">💡 Dica (-50% XP)</button>
+        <button class="q-tool-btn" id="favBtn" type="button" aria-label="Favoritar questão">☆</button>
+        <button class="q-tool-btn" id="noteBtn" type="button" aria-label="Anotação pessoal">📝</button>
+      </div>
+      <div class="note-box" id="noteBox" hidden>
+        <textarea id="noteInput" placeholder="Sua anotação rápida sobre esta questão…"></textarea>
+        <div style="display:flex;justify-content:flex-end;gap:8px"><button class="outline" id="saveNoteBtn" type="button" style="padding:5px 12px;font-size:12px">Salvar nota</button></div>
       </div>
       <div class="theory-card" id="inlineTheoryCard" hidden></div>
       <h2 id="statement"></h2>
@@ -507,6 +562,13 @@
       <div class="metric is-amber"><span class="metric-ico">⏱️</span><div><b id="profileTime">0m</b><small>Tempo</small></div></div>
       <div class="metric"><span class="metric-ico">📦</span><div><b id="profileRemainingTotal">—</b><small>Restam</small></div></div>
     </div>
+    <div class="league-card" id="leagueCard">
+      <div class="league-head">
+        <span id="leagueTitle">🥉 Liga Bronze</span>
+        <span id="leagueMeta">0 XP/sem · 🛡️ <span id="shieldCount">0</span></span>
+      </div>
+      <div class="meter" style="margin-top:8px"><i id="leagueBar"></i></div>
+    </div>
     <h3 class="section-title">⏳ Provas</h3>
     <div class="countdown-grid" id="progressCountdowns"></div>
     <h3 class="section-title">📚 Restantes</h3>
@@ -555,6 +617,24 @@
   <button class="bnav-btn" id="openProfile" type="button"><span class="bnav-ico">📊</span><span>Progresso</span></button>
   <button class="bnav-btn" id="openAchievements" type="button"><span class="bnav-ico">🏆</span><span>Conquistas</span></button>
 </nav>
+<div class="modal-backdrop" id="chestModal" hidden>
+  <div class="game-modal">
+    <span class="chest-ico" id="openChestBtn" role="button" tabindex="0" aria-label="Abrir baú de recompensa">🧰</span>
+    <h3 id="chestTitle" style="margin:12px 0 6px;color:#fde047">Baú Desbloqueado!</h3>
+    <p id="chestDesc" class="quiet" style="margin:0 0 14px">Toque no baú para abrir seu prêmio</p>
+    <button class="blue" id="claimChestBtn" type="button">✨ Abrir Baú!</button>
+  </div>
+</div>
+<div class="modal-backdrop" id="mockResumeModal" hidden>
+  <div class="game-modal">
+    <h3 style="margin:0 0 8px;color:#fff">⏯️ Simulado em andamento</h3>
+    <p id="mockResumeDesc" class="quiet" style="margin:0 0 16px"></p>
+    <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+      <button class="blue" id="mockResumeContinueBtn" type="button">Continuar simulado</button>
+      <button class="outline" id="mockResumeNewBtn" type="button">Começar novo</button>
+    </div>
+  </div>
+</div>
 <div class="fx-overlay" id="fxOverlay" aria-hidden="true"></div>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 <script src="/sfx.js" defer></script>

@@ -998,6 +998,51 @@
     });
   }
 
+  function buildTrailNodes(productState) {
+    const completed = new Set(productState?.completedNodes || []);
+    const defs = [
+      { id: 'trail-1', icon: '🌱', title: 'Base Fácil', condLabel: '5q · ≥ 60%', count: 5, filter: 'easy', minAcc: 0.6, lives: 0 },
+      { id: 'trail-2', icon: '⚡', title: 'O Que Mais Cai', condLabel: '8q · ≥ 65%', count: 8, filter: 'high_yield', minAcc: 0.65, lives: 0 },
+      { id: 'trail-3', icon: '❤️', title: 'Sobrevivência', condLabel: '6q · 3 Vidas', count: 6, filter: 'mixed', minAcc: 0, lives: 3 },
+      { id: 'trail-4', icon: '💣', title: 'Pegadinhas', condLabel: '6q · ≥ 70%', count: 6, filter: 'traps', minAcc: 0.7, lives: 0 },
+      { id: 'trail-5', icon: '👑', title: 'Chefão + Baú', condLabel: '10q · ≥ 75%', count: 10, filter: 'hard_mix', minAcc: 0.75, lives: 0, rewardChest: true }
+    ];
+    let foundActive = false;
+    return defs.map(d => {
+      const done = completed.has(d.id);
+      let status = 'locked';
+      if (done) status = 'done';
+      else if (!foundActive) { status = 'active'; foundActive = true; }
+      return { ...d, status };
+    });
+  }
+
+  function computeLeague(state, now = Date.now()) {
+    const dt = new Date(now);
+    const dayOfWeek = (dt.getDay() + 6) % 7;
+    let weekDone = 0, weekCorrect = 0;
+    for (let i = 0; i <= dayOfWeek; i++) {
+      const k = localDay(now - i * DAY_MS);
+      for (const p of Object.values(state?.products || {})) {
+        const d = p?.days?.[k];
+        if (d) { weekDone += d.done || 0; weekCorrect += d.correct || 0; }
+      }
+    }
+    const weekXp = weekCorrect * 15 + Math.max(0, weekDone - weekCorrect) * 5;
+    const tiers = [
+      { name: 'Bronze', icon: '🥉', min: 0, next: 100 },
+      { name: 'Prata', icon: '🥈', min: 100, next: 250 },
+      { name: 'Ouro', icon: '🥇', min: 250, next: 500 },
+      { name: 'Diamante', icon: '💎', min: 500, next: 900 },
+      { name: 'Mestre', icon: '👑', min: 900, next: 1500 }
+    ];
+    const idx = tiers.reduce((best, t, i) => weekXp >= t.min ? i : best, 0);
+    const cur = tiers[idx];
+    const pct = Math.min(100, Math.round(((weekXp - cur.min) / Math.max(1, cur.next - cur.min)) * 100));
+    const zone = weekXp >= cur.min + Math.round((cur.next - cur.min) * 0.6) ? 'promo' : weekXp < 30 && dayOfWeek >= 4 ? 'risk' : 'safe';
+    return { name: cur.name, icon: cur.icon, weekXp, nextMin: cur.next, pct, zone };
+  }
+
   return {
     STORAGE_KEY,
     DEFAULT_DAILY_GOAL,
@@ -1025,6 +1070,8 @@
     computeStrategicRadar,
     computeMultiTargetComparison,
     reviewQueue,
+    buildTrailNodes,
+    computeLeague,
     ACHIEVEMENTS,
     achievementContext,
     unlockAchievements,

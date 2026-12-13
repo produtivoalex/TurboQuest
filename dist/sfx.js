@@ -90,6 +90,19 @@
     setTimeout(() => wrap.remove(), 1100);
   }
 
+  function chestOpen() {
+    [523.25, 659.25, 783.99, 1046.5, 1318.5].forEach((f, i) => {
+      tone(f, 0.24, 'triangle', 0.13, i * 0.07);
+    });
+  }
+
+  function unlockOnGesture() {
+    if (!muted) audioCtx();
+  }
+  ['pointerdown', 'touchstart', 'keydown'].forEach(ev => {
+    window.addEventListener(ev, unlockOnGesture, { once: true, passive: true });
+  });
+
   function isMuted() {
     return muted;
   }
@@ -101,5 +114,5 @@
     return muted;
   }
 
-  window.TurboSfx = { click, correct, wrong, levelUp, popXp, burstConfetti, isMuted, toggleMute };
+  window.TurboSfx = { click, correct, wrong, levelUp, chestOpen, popXp, burstConfetti, isMuted, toggleMute };
 })();
