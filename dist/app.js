@@ -612,7 +612,14 @@
 
   function startTrailNode(mission, isBonus = false) {
     if (!bank.length) return toast('Banco ainda carregando.');
-    const qs = isBonus ? mission.bonusQuestions : mission.questions;
+    const ps = pState();
+    let qs = isBonus ? mission.bonusQuestions : mission.questions;
+    if (!isBonus && qs?.length && qs.every(q => (ps.records?.[q.id]?.attempts || 0) > 0)) {
+      const role = $('#role')?.value || manifest?.roles?.[0]?.id || '';
+      const deck = E.buildCampaignDeck ? E.buildCampaignDeck(bank, manifest, role, ps, state) : bank;
+      const unseen = deck.filter(q => !(ps.records?.[q.id]?.attempts > 0));
+      if (unseen.length >= qs.length) qs = unseen.slice(0, qs.length);
+    }
     if (!qs?.length) return toast('Sem questões suficientes para esta missão.');
     queue = qs;
     beginSession(0, isBonus ? 'campaign_bonus' : 'campaign', {
@@ -740,6 +747,17 @@
     const ps = pState();
     ps.activeSession = {
       queueIds: queue.map(q => q.id), at, minutes: session.minutes, kind: session.kind,
+      lives: session.lives || 0, livesLeft: session.livesLeft || 0, bossHp: session.bossHp,
+      campaignMission: session.campaignMission ? {
+        globalIdx: session.campaignMission.globalIdx,
+        title: session.campaignMission.title,
+        isBoss: session.campaignMission.isBoss,
+        isMidChest: session.campaignMission.isMidChest,
+        rewardCoins: session.campaignMission.rewardCoins,
+        bonusDone: session.campaignMission.bonusDone,
+        bonusQuestionIds: (session.campaignMission.bonusQuestions || []).map(q => q.id)
+      } : null,
+      isBonus: Boolean(session.isBonus),
       sessionMs, questionMs, result: sessionResult, answeredIndex: selectedAnswer,
       confidenceSaved, causeSaved, role: ps.role
     };
@@ -1257,7 +1275,19 @@
     }
     queue = saved.queueIds.map(id => byId.get(id));
     at = saved.at;
-    session = { minutes: saved.minutes || 0, kind: saved.kind || 'regular' };
+    let restoredMission = saved.campaignMission || null;
+    if (restoredMission && Array.isArray(restoredMission.bonusQuestionIds)) {
+      restoredMission = { ...restoredMission, bonusQuestions: restoredMission.bonusQuestionIds.map(id => byId.get(id)).filter(Boolean) };
+    }
+    session = {
+      minutes: saved.minutes || 0,
+      kind: saved.kind || 'regular',
+      lives: saved.lives || 0,
+      livesLeft: saved.livesLeft ?? saved.lives ?? 0,
+      bossHp: saved.bossHp,
+      campaignMission: restoredMission,
+      isBonus: Boolean(saved.isBonus)
+    };
     sessionMs = saved.sessionMs || 0;
     lastTick = performance.now();
     sessionResult = saved.result || { done: 0, correct: 0, combo: 0, totalMs: 0, subjects: {}, awards: [] };
@@ -1821,6 +1851,8 @@
       });
       if (!postRes.ok) throw new Error('Falha ao salvar na nuvem.');
       renderHud();
+      renderTrailMap();
+      renderHome();
       renderProfile();
       if (statusEl) statusEl.textContent = `✓ ID ${pin} sincronizado na nuvem! Use o mesmo ID em qualquer dispositivo.`;
       toast(`☁️ Progresso sincronizado (ID ${pin})`);
@@ -2349,6 +2381,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-13-fix').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-15-persistfix').then(r => r.update()).catch(() => {});
   }
 })();

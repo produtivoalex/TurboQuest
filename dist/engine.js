@@ -20,11 +20,15 @@
       role: '',
       done: 0,
       correct: 0,
+      campaignIndex: 0,
+      bonusDone: [],
+      completedNodes: [],
       routine: { minutesPerDay: 60, daysPerWeek: 5 },
       records: {},
       days: {},
       totalStudyMs: 0,
       activeSession: null,
+      pausedMock: null,
       mockHistory: [],
       errorCauses: { base: 0, trap: 0, attention: 0, time: 0 }
     };
@@ -37,6 +41,15 @@
       products: {},
       canonical: {},
       achievements: {},
+      favorites: {},
+      notes: {},
+      coins: 60,
+      shields: 1,
+      powerups: { fifty: 2, freeze: 2, hintFree: 2, heart: 1 },
+      avatar: 'default',
+      ownedAvatars: ['default'],
+      xpBoostUntil: 0,
+      bestCombo: 0,
       updatedAt: 0
     };
   }
@@ -45,6 +58,9 @@
     if (!state.products) state.products = {};
     if (!state.products[productId]) state.products[productId] = freshProductState();
     const p = state.products[productId];
+    if (typeof p.campaignIndex !== 'number') p.campaignIndex = 0;
+    if (!Array.isArray(p.bonusDone)) p.bonusDone = [];
+    if (!Array.isArray(p.completedNodes)) p.completedNodes = [];
     p.routine ||= { minutesPerDay: 60, daysPerWeek: 5 };
     p.records ||= {};
     p.days ||= {};
@@ -113,10 +129,21 @@
     if (!remoteState || typeof remoteState !== 'object') return localState;
     if (!localState || typeof localState !== 'object') return remoteState;
     const merged = freshState();
-    merged.activeProductId = (localState.updatedAt || 0) >= (remoteState.updatedAt || 0)
+    const localNewer = (localState.updatedAt || 0) >= (remoteState.updatedAt || 0);
+    merged.activeProductId = localNewer
       ? (localState.activeProductId || remoteState.activeProductId || '')
       : (remoteState.activeProductId || localState.activeProductId || '');
     merged.updatedAt = Math.max(localState.updatedAt || 0, remoteState.updatedAt || 0);
+    merged.coins = localNewer ? (localState.coins ?? remoteState.coins ?? 60) : (remoteState.coins ?? localState.coins ?? 60);
+    merged.shields = localNewer ? (localState.shields ?? remoteState.shields ?? 1) : (remoteState.shields ?? localState.shields ?? 1);
+    merged.powerups = localNewer ? { ...(remoteState.powerups || {}), ...(localState.powerups || {}) } : { ...(localState.powerups || {}), ...(remoteState.powerups || {}) };
+    merged.avatar = localNewer ? (localState.avatar || remoteState.avatar || 'default') : (remoteState.avatar || localState.avatar || 'default');
+    merged.ownedAvatars = [...new Set([...(localState.ownedAvatars || ['default']), ...(remoteState.ownedAvatars || ['default'])])];
+    merged.xpBoostUntil = Math.max(localState.xpBoostUntil || 0, remoteState.xpBoostUntil || 0);
+    merged.bestCombo = Math.max(localState.bestCombo || 0, remoteState.bestCombo || 0);
+    merged.blitzClaimedWeek = localState.blitzClaimedWeek || remoteState.blitzClaimedWeek || '';
+    merged.favorites = { ...(remoteState.favorites || {}), ...(localState.favorites || {}) };
+    merged.notes = localNewer ? { ...(remoteState.notes || {}), ...(localState.notes || {}) } : { ...(localState.notes || {}), ...(remoteState.notes || {}) };
 
     const awardIds = new Set([...Object.keys(localState.achievements || {}), ...Object.keys(remoteState.achievements || {})]);
     for (const id of awardIds) {
@@ -169,6 +196,10 @@
         if (m && m.finishedAt) mocksById.set(m.finishedAt, m);
       }
       mp.mockHistory = [...mocksById.values()].sort((a, b) => a.finishedAt - b.finishedAt).slice(-20);
+      mp.campaignIndex = Math.max(lp.campaignIndex || 0, rp.campaignIndex || 0);
+      mp.bonusDone = [...new Set([...(lp.bonusDone || []), ...(rp.bonusDone || [])])];
+      mp.completedNodes = [...new Set([...(lp.completedNodes || []), ...(rp.completedNodes || [])])];
+      mp.pausedMock = localNewer ? (lp.pausedMock || rp.pausedMock || null) : (rp.pausedMock || lp.pausedMock || null);
       mp.activeSession = (localState.updatedAt || 0) >= (remoteState.updatedAt || 0)
         ? (lp.activeSession || rp.activeSession || null)
         : (rp.activeSession || lp.activeSession || null);
@@ -1127,6 +1158,11 @@
       if (globalIdx >= totalMissions) break;
       const startQ = globalIdx * MISSION_SIZE;
       const slice = deck.slice(startQ, startQ + MISSION_SIZE);
+      const sliceIds = new Set(slice.map(x => x.id));
+      const bonusPool = deck.filter(x => !sliceIds.has(x.id) && !(productState?.records?.[x.id]?.attempts > 0));
+      const bonusSlice = bonusPool.length >= 3
+        ? bonusPool.slice(-3)
+        : deck.filter(x => !sliceIds.has(x.id)).slice(-3);
       const isMidChest = m === 2;
       const isBoss = m === MISSIONS_PER_PHASE - 1 || globalIdx === totalMissions - 1;
       const status = globalIdx < idx ? 'done' : globalIdx === idx ? 'active' : 'locked';
@@ -1137,9 +1173,7 @@
         icon: isBoss ? '👑' : isMidChest ? '🎁' : m === 0 ? '🌱' : m === 1 ? '⚡' : '🔥',
         condLabel: isBoss ? '5q · Barra HP 100' : isMidChest ? '5q · Baú Médio' : '5q · +3 Bônus',
         questions: slice,
-        bonusQuestions: deck.slice(startQ + MISSION_SIZE, startQ + MISSION_SIZE + 3).length >= 3
-          ? deck.slice(startQ + MISSION_SIZE, startQ + MISSION_SIZE + 3)
-          : deck.slice(0, 3),
+        bonusQuestions: bonusSlice.length ? bonusSlice : slice.slice(0, 3),
         isMidChest,
         isBoss,
         rewardCoins: isBoss ? 100 : isMidChest ? 50 : 25,
