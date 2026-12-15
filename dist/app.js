@@ -16,7 +16,7 @@
   let questionMs = 0, sessionMs = 0, lastTick = 0, answered = false, confidenceSaved = false, causeSaved = false, hintUsedThisQ = false, frozenQ = false;
   let selectedAnswer = null, sessionResult = { done: 0, correct: 0, totalMs: 0, subjects: {}, awards: [] };
   let noTimerMode = localStorage.getItem('tq-no-timer') === '1';
-  let flashcardIdx = 0, flashcardFlipped = false, lastVictoryMission = null;
+  let flashcardIdx = 0, flashcardFlipped = false, lastVictoryMission = null, viewPhaseIdx = null;
 
   let mockState = null, mockTimer = null, lastFinishedMock = null, mockReviewFilter = 'wrong';
   let authConfig = null, auth = null, syncReady = false, syncTimer = null, pinSyncTimer = null, syncing = false, dirty = false;
@@ -156,6 +156,7 @@
     const entry = catalog?.products?.find(p => p.id === productId) || catalog?.products?.[0];
     if (!entry) return;
     activeProductId = entry.id;
+    viewPhaseIdx = null;
     state.activeProductId = entry.id;
     const bundle = await loadProductBundle(entry);
     manifest = bundle.manifest;
@@ -549,16 +550,31 @@
     if (!mapEl || !E.getCampaignPhaseState) return;
     const ps = pState();
     const role = $('#role')?.value || manifest?.roles?.[0]?.id || '';
-    const phase = E.getCampaignPhaseState(bank, manifest, role, ps, state);
+    const phase = E.getCampaignPhaseState(bank, manifest, role, ps, state, viewPhaseIdx);
     if ($('#phaseTitle')) $('#phaseTitle').textContent = `🗺️ Fase ${phase.phaseNumber} · ${phase.phaseTitle}`;
     if ($('#trailProgressText')) $('#trailProgressText').textContent = `${phase.completedMissions}/${phase.totalMissions} missões`;
     const avatarIcon = (E.AVATARS?.find(a => a.id === state.avatar)?.icon) || (activeProductId === 'gcm-parnaiba-2026' ? '🧑‍✈️' : '🏦');
 
     if ($('#blitzCount') && $('#blitzFill')) {
-      const weekDone = Math.min(25, E.computeLeague ? E.computeLeague(state).weekXp / 10 | 0 : 0);
-      const qWeek = Math.min(25, Object.values(ps.days || {}).reduce((s, d) => s + (d.done || 0), 0));
-      const blitzVal = Math.max(weekDone, Math.min(25, qWeek));
-      $('#blitzCount').textContent = blitzVal >= 25 ? '✓ Concluída! +80 🪙' : `${blitzVal} / 25 · +80 🪙`;
+      const now = new Date();
+      const dayOfWeek = (now.getDay() + 6) % 7;
+      let qWeek = 0;
+      for (let i = 0; i <= dayOfWeek; i++) {
+        const k = E.localDay(Date.now() - i * 86400000);
+        for (const p of Object.values(state.products || {})) qWeek += p?.days?.[k]?.done || 0;
+      }
+      const weekStartKey = E.localDay(Date.now() - dayOfWeek * 86400000);
+      if (qWeek >= 25 && state.blitzClaimedWeek !== weekStartKey) {
+        state.blitzClaimedWeek = weekStartKey;
+        state.coins = (state.coins || 0) + 80;
+        save();
+        renderHud();
+        sfx()?.chestOpen?.();
+        sfx()?.burstConfetti(32);
+        showOverlayFx('⚡ MISSÃO DA SEMANA! +80 🪙', 'gold');
+      }
+      const blitzVal = Math.min(25, qWeek);
+      $('#blitzCount').textContent = blitzVal >= 25 ? '✓ Concluída! +80 🪙' : `${blitzVal} / 25 questões · +80 🪙`;
       $('#blitzFill').style.width = `${Math.min(100, Math.round((blitzVal / 25) * 100))}%`;
     }
 
@@ -609,11 +625,20 @@
     if ($('#phasesGrid')) {
       const chips = [];
       for (let p = 1; p <= phase.totalPhases; p++) {
-        const chip = document.createElement('div');
-        const isDone = p < phase.phaseNumber;
+        const chip = document.createElement('button');
+        chip.type = 'button';
+        const isDone = p < phase.activePhaseNumber;
         const isNow = p === phase.phaseNumber;
+        const unlocked = p <= phase.activePhaseNumber;
         chip.className = `phase-chip${isDone ? ' is-done' : isNow ? ' is-now' : ''}`;
-        chip.innerHTML = `<span>Fase ${p}</span><span>${isDone ? '✓' : isNow ? '⚡' : '🔒'}</span>`;
+        chip.disabled = !unlocked;
+        chip.innerHTML = `<span>Fase ${p}</span><span>${isDone ? '✓' : unlocked ? '⚡' : '🔒'}</span>`;
+        if (unlocked) {
+          chip.addEventListener('click', () => {
+            viewPhaseIdx = p - 1;
+            renderTrailMap();
+          });
+        }
         chips.push(chip);
       }
       $('#phasesGrid').replaceChildren(...chips);
@@ -1632,7 +1657,7 @@
       head.innerHTML = `<strong>Questão ${idx + 1} · ${q.subject} (${ppq} pt)${markedFlag}</strong><span class="mock-status-pill ${pillClass}">${pillText}</span>`;
 
       const stmt = document.createElement('p');
-      stmt.textContent = q.statement;
+      stmt.innerHTML = formatBoardHtml(q.statement, true);
 
       const choiceLine = document.createElement('p');
       choiceLine.className = 'quiet';
@@ -1655,7 +1680,7 @@
       }
       const exp = document.createElement('p');
       exp.className = 'answer-explanation';
-      exp.textContent = q.explanation;
+      exp.innerHTML = formatBoardHtml(q.explanation, false);
       body.append(exp);
 
       if (Array.isArray(q.whyWrong) && q.whyWrong.length) {
@@ -2397,6 +2422,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-15-owlstars').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-15-owlpwa').then(r => r.update()).catch(() => {});
   }
 })();

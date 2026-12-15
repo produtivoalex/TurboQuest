@@ -761,11 +761,19 @@
       }
     }
     let streak = 0;
+    let shieldsLeft = Number(state.shields || 0);
     for (let offset = 0; offset < 365; offset++) {
       const k = localDay(now - offset * DAY_MS);
       if (daysSet.has(k)) streak++;
       else if (offset === 0) continue;
-      else break;
+      else if (offset === 1 && shieldsLeft > 0 && daysSet.has(localDay(now - 2 * DAY_MS))) {
+        streak++;
+        shieldsLeft--;
+        if (state.shieldUsedDay !== k) {
+          state.shieldUsedDay = k;
+          state.shields = Math.max(0, Number(state.shields || 0) - 1);
+        }
+      } else break;
     }
     const consolidatedCanonical = Object.values(state.canonical || {})
       .filter(c => (c.attempts || 0) >= 3 && (c.correct / c.attempts) >= 0.75).length;
@@ -1142,22 +1150,30 @@
     });
   }
 
-  const PHASE_NAMES = [
-    'Portões da Banca', 'Base Blindada', 'Zona de Fogo', 'Radar Estratégico',
-    'Caça às Pegadinhas', 'Ritmo de Prova', 'Arena de Elite', 'Reta Final',
-    'Domínio Total', 'Campeão da Vaga'
+  const GCM_PHASE_NAMES = [
+    'Posto Central', 'Orla do Delta', 'Patrulha Urbana', 'Operação Trânsito',
+    'Escudo Municipal', 'Direitos & Lei', 'Ronda Tática', 'Comando Geral'
+  ];
+  const BANK_PHASE_NAMES = [
+    'Agência Inicial', 'Mesa de Crédito', 'Cofre Central', 'Sala de Câmbio',
+    'Tesouraria', 'Open Finance', 'Mercado de Capitais', 'Banco Central'
   ];
 
-  function getCampaignPhaseState(bank, manifest, role, productState, fullState) {
+  function getCampaignPhaseState(bank, manifest, role, productState, fullState, viewPhaseIdx = null) {
     const deck = buildCampaignDeck(bank, manifest, role, productState, fullState);
     const MISSION_SIZE = 5;
     const MISSIONS_PER_PHASE = 5;
     const totalMissions = Math.max(1, Math.ceil(deck.length / MISSION_SIZE));
     const totalPhases = Math.max(1, Math.ceil(totalMissions / MISSIONS_PER_PHASE));
     const idx = Math.min(totalMissions, Math.max(0, Number(productState?.campaignIndex || 0)));
-    const currentPhaseIdx = Math.min(totalPhases - 1, Math.floor(idx / MISSIONS_PER_PHASE));
+    const activePhaseIdx = Math.min(totalPhases - 1, Math.floor(idx / MISSIONS_PER_PHASE));
+    const currentPhaseIdx = (viewPhaseIdx !== null && viewPhaseIdx >= 0 && viewPhaseIdx <= activePhaseIdx)
+      ? viewPhaseIdx
+      : activePhaseIdx;
     const phaseStartMission = currentPhaseIdx * MISSIONS_PER_PHASE;
     const bonusSet = new Set(productState?.bonusDone || []);
+    const isGcm = String(manifest?.id || '').includes('gcm');
+    const names = isGcm ? GCM_PHASE_NAMES : BANK_PHASE_NAMES;
 
     const missions = [];
     for (let m = 0; m < MISSIONS_PER_PHASE; m++) {
@@ -1199,8 +1215,9 @@
       totalMissions,
       totalPhases,
       completedMissions: idx,
+      activePhaseNumber: activePhaseIdx + 1,
       phaseNumber: currentPhaseIdx + 1,
-      phaseTitle: PHASE_NAMES[currentPhaseIdx % PHASE_NAMES.length],
+      phaseTitle: names[currentPhaseIdx % names.length],
       missions
     };
   }
