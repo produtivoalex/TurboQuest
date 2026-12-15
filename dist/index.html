@@ -28,7 +28,16 @@
     /* Immersive Game HUD */
     .nav{min-height:54px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;background:rgba(15,23,42,0.78);backdrop-filter:blur(12px);border:1px solid var(--line);border-bottom:2px solid #1e293b;border-radius:18px;padding:8px 14px;box-shadow:0 10px 28px #02061766}
     .logo{font-weight:900;letter-spacing:-.03em;font-size:19px;cursor:pointer;display:flex;align-items:center;gap:9px;color:#fff}
-    .logo span{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,#3b82f6,#8b5cf6);color:#fff;font-size:17px;box-shadow:0 0 18px #3b82f666}
+    .owl-logo{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:11px;background:radial-gradient(circle at 30% 25%,rgba(59,130,246,0.35),rgba(15,23,42,0.9));border:1px solid rgba(96,165,250,0.45);box-shadow:0 0 18px #3b82f655;overflow:hidden}
+    .owl-svg{width:100%;height:100%;display:block;overflow:visible}
+    .owl-body-anim{animation:owlFloat 2.8s ease-in-out infinite;transform-origin:center}
+    .owl-wing-l{animation:wingFlapL 2.8s ease-in-out infinite;transform-origin:34px 58px}
+    .owl-wing-r{animation:wingFlapR 2.8s ease-in-out infinite;transform-origin:86px 58px}
+    .owl-lid{animation:owlBlink 4.2s infinite;transform-origin:center}
+    @keyframes owlFloat{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-6px) rotate(1.5deg)}}
+    @keyframes wingFlapL{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-8deg)}}
+    @keyframes wingFlapR{0%,100%{transform:rotate(0deg)}50%{transform:rotate(8deg)}}
+    @keyframes owlBlink{0%,92%,100%{transform:scaleY(0)}96%{transform:scaleY(1)}}
     .hud-group{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
     .hud-pill{display:inline-flex;align-items:center;gap:6px;background:rgba(30,41,59,0.9);border:1px solid #334155;border-radius:12px;padding:6px 11px;font-size:12px;font-weight:800;color:#e2e8f0}
     .hud-pill.streak{background:rgba(249,115,22,0.14);border-color:rgba(251,146,60,0.38);color:#fdba74}
@@ -248,23 +257,29 @@
     .trail-head b{font-size:16px;color:#fff;letter-spacing:-.02em}.trail-head small{font-size:12px;color:#93c5fd;font-weight:750}
     .blitz-bar{background:rgba(15,23,42,0.75);border:1px solid #26334d;border-radius:14px;padding:9px 12px;margin-bottom:16px}
     .blitz-top{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;font-weight:800;color:#fde047;margin-bottom:5px}
-    .trail-stage{position:relative;max-width:340px;margin:8px auto 4px;padding:12px 0}
+    .trail-layout{display:grid;grid-template-columns:138px 1fr;gap:10px;align-items:center}
+    .owl-mascot-stage{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:transparent;pointer-events:none}
+    .owl-mascot-stage .owl-svg{width:128px;height:128px;filter:drop-shadow(0 16px 26px rgba(2,6,23,0.75)) drop-shadow(0 0 18px rgba(56,189,248,0.28))}
+    .owl-speech{background:rgba(15,23,42,0.86);border:1px solid rgba(96,165,250,0.45);border-radius:12px;padding:5px 9px;font-size:11px;font-weight:800;color:#e2e8f0;text-align:center}
+    .trail-stage{position:relative;max-width:340px;width:100%;margin:8px auto 4px;padding:12px 0}
     .trail-svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
-    .trail-path{display:flex;flex-direction:column;gap:26px;align-items:center;position:relative;z-index:1}
+    .trail-path{display:flex;flex-direction:column;gap:28px;align-items:center;position:relative;z-index:1}
     .trail-node-row{width:100%;display:flex;flex-direction:column;align-items:center;position:relative}
-    .trail-node-row.off-left{transform:translateX(-58px)}.trail-node-row.off-right{transform:translateX(58px)}
+    .trail-node-row.off-left{transform:translateX(-54px)}.trail-node-row.off-right{transform:translateX(54px)}
+    .duo-stars{font-size:13px;margin-bottom:5px;letter-spacing:1px;min-height:18px;filter:drop-shadow(0 2px 6px #0008)}
+    .duo-stars.is-perfect{background:linear-gradient(135deg,rgba(251,191,36,0.25),rgba(245,158,11,0.2));border:1px solid rgba(251,191,36,0.65);border-radius:999px;padding:1px 8px;color:#fde047;font-size:11.5px;font-weight:900}
     .duo-node{position:relative;width:76px;height:76px;border-radius:50%;border:2px solid rgba(255,255,255,0.22);display:grid;place-items:center;font-size:30px;color:#fff;background:linear-gradient(160deg,#1e293b,#0f172a);box-shadow:0 7px 0 #090e1a,0 12px 24px #02061780;transition:transform .14s,box-shadow .14s}
     .duo-node:active:not(:disabled){transform:translateY(4px);box-shadow:0 3px 0 #090e1a}
     .duo-node.is-done{background:linear-gradient(160deg,#10b981,#059669);border-color:#6ee7b7;box-shadow:0 7px 0 #065f46,0 12px 24px rgba(16,185,129,0.35)}
-    .duo-node.is-active{background:linear-gradient(160deg,#3b82f6,#4f46e5);border-color:#93c5fd;box-shadow:0 7px 0 #1e3a8a,0 0 28px rgba(59,130,246,0.55);animation:pulseUrgent 2s ease-in-out infinite}
-    .duo-node.is-boss.is-active{background:linear-gradient(160deg,#f59e0b,#dc2626);border-color:#fde047;box-shadow:0 7px 0 #7f1d1d,0 0 30px rgba(245,158,11,0.55)}
+    .duo-node.is-active{background:linear-gradient(155deg,#f59e0b,#ea580c);border-color:#fde047;box-shadow:0 7px 0 #9a3412,0 0 32px rgba(245,158,11,0.62);animation:pulseUrgent 2s ease-in-out infinite}
+    .duo-node.is-boss.is-active{background:linear-gradient(155deg,#ec4899,#9333ea);border-color:#f9a8d4;box-shadow:0 7px 0 #6b21a8,0 0 34px rgba(236,72,153,0.65)}
     .duo-node.is-locked{opacity:.48;cursor:not-allowed;filter:grayscale(.4)}
-    .duo-bubble{position:absolute;top:-34px;left:50%;transform:translateX(-50%);background:#fff;color:#1e3a8a;font-size:10.5px;font-weight:900;letter-spacing:.06em;padding:4px 10px;border-radius:999px;white-space:nowrap;box-shadow:0 6px 16px #0008;animation:bubbleBob 1.5s ease-in-out infinite}
+    .duo-bubble{position:absolute;top:-34px;left:50%;transform:translateX(-50%);background:#fff;color:#9a3412;font-size:10.5px;font-weight:900;letter-spacing:.06em;padding:4px 10px;border-radius:999px;white-space:nowrap;box-shadow:0 6px 16px #0008;animation:bubbleBob 1.5s ease-in-out infinite}
     .duo-bubble::after{content:"";position:absolute;bottom:-5px;left:50%;transform:translateX(-50%);border-left:5px solid transparent;border-right:5px solid transparent;border-top:6px solid #fff}
     @keyframes bubbleBob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,-5px)}}
-    .duo-avatar{position:absolute;right:-44px;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#fbbf24,#f97316);border:2.5px solid #fff;display:grid;place-items:center;font-size:21px;box-shadow:0 8px 20px #0009;animation:floatSlow 2.2s ease-in-out infinite}
     .duo-label{margin-top:8px;text-align:center;display:grid;gap:2px}
     .duo-label b{font-size:12.5px;color:#f8fafc}.duo-label small{font-size:10.5px;color:#93c5fd;font-weight:750}
+    @media(max-width:600px){.trail-layout{grid-template-columns:1fr}.owl-mascot-stage .owl-svg{width:96px;height:96px}}
     .phases-drawer{margin-top:14px;border-top:1px solid #26334d;padding-top:10px}
     .phases-drawer summary{cursor:pointer;font-size:12px;font-weight:800;color:#93c5fd;list-style:none;text-align:center}
     .phases-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:6px;margin-top:10px}
@@ -317,7 +332,29 @@
 </div>
 <main class="shell">
   <nav class="nav">
-    <div class="logo" id="logoHome" role="button" tabindex="0"><span>ϟ</span>TurboQuest</div>
+    <div class="logo" id="logoHome" role="button" tabindex="0">
+      <span class="owl-logo" aria-hidden="true">
+        <svg class="owl-svg" viewBox="0 0 120 120">
+          <defs>
+            <radialGradient id="owlBodyG" cx="38%" cy="30%" r="70%"><stop offset="0%" stop-color="#60a5fa"/><stop offset="55%" stop-color="#2563eb"/><stop offset="100%" stop-color="#1e1b4b"/></radialGradient>
+            <radialGradient id="owlBellyG" cx="50%" cy="35%" r="65%"><stop offset="0%" stop-color="#fef3c7"/><stop offset="100%" stop-color="#f59e0b"/></radialGradient>
+          </defs>
+          <g class="owl-body-anim">
+            <ellipse cx="60" cy="68" rx="34" ry="38" fill="url(#owlBodyG)"/>
+            <path d="M30 42 L22 20 L46 34 Z" fill="#1d4ed8"/><path d="M90 42 L98 20 L74 34 Z" fill="#1d4ed8"/>
+            <ellipse cx="60" cy="78" rx="22" ry="24" fill="url(#owlBellyG)"/>
+            <ellipse class="owl-wing-l" cx="27" cy="70" rx="11" ry="22" fill="#1d4ed8"/>
+            <ellipse class="owl-wing-r" cx="93" cy="70" rx="11" ry="22" fill="#1d4ed8"/>
+            <circle cx="46" cy="50" r="14" fill="#fff"/><circle cx="74" cy="50" r="14" fill="#fff"/>
+            <circle cx="47" cy="50" r="7.5" fill="#0f172a"/><circle cx="73" cy="50" r="7.5" fill="#0f172a"/>
+            <circle cx="49.5" cy="47" r="3" fill="#fff"/><circle cx="75.5" cy="47" r="3" fill="#fff"/>
+            <rect class="owl-lid" x="32" y="36" width="28" height="28" rx="14" fill="#2563eb"/>
+            <rect class="owl-lid" x="60" y="36" width="28" height="28" rx="14" fill="#2563eb"/>
+            <path d="M54 57 L66 57 L60 67 Z" fill="#fbbf24"/>
+          </g>
+        </svg>
+      </span>TurboQuest
+    </div>
     <div class="hud-group">
       <div class="hud-pill streak" id="streakPill" title="Dias seguidos estudando">🔥 <span id="hudStreak">0d</span><span class="streak-risk" id="streakRisk"></span></div>
       <div class="hud-pill coins" title="Moedas e Escudos">🪙 <span id="hudCoins">0</span> · 🛡️ <span id="hudShields">0</span></div>
@@ -394,9 +431,34 @@
         <div class="blitz-top"><span>⚡ Missão Semanal Relâmpago</span><span id="blitzCount">0 / 25 · +80 🪙</span></div>
         <div class="meter" style="margin:0;height:7px"><i id="blitzFill"></i></div>
       </div>
-      <div class="trail-stage">
-        <svg class="trail-svg" id="trailSvg" viewBox="0 0 340 520" preserveAspectRatio="none" aria-hidden="true"></svg>
-        <div class="trail-path" id="trailMap"></div>
+      <div class="trail-layout">
+        <div class="owl-mascot-stage" id="trailOwl">
+          <svg class="owl-svg" viewBox="0 0 120 120" aria-hidden="true">
+            <defs>
+              <radialGradient id="owlBodyBig" cx="35%" cy="28%" r="72%"><stop offset="0%" stop-color="#93c5fd"/><stop offset="48%" stop-color="#2563eb"/><stop offset="100%" stop-color="#1e1b4b"/></radialGradient>
+              <radialGradient id="owlBellyBig" cx="50%" cy="30%" r="70%"><stop offset="0%" stop-color="#fef3c7"/><stop offset="100%" stop-color="#f59e0b"/></radialGradient>
+            </defs>
+            <g class="owl-body-anim">
+              <ellipse cx="60" cy="68" rx="34" ry="38" fill="url(#owlBodyBig)"/>
+              <path d="M30 42 L20 18 L46 34 Z" fill="#1d4ed8"/><path d="M90 42 L100 18 L74 34 Z" fill="#1d4ed8"/>
+              <ellipse cx="60" cy="78" rx="22" ry="24" fill="url(#owlBellyBig)"/>
+              <ellipse class="owl-wing-l" cx="27" cy="70" rx="11" ry="22" fill="#1d4ed8"/>
+              <ellipse class="owl-wing-r" cx="93" cy="70" rx="11" ry="22" fill="#1d4ed8"/>
+              <circle cx="46" cy="50" r="14" fill="#fff"/><circle cx="74" cy="50" r="14" fill="#fff"/>
+              <circle cx="47" cy="50" r="7.5" fill="#0f172a"/><circle cx="73" cy="50" r="7.5" fill="#0f172a"/>
+              <circle cx="49.5" cy="47" r="3" fill="#fff"/><circle cx="75.5" cy="47" r="3" fill="#fff"/>
+              <rect class="owl-lid" x="32" y="36" width="28" height="28" rx="14" fill="#2563eb"/>
+              <rect class="owl-lid" x="60" y="36" width="28" height="28" rx="14" fill="#2563eb"/>
+              <path d="M54 57 L66 57 L60 67 Z" fill="#fbbf24"/>
+              <path d="M44 104 L52 108 L40 110 Z" fill="#f59e0b"/><path d="M76 104 L68 108 L80 110 Z" fill="#f59e0b"/>
+            </g>
+          </svg>
+          <div class="owl-speech" id="owlSpeech">Bora avançar!</div>
+        </div>
+        <div class="trail-stage">
+          <svg class="trail-svg" id="trailSvg" viewBox="0 0 340 540" preserveAspectRatio="none" aria-hidden="true"></svg>
+          <div class="trail-path" id="trailMap"></div>
+        </div>
       </div>
       <details class="phases-drawer" id="phasesDrawer">
         <summary>🗺️ Ver todas as Fases da Campanha</summary>
@@ -695,8 +757,7 @@
       <div class="victory-stat"><b id="vicAcc">0%</b><small>Precisão</small></div>
     </div>
     <div style="display:grid;gap:10px">
-      <button class="blue" id="victoryBonusBtn" type="button" style="animation:pulseUrgent 2s infinite">⚡ Fazer +3 Bônus (2x Recompensa!)</button>
-      <button class="outline" id="victoryCloseBtn" type="button">Continuar na trilha</button>
+      <button class="blue" id="victoryCloseBtn" type="button">Continuar na trilha</button>
     </div>
   </div>
 </div>

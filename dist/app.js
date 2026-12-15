@@ -574,9 +574,20 @@
       $('#trailSvg').innerHTML = paths;
     }
 
+    if ($('#owlSpeech')) {
+      const act = phase.missions.find(x => x.status === 'active');
+      $('#owlSpeech').textContent = act?.isBoss ? 'Hora do Chefão! 👑' : act ? `${act.title} te espera!` : 'Fase dominada! 🌟';
+    }
+
     mapEl.replaceChildren(...phase.missions.map((m, idx) => {
       const row = document.createElement('div');
       row.className = `trail-node-row ${idx === 1 ? 'off-right' : idx === 3 ? 'off-left' : ''}`;
+      if (m.status === 'done' && (m.stars > 0 || m.perfect)) {
+        const starsEl = document.createElement('span');
+        starsEl.className = `duo-stars${m.perfect ? ' is-perfect' : ''}`;
+        starsEl.textContent = m.perfect ? '🌟 100%' : '⭐'.repeat(m.stars);
+        row.append(starsEl);
+      }
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = `duo-node is-${m.status}${m.isBoss ? ' is-boss' : ''}`;
@@ -584,14 +595,13 @@
       btn.innerHTML = `
         ${m.status === 'active' ? '<span class="duo-bubble">COMEÇAR!</span>' : ''}
         <span>${m.status === 'done' ? '✓' : m.status === 'locked' ? '🔒' : m.icon}</span>
-        ${m.status === 'active' ? `<span class="duo-avatar" title="Seu Avatar">${avatarIcon}</span>` : ''}
       `;
       if (m.status !== 'locked') {
         btn.addEventListener('click', () => startTrailNode(m));
       }
       const lbl = document.createElement('div');
       lbl.className = 'duo-label';
-      lbl.innerHTML = `<b>${m.title}</b><small>+${m.rewardCoins}🪙${m.bonusDone ? ' · 💎 Bônus' : ''}</small>`;
+      lbl.innerHTML = `<b>${m.title}</b><small>${m.condLabel}</small>`;
       row.append(btn, lbl);
       return row;
     }));
@@ -1329,6 +1339,13 @@
           showOverlayFx(`💎 +3 BÔNUS! +${bonusCoins} 🪙 + 1 ✂️!`, 'gold');
         } else if (passedBoss) {
           ps.campaignIndex = Math.max(ps.campaignIndex || 0, m.globalIdx + 1);
+          ps.missionStars ||= {};
+          const prevSt = ps.missionStars[m.globalIdx] || { stars: 0, perfect: false };
+          const earnedStars = accPct >= 80 ? 3 : accPct >= 60 ? 2 : 1;
+          ps.missionStars[m.globalIdx] = {
+            stars: Math.max(prevSt.stars || 0, earnedStars),
+            perfect: Boolean(prevSt.perfect || accPct === 100)
+          };
           const perfBonus = accPct === 100 ? 15 : 0;
           const totalCoins = (m.rewardCoins || 25) + perfBonus;
           state.coins = (state.coins || 0) + totalCoins;
@@ -1336,11 +1353,10 @@
           if (m.isMidChest || m.isBoss) state.powerups.freeze = (state.powerups.freeze || 0) + 1;
           lastVictoryMission = m;
           if ($('#victoryModal')) {
-            $('#victoryTitle').textContent = m.isBoss ? `👑 ${m.title} Derrotado!` : m.isMidChest ? '🎁 Baú Surpresa Aberto!' : `✓ ${m.title} Concluída!`;
+            $('#victoryTitle').textContent = m.isBoss ? `👑 ${m.title} Derrotado!` : m.isMidChest ? '🎁 Surpresa da Missão 3!' : `✓ ${m.title} Concluída!`;
             $('#vicXp').textContent = `+${sessionResult.xpEarned || sessionResult.correct * 15}`;
             $('#vicCoins').textContent = `+${totalCoins} 🪙`;
             $('#vicAcc').textContent = `${accPct}%`;
-            if ($('#victoryBonusBtn')) $('#victoryBonusBtn').hidden = Boolean(m.bonusDone);
             $('#victoryModal').hidden = false;
             sfx()?.chestOpen?.();
             sfx()?.burstConfetti(36);
@@ -2381,6 +2397,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-15-persistfix').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-15-owlstars').then(r => r.update()).catch(() => {});
   }
 })();

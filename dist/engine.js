@@ -22,6 +22,7 @@
       correct: 0,
       campaignIndex: 0,
       bonusDone: [],
+      missionStars: {},
       completedNodes: [],
       routine: { minutesPerDay: 60, daysPerWeek: 5 },
       records: {},
@@ -60,6 +61,7 @@
     const p = state.products[productId];
     if (typeof p.campaignIndex !== 'number') p.campaignIndex = 0;
     if (!Array.isArray(p.bonusDone)) p.bonusDone = [];
+    if (!p.missionStars || typeof p.missionStars !== 'object') p.missionStars = {};
     if (!Array.isArray(p.completedNodes)) p.completedNodes = [];
     p.routine ||= { minutesPerDay: 60, daysPerWeek: 5 };
     p.records ||= {};
@@ -198,6 +200,11 @@
       mp.mockHistory = [...mocksById.values()].sort((a, b) => a.finishedAt - b.finishedAt).slice(-20);
       mp.campaignIndex = Math.max(lp.campaignIndex || 0, rp.campaignIndex || 0);
       mp.bonusDone = [...new Set([...(lp.bonusDone || []), ...(rp.bonusDone || [])])];
+      mp.missionStars = { ...(rp.missionStars || {}), ...(lp.missionStars || {}) };
+      for (const k of Object.keys(mp.missionStars)) {
+        const ls = lp.missionStars?.[k], rs = rp.missionStars?.[k];
+        if (ls && rs) mp.missionStars[k] = { stars: Math.max(ls.stars || 0, rs.stars || 0), perfect: Boolean(ls.perfect || rs.perfect) };
+      }
       mp.completedNodes = [...new Set([...(lp.completedNodes || []), ...(rp.completedNodes || [])])];
       mp.pausedMock = localNewer ? (lp.pausedMock || rp.pausedMock || null) : (rp.pausedMock || lp.pausedMock || null);
       mp.activeSession = (localState.updatedAt || 0) >= (remoteState.updatedAt || 0)
@@ -1166,18 +1173,22 @@
       const isMidChest = m === 2;
       const isBoss = m === MISSIONS_PER_PHASE - 1 || globalIdx === totalMissions - 1;
       const status = globalIdx < idx ? 'done' : globalIdx === idx ? 'active' : 'locked';
+      const missionIcons = ['🎯', '⚡', '🧭', '🔥', '👑'];
+      const starInfo = productState?.missionStars?.[globalIdx] || null;
       missions.push({
         globalIdx,
         localIdx: m,
-        title: isBoss ? `Chefão Fase ${currentPhaseIdx + 1}` : isMidChest ? `Baú Surpresa` : `Missão ${m + 1}`,
-        icon: isBoss ? '👑' : isMidChest ? '🎁' : m === 0 ? '🌱' : m === 1 ? '⚡' : '🔥',
-        condLabel: isBoss ? '5q · Barra HP 100' : isMidChest ? '5q · Baú Médio' : '5q · +3 Bônus',
+        title: isBoss ? `Chefão Fase ${currentPhaseIdx + 1}` : `Missão ${m + 1}`,
+        icon: isBoss ? '👑' : missionIcons[m % missionIcons.length],
+        condLabel: isBoss ? '5 desafios · HP 100' : '5 desafios',
         questions: slice,
         bonusQuestions: bonusSlice.length ? bonusSlice : slice.slice(0, 3),
         isMidChest,
         isBoss,
         rewardCoins: isBoss ? 100 : isMidChest ? 50 : 25,
         status,
+        stars: starInfo?.stars || 0,
+        perfect: Boolean(starInfo?.perfect),
         bonusDone: bonusSet.has(globalIdx)
       });
     }
