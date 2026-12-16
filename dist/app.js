@@ -587,52 +587,82 @@
 
     const missions = phase.allMissions || phase.missions || [];
     const offsets = [0, 54, 0, -54];
-    if ($('#trailSvg') && missions.length) {
-      const pts = missions.map((_, i) => ({ x: 170 + offsets[i % 4], y: 46 + i * 116 }));
-      const totalH = pts[pts.length - 1].y + 84;
-      $('#trailSvg').setAttribute('viewBox', `0 0 340 ${totalH}`);
-      $('#trailSvg').style.height = `${totalH}px`;
-      let paths = '';
-      for (let i = 0; i < pts.length - 1; i++) {
-        const a = pts[i], b = pts[i + 1], midY = (a.y + b.y) / 2;
-        const doneSeg = missions[i].status === 'done';
-        paths += `<path d="M ${a.x} ${a.y} C ${a.x} ${midY}, ${b.x} ${midY}, ${b.x} ${b.y}" fill="none" stroke="${doneSeg ? '#34d399' : '#334155'}" stroke-width="6" stroke-linecap="round" ${doneSeg ? '' : 'stroke-dasharray="9 7"'} />`;
-      }
-      $('#trailSvg').innerHTML = paths;
-    }
-
     if ($('#owlSpeech')) {
       const act = missions.find(x => x.status === 'active');
       $('#owlSpeech').textContent = act?.isBoss ? 'Hora do Chefão! 👑' : act ? `${act.title} te espera!` : 'Trilha dominada! 🌟';
     }
 
-    mapEl.replaceChildren(...missions.map((m, idx) => {
-      const mod = idx % 4;
-      const row = document.createElement('div');
-      row.className = `trail-node-row ${mod === 1 ? 'off-right' : mod === 3 ? 'off-left' : ''}`;
-      if (m.status === 'done' && (m.stars > 0 || m.perfect)) {
-        const starsEl = document.createElement('span');
-        starsEl.className = `duo-stars${m.perfect ? ' is-perfect' : ''}`;
-        starsEl.textContent = m.perfect ? '🌟 100%' : '⭐'.repeat(m.stars);
-        row.append(starsEl);
+    const phaseMap = new Map();
+    for (const m of missions) {
+      const pIdx = m.phaseIdx ?? Math.floor(m.globalIdx / 5);
+      if (!phaseMap.has(pIdx)) phaseMap.set(pIdx, { title: m.phaseTitle || `Fase ${pIdx + 1}`, list: [] });
+      phaseMap.get(pIdx).list.push(m);
+    }
+
+    if ($('#trailSvg')) $('#trailSvg').innerHTML = '';
+    const phaseBlocks = [];
+    for (const [pIdx, pData] of phaseMap.entries()) {
+      const block = document.createElement('div');
+      block.className = `trail-phase-block theme-${pIdx % 8}`;
+
+      const banner = document.createElement('div');
+      banner.style.textAlign = 'center';
+      banner.innerHTML = `<span class="trail-phase-banner">🗺️ Fase ${pIdx + 1} · ${pData.title}</span>`;
+
+      const stage = document.createElement('div');
+      stage.className = 'trail-stage';
+      const pts = pData.list.map((_, i) => ({ x: 170 + offsets[i % 4], y: 46 + i * 116 }));
+      const totalH = pts.length ? pts[pts.length - 1].y + 84 : 180;
+      let paths = '';
+      for (let i = 0; i < pts.length - 1; i++) {
+        const a = pts[i], b = pts[i + 1], midY = (a.y + b.y) / 2;
+        const doneSeg = pData.list[i].status === 'done';
+        paths += `<path d="M ${a.x} ${a.y} C ${a.x} ${midY}, ${b.x} ${midY}, ${b.x} ${b.y}" fill="none" stroke="${doneSeg ? '#34d399' : '#475569'}" stroke-width="6" stroke-linecap="round" ${doneSeg ? '' : 'stroke-dasharray="9 7"'} />`;
       }
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = `duo-node is-${m.status}${m.isBoss ? ' is-boss' : ''}`;
-      btn.disabled = m.status === 'locked';
-      btn.innerHTML = `
-        ${m.status === 'active' ? '<span class="duo-bubble">COMEÇAR!</span>' : ''}
-        <span>${m.status === 'done' ? '✓' : m.status === 'locked' ? '🔒' : m.icon}</span>
-      `;
-      if (m.status !== 'locked') {
-        btn.addEventListener('click', () => startTrailNode(m));
+      const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+      svg.setAttribute('class', 'trail-svg');
+      svg.setAttribute('viewBox', `0 0 340 ${totalH}`);
+      svg.setAttribute('preserveAspectRatio', 'none');
+      svg.setAttribute('aria-hidden', 'true');
+      svg.style.height = `${totalH}px`;
+      svg.innerHTML = paths;
+
+      const pathCol = document.createElement('div');
+      pathCol.className = 'trail-path';
+      for (let idx = 0; idx < pData.list.length; idx++) {
+        const m = pData.list[idx];
+        const mod = idx % 4;
+        const row = document.createElement('div');
+        row.className = `trail-node-row ${mod === 1 ? 'off-right' : mod === 3 ? 'off-left' : ''}`;
+        if (m.status === 'done' && (m.stars > 0 || m.perfect)) {
+          const starsEl = document.createElement('span');
+          starsEl.className = `duo-stars${m.perfect ? ' is-perfect' : ''}`;
+          starsEl.textContent = m.perfect ? '🌟 100%' : '⭐'.repeat(m.stars);
+          row.append(starsEl);
+        }
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = `duo-node is-${m.status}${m.isBoss ? ' is-boss' : ''}`;
+        btn.disabled = m.status === 'locked';
+        btn.innerHTML = `
+          ${m.status === 'active' ? '<span class="duo-bubble">COMEÇAR!</span>' : ''}
+          <span>${m.status === 'done' ? '✓' : m.status === 'locked' ? '🔒' : m.icon}</span>
+        `;
+        if (m.status !== 'locked') {
+          btn.addEventListener('click', () => startTrailNode(m));
+        }
+        const lbl = document.createElement('div');
+        lbl.className = 'duo-label';
+        lbl.innerHTML = `<b>${m.title}</b><small>${m.condLabel}</small>`;
+        row.append(btn, lbl);
+        pathCol.append(row);
       }
-      const lbl = document.createElement('div');
-      lbl.className = 'duo-label';
-      lbl.innerHTML = `<b>${m.title}</b><small>${m.condLabel}</small>`;
-      row.append(btn, lbl);
-      return row;
-    }));
+
+      stage.append(svg, pathCol);
+      block.append(banner, stage);
+      phaseBlocks.push(block);
+    }
+    mapEl.replaceChildren(...phaseBlocks);
   }
 
   function startTrailNode(mission, isBonus = false) {
@@ -2404,6 +2434,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-16-fulltrail').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-16-thematicphases').then(r => r.update()).catch(() => {});
   }
 })();

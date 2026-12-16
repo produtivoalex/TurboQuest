@@ -284,8 +284,18 @@
     .duo-bubble{position:absolute;top:-34px;left:50%;transform:translateX(-50%);background:#fff;color:#9a3412;font-size:10.5px;font-weight:900;letter-spacing:.06em;padding:4px 10px;border-radius:999px;white-space:nowrap;box-shadow:0 6px 16px #0008;animation:bubbleBob 1.5s ease-in-out infinite}
     .duo-bubble::after{content:"";position:absolute;bottom:-5px;left:50%;transform:translateX(-50%);border-left:5px solid transparent;border-right:5px solid transparent;border-top:6px solid #fff}
     @keyframes bubbleBob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,-5px)}}
-    .duo-label{margin-top:8px;text-align:center;display:grid;gap:2px}
-    .duo-label b{font-size:12.5px;color:#f8fafc}.duo-label small{font-size:10.5px;color:#93c5fd;font-weight:750}
+    .duo-label{margin-top:8px;text-align:center;display:grid;gap:2px;max-width:220px}
+    .duo-label b{font-size:12.5px;color:#f8fafc}.duo-label small{font-size:10.5px;color:#93c5fd;font-weight:750;line-height:1.25}
+    .trail-phase-block{width:100%;border-radius:20px;padding:14px 10px 18px;border:1px solid rgba(148,163,184,0.2);position:relative;overflow:hidden;box-shadow:0 12px 28px rgba(2,6,23,0.45)}
+    .trail-phase-block.theme-0{background:radial-gradient(circle at 85% 15%,rgba(56,189,248,0.18),transparent 52%),linear-gradient(155deg,rgba(15,23,42,0.92),rgba(30,58,138,0.58));border-color:rgba(56,189,248,0.32)}
+    .trail-phase-block.theme-1{background:radial-gradient(circle at 15% 20%,rgba(52,211,153,0.18),transparent 52%),linear-gradient(155deg,rgba(15,23,42,0.92),rgba(6,78,59,0.58));border-color:rgba(52,211,153,0.32)}
+    .trail-phase-block.theme-2{background:radial-gradient(circle at 85% 20%,rgba(167,139,250,0.2),transparent 52%),linear-gradient(155deg,rgba(15,23,42,0.92),rgba(67,56,202,0.56));border-color:rgba(167,139,250,0.32)}
+    .trail-phase-block.theme-3{background:radial-gradient(circle at 20% 15%,rgba(251,191,36,0.18),transparent 52%),linear-gradient(155deg,rgba(15,23,42,0.92),rgba(146,64,14,0.56));border-color:rgba(251,191,36,0.32)}
+    .trail-phase-block.theme-4{background:radial-gradient(circle at 85% 20%,rgba(251,113,133,0.18),transparent 52%),linear-gradient(155deg,rgba(15,23,42,0.92),rgba(136,19,55,0.54));border-color:rgba(251,113,133,0.32)}
+    .trail-phase-block.theme-5{background:radial-gradient(circle at 15% 20%,rgba(45,212,191,0.18),transparent 52%),linear-gradient(155deg,rgba(15,23,42,0.92),rgba(17,94,89,0.58));border-color:rgba(45,212,191,0.32)}
+    .trail-phase-block.theme-6{background:radial-gradient(circle at 85% 15%,rgba(232,121,249,0.18),transparent 52%),linear-gradient(155deg,rgba(15,23,42,0.92),rgba(107,33,168,0.54));border-color:rgba(232,121,249,0.32)}
+    .trail-phase-block.theme-7{background:radial-gradient(circle at 50% 10%,rgba(250,204,21,0.2),transparent 55%),linear-gradient(155deg,rgba(17,24,39,0.94),rgba(120,53,15,0.58));border-color:rgba(250,204,21,0.38)}
+    .trail-phase-banner{display:inline-flex;align-items:center;gap:6px;background:rgba(15,23,42,0.82);border:1px solid rgba(255,255,255,0.16);border-radius:999px;padding:5px 12px;font-size:11.5px;font-weight:850;color:#f8fafc;margin:0 auto 6px}
     @media(max-width:600px){.trail-layout{grid-template-columns:1fr}.owl-mascot-stage{position:static}.owl-mascot-stage .owl-svg{width:96px;height:96px}}
     .phases-drawer{margin-top:14px;border-top:1px solid #26334d;padding-top:10px}
     .phases-drawer summary{cursor:pointer;font-size:12px;font-weight:800;color:#93c5fd;list-style:none;text-align:center}

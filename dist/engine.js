@@ -1191,6 +1191,7 @@
       const tierPool = pool.filter(q => tierFor(q) === tier);
       const tierSubjects = [...new Set(tierPool.map(q => q.subject))]
         .sort((a, b) => (weights[b] || 0) - (weights[a] || 0) || a.localeCompare(b));
+      const queues = new Map();
       for (const subj of tierSubjects) {
         const sPool = tierPool.filter(q => q.subject === subj).sort((a, b) => {
           const hy = (b.highYield ? 1 : 0) - (a.highYield ? 1 : 0);
@@ -1199,10 +1200,23 @@
           if (da !== db) return da - db;
           return a.id.localeCompare(b.id);
         });
-        deck.push(...sPool);
+        const subjChunks = [];
         for (let i = 0; i < sPool.length; i += MISSION_SIZE) {
-          chunks.push({ subject: subj, questions: sPool.slice(i, i + MISSION_SIZE) });
+          subjChunks.push({ subject: subj, questions: sPool.slice(i, i + MISSION_SIZE) });
         }
+        if (subjChunks.length) queues.set(subj, subjChunks);
+      }
+
+      // Interleave subjects so consecutive missions never repeat the same subject when avoidable
+      let lastSubj = chunks.length ? chunks[chunks.length - 1].subject : null;
+      while (queues.size > 0) {
+        const available = [...queues.keys()];
+        let picked = available.find(s => s !== lastSubj) || available[0];
+        const nextChunk = queues.get(picked).shift();
+        if (!queues.get(picked).length) queues.delete(picked);
+        chunks.push(nextChunk);
+        deck.push(...nextChunk.questions);
+        lastSubj = picked;
       }
     }
 
@@ -1217,17 +1231,23 @@
 
     const allMissions = chunks.map((chunk, globalIdx) => {
       const mInPhase = globalIdx % MISSIONS_PER_PHASE;
+      const phaseIdx = Math.floor(globalIdx / MISSIONS_PER_PHASE);
       const isMidChest = mInPhase === 2;
       const isBoss = mInPhase === MISSIONS_PER_PHASE - 1 || globalIdx === totalMissions - 1;
       const status = globalIdx < idx ? 'done' : globalIdx === idx ? 'active' : 'locked';
       const starInfo = productState?.missionStars?.[globalIdx] || null;
+      const topicsList = [...new Set(chunk.questions.map(q => q.topic).filter(Boolean))];
+      const topicsLabel = topicsList.slice(0, 2).join(' · ') + (topicsList.length > 2 ? ` (+${topicsList.length - 2})` : '');
       return {
         globalIdx,
         localIdx: mInPhase,
+        phaseIdx,
+        phaseTitle: names[phaseIdx % names.length],
         subject: chunk.subject,
+        topicsLabel: topicsLabel || chunk.subject,
         title: isBoss ? `Chefão · Missão ${globalIdx + 1}` : `Missão ${globalIdx + 1}`,
         icon: isBoss ? '👑' : missionIcons[mInPhase % missionIcons.length],
-        condLabel: `${chunk.subject} · ${chunk.questions.length}q`,
+        condLabel: topicsLabel || chunk.subject,
         questions: chunk.questions,
         bonusQuestions: chunk.questions.slice(0, 3),
         isMidChest,
