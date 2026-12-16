@@ -585,26 +585,31 @@
       $('#blitzFill').style.width = `${Math.min(100, Math.round((blitzVal / 25) * 100))}%`;
     }
 
-    const offsets = [0, 58, 0, -58, 0];
-    if ($('#trailSvg')) {
-      const pts = phase.missions.map((_, i) => ({ x: 170 + (offsets[i] || 0), y: 46 + i * 116 }));
+    const missions = phase.allMissions || phase.missions || [];
+    const offsets = [0, 54, 0, -54];
+    if ($('#trailSvg') && missions.length) {
+      const pts = missions.map((_, i) => ({ x: 170 + offsets[i % 4], y: 46 + i * 116 }));
+      const totalH = pts[pts.length - 1].y + 84;
+      $('#trailSvg').setAttribute('viewBox', `0 0 340 ${totalH}`);
+      $('#trailSvg').style.height = `${totalH}px`;
       let paths = '';
       for (let i = 0; i < pts.length - 1; i++) {
         const a = pts[i], b = pts[i + 1], midY = (a.y + b.y) / 2;
-        const doneSeg = phase.missions[i].status === 'done';
+        const doneSeg = missions[i].status === 'done';
         paths += `<path d="M ${a.x} ${a.y} C ${a.x} ${midY}, ${b.x} ${midY}, ${b.x} ${b.y}" fill="none" stroke="${doneSeg ? '#34d399' : '#334155'}" stroke-width="6" stroke-linecap="round" ${doneSeg ? '' : 'stroke-dasharray="9 7"'} />`;
       }
       $('#trailSvg').innerHTML = paths;
     }
 
     if ($('#owlSpeech')) {
-      const act = phase.missions.find(x => x.status === 'active');
-      $('#owlSpeech').textContent = act?.isBoss ? 'Hora do Chefão! 👑' : act ? `${act.title} te espera!` : 'Fase dominada! 🌟';
+      const act = missions.find(x => x.status === 'active');
+      $('#owlSpeech').textContent = act?.isBoss ? 'Hora do Chefão! 👑' : act ? `${act.title} te espera!` : 'Trilha dominada! 🌟';
     }
 
-    mapEl.replaceChildren(...phase.missions.map((m, idx) => {
+    mapEl.replaceChildren(...missions.map((m, idx) => {
+      const mod = idx % 4;
       const row = document.createElement('div');
-      row.className = `trail-node-row ${idx === 1 ? 'off-right' : idx === 3 ? 'off-left' : ''}`;
+      row.className = `trail-node-row ${mod === 1 ? 'off-right' : mod === 3 ? 'off-left' : ''}`;
       if (m.status === 'done' && (m.stars > 0 || m.perfect)) {
         const starsEl = document.createElement('span');
         starsEl.className = `duo-stars${m.perfect ? ' is-perfect' : ''}`;
@@ -628,40 +633,11 @@
       row.append(btn, lbl);
       return row;
     }));
-
-    if ($('#phasesGrid')) {
-      const chips = [];
-      for (let p = 1; p <= phase.totalPhases; p++) {
-        const chip = document.createElement('button');
-        chip.type = 'button';
-        const isDone = p < phase.activePhaseNumber;
-        const isNow = p === phase.phaseNumber;
-        const unlocked = p <= phase.activePhaseNumber;
-        chip.className = `phase-chip${isDone ? ' is-done' : isNow ? ' is-now' : ''}`;
-        chip.disabled = !unlocked;
-        chip.innerHTML = `<span>Fase ${p}</span><span>${isDone ? '✓' : unlocked ? '⚡' : '🔒'}</span>`;
-        if (unlocked) {
-          chip.addEventListener('click', () => {
-            viewPhaseIdx = p - 1;
-            renderTrailMap();
-          });
-        }
-        chips.push(chip);
-      }
-      $('#phasesGrid').replaceChildren(...chips);
-    }
   }
 
   function startTrailNode(mission, isBonus = false) {
     if (!bank.length) return toast('Banco ainda carregando.');
-    const ps = pState();
-    let qs = isBonus ? mission.bonusQuestions : mission.questions;
-    if (!isBonus && qs?.length && qs.every(q => (ps.records?.[q.id]?.attempts || 0) > 0)) {
-      const role = $('#role')?.value || manifest?.roles?.[0]?.id || '';
-      const deck = E.buildCampaignDeck ? E.buildCampaignDeck(bank, manifest, role, ps, state) : bank;
-      const unseen = deck.filter(q => !(ps.records?.[q.id]?.attempts > 0));
-      if (unseen.length >= qs.length) qs = unseen.slice(0, qs.length);
-    }
+    const qs = isBonus ? mission.bonusQuestions : mission.questions;
     if (!qs?.length) return toast('Sem questões suficientes para esta missão.');
     queue = qs;
     beginSession(0, isBonus ? 'campaign_bonus' : 'campaign', {
@@ -2428,6 +2404,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-16-meta2lines').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-16-fulltrail').then(r => r.update()).catch(() => {});
   }
 })();

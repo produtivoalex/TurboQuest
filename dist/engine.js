@@ -1122,7 +1122,7 @@
     return state;
   }
 
-  function buildCampaignDeck(bank, manifest, role, productState, fullState) {
+  function buildCampaignDeck(bank, manifest, role) {
     const official = manifest?.roles?.find(r => r.id === role)?.subjects?.map(s => s.name);
     const pool = (bank || []).filter(q => (!role || !q.roles?.length || q.roles.includes(role)) && (!official || official.includes(q.subject)));
     const subjects = [...new Set(pool.map(q => q.subject))];
@@ -1141,13 +1141,17 @@
       return 4;
     }
 
-    return [...pool].sort((a, b) => {
-      const ta = tierFor(a), tb = tierFor(b);
-      if (ta !== tb) return ta - tb;
-      const wa = weights[a.subject] || 1, wb = weights[b.subject] || 1;
-      if (wb !== wa) return wb - wa;
-      return a.id.localeCompare(b.id);
-    });
+    const orderedSubjects = [...subjects].sort((a, b) => (weights[b] || 0) - (weights[a] || 0) || a.localeCompare(b));
+    const result = [];
+    for (const subj of orderedSubjects) {
+      const sPool = pool.filter(q => q.subject === subj).sort((a, b) => {
+        const ta = tierFor(a), tb = tierFor(b);
+        if (ta !== tb) return ta - tb;
+        return a.id.localeCompare(b.id);
+      });
+      result.push(...sPool);
+    }
+    return result;
   }
 
   const GCM_PHASE_NAMES = [
@@ -1159,46 +1163,73 @@
     'Tesouraria', 'Open Finance', 'Mercado de Capitais', 'Banco Central'
   ];
 
-  function getCampaignPhaseState(bank, manifest, role, productState, fullState, viewPhaseIdx = null) {
-    const deck = buildCampaignDeck(bank, manifest, role, productState, fullState);
+  function getCampaignPhaseState(bank, manifest, role, productState, fullState) {
+    const official = manifest?.roles?.find(r => r.id === role)?.subjects?.map(s => s.name);
+    const pool = (bank || []).filter(q => (!role || !q.roles?.length || q.roles.includes(role)) && (!official || official.includes(q.subject)));
+    const subjects = [...new Set(pool.map(q => q.subject))];
+    const weights = examWeights(manifest, role, subjects);
+    const highTopics = new Set((manifest?.boardIntelligence?.highYieldTopics || []).map(t => t.topicId));
+    const avgW = 1 / Math.max(1, subjects.length);
+    function tierFor(q) {
+      const w = weights[q.subject] || avgW;
+      const isHighImp = Boolean(q.highYield || highTopics.has(q.topicId) || w >= avgW * 1.15);
+      const isEasy = q.difficulty === 'easy';
+      const isHard = q.difficulty === 'hard' || q.difficulty === 'very-hard';
+      if (isHighImp && isEasy) return 1;
+      if (isHighImp && !isHard) return 2;
+      if (!isHighImp && !isHard) return 3;
+      return 4;
+    }
+
     const MISSION_SIZE = 5;
     const MISSIONS_PER_PHASE = 5;
-    const totalMissions = Math.max(1, Math.ceil(deck.length / MISSION_SIZE));
+    const diffOrder = { easy: 1, medium: 2, hard: 3, 'very-hard': 4 };
+    const chunks = [];
+    const deck = [];
+
+    for (let tier = 1; tier <= 4; tier++) {
+      const tierPool = pool.filter(q => tierFor(q) === tier);
+      const tierSubjects = [...new Set(tierPool.map(q => q.subject))]
+        .sort((a, b) => (weights[b] || 0) - (weights[a] || 0) || a.localeCompare(b));
+      for (const subj of tierSubjects) {
+        const sPool = tierPool.filter(q => q.subject === subj).sort((a, b) => {
+          const hy = (b.highYield ? 1 : 0) - (a.highYield ? 1 : 0);
+          if (hy !== 0) return hy;
+          const da = diffOrder[a.difficulty] || 2, db = diffOrder[b.difficulty] || 2;
+          if (da !== db) return da - db;
+          return a.id.localeCompare(b.id);
+        });
+        deck.push(...sPool);
+        for (let i = 0; i < sPool.length; i += MISSION_SIZE) {
+          chunks.push({ subject: subj, questions: sPool.slice(i, i + MISSION_SIZE) });
+        }
+      }
+    }
+
+    const totalMissions = Math.max(1, chunks.length);
     const totalPhases = Math.max(1, Math.ceil(totalMissions / MISSIONS_PER_PHASE));
     const idx = Math.min(totalMissions, Math.max(0, Number(productState?.campaignIndex || 0)));
     const activePhaseIdx = Math.min(totalPhases - 1, Math.floor(idx / MISSIONS_PER_PHASE));
-    const currentPhaseIdx = (viewPhaseIdx !== null && viewPhaseIdx >= 0 && viewPhaseIdx <= activePhaseIdx)
-      ? viewPhaseIdx
-      : activePhaseIdx;
-    const phaseStartMission = currentPhaseIdx * MISSIONS_PER_PHASE;
     const bonusSet = new Set(productState?.bonusDone || []);
     const isGcm = String(manifest?.id || '').includes('gcm');
     const names = isGcm ? GCM_PHASE_NAMES : BANK_PHASE_NAMES;
+    const missionIcons = ['🎯', '⚡', '🧭', '🔥', '👑'];
 
-    const missions = [];
-    for (let m = 0; m < MISSIONS_PER_PHASE; m++) {
-      const globalIdx = phaseStartMission + m;
-      if (globalIdx >= totalMissions) break;
-      const startQ = globalIdx * MISSION_SIZE;
-      const slice = deck.slice(startQ, startQ + MISSION_SIZE);
-      const sliceIds = new Set(slice.map(x => x.id));
-      const bonusPool = deck.filter(x => !sliceIds.has(x.id) && !(productState?.records?.[x.id]?.attempts > 0));
-      const bonusSlice = bonusPool.length >= 3
-        ? bonusPool.slice(-3)
-        : deck.filter(x => !sliceIds.has(x.id)).slice(-3);
-      const isMidChest = m === 2;
-      const isBoss = m === MISSIONS_PER_PHASE - 1 || globalIdx === totalMissions - 1;
+    const allMissions = chunks.map((chunk, globalIdx) => {
+      const mInPhase = globalIdx % MISSIONS_PER_PHASE;
+      const isMidChest = mInPhase === 2;
+      const isBoss = mInPhase === MISSIONS_PER_PHASE - 1 || globalIdx === totalMissions - 1;
       const status = globalIdx < idx ? 'done' : globalIdx === idx ? 'active' : 'locked';
-      const missionIcons = ['🎯', '⚡', '🧭', '🔥', '👑'];
       const starInfo = productState?.missionStars?.[globalIdx] || null;
-      missions.push({
+      return {
         globalIdx,
-        localIdx: m,
-        title: isBoss ? `Chefão Fase ${currentPhaseIdx + 1}` : `Missão ${m + 1}`,
-        icon: isBoss ? '👑' : missionIcons[m % missionIcons.length],
-        condLabel: isBoss ? '5 desafios · HP 100' : '5 desafios',
-        questions: slice,
-        bonusQuestions: bonusSlice.length ? bonusSlice : slice.slice(0, 3),
+        localIdx: mInPhase,
+        subject: chunk.subject,
+        title: isBoss ? `Chefão · Missão ${globalIdx + 1}` : `Missão ${globalIdx + 1}`,
+        icon: isBoss ? '👑' : missionIcons[mInPhase % missionIcons.length],
+        condLabel: `${chunk.subject} · ${chunk.questions.length}q`,
+        questions: chunk.questions,
+        bonusQuestions: chunk.questions.slice(0, 3),
         isMidChest,
         isBoss,
         rewardCoins: isBoss ? 100 : isMidChest ? 50 : 25,
@@ -1206,8 +1237,8 @@
         stars: starInfo?.stars || 0,
         perfect: Boolean(starInfo?.perfect),
         bonusDone: bonusSet.has(globalIdx)
-      });
-    }
+      };
+    });
 
     return {
       deck,
@@ -1216,9 +1247,10 @@
       totalPhases,
       completedMissions: idx,
       activePhaseNumber: activePhaseIdx + 1,
-      phaseNumber: currentPhaseIdx + 1,
-      phaseTitle: names[currentPhaseIdx % names.length],
-      missions
+      phaseNumber: activePhaseIdx + 1,
+      phaseTitle: names[activePhaseIdx % names.length],
+      missions: allMissions,
+      allMissions
     };
   }
 
