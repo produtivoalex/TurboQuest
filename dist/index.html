@@ -327,6 +327,16 @@
     .victory-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}
     .victory-stat{background:rgba(15,23,42,0.8);border:1px solid #26334d;border-radius:12px;padding:10px 6px}.victory-stat b{display:block;font-size:18px;color:#fff}.victory-stat small{font-size:10.5px;color:#94a3b8}
 
+    .floating-resume-wrap{position:sticky;top:10px;z-index:20;display:flex;justify-content:flex-end;margin-bottom:8px;pointer-events:none}
+    .floating-resume-wrap[hidden]{display:none}
+    .floating-resume-btn{pointer-events:auto;border:1px solid rgba(96,165,250,0.6);background:linear-gradient(135deg,rgba(37,99,235,0.94),rgba(79,70,229,0.94));color:#fff;border-radius:999px;padding:7px 14px;font-size:12.5px;font-weight:850;box-shadow:0 8px 22px #1d4ed855;backdrop-filter:blur(10px)}
+    .subj-energy-list{display:grid;gap:9px;margin-top:10px}
+    .subj-energy-row{display:grid;gap:4px}
+    .subj-energy-head{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px;color:#e2e8f0}
+    .subj-energy-head span:first-child{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .subj-energy-head b{font-size:11.5px;color:#93c5fd;flex:none}
+    .subj-energy-bar{height:8px;background:#090e1a;border:1px solid #26334d;border-radius:999px;overflow:hidden}
+    .subj-energy-bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#38bdf8,#34d399);box-shadow:0 0 10px rgba(52,211,153,0.45);transition:width .35s ease}
     @media(max-width:820px){.hero-wrap,.library-grid,.mission-grid,.stats,.routine-grid{grid-template-columns:1fr}.game-stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{border-right:0;border-bottom:1px solid var(--line)}.stat:last-child{border-bottom:0}.mock-shell{grid-template-columns:1fr}.mock-nav-card{position:static}.metric-grid{grid-template-columns:repeat(2,1fr)}.shortcut-flow{flex-direction:column}.shortcut-arrow{transform:rotate(90deg);align-self:center}}
     @media(max-width:460px){.shell{padding:12px 12px 96px}.nav{padding:8px 10px}}
   </style>
@@ -409,6 +419,9 @@
   </section>
 
   <section id="study" class="view">
+    <div class="floating-resume-wrap" id="resumePanel" hidden>
+      <button class="floating-resume-btn" id="resume" type="button">⚡ Continuar missão</button>
+    </div>
     <div class="study-head">
       <div><div class="kicker" id="studyKicker">Campanha</div><h2 id="studyTitle">Arena de Missões</h2></div>
       <div class="head-actions">
@@ -480,89 +493,8 @@
       <button class="portal-btn" type="button" data-portal="high_yield"><span>⚖️</span>Peso Máx</button>
     </div>
 
-    <div class="panel resume-panel" id="resumePanel" hidden>
-      <div class="kicker">⏯️ Missão em andamento</div>
-      <h3 id="resumeTitle">Continue de onde parou</h3>
-      <p id="resumeDescription"></p>
-      <div class="filter-actions"><button class="blue" id="resume" type="button">⚡ Continuar agora →</button><button class="outline" id="endPaused" type="button">Encerrar</button></div>
-    </div>
-
     <div class="summary" id="sessionSummary" hidden></div>
-
-    <details class="study-drawer" id="manualPlayDrawer">
-      <summary>⚙️ Modo Livre, Simulado Oficial &amp; Flashcards</summary>
-      <div class="panel" style="margin-top:10px">
-        <div class="field" id="roleField"><label for="role">CARGO</label><select id="role"></select></div>
-        <div class="field"><label for="mode">⚡ MODO DE JOGO</label><select id="mode"><option value="count10">⚡ Sprint rápido (10 questões)</option><option value="count20">🔥 Missão padrão (20 questões)</option><option value="survival">❤️ Sobrevivência (3 Vidas)</option><option value="guided">🚀 Rota Guiada (Fácil → Média)</option><option value="custom">🎛️ Personalizado (1 a 100)</option><option value="time15">⏱️ Desafio 15 minutos</option><option value="time30">⏱️ Desafio 30 minutos</option></select></div>
-        <div class="field" id="customCountField" hidden><label for="customCount">QUANTAS QUESTÕES?</label><input id="customCount" type="number" min="1" max="100" value="30" inputmode="numeric"></div>
-        <div class="filter-actions">
-          <button class="blue" id="begin" type="button">⚡ Jogar agora →</button>
-          <button class="darkbtn" id="startMock" type="button">🏆 Simulado oficial (60q · 4h)</button>
-          <button class="outline" id="openFlashcardsBtn" type="button">🃏 Flashcards 1 min</button>
-          <button class="toggle-chip" id="noTimerToggle" type="button">⏳ Sem cronômetro</button>
-        </div>
-      </div>
-    </details>
-
-    <div class="customize" id="customize" hidden>
-      <div class="filters">
-        <div class="field"><label for="subject">DISCIPLINA</label><select id="subject"><option value="">Todas</option></select></div>
-        <div class="field"><label for="topic">TÓPICO</label><select id="topic"><option value="">Todos</option></select></div>
-        <div class="field"><label for="difficulty">NÍVEL</label><select id="difficulty"><option value="">Todos</option><option value="easy">Fácil</option><option value="medium">Média</option><option value="hard">Difícil</option><option value="very-hard">Muito difícil</option></select></div>
-        <div class="field"><label for="strategicFocus">STATUS &amp; FOCO</label><select id="strategicFocus"><option value="">Todas</option><option value="unseen">🆕 Só inéditas</option><option value="wrong">❌ Só erradas</option><option value="favorites">⭐ Só favoritas</option><option value="high_yield">🎯 O que mais cai</option><option value="traps">💣 Só pegadinhas</option></select></div>
-      </div>
-      <div class="filter-actions"><button class="blue" id="apply" type="button">Aplicar</button><button class="outline" id="clear" type="button">Limpar</button></div>
-    </div>
-
-    <details class="study-drawer" id="studyMoreDrawer">
-      <summary>🎛️ Raio-X, Estratégia &amp; Revisão</summary>
-      <div class="panel" id="multiBankPanel" hidden>
-        <div class="kicker">🏦 Desempenho Separado por Concurso</div>
-        <h3>Comparativo BNB × Banco do Brasil × Caixa</h3>
-        <p class="quiet">Toque em qualquer banco para trocar pesos, Raio-X e simulado na hora. O núcleo comum vale nos 3!</p>
-        <div id="multiBankGrid" class="bank-compare-grid"></div>
-      </div>
-
-      <div class="panel radar-panel" id="radarPanel" hidden>
-        <div class="kicker" id="radarKicker">🎯 Vantagem Desleal</div>
-        <h3 id="radarTitle">Onde cada acerto vale mais pontos</h3>
-        <p id="radarSummary" class="quiet"></p>
-        <div id="radarTopics" class="layer-list"></div>
-        <div class="filter-actions">
-          <button class="blue" id="trainHighYield" type="button">🎯 Treinar o que mais cai →</button>
-          <button class="outline" id="trainTraps" type="button">💣 Caçar pegadinhas ↗</button>
-        </div>
-      </div>
-
-      <div class="panel bridge-panel" id="bridgePanel" hidden>
-        <div class="kicker">🌉 Bônus do Pré-Edital</div>
-        <h3 id="bridgeTitle">Seu histórico do Pré-Edital foi aproveitado</h3>
-        <p id="bridgeSummary" class="quiet"></p>
-        <div id="bridgeDetails" class="layer-list"></div>
-      </div>
-
-      <div class="panel" id="preEditalPanel" hidden>
-        <div class="kicker">🛡️ Evolução em 3 Camadas</div>
-        <h3>Sua rotina e domínio</h3>
-        <p class="quiet">Até 30% revisões de longo prazo; 70% avanço na camada prioritária.</p>
-        <div class="routine-grid">
-          <div class="field"><label for="routineMinutes">TEMPO / DIA</label><select id="routineMinutes"><option value="30">30 min (10q)</option><option value="60">1 hora (20q)</option><option value="90">1h30 (30q)</option><option value="120">2 horas (40q)</option></select></div>
-          <div class="field"><label for="routineDays">DIAS / SEMANA</label><select id="routineDays"><option value="3">3 dias</option><option value="4">4 dias</option><option value="5">5 dias</option><option value="6">6 dias</option><option value="7">7 dias</option></select></div>
-        </div>
-        <div class="layer-list" id="layerProgressList"></div>
-      </div>
-
-      <div class="panel review-panel">
-        <div class="kicker">🔄 Recuperação de XP</div>
-        <h3>Caderno de Erros &amp; Dúvidas</h3>
-        <p id="reviewCount">Seus erros e dúvidas ficam aqui para virar acertos.</p>
-        <div class="review-controls">
-          <select id="reviewKind" aria-label="Tipo de revisão"><option value="all">Erros e dúvidas</option><option value="wrong">Só erros</option><option value="hard">Só dúvidas</option></select>
-          <select id="reviewAmount" aria-label="Quantidade para revisar"><option value="10">Até 10</option><option value="20">Até 20</option><option value="1000">Todas</option></select>
-          <button class="outline" id="reviewNow" type="button">🔄 Revisar agora ↗</button>
-        </div>
-      </div>
-    </details>
+    <select id="role" hidden></select>
   </section>
 
   <section id="theoryHub" class="view dashboard">
@@ -584,6 +516,10 @@
       <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
         <span id="counter"></span>
         <span class="lives-pill" id="livesPill">❤️❤️❤️</span>
+        <div class="q-emoji-tools">
+          <button class="q-emoji-btn" id="hintEmojiBtn" type="button" title="Dica" aria-label="Dica">💡</button>
+          <button class="q-emoji-btn" id="fiftyEmojiBtn" type="button" title="Eliminar 2 alternativas (50/50)" aria-label="50/50">✂️</button>
+        </div>
         <span class="combo-pill" id="comboBadge" hidden>🔥 COMBO 2x</span>
       </div>
       <div class="clocks"><span class="clock-label">⏱️</span><span id="questionClock">00:00</span><span id="sessionClock" hidden></span></div>
@@ -596,10 +532,6 @@
     <div class="quiz-card">
       <div class="question-meta q-meta-compact">
         <span class="tag q-meta-line" id="qMetaLine"></span>
-        <div class="q-emoji-tools">
-          <button class="q-emoji-btn" id="hintEmojiBtn" type="button" title="Dica" aria-label="Dica">💡</button>
-          <button class="q-emoji-btn" id="fiftyEmojiBtn" type="button" title="Eliminar 2 alternativas (50/50)" aria-label="50/50">✂️</button>
-        </div>
       </div>
       <div class="theory-card" id="inlineTheoryCard" hidden></div>
       <h2 id="statement"></h2>
@@ -676,9 +608,7 @@
       <div class="meter" style="margin-top:8px"><i id="leagueBar"></i></div>
       <div class="league-board" id="leagueBoard"></div>
     </div>
-    <h3 class="section-title">⏳ Provas</h3>
-    <div class="countdown-grid" id="progressCountdowns"></div>
-    <h3 class="section-title">📚 Restantes</h3>
+    <h3 class="section-title">📚 Matérias por Concurso</h3>
     <div class="subject-list" id="progressRemaining"></div>
 
     <details class="study-drawer" id="profileDetailsDrawer">

@@ -439,13 +439,15 @@
     $('#studyKicker').textContent = manifest.mode === 'pre_edital' ? 'Modo Pré-Edital · Base + Retenção' : `${manifest.exam.board} · Prova ${manifest.exam.examDate || ''}`;
     $('#studyTitle').textContent = manifest.title;
 
-    $('#role').replaceChildren(...manifest.roles.map(r => new Option(r.name, r.id)));
-    $('#role').value = ps.role || manifest.roles[0]?.id || '';
-    $('#roleField').hidden = manifest.roles.length <= 1;
+    if ($('#role')) {
+      $('#role').replaceChildren(...manifest.roles.map(r => new Option(r.name, r.id)));
+      $('#role').value = ps.role || manifest.roles[0]?.id || '';
+    }
+    if ($('#roleField')) $('#roleField').hidden = manifest.roles.length <= 1;
 
     const isPre = manifest.mode === 'pre_edital';
-    $('#preEditalPanel').hidden = !isPre;
-    if (isPre) {
+    if ($('#preEditalPanel')) $('#preEditalPanel').hidden = !isPre;
+    if (isPre && $('#preEditalPanel')) {
       $('#routineMinutes').value = String(ps.routine?.minutesPerDay || 60);
       $('#routineDays').value = String(ps.routine?.daysPerWeek || 5);
       const layers = E.layerSummary(bank, ps, state, manifest);
@@ -476,8 +478,8 @@
     const entry = catalog?.products?.find(p => p.id === activeProductId);
     const hasCanonical = Object.keys(state.canonical || {}).length > 0;
     const showBridge = !isPre && entry?.preEditalSource && hasCanonical;
-    $('#bridgePanel').hidden = !showBridge;
-    if (showBridge) {
+    if ($('#bridgePanel')) $('#bridgePanel').hidden = !showBridge;
+    if (showBridge && $('#bridgePanel')) {
       const bridge = E.computePostEditalBridge(state, manifest, taxonomy, bank, ps.role);
       $('#bridgeTitle').textContent = `Prontidão aproveitada do Pré-Edital: ${bridge.readinessPct}% da prova ponderada`;
       $('#bridgeSummary').textContent = `${bridge.dominated.length} tópicos já consolidados · ${bridge.inProgress.length} em construção · ${bridge.newLocal.length} tópicos inéditos/locais do edital (como Regionais de Parnaíba e Legislação Municipal).`;
@@ -518,8 +520,8 @@
     }
 
     const hasRadar = Boolean(radar.topTopics?.length && (radar.scoringLeverage || radar.researchSummary));
-    $('#radarPanel').hidden = !hasRadar;
-    if (hasRadar) {
+    if ($('#radarPanel')) $('#radarPanel').hidden = !hasRadar;
+    if (hasRadar && $('#radarPanel')) {
       $('#radarKicker').textContent = `Raio-X ${radar.boardName} · Vantagem Estratégica`;
       $('#radarTitle').textContent = `${radar.counts.highYield} questões de alta incidência · ${radar.counts.traps} pegadinhas`;
       $('#radarSummary').textContent = radar.scoringLeverage || radar.researchSummary;
@@ -534,7 +536,7 @@
       $('#trainTraps').disabled = radar.counts.traps === 0;
     }
 
-    $('#startMock').textContent = `🏆 Simulado oficial (${manifest.exam.totalQuestions}q · ${manifest.exam.durationHours}h)`;
+    if ($('#startMock')) $('#startMock').textContent = `🏆 Simulado oficial (${manifest.exam.totalQuestions}q · ${manifest.exam.durationHours}h)`;
     if ($('#examCountdown')) {
       if (manifest.exam.examDate) {
         const daysLeft = Math.max(0, Math.ceil((new Date(`${manifest.exam.examDate}T08:00:00`).getTime() - Date.now()) / 86400000));
@@ -691,18 +693,20 @@
   }
 
   function renderReviewCount() {
+    if (!$('#reviewCount')) return;
     const ps = pState();
-    const role = $('#role').value;
+    const role = $('#role')?.value || manifest?.roles?.[0]?.id || '';
     const errors = E.reviewQueue(bank, ps, role, 'wrong', Infinity).length;
     const doubts = E.reviewQueue(bank, ps, role, 'hard', Infinity).length;
     $('#reviewCount').textContent = errors || doubts
       ? `${errors} ${errors === 1 ? 'erro' : 'erros'} · ${doubts} ${doubts === 1 ? 'dúvida' : 'dúvidas'} disponíveis para revisão voluntária.`
       : 'Quando você errar ou marcar dúvida, a questão aparecerá aqui para revisão imediata ou espaçada.';
-    $('#reviewNow').disabled = !E.reviewQueue(bank, ps, role, $('#reviewKind').value, 1).length;
+    if ($('#reviewNow') && $('#reviewKind')) $('#reviewNow').disabled = !E.reviewQueue(bank, ps, role, $('#reviewKind').value, 1).length;
   }
 
   function renderSubjects() {
-    const role = $('#role').value, previous = $('#subject').value;
+    if (!$('#subject')) return;
+    const role = $('#role')?.value || '', previous = $('#subject').value;
     const official = manifest?.roles?.find(item => item.id === role)?.subjects.map(item => item.name);
     const subjects = [...new Set(bank.filter(q => (!role || !q.roles?.length || q.roles.includes(role)) && (!official || official.includes(q.subject))).map(q => q.subject))].sort();
     $('#subject').replaceChildren(new Option('Todas as disciplinas', ''), ...subjects.map(s => new Option(s, s)));
@@ -711,7 +715,8 @@
   }
 
   function renderTopics() {
-    const role = $('#role').value, subject = $('#subject').value, previous = $('#topic').value;
+    if (!$('#topic') || !$('#subject')) return;
+    const role = $('#role')?.value || '', subject = $('#subject').value, previous = $('#topic').value;
     const official = manifest?.roles?.find(item => item.id === role)?.subjects.map(item => item.name);
     const topics = [...new Set(bank.filter(q => (!role || !q.roles?.length || q.roles.includes(role)) && (!official || official.includes(q.subject)) && (!subject || q.subject === subject)).map(q => q.topic))].sort();
     $('#topic').replaceChildren(new Option('Todos os tópicos', ''), ...topics.map(t => new Option(t, t)));
@@ -742,12 +747,7 @@
 
   function renderResume() {
     const saved = pState().activeSession;
-    $('#resumePanel').hidden = !saved || !!session;
-    if (!saved || session) return;
-    const completed = saved.result?.done || 0;
-    const total = saved.queueIds?.length || 0;
-    $('#resumeTitle').textContent = completed ? `${completed} respondidas. Sessão aguardando.` : 'Sessão pausada aguardando.';
-    $('#resumeDescription').textContent = `Questão ${Math.min(saved.at + 1, total)} de ${total} · ${E.formatClock(saved.sessionMs || 0)} de estudo.`;
+    if ($('#resumePanel')) $('#resumePanel').hidden = !saved || !!session;
   }
 
   function renderTheoryCardContent(topicMeta) {
@@ -1724,27 +1724,6 @@
     const uniqueSolved = bank.filter(q => ps.records?.[q.id]?.attempts > 0).length;
     if ($('#profileRemainingTotal')) $('#profileRemainingTotal').textContent = `${Math.max(0, bank.length - uniqueSolved)} de ${bank.length}`;
 
-    if ($('#progressCountdowns') && catalog?.products) {
-      const countdownCards = [];
-      for (const entry of catalog.products) {
-        const bundle = await loadProductBundle(entry).catch(() => null);
-        const m = bundle?.manifest;
-        if (!m) continue;
-        const row = document.createElement('details');
-        row.className = 'countdown-tile';
-        const ico = entry.id.includes('bancarias') ? '🏦' : '🚨';
-        if (m.exam?.examDate) {
-          const daysLeft = Math.max(0, Math.ceil((new Date(`${m.exam.examDate}T08:00:00`).getTime() - Date.now()) / 86400000));
-          const dtBr = new Date(`${m.exam.examDate}T08:00:00`).toLocaleDateString('pt-BR');
-          row.innerHTML = `<summary><b>${ico} ${m.title}</b><span class="countdown-badge">${daysLeft > 0 ? `⏳ ${daysLeft}d` : '🔥 Hoje!'}</span></summary><small class="expand-sub">Prova: ${dtBr} · Banca ${m.exam.board}</small>`;
-        } else {
-          row.innerHTML = `<summary><b>${ico} ${m.title}</b><span class="tag">Pré-Edital</span></summary><small class="expand-sub">${m.exam?.board || 'Pré-Edital'} · Foco contínuo</small>`;
-        }
-        countdownCards.push(row);
-      }
-      $('#progressCountdowns').replaceChildren(...countdownCards);
-    }
-
     if ($('#progressRemaining') && catalog?.products) {
       const remCards = [];
       for (const entry of catalog.products) {
@@ -1753,7 +1732,6 @@
         const eps = E.getProductState(state, entry.id);
         const totalQ = bundle.bank.length;
         const doneQ = bundle.bank.filter(q => eps.records?.[q.id]?.attempts > 0).length;
-        const leftQ = Math.max(0, totalQ - doneQ);
         const pct = totalQ ? Math.round((doneQ / totalQ) * 100) : 0;
 
         const subjectsMap = new Map();
@@ -1763,13 +1741,15 @@
           if (eps.records?.[q.id]?.attempts > 0) s.done++;
           subjectsMap.set(q.subject, s);
         }
-        const subLines = [...subjectsMap.entries()].map(([name, info]) =>
-          `${name}: faltam <b>${info.total - info.done}</b>/${info.total}`
-        ).join(' · ');
+        const subRowsHtml = [...subjectsMap.entries()].map(([name, info]) => {
+          const spct = info.total ? Math.round((info.done / info.total) * 100) : 0;
+          return `<div class="subj-energy-row"><div class="subj-energy-head"><span>${name}</span><b>${info.done}/${info.total}</b></div><div class="subj-energy-bar"><i style="width:${spct}%"></i></div></div>`;
+        }).join('');
 
         const card = document.createElement('details');
         card.className = 'subject-row progress-expand';
-        card.innerHTML = `<summary><div class="layer-head"><strong>${entry.title}</strong><span class="tag">${doneQ}/${totalQ} · faltam ${leftQ}</span></div><div class="meter"><i style="width:${pct}%"></i></div></summary><small class="expand-sub">${subLines}</small>`;
+        card.open = true;
+        card.innerHTML = `<summary><div class="layer-head"><strong>${entry.title}</strong><span class="tag">${doneQ}/${totalQ} · ${pct}%</span></div><div class="meter"><i style="width:${pct}%"></i></div></summary><div class="subj-energy-list">${subRowsHtml}</div>`;
         remCards.push(card);
       }
       $('#progressRemaining').replaceChildren(...remCards);
@@ -2098,32 +2078,32 @@
     syncWithFourDigitPin(pin);
   });
 
-  $('#routineMinutes').addEventListener('change', () => { pState().routine.minutesPerDay = Number($('#routineMinutes').value); save(); renderStats(); });
-  $('#routineDays').addEventListener('change', () => { pState().routine.daysPerWeek = Number($('#routineDays').value); save(); });
+  if ($('#routineMinutes')) $('#routineMinutes').addEventListener('change', () => { pState().routine.minutesPerDay = Number($('#routineMinutes').value); save(); renderStats(); });
+  if ($('#routineDays')) $('#routineDays').addEventListener('change', () => { pState().routine.daysPerWeek = Number($('#routineDays').value); save(); });
 
-  $('#toggleFilters').addEventListener('click', () => { $('#customize').hidden = !$('#customize').hidden; });
-  $('#role').addEventListener('change', () => { pState().role = $('#role').value; save(); renderStudyHub(); renderReviewCount(); });
-  $('#subject').addEventListener('change', renderTopics);
-  $('#mode').addEventListener('change', () => { $('#customCountField').hidden = $('#mode').value !== 'custom'; });
-  $('#clear').addEventListener('click', () => { $('#subject').value = ''; renderTopics(); $('#topic').value = ''; $('#difficulty').value = ''; if ($('#strategicFocus')) $('#strategicFocus').value = ''; });
-  $('#apply').addEventListener('click', () => { $('#customize').hidden = true; toast('Filtros aplicados.'); });
-  $('#trainHighYield').addEventListener('click', () => {
-    $('#subject').value = ''; renderTopics(); $('#topic').value = ''; $('#difficulty').value = '';
+  if ($('#toggleFilters')) $('#toggleFilters').addEventListener('click', () => { if ($('#customize')) $('#customize').hidden = !$('#customize').hidden; });
+  if ($('#role')) $('#role').addEventListener('change', () => { pState().role = $('#role').value; save(); renderStudyHub(); renderReviewCount(); });
+  if ($('#subject')) $('#subject').addEventListener('change', renderTopics);
+  if ($('#mode')) $('#mode').addEventListener('change', () => { if ($('#customCountField')) $('#customCountField').hidden = $('#mode').value !== 'custom'; });
+  if ($('#clear')) $('#clear').addEventListener('click', () => { if ($('#subject')) $('#subject').value = ''; renderTopics(); if ($('#topic')) $('#topic').value = ''; if ($('#difficulty')) $('#difficulty').value = ''; if ($('#strategicFocus')) $('#strategicFocus').value = ''; });
+  if ($('#apply')) $('#apply').addEventListener('click', () => { if ($('#customize')) $('#customize').hidden = true; toast('Filtros aplicados.'); });
+  if ($('#trainHighYield')) $('#trainHighYield').addEventListener('click', () => {
+    if ($('#subject')) $('#subject').value = ''; renderTopics(); if ($('#topic')) $('#topic').value = ''; if ($('#difficulty')) $('#difficulty').value = '';
     if ($('#strategicFocus')) $('#strategicFocus').value = 'high_yield';
     start();
   });
-  $('#trainTraps').addEventListener('click', () => {
-    $('#subject').value = ''; renderTopics(); $('#topic').value = ''; $('#difficulty').value = '';
+  if ($('#trainTraps')) $('#trainTraps').addEventListener('click', () => {
+    if ($('#subject')) $('#subject').value = ''; renderTopics(); if ($('#topic')) $('#topic').value = ''; if ($('#difficulty')) $('#difficulty').value = '';
     if ($('#strategicFocus')) $('#strategicFocus').value = 'traps';
     start();
   });
 
-  $('#begin').addEventListener('click', start);
-  $('#startMock').addEventListener('click', startOfficialMock);
-  $('#reviewNow').addEventListener('click', startReview);
-  $('#reviewKind').addEventListener('change', renderReviewCount);
-  $('#resume').addEventListener('click', resume);
-  $('#endPaused').addEventListener('click', () => { resume(); if (session) finish(); });
+  if ($('#begin')) $('#begin').addEventListener('click', start);
+  if ($('#startMock')) $('#startMock').addEventListener('click', startOfficialMock);
+  if ($('#reviewNow')) $('#reviewNow').addEventListener('click', startReview);
+  if ($('#reviewKind')) $('#reviewKind').addEventListener('change', renderReviewCount);
+  if ($('#resume')) $('#resume').addEventListener('click', resume);
+  if ($('#endPaused')) $('#endPaused').addEventListener('click', () => { resume(); if (session) finish(); });
   if ($('#quit')) $('#quit').addEventListener('click', pause);
   if ($('#next')) $('#next').addEventListener('click', next);
   if ($('#easy')) $('#easy').addEventListener('click', () => setConfidence('easy'));
@@ -2448,6 +2428,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-16-quizux').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-16-studyprogress').then(r => r.update()).catch(() => {});
   }
 })();
