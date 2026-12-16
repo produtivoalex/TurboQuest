@@ -123,11 +123,16 @@
     nav.querySelectorAll('.bnav-btn').forEach(btn => btn.classList.toggle('is-active', btn.id === activeTab));
   }
 
-  function show(id) {
+  function show(id, fromPopstate = false) {
+    const prev = document.querySelector('.view.active')?.id || 'home';
     document.querySelectorAll('.view').forEach(el => el.classList.remove('active'));
     $(`#${id}`).classList.add('active');
+    document.body.classList.toggle('in-quiz', id === 'quiz');
     syncBgScene(id);
     syncBottomNav(id);
+    if (!fromPopstate && id !== prev && id !== 'home') {
+      try { history.pushState({ tqView: id }, ''); } catch {}
+    }
     scrollTo(0, 0);
   }
 
@@ -661,7 +666,7 @@
       campaignMission: mission,
       isBonus,
       bossHp: (!isBonus && mission.isBoss) ? 100 : undefined,
-      lives: (!isBonus && mission.isBoss) ? 3 : 0
+      lives: 3
     });
   }
 
@@ -817,15 +822,15 @@
     $('#sessionClock').hidden = false;
     $('#sessionClock').className = `tag ${remaining <= budget * 0.2 ? 'warn' : ''}`;
     $('#sessionClock').textContent = `⏳ Prova: ${E.formatClock(remaining)}`;
-    if ((session.minutes || remaining <= 0) && remaining <= 0) finish();
+    if ((session.minutes || remaining <= 0) && remaining <= 0) finish(true);
   }
 
   function tick() {
-    if (!session || document.hidden || frozenQ) { lastTick = performance.now(); return; }
+    if (!session || document.hidden || frozenQ || answered) { lastTick = performance.now(); return; }
     const now = performance.now(), delta = Math.max(0, now - lastTick); lastTick = now;
     sessionMs += delta;
     pState().totalStudyMs += delta;
-    if (!answered) questionMs += delta;
+    questionMs += delta;
     if (Math.floor(sessionMs / 15000) !== Math.floor((sessionMs - delta) / 15000)) persistSession();
     $('#questionClock').textContent = E.formatClock(questionMs);
     renderSessionCountdown();
@@ -833,14 +838,12 @@
 
   function renderPowerupBar() {
     const pups = state.powerups || {};
-    if ($('#pupFiftyN')) $('#pupFiftyN').textContent = pups.fifty || 0;
-    if ($('#pupFreezeN')) $('#pupFreezeN').textContent = pups.freeze || 0;
-    if ($('#pupHintN')) $('#pupHintN').textContent = pups.hintFree || 0;
-    if ($('#pupHeartN')) $('#pupHeartN').textContent = pups.heart || 0;
-    if ($('#pupFifty')) $('#pupFifty').disabled = answered || !(pups.fifty > 0);
-    if ($('#pupFreeze')) $('#pupFreeze').disabled = answered || frozenQ || !(pups.freeze > 0);
-    if ($('#pupHint')) $('#pupHint').disabled = answered || !(pups.hintFree > 0);
-    if ($('#pupHeart')) $('#pupHeart').disabled = !(session?.lives > 0) || !(pups.heart > 0) || (session.livesLeft >= session.lives);
+    if ($('#fiftyEmojiBtn')) $('#fiftyEmojiBtn').disabled = answered || !(pups.fifty > 0);
+    if ($('#hintEmojiBtn')) {
+      const q = queue[at];
+      const tMeta = q ? taxonomy?.questionTopics?.find(t => t.id === q.topicId || t.canonicalTopicId === q.canonicalTopicId) : null;
+      $('#hintEmojiBtn').disabled = answered || (!tMeta && !q?.shortcut?.text);
+    }
   }
 
   function renderBossBar() {
@@ -866,63 +869,22 @@
     renderBossBar();
     renderPowerupBar();
     if ($('#livesPill')) {
-      if (session?.lives > 0) {
-        $('#livesPill').hidden = false;
-        $('#livesPill').textContent = '❤️'.repeat(Math.max(0, session.livesLeft ?? session.lives)) || '💔';
-      } else {
-        $('#livesPill').hidden = true;
-      }
-    }
-    if ($('#favBtn')) {
-      const isFav = Boolean(state.favorites?.[q.id]);
-      $('#favBtn').textContent = isFav ? '⭐' : '☆';
-      $('#favBtn').classList.toggle('is-fav', isFav);
-    }
-    if ($('#noteBox')) {
-      $('#noteBox').hidden = true;
-      if ($('#noteInput')) $('#noteInput').value = state.notes?.[q.id] || '';
-      if ($('#noteBtn')) $('#noteBtn').classList.toggle('is-fav', Boolean(state.notes?.[q.id]));
+      const livesCount = session?.lives > 0 ? Math.max(0, session.livesLeft ?? session.lives) : 3;
+      $('#livesPill').hidden = false;
+      $('#livesPill').textContent = '❤️'.repeat(livesCount);
     }
     $('#questionClock').textContent = E.formatClock(questionMs);
     $('#counter').textContent = session.minutes ? `Questão ${at + 1}` : `${at + 1} / ${queue.length}`;
     $('#progress').style.width = session.minutes ? `${Math.min(100, (sessionMs / (session.minutes * 60000)) * 100)}%` : `${(at / queue.length) * 100}%`;
-    $('#qsubject').textContent = q.subject;
-    $('#qtopic').textContent = q.topic;
-    if ($('#quizStageImg')) {
-      const isPhb = activeProductId === 'gcm-parnaiba-2026';
-      $('#quizStageImg').src = isPhb ? '/assets/bg-gcm-parnaiba.jpg' : '/assets/bg-arcade-hub.jpg';
-      $('#quizStageTitle').textContent = isPhb
-        ? '🚨 Missão GCM Parnaíba · IGEDUC'
-        : `🏦 Arena Bancária · ${manifest?.roles?.find(r => r.id === pState().role)?.shortName || 'Cesgranrio'}`;
-      $('#quizStageSub').textContent = `${q.subject} · Acerte em sequência para multiplicar seu XP`;
-    }
-    if ($('#qcoverage')) {
-      const covLabels = {
-        common: '🟢 Cai nos 3 Bancos',
-        bnb: '🟠 Exclusivo BNB',
-        cef: '🔵 Exclusivo Caixa',
-        bb: '🟡 Foco BB',
-        bb_cef: '🟣 BB + Caixa'
-      };
-      if (q.coverageTag && covLabels[q.coverageTag]) {
-        $('#qcoverage').hidden = false;
-        $('#qcoverage').className = `tag ${q.coverageTag}`;
-        $('#qcoverage').textContent = covLabels[q.coverageTag];
-      } else {
-        $('#qcoverage').hidden = true;
-      }
-    }
+    if ($('#qMetaLine')) $('#qMetaLine').textContent = `${q.subject} · ${q.topic}`;
     $('#inlineTheoryCard').hidden = true;
     const tMeta = taxonomy?.questionTopics?.find(t => t.id === q.topicId || t.canonicalTopicId === q.canonicalTopicId);
-    $('#inlineTheoryCard').innerHTML = renderTheoryCardContent(tMeta);
-    $('#toggleTopicTheory').hidden = !tMeta;
+    $('#inlineTheoryCard').innerHTML = tMeta
+      ? renderTheoryCardContent(tMeta)
+      : (q.shortcut?.text ? `<h4>💡 Dica rápida</h4><p>${formatBoardHtml(q.shortcut.text, false)}</p>` : '');
 
     $('#statement').innerHTML = formatBoardHtml(q.statement, true);
     $('#explain').replaceChildren();
-    $('#confidence').hidden = true;
-    $('#errorCauseBox').hidden = true;
-    document.querySelectorAll('#errorCauseBox button').forEach(b => b.classList.remove('active'));
-    $('#next').disabled = true;
 
     $('#answers').replaceChildren(...q.options.map((option, index) => {
       const button = document.createElement('button');
@@ -944,11 +906,12 @@
       void quizCard.offsetWidth;
       quizCard.classList.add('slide-next');
       applyTurboCardClass(sessionResult.combo || 0);
+      requestAnimationFrame(() => quizCard.scrollIntoView({ block: 'center', behavior: 'smooth' }));
     }
     lastTick = performance.now();
   }
 
-  function renderFeedback(index, restored = false) {
+  function renderFeedback(index) {
     const q = queue[at], ok = index === q.answer;
     answered = true;
     selectedAnswer = index;
@@ -964,99 +927,36 @@
 
     const head = document.createElement('div');
     head.className = 'learning-head';
-    head.innerHTML = `<span class="learning-icon" aria-hidden="true">${ok ? '✓' : '↗'}</span><div><b>${ok ? 'Acertou!' : 'Atenção à regra'}</b><small>${shortcut.type}</small></div>`;
+    head.innerHTML = `<span class="learning-icon" aria-hidden="true">${ok ? '✓' : '✕'}</span><div><b>${ok ? 'Boa! Você acertou!' : 'Ops! Veja por quê:'}</b></div>`;
     learning.append(head);
 
-    const quick = document.createElement('p');
-    quick.className = 'learning-quick';
-    quick.innerHTML = formatBoardHtml(shortcut.text, false);
-    learning.append(quick);
+    const simpleExp = document.createElement('p');
+    simpleExp.className = 'learning-quick';
+    simpleExp.style.fontWeight = '500';
+    simpleExp.style.fontSize = '14.5px';
+    const rawExp = q.explanation || shortcut.text || '';
+    simpleExp.innerHTML = formatBoardHtml(rawExp, false);
+    learning.append(simpleExp);
 
-    const drawer = document.createElement('details');
-    drawer.className = 'explain-drawer';
-    const dSum = document.createElement('summary');
-    dSum.textContent = '📖 Ver explicação completa';
-    drawer.append(dSum);
-
-    if (Array.isArray(q.stepByStep) && q.stepByStep.length) {
-      const guide = document.createElement('div');
-      guide.className = 'beginner-guide';
-      const title = document.createElement('b');
-      title.className = 'beginner-title';
-      title.textContent = 'Entenda do zero · passo a passo';
-      const ol = document.createElement('ol');
-      q.stepByStep.forEach(s => { const li = document.createElement('li'); li.innerHTML = formatBoardHtml(s, false); ol.append(li); });
-      guide.append(title, ol);
-      drawer.append(guide);
+    if (shortcut.text && !rawExp.includes(shortcut.text.slice(0, 24))) {
+      const tipNote = document.createElement('p');
+      tipNote.className = 'answer-explanation';
+      tipNote.style.fontSize = '13px';
+      tipNote.innerHTML = `💡 <b>Resumo fácil:</b> ${formatBoardHtml(shortcut.text, false)}`;
+      learning.append(tipNote);
     }
 
-    const exp = document.createElement('p');
-    exp.className = 'answer-explanation';
-    exp.innerHTML = formatBoardHtml(q.explanation, false);
-    drawer.append(exp);
-
-    if (Array.isArray(q.whyWrong) && q.whyWrong.length) {
-      const details = document.createElement('details');
-      details.className = 'whywrong-box';
-      const sum = document.createElement('summary');
-      sum.textContent = 'Análise alternativa por alternativa (A–E)';
-      const ul = document.createElement('ul');
-      ul.className = 'whywrong-list';
-      q.whyWrong.forEach((txt, i) => {
-        const li = document.createElement('li');
-        li.className = `whywrong-item${i === q.answer ? ' is-right' : ''}`;
-        li.innerHTML = `${String.fromCharCode(65 + i)}) ${formatBoardHtml(txt, false)}`;
-        ul.append(li);
-      });
-      details.append(sum, ul);
-      drawer.append(details);
-    }
-
-    const tip = document.createElement('div');
-    tip.className = 'shortcut-block';
-    const tipHead = document.createElement('div');
-    tipHead.className = 'shortcut-head';
-    tipHead.innerHTML = `<b>Atalho de prova</b><span class="shortcut-badge">${shortcut.type}</span>`;
-    tip.append(tipHead);
-    if (Array.isArray(shortcut.flow) && shortcut.flow.length) {
-      const flow = document.createElement('div');
-      flow.className = 'shortcut-flow';
-      shortcut.flow.forEach((stepTxt, idx) => {
-        const step = document.createElement('span');
-        step.className = 'shortcut-step';
-        step.innerHTML = `<small>${String(idx + 1).padStart(2, '0')} · ${idx === 0 ? 'RECONHEÇA' : idx === shortcut.flow.length - 1 ? 'RESPOSTA' : 'APLIQUE'}</small><span>${stepTxt}</span>`;
-        flow.append(step);
-        if (idx < shortcut.flow.length - 1) {
-          const arr = document.createElement('span');
-          arr.className = 'shortcut-arrow';
-          arr.textContent = '→';
-          flow.append(arr);
-        }
-      });
-      tip.append(flow);
-    }
-    if (shortcut.source) {
-      const a = document.createElement('a');
-      a.className = 'tip-source';
-      a.href = shortcut.source[1];
-      a.target = '_blank';
-      a.rel = 'noopener noreferrer';
-      a.textContent = `Fonte: ${shortcut.source[0]} ↗`;
-      tip.append(a);
-    }
-    drawer.append(tip);
-    learning.append(drawer);
+    const okBtn = document.createElement('button');
+    okBtn.id = 'understoodBtn';
+    okBtn.type = 'button';
+    okBtn.className = 'blue';
+    okBtn.style.cssText = 'width:100%;margin-top:12px;padding:12px;font-size:15px';
+    okBtn.textContent = 'Entendi →';
+    okBtn.addEventListener('click', () => { sfx()?.click(); next(); });
+    learning.append(okBtn);
 
     $('#explain').replaceChildren(learning);
-    $('#confidence').hidden = !ok || confidenceSaved;
-    $('#errorCauseBox').hidden = ok || causeSaved;
-    $('#next').disabled = false;
-    if (restored && confidenceSaved && ok) {
-      const note = document.createElement('small');
-      note.className = 'review-note';
-      note.textContent = 'Avaliação desta questão já salva.';
-      $('#explain').append(note);
-    }
+    requestAnimationFrame(() => learning.scrollIntoView({ block: 'nearest', behavior: 'smooth' }));
   }
 
   function answer(index) {
@@ -1152,10 +1052,9 @@
       sfx()?.wrong();
       if (session?.lives > 0) {
         session.livesLeft = Math.max(0, (session.livesLeft ?? session.lives) - 1);
-        if ($('#livesPill')) $('#livesPill').textContent = '❤️'.repeat(session.livesLeft) || '💔';
+        if ($('#livesPill')) $('#livesPill').textContent = '❤️'.repeat(session.livesLeft);
         if (session.livesLeft <= 0) {
-          toast('💔 Vidas esgotadas! Fim da rodada de sobrevivência.');
-          setTimeout(() => finish(), 900);
+          setTimeout(() => openLivesOutModal(), 360);
         }
       }
     }
@@ -1250,7 +1149,7 @@
         : E.buildQueue(pool, ps, manifest, role, minutes ? 80 : count, Date.now(), state);
     }
     if (!queue.length) return toast('Nenhuma questão disponível agora com esses filtros.');
-    beginSession(minutes, modeVal, modeVal === 'survival' ? { lives: 3 } : {});
+    beginSession(minutes, modeVal, { lives: 3 });
   }
 
   function beginSession(minutes, kind, opts = {}) {
@@ -1287,7 +1186,77 @@
     beginSession(0, 'review');
   }
 
-  function pause() {
+  function openLivesOutModal() {
+    if (!session || !$('#livesOutModal')) return;
+    const coins = state.coins || 0;
+    const freeHearts = state.powerups?.heart || 0;
+    if ($('#livesOutCoins')) $('#livesOutCoins').textContent = `Você tem 🪙 ${coins} moedas`;
+    const box = $('#livesOutActions');
+    box.replaceChildren();
+    if (freeHearts > 0) {
+      const bUse = document.createElement('button');
+      bUse.type = 'button';
+      bUse.className = 'blue';
+      bUse.textContent = `❤️ Usar +1 Vida (${freeHearts} no inventário)`;
+      bUse.addEventListener('click', () => {
+        state.powerups.heart--;
+        session.livesLeft = 1;
+        if ($('#livesPill')) $('#livesPill').textContent = '❤️';
+        $('#livesOutModal').hidden = true;
+        save(); renderHud(); sfx()?.chestOpen?.();
+      });
+      box.append(bUse);
+    }
+    if (coins >= 35) {
+      const bBuy = document.createElement('button');
+      bBuy.type = 'button';
+      bBuy.className = 'blue';
+      bBuy.textContent = '🪙 Comprar +1 Vida (35 🪙)';
+      bBuy.addEventListener('click', () => {
+        state.coins = (state.coins || 0) - 35;
+        session.livesLeft = 1;
+        if ($('#livesPill')) $('#livesPill').textContent = '❤️';
+        $('#livesOutModal').hidden = true;
+        save(); renderHud(); sfx()?.chestOpen?.();
+        toast('❤️ +1 Vida comprada!');
+      });
+      box.append(bBuy);
+    } else if (freeHearts <= 0) {
+      const warn = document.createElement('p');
+      warn.style.cssText = 'margin:0 0 6px;font-size:12.5px;color:#fbbf24';
+      warn.textContent = 'Moedas insuficientes para comprar vida (custa 35 🪙).';
+      box.append(warn);
+      const bReload = document.createElement('button');
+      bReload.type = 'button';
+      bReload.className = 'blue';
+      bReload.textContent = '❤️ Recarregar vidas';
+      bReload.addEventListener('click', () => {
+        session.livesLeft = 3;
+        if ($('#livesPill')) $('#livesPill').textContent = '❤️❤️❤️';
+        $('#livesOutModal').hidden = true;
+        persistSession();
+        toast('❤️❤️❤️ Vidas recarregadas!');
+      });
+      box.append(bReload);
+    }
+    const bRestart = document.createElement('button');
+    bRestart.type = 'button';
+    bRestart.className = 'outline';
+    bRestart.textContent = '🔄 Reiniciar missão';
+    bRestart.addEventListener('click', () => {
+      $('#livesOutModal').hidden = true;
+      const m = session?.campaignMission;
+      const isB = session?.isBonus;
+      const mins = session?.minutes || 0;
+      const k = session?.kind || 'regular';
+      if (m) startTrailNode(m, isB);
+      else beginSession(mins, k, { lives: 3 });
+    });
+    box.append(bRestart);
+    $('#livesOutModal').hidden = false;
+  }
+
+  function pause(fromPopstate = false) {
     if (!session) return;
     tick();
     if (!session) return;
@@ -1296,7 +1265,7 @@
     timer = null;
     session = null;
     renderResume();
-    show('study');
+    show('study', fromPopstate);
     toast('Sessão pausada com segurança.');
   }
 
@@ -1334,24 +1303,44 @@
     timer = setInterval(tick, 250);
   }
 
-  function finish() {
+  function finish(timedOut = false) {
     if (!session) return;
     const ps = pState();
     const endedSession = session;
-    if (answered && !confidenceSaved && !$('#confidence').hidden) setConfidence('hard');
+    const totalQ = queue.length || 1;
     clearInterval(timer);
     timer = null;
     session = null;
     ps.activeSession = null;
     const summary = $('#sessionSummary');
-    if (sessionResult.done) {
-      const acc = sessionResult.correct / sessionResult.done;
+    const incompleteTimeout = Boolean(timedOut && sessionResult.done < totalQ);
+    if (sessionResult.done || incompleteTimeout) {
+      const doneQ = sessionResult.done;
+      const acc = doneQ ? sessionResult.correct / doneQ : 0;
       const accPct = Math.round(acc * 100);
       const rows = Object.values(sessionResult.subjects).sort((a, b) => a.correct / a.done - b.correct / b.done);
-      summary.innerHTML = `<h3>Sessão concluída</h3><p>${sessionResult.done} questões · ${sessionResult.correct} acertos · ${accPct}% de aproveitamento · ${E.formatClock(sessionMs)} estudados</p><p><b>Próximo foco sugerido:</b> ${rows[0]?.subject || '—'} (${rows[0]?.wrong || 0} erro(s)).</p>`;
+      summary.innerHTML = incompleteTimeout
+        ? `<h3>⏰ Tempo esgotado</h3><p>${doneQ} de ${totalQ} questões concluídas · ${sessionResult.correct} acertos · ${E.formatClock(sessionMs)}</p>`
+        : `<h3>Sessão concluída</h3><p>${doneQ} questões · ${sessionResult.correct} acertos · ${accPct}% de aproveitamento · ${E.formatClock(sessionMs)} estudados</p><p><b>Próximo foco sugerido:</b> ${rows[0]?.subject || '—'} (${rows[0]?.wrong || 0} erro(s)).</p>`;
       summary.hidden = false;
 
-      if (endedSession.campaignMission) {
+      if (incompleteTimeout) {
+        const ratio = sessionResult.correct / totalQ;
+        const earnedStars = ratio >= 0.75 ? 3 : ratio >= 0.4 ? 2 : doneQ > 0 ? 1 : 0;
+        if ($('#victoryModal')) {
+          if ($('#victoryIcon')) $('#victoryIcon').textContent = '⏰';
+          if ($('#victoryStars')) $('#victoryStars').textContent = '⭐'.repeat(earnedStars) + '☆'.repeat(3 - earnedStars);
+          $('#victoryTitle').textContent = 'Tempo Esgotado!';
+          if ($('#victoryMsg')) {
+            $('#victoryMsg').hidden = false;
+            $('#victoryMsg').textContent = `Você concluiu ${doneQ} de ${totalQ} questões (${sessionResult.correct} acertos).`;
+          }
+          $('#vicXp').textContent = `+${sessionResult.xpEarned || sessionResult.correct * 15}`;
+          $('#vicCoins').textContent = `+${sessionResult.coinsEarned || 0} 🪙`;
+          $('#vicAcc').textContent = `${accPct}%`;
+          $('#victoryModal').hidden = false;
+        }
+      } else if (endedSession.campaignMission) {
         const m = endedSession.campaignMission;
         const passedBoss = !(endedSession.lives > 0 && (endedSession.livesLeft ?? 0) <= 0);
         if (endedSession.isBonus) {
@@ -1378,6 +1367,9 @@
           if (m.isMidChest || m.isBoss) state.powerups.freeze = (state.powerups.freeze || 0) + 1;
           lastVictoryMission = m;
           if ($('#victoryModal')) {
+            if ($('#victoryIcon')) $('#victoryIcon').textContent = '🏆';
+            if ($('#victoryStars')) $('#victoryStars').textContent = '⭐'.repeat(earnedStars) + '☆'.repeat(3 - earnedStars);
+            if ($('#victoryMsg')) $('#victoryMsg').hidden = true;
             $('#victoryTitle').textContent = m.isBoss ? `👑 ${m.title} Derrotado!` : m.isMidChest ? '🎁 Surpresa da Missão 3!' : `✓ ${m.title} Concluída!`;
             $('#vicXp').textContent = `+${sessionResult.xpEarned || sessionResult.correct * 15}`;
             $('#vicCoins').textContent = `+${totalCoins} 🪙`;
@@ -2132,13 +2124,33 @@
   $('#reviewKind').addEventListener('change', renderReviewCount);
   $('#resume').addEventListener('click', resume);
   $('#endPaused').addEventListener('click', () => { resume(); if (session) finish(); });
-  $('#quit').addEventListener('click', pause);
-  $('#next').addEventListener('click', next);
-  $('#easy').addEventListener('click', () => setConfidence('easy'));
-  $('#hard').addEventListener('click', () => setConfidence('hard'));
-  $('#toggleTopicTheory').addEventListener('click', () => {
+  if ($('#quit')) $('#quit').addEventListener('click', pause);
+  if ($('#next')) $('#next').addEventListener('click', next);
+  if ($('#easy')) $('#easy').addEventListener('click', () => setConfidence('easy'));
+  if ($('#hard')) $('#hard').addEventListener('click', () => setConfidence('hard'));
+  if ($('#hintEmojiBtn')) $('#hintEmojiBtn').addEventListener('click', () => {
+    if (answered || !$('#inlineTheoryCard')) return;
     $('#inlineTheoryCard').hidden = !$('#inlineTheoryCard').hidden;
-    if (!$('#inlineTheoryCard').hidden && !answered) hintUsedThisQ = true;
+    if (!$('#inlineTheoryCard').hidden) {
+      if ((state.powerups?.hintFree || 0) > 0) {
+        state.powerups.hintFree--;
+        save();
+        toast('💡 Dica grátis usada!');
+      } else {
+        hintUsedThisQ = true;
+      }
+    }
+  });
+  if ($('#fiftyEmojiBtn')) $('#fiftyEmojiBtn').addEventListener('click', () => {
+    if (answered) return;
+    if (!(state.powerups?.fifty > 0)) return toast('Sem ✂️ 50/50 — compre na Loja!');
+    const q = queue[at];
+    const btns = [...($('#answers')?.children || [])];
+    const wrongIdx = btns.map((_, i) => i).filter(i => i !== q.answer && !btns[i].disabled);
+    if (wrongIdx.length < 2) return;
+    state.powerups.fifty--;
+    wrongIdx.slice(0, 2).forEach(i => { btns[i].disabled = true; btns[i].style.opacity = '.32'; });
+    save(); renderPowerupBar(); sfx()?.click();
   });
   if ($('#favBtn')) $('#favBtn').addEventListener('click', () => {
     const q = queue[at];
@@ -2212,7 +2224,7 @@
     const keyMap = { '1': 0, '2': 1, '3': 2, '4': 3, '5': 4, a: 0, b: 1, c: 2, d: 3, e: 4 };
     const idx = keyMap[String(e.key || '').toLowerCase()];
     if (idx !== undefined && !answered) { e.preventDefault(); answer(idx); }
-    else if (e.key === 'Enter' && answered && !$('#next').disabled) { e.preventDefault(); next(); }
+    else if (e.key === 'Enter' && answered) { e.preventDefault(); next(); }
   });
   function renderShop() {
     if (!E.SHOP_ITEMS || !E.AVATARS) return;
@@ -2404,6 +2416,20 @@
   });
   window.addEventListener('online', () => { if (dirty) syncProgress(); });
 
+  try { history.replaceState({ tqView: 'home' }, ''); } catch {}
+  window.addEventListener('popstate', () => {
+    if ($('#shopModal') && !$('#shopModal').hidden) { $('#shopModal').hidden = true; return; }
+    if ($('#chestModal') && !$('#chestModal').hidden) { $('#chestModal').hidden = true; return; }
+    if ($('#victoryModal') && !$('#victoryModal').hidden) { $('#victoryModal').hidden = true; return; }
+    if (session) { pause(true); return; }
+    if (mockState && $('#mockView')?.classList.contains('active')) {
+      $('#mockAbort')?.click();
+      return;
+    }
+    const cur = document.querySelector('.view.active')?.id;
+    if (cur && cur !== 'home') show('home', true);
+  });
+
   syncBgScene('home');
   initAuth();
   fetch(`/content/catalog.json?v=${Date.now()}`, { cache: 'no-store' })
@@ -2422,6 +2448,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-15-owlpwa').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-16-quizux').then(r => r.update()).catch(() => {});
   }
 })();
