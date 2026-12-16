@@ -1091,7 +1091,7 @@
     sessionResult.awards.push(...unlocked.map(a => a.id));
     confidenceSaved = true;
     persistSession();
-    $('#confidence').hidden = true;
+    if ($('#confidence')) $('#confidence').hidden = true;
     const msg = document.createElement('small');
     msg.className = 'review-note';
     msg.textContent = ps.records[q.id].retired
@@ -1106,7 +1106,7 @@
     ps.errorCauses[cause] = (ps.errorCauses[cause] || 0) + 1;
     causeSaved = true;
     persistSession();
-    $('#errorCauseBox').hidden = true;
+    if ($('#errorCauseBox')) $('#errorCauseBox').hidden = true;
     if (cause === 'base') {
       $('#inlineTheoryCard').hidden = false;
       toast('Abrimos a base rápida do tópico acima para consolidar o conceito.');
@@ -1119,7 +1119,7 @@
 
   function next() {
     if (!answered) return;
-    if (!confidenceSaved && !$('#confidence').hidden) setConfidence('hard');
+    if (!confidenceSaved && $('#confidence') && !$('#confidence').hidden) setConfidence('hard');
     if (session.minutes && at + 1 >= queue.length) {
       const remaining = filtered().filter(q => !queue.some(item => item.id === q.id));
       const refill = manifest?.mode === 'pre_edital'
@@ -2434,6 +2434,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-16-thematicphases').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-16-fixnext').then(r => r.update()).catch(() => {});
   }
 })();
