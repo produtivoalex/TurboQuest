@@ -215,13 +215,7 @@
       pill.classList.remove('is-risk');
       return;
     }
-    const now = new Date();
-    const midnight = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 0, 0, 0);
-    const diffMin = Math.max(1, Math.floor((midnight.getTime() - now.getTime()) / 60000));
-    const h = String(Math.floor(diffMin / 60)).padStart(2, '0');
-    const m = String(diffMin % 60).padStart(2, '0');
-    riskEl.textContent = ` · ⏳${h}h${m}m`;
-    riskEl.style.color = '#fda4af';
+    riskEl.textContent = '';
     pill.classList.add('is-risk');
   }
 
@@ -2491,6 +2485,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-16-hud3items').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-17-hudoneline').then(r => r.update()).catch(() => {});
   }
 })();
