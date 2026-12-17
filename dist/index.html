@@ -159,13 +159,12 @@
     .bank-card small{display:block;color:var(--soft);font-size:12px;margin-top:4px}
     .tag.common{background:rgba(16,185,129,0.2);color:#6ee7b7}.tag.bnb{background:rgba(249,115,22,0.2);color:#fdba74}.tag.cef{background:rgba(59,130,246,0.2);color:#93c5fd}.tag.bb{background:rgba(234,179,8,0.2);color:#fde047}.tag.bb_cef{background:rgba(168,85,247,0.2);color:#d8b4fe}
 
-    /* Quiz, Trail & Tabs Clean Topbar */
-    body.in-quiz .nav,body.in-study .nav,body.in-profile .nav,body.in-achievements .nav{justify-content:center;padding:6px 12px;margin-bottom:6px}
-    body.in-quiz .nav .logo,body.in-quiz .nav #streakPill,body.in-quiz .nav .hud-pill.coins,body.in-quiz .nav #hudBoost,body.in-quiz .nav #openShopBtn,body.in-quiz .nav #notifToggle,body.in-quiz .nav #soundToggle,
-    body.in-study .nav .logo,body.in-study .nav #streakPill,body.in-study .nav .hud-pill.coins,body.in-study .nav #hudBoost,body.in-study .nav #openShopBtn,body.in-study .nav #notifToggle,body.in-study .nav #soundToggle,
-    body.in-profile .nav .logo,body.in-profile .nav #streakPill,body.in-profile .nav .hud-pill.coins,body.in-profile .nav #hudBoost,body.in-profile .nav #openShopBtn,body.in-profile .nav #notifToggle,body.in-profile .nav #soundToggle,
-    body.in-achievements .nav .logo,body.in-achievements .nav #streakPill,body.in-achievements .nav .hud-pill.coins,body.in-achievements .nav #hudBoost,body.in-achievements .nav #openShopBtn,body.in-achievements .nav #notifToggle,body.in-achievements .nav #soundToggle{display:none!important}
-    body.in-quiz .nav .hud-group,body.in-study .nav .hud-group,body.in-profile .nav .hud-group,body.in-achievements .nav .hud-group{justify-content:center;width:100%}
+    /* Clean 3-item HUD Topbar */
+    .nav{justify-content:center;padding:6px 12px;margin-bottom:8px}
+    .nav .hud-group{justify-content:center;width:100%}
+    .hud-pill.coins{cursor:pointer}
+    .hud-pill.coins:hover{border-color:#fbbf24}
+    body.in-quiz .nav #streakPill,body.in-quiz .nav #coinsShopBtn,body.in-quiz .nav #hudBoost{display:none!important}
     body.in-quiz .shell{padding-top:8px;padding-bottom:24px}
     body.in-study .shell,body.in-profile .shell,body.in-achievements .shell{padding-top:8px}
     .quiz{max-width:780px;margin:4px auto 0}.quiz-top{display:flex;justify-content:space-between;align-items:center;color:var(--soft);font-size:13px;gap:8px;flex-wrap:wrap}
@@ -366,37 +365,11 @@
 </div>
 <main class="shell">
   <nav class="nav">
-    <div class="logo" id="logoHome" role="button" tabindex="0">
-      <span class="owl-logo" aria-hidden="true">
-        <svg class="owl-svg" viewBox="0 0 120 120">
-          <defs>
-            <radialGradient id="owlBodyG" cx="38%" cy="30%" r="70%"><stop offset="0%" stop-color="#60a5fa"/><stop offset="55%" stop-color="#2563eb"/><stop offset="100%" stop-color="#1e1b4b"/></radialGradient>
-            <radialGradient id="owlBellyG" cx="50%" cy="35%" r="65%"><stop offset="0%" stop-color="#fef3c7"/><stop offset="100%" stop-color="#f59e0b"/></radialGradient>
-          </defs>
-          <g class="owl-body-anim">
-            <ellipse cx="60" cy="68" rx="34" ry="38" fill="url(#owlBodyG)"/>
-            <path d="M30 42 L22 20 L46 34 Z" fill="#1d4ed8"/><path d="M90 42 L98 20 L74 34 Z" fill="#1d4ed8"/>
-            <ellipse cx="60" cy="78" rx="22" ry="24" fill="url(#owlBellyG)"/>
-            <ellipse class="owl-wing-l" cx="27" cy="70" rx="11" ry="22" fill="#1d4ed8"/>
-            <ellipse class="owl-wing-r" cx="93" cy="70" rx="11" ry="22" fill="#1d4ed8"/>
-            <circle cx="46" cy="50" r="14" fill="#fff"/><circle cx="74" cy="50" r="14" fill="#fff"/>
-            <circle cx="47" cy="50" r="7.5" fill="#0f172a"/><circle cx="73" cy="50" r="7.5" fill="#0f172a"/>
-            <circle cx="49.5" cy="47" r="3" fill="#fff"/><circle cx="75.5" cy="47" r="3" fill="#fff"/>
-            <rect class="owl-lid" x="32" y="36" width="28" height="28" rx="14" fill="#2563eb"/>
-            <rect class="owl-lid" x="60" y="36" width="28" height="28" rx="14" fill="#2563eb"/>
-            <path d="M54 57 L66 57 L60 67 Z" fill="#fbbf24"/>
-          </g>
-        </svg>
-      </span>TurboQuest
-    </div>
     <div class="hud-group">
       <div class="hud-pill streak" id="streakPill" title="Dias seguidos estudando">🔥 <span id="hudStreak">0d</span><span class="streak-risk" id="streakRisk"></span></div>
-      <div class="hud-pill coins" title="Moedas e Escudos">🪙 <span id="hudCoins">0</span> · 🛡️ <span id="hudShields">0</span></div>
+      <button class="hud-pill coins" id="coinsShopBtn" type="button" title="Abrir Loja de Power-ups e Avatares" aria-label="Moedas e Loja">🪙 <span id="hudCoins">0</span></button>
       <div class="hud-pill boost" id="hudBoost" hidden>⚡ 2x</div>
       <div class="hud-pill xp" title="Nível e XP acumulado">⚡ <span id="hudLevel">Nv.1</span> <span class="hud-xp-bar"><i id="hudXpFill"></i></span> <span id="hudXpText">0 XP</span></div>
-      <button class="hud-btn" id="openShopBtn" type="button" aria-label="Abrir loja" title="Loja de Power-ups e Avatares">🛒</button>
-      <button class="hud-btn" id="notifToggle" type="button" aria-label="Notificações inteligentes" title="Notificações inteligentes">🔔</button>
-      <button class="hud-btn" id="soundToggle" type="button" aria-label="Ativar ou silenciar sons">🔊</button>
     </div>
   </nav>
 
@@ -585,7 +558,11 @@
     <div class="achievement-grid" id="achievementGrid"></div>
 
     <details class="sync-discreet" id="syncDiscreetBox">
-      <summary>☁️ Sincronizar progresso (ID de 4 dígitos)</summary>
+      <summary>⚙️ Som, Notificações &amp; Sincronizar (ID de 4 dígitos)</summary>
+      <div class="sync-discreet-row" style="margin-bottom:8px">
+        <button class="hud-btn" id="soundToggle" type="button" aria-label="Ativar ou silenciar sons" title="Som">🔊</button>
+        <button class="hud-btn" id="notifToggle" type="button" aria-label="Notificações inteligentes" title="Notificações">🔔</button>
+      </div>
       <div class="sync-discreet-row">
         <input class="sync-pin-input" id="syncPinInput" type="text" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" placeholder="0000" aria-label="ID de 4 dígitos">
         <button class="outline" id="syncPinBtn" type="button">Sincronizar</button>
