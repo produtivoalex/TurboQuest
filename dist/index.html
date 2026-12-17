@@ -159,11 +159,13 @@
     .bank-card small{display:block;color:var(--soft);font-size:12px;margin-top:4px}
     .tag.common{background:rgba(16,185,129,0.2);color:#6ee7b7}.tag.bnb{background:rgba(249,115,22,0.2);color:#fdba74}.tag.cef{background:rgba(59,130,246,0.2);color:#93c5fd}.tag.bb{background:rgba(234,179,8,0.2);color:#fde047}.tag.bb_cef{background:rgba(168,85,247,0.2);color:#d8b4fe}
 
-    /* Quiz Arcade */
-    body.in-quiz .nav{justify-content:center;padding:6px 12px;margin-bottom:6px}
-    body.in-quiz .nav .logo,body.in-quiz .nav #streakPill,body.in-quiz .nav .hud-pill.coins,body.in-quiz .nav #hudBoost,body.in-quiz .nav #openShopBtn,body.in-quiz .nav #notifToggle,body.in-quiz .nav #soundToggle{display:none!important}
-    body.in-quiz .nav .hud-group{justify-content:center;width:100%}
+    /* Quiz & Trail Clean Topbar */
+    body.in-quiz .nav,body.in-study .nav{justify-content:center;padding:6px 12px;margin-bottom:6px}
+    body.in-quiz .nav .logo,body.in-quiz .nav #streakPill,body.in-quiz .nav .hud-pill.coins,body.in-quiz .nav #hudBoost,body.in-quiz .nav #openShopBtn,body.in-quiz .nav #notifToggle,body.in-quiz .nav #soundToggle,
+    body.in-study .nav .logo,body.in-study .nav #streakPill,body.in-study .nav .hud-pill.coins,body.in-study .nav #hudBoost,body.in-study .nav #openShopBtn,body.in-study .nav #notifToggle,body.in-study .nav #soundToggle{display:none!important}
+    body.in-quiz .nav .hud-group,body.in-study .nav .hud-group{justify-content:center;width:100%}
     body.in-quiz .shell{padding-top:8px;padding-bottom:24px}
+    body.in-study .shell{padding-top:8px}
     .quiz{max-width:780px;margin:4px auto 0}.quiz-top{display:flex;justify-content:space-between;align-items:center;color:var(--soft);font-size:13px;gap:8px;flex-wrap:wrap}
     .combo-pill{display:inline-flex;align-items:center;gap:5px;background:linear-gradient(135deg,#f59e0b,#ef4444);color:#fff;border-radius:999px;padding:4px 11px;font-size:12px;font-weight:850;box-shadow:0 4px 12px #f59e0b40;animation:popIn .25s ease}
     .clocks{display:flex;gap:8px;align-items:center;font-variant-numeric:tabular-nums}.clock-label{font-size:11px;color:var(--soft)}#questionClock{color:#f8fafc;font-weight:800}.progress{height:7px;background:#0f172a;border:1px solid #26334d;border-radius:99px;margin:6px 0 10px;overflow:hidden}.progress i{display:block;height:100%;background:linear-gradient(90deg,#38bdf8,#10b981);border-radius:99px;transition:width .3s;box-shadow:0 0 12px #38bdf855;position:relative;overflow:hidden}
@@ -432,25 +434,6 @@
     <div class="floating-resume-wrap" id="resumePanel" hidden>
       <button class="floating-resume-btn" id="resume" type="button">⚡ Continuar missão</button>
     </div>
-    <div class="study-head">
-      <div><div class="kicker" id="studyKicker">Campanha</div><h2 id="studyTitle">Arena de Missões</h2></div>
-      <div class="head-actions">
-        <button class="textbtn" id="openProduct" type="button">📊 Raio-X & Pesos</button>
-        <button class="textbtn" id="openTheoryHub" type="button">💡 Base rápida</button>
-        <button class="textbtn" id="toggleFilters" type="button">🎛️ Filtrar</button>
-        <button class="outline" id="back" type="button">↩️ Trilhas</button>
-      </div>
-    </div>
-
-    <div class="daily">
-      <div class="daily-top">
-        <span>🔥 Missão de hoje: <span id="dailyCount">0 / 20</span></span>
-        <span class="urgency-pill" id="examCountdown">⏳ Foco total</span>
-      </div>
-      <div class="meter"><i id="dailyBar"></i></div>
-      <small id="dailyNote">Complete a meta diária para ganhar bônus de +50 XP!</small>
-      <small id="nextMilestone"></small>
-    </div>
 
     <div class="trail-wrap" id="trailMapCard">
       <div class="trail-head">
@@ -609,19 +592,6 @@
     </div>
     <h3 class="section-title">📚 Matérias por Concurso</h3>
     <div class="subject-list" id="progressRemaining"></div>
-
-    <details class="study-drawer" id="profileDetailsDrawer">
-      <summary>📊 Diagnóstico, Simulados &amp; Matérias</summary>
-      <div class="insight" id="profileInsight"></div>
-      <h3 class="section-title">🎯 Erros</h3>
-      <div class="metric-grid" id="errorCauseGrid"></div>
-      <h3 class="section-title">📈 Simulados</h3>
-      <div class="subject-list" id="mockHistoryList"></div>
-      <h3 class="section-title">🗺️ Tópicos</h3>
-      <div class="subject-list" id="studyPath"></div>
-      <h3 class="section-title">📊 Matérias</h3>
-      <div class="subject-list" id="profileSubjects"></div>
-    </details>
   </section>
 
   <section id="achievementsView" class="view dashboard">

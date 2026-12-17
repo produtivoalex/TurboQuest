@@ -128,6 +128,7 @@
     document.querySelectorAll('.view').forEach(el => el.classList.remove('active'));
     $(`#${id}`).classList.add('active');
     document.body.classList.toggle('in-quiz', id === 'quiz');
+    document.body.classList.toggle('in-study', id === 'study');
     syncBgScene(id);
     syncBottomNav(id);
     if (!fromPopstate && id !== prev && id !== 'home') {
@@ -436,8 +437,8 @@
   function renderStudyHub() {
     if (!manifest) return;
     const ps = pState();
-    $('#studyKicker').textContent = manifest.mode === 'pre_edital' ? 'Modo Pré-Edital · Base + Retenção' : `${manifest.exam.board} · Prova ${manifest.exam.examDate || ''}`;
-    $('#studyTitle').textContent = manifest.title;
+    if ($('#studyKicker')) $('#studyKicker').textContent = manifest.mode === 'pre_edital' ? 'Modo Pré-Edital · Base + Retenção' : `${manifest.exam.board} · Prova ${manifest.exam.examDate || ''}`;
+    if ($('#studyTitle')) $('#studyTitle').textContent = manifest.title;
 
     if ($('#role')) {
       $('#role').replaceChildren(...manifest.roles.map(r => new Option(r.name, r.id)));
@@ -684,15 +685,15 @@
     const day = today();
     if ($('#answered')) $('#answered').textContent = ps.done;
     if ($('#accuracy')) $('#accuracy').textContent = ps.done ? `${Math.round((ps.correct / ps.done) * 100)}%` : '—';
-    $('#dailyCount').textContent = `${Math.min(goal, day.done)} / ${goal}`;
-    $('#dailyBar').style.width = `${Math.min(100, (day.done / goal) * 100)}%`;
-    $('#dailyNote').textContent = day.done >= goal
+    if ($('#dailyCount')) $('#dailyCount').textContent = `${Math.min(goal, day.done)} / ${goal}`;
+    if ($('#dailyBar')) $('#dailyBar').style.width = `${Math.min(100, (day.done / goal) * 100)}%`;
+    if ($('#dailyNote')) $('#dailyNote').textContent = day.done >= goal
       ? 'Meta de hoje concluída. Mantenha a constância sem exagerar no ritmo.'
       : day.done ? `Faltam ${goal - day.done} questões para sua meta de hoje.` : 'Comece com uma sessão curta ou leia a base rápida do tópico.';
 
     const ctx = E.achievementContext(state);
     const upcoming = E.ACHIEVEMENTS.find(award => !state.achievements?.[award.id]);
-    $('#nextMilestone').textContent = upcoming
+    if ($('#nextMilestone')) $('#nextMilestone').textContent = upcoming
       ? `Próximo marco: ${upcoming.title} · ${Math.min(upcoming.target, upcoming.value(ctx))}/${upcoming.target}`
       : 'Todos os marcos atuais completos.';
     renderReviewCount();
@@ -1761,51 +1762,62 @@
       $('#progressRemaining').replaceChildren(...remCards);
     }
 
-    const rows = E.subjectReport(ps, bank);
-    $('#profileSubjects').replaceChildren(...(rows.length ? rows.map(row => {
-      const el = document.createElement('div');
-      el.className = 'subject-row';
-      const pct = Math.round((row.correct / Math.max(1, row.done)) * 100);
-      el.innerHTML = `<strong>${row.subject}</strong><small>${row.done} questões · ${row.correct} acertos · ${row.wrong} erros · ${pct}%</small><div class="meter"><i style="width:${pct}%"></i></div>`;
-      return el;
-    }) : [Object.assign(document.createElement('p'), { className: 'quiet', textContent: 'Responda questões nesta trilha para ver o desempenho por disciplina.' })]));
+    if ($('#profileSubjects')) {
+      const rows = E.subjectReport(ps, bank);
+      $('#profileSubjects').replaceChildren(...(rows.length ? rows.map(row => {
+        const el = document.createElement('div');
+        el.className = 'subject-row';
+        const pct = Math.round((row.correct / Math.max(1, row.done)) * 100);
+        el.innerHTML = `<strong>${row.subject}</strong><small>${row.done} questões · ${row.correct} acertos · ${row.wrong} erros · ${pct}%</small><div class="meter"><i style="width:${pct}%"></i></div>`;
+        return el;
+      }) : [Object.assign(document.createElement('p'), { className: 'quiet', textContent: 'Responda questões nesta trilha para ver o desempenho por disciplina.' })]));
+    }
 
-    const c = ps.errorCauses || {};
-    $('#errorCauseGrid').innerHTML = `
-      <div class="metric"><b>${c.base || 0}</b><small>Falta de base</small></div>
-      <div class="metric"><b>${c.trap || 0}</b><small>Pegadinha banca</small></div>
-      <div class="metric"><b>${c.attention || 0}</b><small>Desatenção</small></div>
-      <div class="metric"><b>${c.time || 0}</b><small>Falta de tempo</small></div>`;
+    if ($('#errorCauseGrid')) {
+      const c = ps.errorCauses || {};
+      $('#errorCauseGrid').innerHTML = `
+        <div class="metric"><b>${c.base || 0}</b><small>Falta de base</small></div>
+        <div class="metric"><b>${c.trap || 0}</b><small>Pegadinha banca</small></div>
+        <div class="metric"><b>${c.attention || 0}</b><small>Desatenção</small></div>
+        <div class="metric"><b>${c.time || 0}</b><small>Falta de tempo</small></div>`;
+    }
 
-    const history = [...(ps.mockHistory || [])].reverse();
-    const minCut = Number(manifest?.exam?.minimumTotalPoints) || 60;
-    const defaultMax = Number(manifest?.exam?.totalPoints) || 100;
-    const cutPct = Math.min(100, Math.round((minCut / Math.max(1, defaultMax)) * 100));
-    $('#mockHistoryList').replaceChildren(...(history.length ? history.map(m => {
-      const row = document.createElement('div');
-      row.className = 'subject-row';
-      const maxPts = Number(m.maxPoints) || defaultMax;
-      const pct = Math.min(100, Math.round((m.totalPoints / Math.max(1, maxPts)) * 100));
-      const dt = new Date(m.finishedAt).toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' });
-      const pill = m.passed ? '<span class="mock-status-pill ok">✓ No corte</span>' : '<span class="mock-status-pill blank">↗ Abaixo do corte</span>';
-      row.innerHTML = `<div class="mock-review-head"><strong>${m.totalPoints} / ${maxPts} pontos (${m.correctCount}/${m.totalQuestions} acertos)</strong>${pill}</div><small>${dt} · linha de corte: ${minCut} pts</small><div class="cutoff-bar"><i class="cutoff-fill${m.passed ? ' passed' : ''}" style="width:${pct}%"></i><span class="cutoff-marker" style="left:${cutPct}%" title="Corte mínimo: ${minCut} pts"></span></div>`;
-      return row;
-    }) : [Object.assign(document.createElement('p'), { className: 'quiet', textContent: 'Conclua seu primeiro Simulado Oficial para acompanhar sua curva de pontuação até o corte.' })]));
+    if ($('#mockHistoryList')) {
+      const history = [...(ps.mockHistory || [])].reverse();
+      const minCut = Number(manifest?.exam?.minimumTotalPoints) || 60;
+      const defaultMax = Number(manifest?.exam?.totalPoints) || 100;
+      const cutPct = Math.min(100, Math.round((minCut / Math.max(1, defaultMax)) * 100));
+      $('#mockHistoryList').replaceChildren(...(history.length ? history.map(m => {
+        const row = document.createElement('div');
+        row.className = 'subject-row';
+        const maxPts = Number(m.maxPoints) || defaultMax;
+        const pct = Math.min(100, Math.round((m.totalPoints / Math.max(1, maxPts)) * 100));
+        const dt = new Date(m.finishedAt).toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+        const pill = m.passed ? '<span class="mock-status-pill ok">✓ No corte</span>' : '<span class="mock-status-pill blank">↗ Abaixo do corte</span>';
+        row.innerHTML = `<div class="mock-review-head"><strong>${m.totalPoints} / ${maxPts} pontos (${m.correctCount}/${m.totalQuestions} acertos)</strong>${pill}</div><small>${dt} · linha de corte: ${minCut} pts</small><div class="cutoff-bar"><i class="cutoff-fill${m.passed ? ' passed' : ''}" style="width:${pct}%"></i><span class="cutoff-marker" style="left:${cutPct}%" title="Corte mínimo: ${minCut} pts"></span></div>`;
+        return row;
+      }) : [Object.assign(document.createElement('p'), { className: 'quiet', textContent: 'Conclua seu primeiro Simulado Oficial para acompanhar sua curva de pontuação até o corte.' })]));
+    }
 
-    const topics = E.topicReport(ps, bank, ps.role, state.canonical).slice(0, 8);
-    const labelMap = { not_started: 'Não iniciado', building: 'Em construção', consolidated: 'Consolidado', blindado: 'Blindado' };
-    $('#studyPath').replaceChildren(...(topics.length ? topics.map(t => {
-      const row = document.createElement('div');
-      row.className = 'subject-row';
-      const pct = t.accuracy === null ? 0 : Math.round(t.accuracy * 100);
-      row.innerHTML = `<strong>${t.topic}<span class="mastery-pill m-${t.masteryStatus}">${labelMap[t.masteryStatus]}</span></strong><small>${t.subject} · ${t.attempts} tentativa(s) · ${t.attempts ? `${pct}% acerto` : 'sem tentativas'}</small><div class="meter"><i style="width:${pct}%"></i></div>`;
-      return row;
-    }) : [Object.assign(document.createElement('p'), { className: 'quiet', textContent: 'Selecione uma trilha para acompanhar seus tópicos.' })]));
+    if ($('#studyPath')) {
+      const topics = E.topicReport(ps, bank, ps.role, state.canonical).slice(0, 8);
+      const labelMap = { not_started: 'Não iniciado', building: 'Em construção', consolidated: 'Consolidado', blindado: 'Blindado' };
+      $('#studyPath').replaceChildren(...(topics.length ? topics.map(t => {
+        const row = document.createElement('div');
+        row.className = 'subject-row';
+        const pct = t.accuracy === null ? 0 : Math.round(t.accuracy * 100);
+        row.innerHTML = `<strong>${t.topic}<span class="mastery-pill m-${t.masteryStatus}">${labelMap[t.masteryStatus]}</span></strong><small>${t.subject} · ${t.attempts} tentativa(s) · ${t.attempts ? `${pct}% acerto` : 'sem tentativas'}</small><div class="meter"><i style="width:${pct}%"></i></div>`;
+        return row;
+      }) : [Object.assign(document.createElement('p'), { className: 'quiet', textContent: 'Selecione uma trilha para acompanhar seus tópicos.' })]));
+    }
 
-    const weakest = rows.filter(r => r.done >= 2).sort((a, b) => a.correct / a.done - b.correct / b.done)[0];
-    $('#profileInsight').textContent = weakest
-      ? `Maior oportunidade de ganho nesta trilha: ${weakest.subject} (${Math.round((weakest.correct / weakest.done) * 100)}% em ${weakest.done} questões).`
-      : 'Responda pelo menos 2 questões por disciplina para gerar seu diagnóstico.';
+    if ($('#profileInsight')) {
+      const rows = E.subjectReport(ps, bank);
+      const weakest = rows.filter(r => r.done >= 2).sort((a, b) => a.correct / a.done - b.correct / b.done)[0];
+      $('#profileInsight').textContent = weakest
+        ? `Maior oportunidade de ganho nesta trilha: ${weakest.subject} (${Math.round((weakest.correct / weakest.done) * 100)}% em ${weakest.done} questões).`
+        : 'Responda pelo menos 2 questões por disciplina para gerar seu diagnóstico.';
+    }
     renderAchievementsView();
   }
 
@@ -2054,12 +2066,12 @@
 
   $('#logoHome').addEventListener('click', () => { sfx()?.click(); if (session) pause(); show('home'); });
   if ($('#navHome')) $('#navHome').addEventListener('click', () => { sfx()?.click(); if (session) pause(); show('home'); });
-  $('#openProduct').addEventListener('click', () => { renderProductDetails(); show('product'); });
+  if ($('#openProduct')) $('#openProduct').addEventListener('click', () => { renderProductDetails(); show('product'); });
   $('#productBack').addEventListener('click', () => show('study'));
   $('#productStart').addEventListener('click', () => show('study'));
-  $('#openTheoryHub').addEventListener('click', openTheoryHub);
+  if ($('#openTheoryHub')) $('#openTheoryHub').addEventListener('click', openTheoryHub);
   $('#theoryBack').addEventListener('click', () => show('study'));
-  $('#back').addEventListener('click', () => show('home'));
+  if ($('#back')) $('#back').addEventListener('click', () => show('home'));
   $('#openProfile').addEventListener('click', () => { sfx()?.click(); if (session) pause(); renderProfile(); show('profile'); });
   $('#profileBack').addEventListener('click', () => show(activeProductId ? 'study' : 'home'));
   if ($('#openAchievements')) $('#openAchievements').addEventListener('click', () => { sfx()?.click(); if (session) pause(); renderAchievementsView(); show('achievementsView'); });
@@ -2434,6 +2446,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-16-fixnext').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-16-cleantrail').then(r => r.update()).catch(() => {});
   }
 })();
