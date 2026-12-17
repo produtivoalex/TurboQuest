@@ -324,7 +324,7 @@
     const ps = isSoon ? null : E.getProductState(state, entry.id);
     const acc = ps?.done ? `${Math.round((ps.correct / ps.done) * 100)}%` : 'Novo';
     cta.innerHTML = isSoon
-      ? `<span>⏳ Em breve</span><span class="cta-arrow" aria-hidden="true">★</span>`
+      ? `<span>🔒 Em breve</span><span class="cta-arrow" aria-hidden="true">🔒</span>`
       : `<span>${ps.activeSession ? '⏯️ Continuar' : '⚡ Jogar'}</span><span class="cta-arrow" aria-hidden="true">→</span>`;
     const meta = document.createElement('span');
     meta.className = 'card-meta';
@@ -332,6 +332,13 @@
     foot.append(cta, meta);
 
     card.append(cardBg, top, foot);
+    if (isSoon) {
+      const lockOv = document.createElement('div');
+      lockOv.className = 'soon-lock-overlay';
+      lockOv.setAttribute('aria-hidden', 'true');
+      lockOv.innerHTML = '<span class="soon-lock-pill">🔒</span>';
+      card.append(lockOv);
+    }
     if (isSoon) {
       card.addEventListener('click', () => { sfx()?.click(); toast(`🚀 ${entry.title}: em breve no TurboQuest!`); });
     } else {
@@ -2720,6 +2727,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-17-netflixhyperreal').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-17-soonlocked').then(r => r.update()).catch(() => {});
   }
 })();

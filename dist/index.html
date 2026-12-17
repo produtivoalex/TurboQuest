@@ -384,7 +384,11 @@
     .carousel-track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 2px 10px;scrollbar-width:none}
     .carousel-track::-webkit-scrollbar{display:none}
     .carousel-track .product-card{flex:0 0 min(84vw,330px);scroll-snap-align:start;min-height:215px}
-    .product-card.is-soon{opacity:.86;filter:saturate(.85)}
+    .product-card.is-soon{opacity:.62;filter:grayscale(.75) brightness(.72);border-color:rgba(255,255,255,0.06)}
+    .product-card.is-soon .card-bg{opacity:.45}
+    .product-card.is-soon:hover{transform:none;border-color:rgba(255,255,255,0.14)}
+    .soon-lock-overlay{position:absolute;inset:0;display:grid;place-items:center;z-index:2;pointer-events:none}
+    .soon-lock-pill{width:54px;height:54px;border-radius:50%;background:rgba(8,8,12,0.78);border:1.5px solid rgba(255,255,255,0.22);display:grid;place-items:center;font-size:26px;box-shadow:0 10px 26px rgba(0,0,0,0.85)}
     .product-card .badge.soon{background:rgba(245,158,11,0.24);border:1px solid rgba(251,191,36,0.45);color:#fde047}
     .studying-wrap{margin-top:16px}
     .sync-top-card{background:linear-gradient(135deg,rgba(30,58,138,0.68),rgba(19,28,49,0.94));border:1px solid rgba(96,165,250,0.42);border-radius:18px;padding:12px 14px;margin-bottom:12px;display:grid;gap:8px}
