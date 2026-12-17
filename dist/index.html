@@ -266,11 +266,13 @@
     .trail-head b{font-size:16px;color:#fff;letter-spacing:-.02em}.trail-head small{font-size:12px;color:#93c5fd;font-weight:750}
     .blitz-bar{background:rgba(15,23,42,0.75);border:1px solid #26334d;border-radius:14px;padding:9px 12px;margin-bottom:16px}
     .blitz-top{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;font-weight:800;color:#fde047;margin-bottom:5px}
-    .trail-layout{display:grid;grid-template-columns:138px 1fr;gap:10px;align-items:start}
-    .owl-mascot-stage{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:transparent;pointer-events:none;position:sticky;top:76px}
-    .owl-mascot-stage .owl-svg{width:128px;height:128px;filter:drop-shadow(0 16px 26px rgba(2,6,23,0.75)) drop-shadow(0 0 18px rgba(56,189,248,0.28))}
-    .owl-speech{background:rgba(15,23,42,0.86);border:1px solid rgba(96,165,250,0.45);border-radius:12px;padding:5px 9px;font-size:11px;font-weight:800;color:#e2e8f0;text-align:center}
-    .trail-stage{position:relative;max-width:340px;width:100%;margin:8px auto 4px;padding:12px 0}
+    .trail-layout{display:block}
+    .trail-inline-owl{position:absolute;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:3px;pointer-events:none;z-index:2}
+    .trail-inline-owl.on-right{right:4px}
+    .trail-inline-owl.on-left{left:4px}
+    .trail-inline-owl .owl-svg{width:82px;height:82px;filter:drop-shadow(0 10px 18px rgba(2,6,23,0.72)) drop-shadow(0 0 14px rgba(56,189,248,0.28))}
+    .trail-inline-owl .owl-speech{background:rgba(15,23,42,0.88);border:1px solid rgba(96,165,250,0.45);border-radius:10px;padding:3px 7px;font-size:10px;font-weight:800;color:#e2e8f0;text-align:center;max-width:110px}
+    .trail-stage{position:relative;max-width:360px;width:100%;margin:8px auto 4px;padding:12px 0}
     .trail-svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
     .trail-path{display:flex;flex-direction:column;gap:28px;align-items:center;position:relative;z-index:1}
     .trail-node-row{width:100%;display:flex;flex-direction:column;align-items:center;position:relative}
@@ -286,7 +288,7 @@
     .duo-bubble{position:absolute;top:-34px;left:50%;transform:translateX(-50%);background:#fff;color:#9a3412;font-size:10.5px;font-weight:900;letter-spacing:.06em;padding:4px 10px;border-radius:999px;white-space:nowrap;box-shadow:0 6px 16px #0008;animation:bubbleBob 1.5s ease-in-out infinite}
     .duo-bubble::after{content:"";position:absolute;bottom:-5px;left:50%;transform:translateX(-50%);border-left:5px solid transparent;border-right:5px solid transparent;border-top:6px solid #fff}
     @keyframes bubbleBob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,-5px)}}
-    .duo-label{margin-top:8px;text-align:center;display:grid;gap:2px;max-width:220px}
+    .duo-label{margin-top:8px;text-align:center;display:grid;gap:2px;max-width:210px}
     .duo-label b{font-size:12.5px;color:#f8fafc}.duo-label small{font-size:10.5px;color:#93c5fd;font-weight:750;line-height:1.25}
     .trail-phase-block{width:100%;border-radius:20px;padding:14px 10px 18px;border:1px solid rgba(148,163,184,0.2);position:relative;overflow:hidden;box-shadow:0 12px 28px rgba(2,6,23,0.45)}
     .trail-phase-block.theme-0{background:radial-gradient(circle at 85% 15%,rgba(56,189,248,0.18),transparent 52%),linear-gradient(155deg,rgba(15,23,42,0.92),rgba(30,58,138,0.58));border-color:rgba(56,189,248,0.32)}
@@ -445,33 +447,7 @@
         <div class="meter" style="margin:0;height:7px"><i id="blitzFill"></i></div>
       </div>
       <div class="trail-layout">
-        <div class="owl-mascot-stage" id="trailOwl">
-          <svg class="owl-svg" viewBox="0 0 120 120" aria-hidden="true">
-            <defs>
-              <radialGradient id="owlBodyBig" cx="35%" cy="28%" r="72%"><stop offset="0%" stop-color="#93c5fd"/><stop offset="48%" stop-color="#2563eb"/><stop offset="100%" stop-color="#1e1b4b"/></radialGradient>
-              <radialGradient id="owlBellyBig" cx="50%" cy="30%" r="70%"><stop offset="0%" stop-color="#fef3c7"/><stop offset="100%" stop-color="#f59e0b"/></radialGradient>
-            </defs>
-            <g class="owl-body-anim">
-              <ellipse cx="60" cy="68" rx="34" ry="38" fill="url(#owlBodyBig)"/>
-              <path d="M30 42 L20 18 L46 34 Z" fill="#1d4ed8"/><path d="M90 42 L100 18 L74 34 Z" fill="#1d4ed8"/>
-              <ellipse cx="60" cy="78" rx="22" ry="24" fill="url(#owlBellyBig)"/>
-              <ellipse class="owl-wing-l" cx="27" cy="70" rx="11" ry="22" fill="#1d4ed8"/>
-              <ellipse class="owl-wing-r" cx="93" cy="70" rx="11" ry="22" fill="#1d4ed8"/>
-              <circle cx="46" cy="50" r="14" fill="#fff"/><circle cx="74" cy="50" r="14" fill="#fff"/>
-              <circle cx="47" cy="50" r="7.5" fill="#0f172a"/><circle cx="73" cy="50" r="7.5" fill="#0f172a"/>
-              <circle cx="49.5" cy="47" r="3" fill="#fff"/><circle cx="75.5" cy="47" r="3" fill="#fff"/>
-              <rect class="owl-lid" x="32" y="36" width="28" height="28" rx="14" fill="#2563eb"/>
-              <rect class="owl-lid" x="60" y="36" width="28" height="28" rx="14" fill="#2563eb"/>
-              <path d="M54 57 L66 57 L60 67 Z" fill="#fbbf24"/>
-              <path d="M44 104 L52 108 L40 110 Z" fill="#f59e0b"/><path d="M76 104 L68 108 L80 110 Z" fill="#f59e0b"/>
-            </g>
-          </svg>
-          <div class="owl-speech" id="owlSpeech">Bora avançar!</div>
-        </div>
-        <div class="trail-stage">
-          <svg class="trail-svg" id="trailSvg" viewBox="0 0 340 540" preserveAspectRatio="none" aria-hidden="true"></svg>
-          <div class="trail-path" id="trailMap"></div>
-        </div>
+        <div class="trail-path" id="trailMap"></div>
       </div>
     </div>
 

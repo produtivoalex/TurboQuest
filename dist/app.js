@@ -129,6 +129,7 @@
     $(`#${id}`).classList.add('active');
     document.body.classList.toggle('in-quiz', id === 'quiz');
     document.body.classList.toggle('in-study', id === 'study');
+    if (id === 'study') renderTrailMap();
     syncBgScene(id);
     syncBottomNav(id);
     if (!fromPopstate && id !== prev && id !== 'home') {
@@ -587,10 +588,33 @@
     }
 
     const missions = phase.allMissions || phase.missions || [];
-    const offsets = [0, 54, 0, -54];
-    if ($('#owlSpeech')) {
-      const act = missions.find(x => x.status === 'active');
-      $('#owlSpeech').textContent = act?.isBoss ? 'Hora do Chefão! 👑' : act ? `${act.title} te espera!` : 'Trilha dominada! 🌟';
+    const activeMission = missions.find(x => x.status === 'active');
+    const speechText = activeMission?.isBoss ? 'Hora do Chefão! 👑' : activeMission ? `${activeMission.title} te espera!` : 'Trilha dominada! 🌟';
+
+    function createInlineOwl(side, speech) {
+      const wrap = document.createElement('div');
+      wrap.className = `trail-inline-owl ${side === 'left' ? 'on-left' : 'on-right'}`;
+      wrap.setAttribute('aria-hidden', 'true');
+      wrap.innerHTML = `
+        <svg class="owl-svg" viewBox="0 0 120 120">
+          <g class="owl-body-anim">
+            <ellipse cx="60" cy="68" rx="34" ry="38" fill="#2563eb"/>
+            <path d="M30 42 L20 18 L46 34 Z" fill="#1d4ed8"/><path d="M90 42 L100 18 L74 34 Z" fill="#1d4ed8"/>
+            <ellipse cx="60" cy="78" rx="22" ry="24" fill="#fbbf24"/>
+            <ellipse class="owl-wing-l" cx="27" cy="70" rx="11" ry="22" fill="#1d4ed8"/>
+            <ellipse class="owl-wing-r" cx="93" cy="70" rx="11" ry="22" fill="#1d4ed8"/>
+            <circle cx="46" cy="50" r="14" fill="#fff"/><circle cx="74" cy="50" r="14" fill="#fff"/>
+            <circle cx="47" cy="50" r="7.5" fill="#0f172a"/><circle cx="73" cy="50" r="7.5" fill="#0f172a"/>
+            <circle cx="49.5" cy="47" r="3" fill="#fff"/><circle cx="75.5" cy="47" r="3" fill="#fff"/>
+            <rect class="owl-lid" x="32" y="36" width="28" height="28" rx="14" fill="#2563eb"/>
+            <rect class="owl-lid" x="60" y="36" width="28" height="28" rx="14" fill="#2563eb"/>
+            <path d="M54 57 L66 57 L60 67 Z" fill="#f59e0b"/>
+            <path d="M44 104 L52 108 L40 110 Z" fill="#f59e0b"/><path d="M76 104 L68 108 L80 110 Z" fill="#f59e0b"/>
+          </g>
+        </svg>
+        ${speech ? `<div class="owl-speech">${speech}</div>` : ''}
+      `;
+      return wrap;
     }
 
     const phaseMap = new Map();
@@ -600,7 +624,6 @@
       phaseMap.get(pIdx).list.push(m);
     }
 
-    if ($('#trailSvg')) $('#trailSvg').innerHTML = '';
     const phaseBlocks = [];
     for (const [pIdx, pData] of phaseMap.entries()) {
       const block = document.createElement('div');
@@ -612,21 +635,9 @@
 
       const stage = document.createElement('div');
       stage.className = 'trail-stage';
-      const pts = pData.list.map((_, i) => ({ x: 170 + offsets[i % 4], y: 46 + i * 116 }));
-      const totalH = pts.length ? pts[pts.length - 1].y + 84 : 180;
-      let paths = '';
-      for (let i = 0; i < pts.length - 1; i++) {
-        const a = pts[i], b = pts[i + 1], midY = (a.y + b.y) / 2;
-        const doneSeg = pData.list[i].status === 'done';
-        paths += `<path d="M ${a.x} ${a.y} C ${a.x} ${midY}, ${b.x} ${midY}, ${b.x} ${b.y}" fill="none" stroke="${doneSeg ? '#34d399' : '#475569'}" stroke-width="6" stroke-linecap="round" ${doneSeg ? '' : 'stroke-dasharray="9 7"'} />`;
-      }
       const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
       svg.setAttribute('class', 'trail-svg');
-      svg.setAttribute('viewBox', `0 0 340 ${totalH}`);
-      svg.setAttribute('preserveAspectRatio', 'none');
       svg.setAttribute('aria-hidden', 'true');
-      svg.style.height = `${totalH}px`;
-      svg.innerHTML = paths;
 
       const pathCol = document.createElement('div');
       pathCol.className = 'trail-path';
@@ -659,11 +670,41 @@
         pathCol.append(row);
       }
 
-      stage.append(svg, pathCol);
+      const hasActiveInPhase = pData.list.some(x => x.status === 'active');
+      const owlSide = pData.list.length >= 4 ? 'right' : 'left';
+      const inlineOwl = createInlineOwl(owlSide, hasActiveInPhase ? speechText : '');
+
+      stage.append(svg, inlineOwl, pathCol);
       block.append(banner, stage);
-      phaseBlocks.push(block);
+      phaseBlocks.push({ block, stage, svg, inlineOwl, list: pData.list });
     }
-    mapEl.replaceChildren(...phaseBlocks);
+    mapEl.replaceChildren(...phaseBlocks.map(p => p.block));
+
+    requestAnimationFrame(() => {
+      for (const p of phaseBlocks) {
+        const sRect = p.stage.getBoundingClientRect();
+        if (!sRect.width || !sRect.height) continue;
+        const nodes = [...p.stage.querySelectorAll('.duo-node')];
+        const pts = nodes.map(btn => {
+          const r = btn.getBoundingClientRect();
+          return { x: r.left - sRect.left + r.width / 2, y: r.top - sRect.top + r.height / 2 };
+        });
+        p.svg.setAttribute('viewBox', `0 0 ${sRect.width} ${sRect.height}`);
+        p.svg.style.width = `${sRect.width}px`;
+        p.svg.style.height = `${sRect.height}px`;
+        let paths = '';
+        for (let i = 0; i < pts.length - 1; i++) {
+          const a = pts[i], b = pts[i + 1], midY = (a.y + b.y) / 2;
+          const doneSeg = p.list[i]?.status === 'done';
+          paths += `<path d="M ${a.x} ${a.y} C ${a.x} ${midY}, ${b.x} ${midY}, ${b.x} ${b.y}" fill="none" stroke="${doneSeg ? '#34d399' : '#475569'}" stroke-width="6" stroke-linecap="round" ${doneSeg ? '' : 'stroke-dasharray="9 7"'} />`;
+        }
+        p.svg.innerHTML = paths;
+        const anchorIdx = pts.length >= 4 ? 3 : pts.length >= 2 ? 1 : 0;
+        if (pts[anchorIdx]) {
+          p.inlineOwl.style.top = `${pts[anchorIdx].y}px`;
+        }
+      }
+    });
   }
 
   function startTrailNode(mission, isBonus = false) {
@@ -2446,6 +2487,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-16-cleantrail').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-16-owltrail').then(r => r.update()).catch(() => {});
   }
 })();
