@@ -1208,6 +1208,7 @@
     };
     sessionMs = 0;
     at = 0;
+    session.usedHint = false;
     lastTick = performance.now();
     sessionResult = { done: 0, correct: 0, combo: 0, totalMs: 0, coinsEarned: 0, xpEarned: 0, subjects: {}, awards: [] };
     if ($('#comboBadge')) $('#comboBadge').hidden = true;
@@ -1368,6 +1369,12 @@
         : `<h3>Sessão concluída</h3><p>${doneQ} questões · ${sessionResult.correct} acertos · ${accPct}% de aproveitamento · ${E.formatClock(sessionMs)} estudados</p><p><b>Próximo foco sugerido:</b> ${rows[0]?.subject || '—'} (${rows[0]?.wrong || 0} erro(s)).</p>`;
       summary.hidden = false;
 
+      if (!incompleteTimeout && doneQ > 0) {
+        if (!endedSession.usedHint) state.noHintMissions = (state.noHintMissions || 0) + 1;
+        if (endedSession.lives > 0 && endedSession.livesLeft === endedSession.lives) {
+          state.cleanSurvivalMissions = (state.cleanSurvivalMissions || 0) + 1;
+        }
+      }
       if (incompleteTimeout) {
         const ratio = sessionResult.correct / totalQ;
         const earnedStars = ratio >= 0.75 ? 3 : ratio >= 0.4 ? 2 : doneQ > 0 ? 1 : 0;
@@ -1743,6 +1750,10 @@
     }));
   }
 
+  let leagueExpanded = false;
+  let progressTabId = null;
+  let achFilter = 'Todas';
+
   async function renderProfile() {
     if (E.computeLeagueLeaderboard && $('#leagueTitle')) {
       const lb = E.computeLeagueLeaderboard(state);
@@ -1751,50 +1762,82 @@
       if ($('#leagueMeta')) $('#leagueMeta').innerHTML = `${lg.weekXp}/${lg.nextMin} XP/sem · 🛡️ <span id="shieldCount">${state.shields || 0}</span>`;
       if ($('#leagueBar')) $('#leagueBar').style.width = `${lg.pct}%`;
       if ($('#leagueBoard')) {
-        $('#leagueBoard').replaceChildren(...lb.rows.map(r => {
+        let rowsToShow = lb.rows;
+        if (!leagueExpanded && lb.rows.length > 5) {
+          const userIdx = lb.rows.findIndex(r => r.isUser);
+          const pick = new Set([0, 1, 2]);
+          if (userIdx > 0) pick.add(userIdx - 1);
+          if (userIdx >= 0) pick.add(userIdx);
+          rowsToShow = lb.rows.filter((_, idx) => pick.has(idx));
+        }
+        $('#leagueBoard').replaceChildren(...rowsToShow.map(r => {
           const row = document.createElement('div');
           row.className = `league-row is-${r.zone}${r.isUser ? ' is-me' : ''}`;
           row.innerHTML = `<span><b>#${r.rank}</b> ${r.icon} ${r.name}</span><span>${r.xp} XP</span>`;
           return row;
         }));
       }
+      if ($('#leagueExpandBtn')) {
+        $('#leagueExpandBtn').textContent = leagueExpanded ? 'Recolher ranking ▴' : `Ver ranking completo (${lb.rows.length}) ▾`;
+      }
     }
     const ps = pState();
     $('#profileDone').textContent = ps.done;
     $('#profileCorrect').textContent = ps.correct;
     $('#profileWrong').textContent = Math.max(0, ps.done - ps.correct);
-    if ($('#profileAccuracy')) $('#profileAccuracy').textContent = ps.done ? `${Math.round((ps.correct / ps.done) * 100)}%` : '—';
+    const accVal = ps.done ? Math.round((ps.correct / ps.done) * 100) : 0;
+    if ($('#profileAccuracy')) $('#profileAccuracy').textContent = ps.done ? `${accVal}%` : '—';
+    if ($('#profileAccRing')) {
+      const circ = 263.9;
+      $('#profileAccRing').style.strokeDashoffset = String(circ * (1 - (ps.done ? accVal / 100 : 0)));
+    }
     $('#profileTime').textContent = E.formatDuration(ps.totalStudyMs || 0);
     const uniqueSolved = bank.filter(q => ps.records?.[q.id]?.attempts > 0).length;
     if ($('#profileRemainingTotal')) $('#profileRemainingTotal').textContent = `${Math.max(0, bank.length - uniqueSolved)} de ${bank.length}`;
 
     if ($('#progressRemaining') && catalog?.products) {
+      if (!progressTabId || !catalog.products.some(p => p.id === progressTabId)) {
+        progressTabId = activeProductId || catalog.products[0]?.id;
+      }
+      if ($('#progressTabBar')) {
+        $('#progressTabBar').replaceChildren(...catalog.products.map(entry => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `pill-tab${entry.id === progressTabId ? ' is-active' : ''}`;
+          const ico = entry.id.includes('bancarias') ? '🏦' : '🚨';
+          btn.textContent = `${ico} ${entry.id.includes('bancarias') ? 'Bancárias' : 'GCM Parnaíba'}`;
+          btn.addEventListener('click', () => { sfx()?.click(); progressTabId = entry.id; renderProfile(); });
+          return btn;
+        }));
+      }
+      const selectedEntry = catalog.products.find(p => p.id === progressTabId) || catalog.products[0];
       const remCards = [];
-      for (const entry of catalog.products) {
-        const bundle = await loadProductBundle(entry).catch(() => null);
-        if (!bundle) continue;
-        const eps = E.getProductState(state, entry.id);
-        const totalQ = bundle.bank.length;
-        const doneQ = bundle.bank.filter(q => eps.records?.[q.id]?.attempts > 0).length;
-        const pct = totalQ ? Math.round((doneQ / totalQ) * 100) : 0;
+      if (selectedEntry) {
+        const bundle = await loadProductBundle(selectedEntry).catch(() => null);
+        if (bundle) {
+          const eps = E.getProductState(state, selectedEntry.id);
+          const totalQ = bundle.bank.length;
+          const doneQ = bundle.bank.filter(q => eps.records?.[q.id]?.attempts > 0).length;
+          const pct = totalQ ? Math.round((doneQ / totalQ) * 100) : 0;
 
-        const subjectsMap = new Map();
-        for (const q of bundle.bank) {
-          const s = subjectsMap.get(q.subject) || { total: 0, done: 0 };
-          s.total++;
-          if (eps.records?.[q.id]?.attempts > 0) s.done++;
-          subjectsMap.set(q.subject, s);
+          const subjectsMap = new Map();
+          for (const q of bundle.bank) {
+            const s = subjectsMap.get(q.subject) || { total: 0, done: 0 };
+            s.total++;
+            if (eps.records?.[q.id]?.attempts > 0) s.done++;
+            subjectsMap.set(q.subject, s);
+          }
+          const subRowsHtml = [...subjectsMap.entries()].map(([name, info]) => {
+            const spct = info.total ? Math.round((info.done / info.total) * 100) : 0;
+            return `<div class="subj-energy-row"><div class="subj-energy-head"><span>${name}</span><b>${info.done}/${info.total}</b></div><div class="subj-energy-bar"><i style="width:${spct}%"></i></div></div>`;
+          }).join('');
+
+          const card = document.createElement('details');
+          card.className = 'subject-row progress-expand';
+          card.open = true;
+          card.innerHTML = `<summary><div class="layer-head"><strong>${selectedEntry.title}</strong><span class="tag">${doneQ}/${totalQ} · ${pct}%</span></div><div class="meter"><i style="width:${pct}%"></i></div></summary><div class="subj-energy-list">${subRowsHtml}</div>`;
+          remCards.push(card);
         }
-        const subRowsHtml = [...subjectsMap.entries()].map(([name, info]) => {
-          const spct = info.total ? Math.round((info.done / info.total) * 100) : 0;
-          return `<div class="subj-energy-row"><div class="subj-energy-head"><span>${name}</span><b>${info.done}/${info.total}</b></div><div class="subj-energy-bar"><i style="width:${spct}%"></i></div></div>`;
-        }).join('');
-
-        const card = document.createElement('details');
-        card.className = 'subject-row progress-expand';
-        card.open = true;
-        card.innerHTML = `<summary><div class="layer-head"><strong>${entry.title}</strong><span class="tag">${doneQ}/${totalQ} · ${pct}%</span></div><div class="meter"><i style="width:${pct}%"></i></div></summary><div class="subj-energy-list">${subRowsHtml}</div>`;
-        remCards.push(card);
       }
       $('#progressRemaining').replaceChildren(...remCards);
     }
@@ -1858,6 +1901,13 @@
     renderAchievementsView();
   }
 
+  function normAchCat(cat) {
+    if (cat === 'Volume') return 'Trilha';
+    if (cat === 'Combo & Precisão' || cat === 'Revisão & Erro' || cat === 'Simulados & Domínio') return 'Mestre';
+    if (cat === 'Constância') return 'Ofensiva';
+    return cat || 'Trilha';
+  }
+
   function renderAchievementsView() {
     const awards = state.achievements || {};
     const ctx = E.achievementContext(state);
@@ -1870,14 +1920,45 @@
     if ($('#achievementBar')) {
       $('#achievementBar').style.width = `${achPct}%`;
     }
+    if ($('#almostThereGrid')) {
+      const closest = E.ACHIEVEMENTS
+        .filter(a => !awards[a.id])
+        .map(a => {
+          const cur = Math.min(a.target, a.value(ctx));
+          return { a, cur, pct: Math.round((cur / Math.max(1, a.target)) * 100) };
+        })
+        .sort((x, y) => y.pct - x.pct || x.a.target - y.a.target)
+        .slice(0, 2);
+      $('#almostThereGrid').replaceChildren(...closest.map(({ a, cur, pct }) => {
+        const el = document.createElement('div');
+        el.className = 'almost-card';
+        el.innerHTML = `<span class="ico">${a.icon}</span><div class="info"><b>${a.title}</b><small>Quase lá · ${cur}/${a.target}</small><div class="ach-bar"><i style="width:${pct}%"></i></div></div>`;
+        return el;
+      }));
+    }
+    const cats = ['Todas', 'Trilha', 'Estrelas', 'Mestre', 'Ofensiva', 'Coleção'];
+    if ($('#achFilterBar')) {
+      $('#achFilterBar').replaceChildren(...cats.map(c => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = `pill-tab${c === achFilter ? ' is-active' : ''}`;
+        btn.textContent = c;
+        btn.addEventListener('click', () => { sfx()?.click(); achFilter = c; renderAchievementsView(); });
+        return btn;
+      }));
+    }
     if ($('#achievementGrid')) {
-      $('#achievementGrid').replaceChildren(...E.ACHIEVEMENTS.map(a => {
+      const list = achFilter === 'Todas'
+        ? E.ACHIEVEMENTS
+        : E.ACHIEVEMENTS.filter(a => normAchCat(a.cat) === achFilter);
+      $('#achievementGrid').replaceChildren(...list.map(a => {
         const card = document.createElement('div');
         const unlocked = Boolean(awards[a.id]);
         card.className = `achievement${unlocked ? '' : ' locked'}`;
         const cur = Math.min(a.target, a.value(ctx));
         const pct = Math.round((cur / Math.max(1, a.target)) * 100);
         card.innerHTML = `<div class="icon">${a.icon}</div><strong>${a.title}</strong><small>${unlocked ? '✓ +30 XP' : `${cur}/${a.target}`}</small><div class="ach-bar"><i style="width:${unlocked ? 100 : pct}%"></i></div>`;
+        card.addEventListener('click', () => toast(`${a.icon} ${a.title}: ${a.desc}`));
         return card;
       }));
     }
@@ -2110,7 +2191,8 @@
   $('#theoryBack').addEventListener('click', () => show('study'));
   if ($('#back')) $('#back').addEventListener('click', () => show('home'));
   $('#openProfile').addEventListener('click', () => { sfx()?.click(); if (session) pause(); renderProfile(); show('profile'); });
-  $('#profileBack').addEventListener('click', () => show(activeProductId ? 'study' : 'home'));
+  if ($('#profileBack')) $('#profileBack').addEventListener('click', () => show(activeProductId ? 'study' : 'home'));
+  if ($('#leagueExpandBtn')) $('#leagueExpandBtn').addEventListener('click', () => { leagueExpanded = !leagueExpanded; renderProfile(); });
   if ($('#openAchievements')) $('#openAchievements').addEventListener('click', () => { sfx()?.click(); if (session) pause(); renderAchievementsView(); show('achievementsView'); });
   if ($('#achievementsBack')) $('#achievementsBack').addEventListener('click', () => show(activeProductId ? 'study' : 'home'));
   if ($('#syncPinBtn')) $('#syncPinBtn').addEventListener('click', () => syncWithFourDigitPin($('#syncPinInput')?.value));
@@ -2167,6 +2249,7 @@
     if (answered || !$('#inlineTheoryCard')) return;
     $('#inlineTheoryCard').hidden = !$('#inlineTheoryCard').hidden;
     if (!$('#inlineTheoryCard').hidden) {
+      if (session) session.usedHint = true;
       if ((state.powerups?.hintFree || 0) > 0) {
         state.powerups.hintFree--;
         save();
@@ -2184,6 +2267,7 @@
     const wrongIdx = btns.map((_, i) => i).filter(i => i !== q.answer && !btns[i].disabled);
     if (wrongIdx.length < 2) return;
     state.powerups.fifty--;
+    if (session) session.usedHint = true;
     wrongIdx.slice(0, 2).forEach(i => { btns[i].disabled = true; btns[i].style.opacity = '.32'; });
     save(); renderPowerupBar(); sfx()?.click();
   });
@@ -2361,6 +2445,7 @@
     const wrongIdx = btns.map((_, i) => i).filter(i => i !== q.answer && !btns[i].disabled);
     if (wrongIdx.length < 2) return;
     state.powerups.fifty--;
+    if (session) session.usedHint = true;
     wrongIdx.slice(0, 2).forEach(i => { btns[i].disabled = true; btns[i].style.opacity = '.32'; });
     save(); renderPowerupBar(); sfx()?.click();
   });
@@ -2485,6 +2570,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-17-coinsright').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-17-progach').then(r => r.update()).catch(() => {});
   }
 })();

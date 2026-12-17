@@ -353,6 +353,34 @@
     .subj-energy-head b{font-size:11.5px;color:#93c5fd;flex:none}
     .subj-energy-bar{height:8px;background:#090e1a;border:1px solid #26334d;border-radius:999px;overflow:hidden}
     .subj-energy-bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#38bdf8,#34d399);box-shadow:0 0 10px rgba(52,211,153,0.45);transition:width .35s ease}
+    .progress-hero-card{display:grid;grid-template-columns:104px 1fr;gap:12px;align-items:center;background:linear-gradient(145deg,rgba(19,28,49,0.95),rgba(15,23,42,0.97));border:1px solid #26334d;border-radius:18px;padding:12px 14px;margin-bottom:10px}
+    .acc-ring-wrap{position:relative;width:96px;height:96px;display:grid;place-items:center}
+    .acc-ring-svg{width:96px;height:96px;transform:rotate(-90deg)}
+    .acc-ring-bg{fill:none;stroke:#1e293b;stroke-width:8}
+    .acc-ring-fill{fill:none;stroke:#34d399;stroke-width:8;stroke-linecap:round;transition:stroke-dashoffset .45s ease}
+    .acc-ring-label{position:absolute;text-align:center;line-height:1.1}
+    .acc-ring-label b{display:block;font-size:18px;color:#fff}
+    .acc-ring-label small{font-size:10px;color:#94a3b8;font-weight:750;text-transform:uppercase}
+    .mini-stats-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+    .mini-stat{background:rgba(15,23,42,0.75);border:1px solid #1e293b;border-radius:11px;padding:6px 8px;display:flex;align-items:center;justify-content:space-between;gap:4px}
+    .mini-stat span{font-size:11px;color:#94a3b8;font-weight:700}
+    .mini-stat b{font-size:13.5px;color:#f8fafc}
+    .mini-stat.is-span2{grid-column:1 / -1}
+    .pill-tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin-bottom:10px;scrollbar-width:none}
+    .pill-tabs::-webkit-scrollbar{display:none}
+    .pill-tab{flex:none;border:1px solid #26334d;background:rgba(15,23,42,0.85);color:#94a3b8;border-radius:999px;padding:6px 12px;font-size:11.5px;font-weight:800;white-space:nowrap}
+    .pill-tab.is-active{background:linear-gradient(135deg,rgba(59,130,246,0.32),rgba(99,102,241,0.32));border-color:#60a5fa;color:#fff}
+    .almost-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:12px}
+    .almost-card{background:linear-gradient(135deg,rgba(30,41,59,0.92),rgba(23,37,84,0.78));border:1px solid rgba(251,191,36,0.38);border-radius:14px;padding:9px 10px;display:flex;align-items:center;gap:8px;min-width:0}
+    .almost-card .ico{font-size:22px;flex:none}
+    .almost-card .info{flex:1;min-width:0}
+    .almost-card b{display:block;font-size:11.5px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .almost-card small{display:block;font-size:10.5px;color:#fde68a;margin-bottom:3px}
+    .achievement-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+    .achievement{min-height:92px;padding:10px 7px;border-radius:15px;cursor:pointer}
+    .achievement .icon{font-size:23px}
+    .achievement strong{font-size:11px}
+    .achievement small{font-size:10px}
     @media(max-width:820px){.hero-wrap,.library-grid,.mission-grid,.stats,.routine-grid{grid-template-columns:1fr}.game-stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{border-right:0;border-bottom:1px solid var(--line)}.stat:last-child{border-bottom:0}.mock-shell{grid-template-columns:1fr}.mock-nav-card{position:static}.metric-grid{grid-template-columns:repeat(2,1fr)}.shortcut-flow{flex-direction:column}.shortcut-arrow{transform:rotate(90deg);align-self:center}}
     @media(max-width:460px){.shell{padding:12px 12px 96px}.nav{padding:8px 10px}}
   </style>
@@ -512,36 +540,45 @@
   </section>
 
   <section id="profile" class="view dashboard">
-    <div class="study-head"><div><div class="kicker">📊 Status do Jogador</div><h2>Progresso</h2></div><button class="textbtn" id="profileBack" type="button" hidden>← Voltar</button></div>
-    <div class="game-stats-grid">
-      <div class="metric"><span class="metric-ico">✅</span><div><b id="profileDone">0</b><small>Feitas</small></div></div>
-      <div class="metric is-green"><span class="metric-ico">🎯</span><div><b id="profileCorrect">0</b><small>Acertos</small></div></div>
-      <div class="metric is-red"><span class="metric-ico">❌</span><div><b id="profileWrong">0</b><small>Erros</small></div></div>
-      <div class="metric"><span class="metric-ico">⚡</span><div><b id="profileAccuracy">—</b><small>Precisão</small></div></div>
-      <div class="metric is-amber"><span class="metric-ico">⏱️</span><div><b id="profileTime">0m</b><small>Tempo</small></div></div>
-      <div class="metric"><span class="metric-ico">📦</span><div><b id="profileRemainingTotal">—</b><small>Restam</small></div></div>
+    <div class="progress-hero-card">
+      <div class="acc-ring-wrap">
+        <svg class="acc-ring-svg" viewBox="0 0 100 100" aria-hidden="true">
+          <circle class="acc-ring-bg" cx="50" cy="50" r="42"/>
+          <circle class="acc-ring-fill" id="profileAccRing" cx="50" cy="50" r="42" stroke-dasharray="263.9" stroke-dashoffset="263.9"/>
+        </svg>
+        <div class="acc-ring-label"><b id="profileAccuracy">—</b><small>Precisão</small></div>
+      </div>
+      <div class="mini-stats-grid">
+        <div class="mini-stat"><span>✅ Feitas</span><b id="profileDone">0</b></div>
+        <div class="mini-stat"><span>🎯 Acertos</span><b id="profileCorrect">0</b></div>
+        <div class="mini-stat"><span>❌ Erros</span><b id="profileWrong">0</b></div>
+        <div class="mini-stat"><span>⏱️ Tempo</span><b id="profileTime">0m</b></div>
+        <div class="mini-stat is-span2"><span>📦 Restam</span><b id="profileRemainingTotal">—</b></div>
+      </div>
     </div>
-    <div class="league-card" id="leagueCard">
+    <div class="league-card" id="leagueCard" style="margin-bottom:12px">
       <div class="league-head">
         <span id="leagueTitle">🥉 Liga Bronze</span>
         <span id="leagueMeta">0 XP/sem · 🛡️ <span id="shieldCount">0</span></span>
       </div>
       <div class="meter" style="margin-top:8px"><i id="leagueBar"></i></div>
       <div class="league-board" id="leagueBoard"></div>
+      <button class="textbtn" id="leagueExpandBtn" type="button" style="margin-top:6px;font-size:11.5px;width:100%;text-align:center">Ver ranking completo ▾</button>
     </div>
-    <h3 class="section-title">📚 Matérias por Concurso</h3>
+    <div class="pill-tabs" id="progressTabBar"></div>
     <div class="subject-list" id="progressRemaining"></div>
   </section>
 
   <section id="achievementsView" class="view dashboard">
-    <div class="study-head"><div><div class="kicker">🏅 Sala de Troféus</div><h2>Conquistas</h2></div><button class="textbtn" id="achievementsBack" type="button" hidden>← Voltar</button></div>
-    <div class="trophy-banner">
+    <div class="trophy-banner" style="padding:12px 14px;margin-bottom:10px">
       <div>
-        <b id="achievementsSummary">🏆 0 / 24</b>
+        <b id="achievementsSummary">🏆 0 / 40</b>
         <small id="achievementProgress">Desbloqueie medalhas jogando!</small>
       </div>
-      <div class="meter" style="flex:1;min-width:160px;margin:0"><i id="achievementBar"></i></div>
+      <div class="meter" style="flex:1;min-width:140px;margin:0"><i id="achievementBar"></i></div>
     </div>
+    <div class="almost-grid" id="almostThereGrid"></div>
+    <div class="pill-tabs" id="achFilterBar"></div>
     <div class="achievement-grid" id="achievementGrid"></div>
 
     <details class="sync-discreet" id="syncDiscreetBox">

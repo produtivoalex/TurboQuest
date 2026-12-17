@@ -734,20 +734,46 @@
     { id: 'streak14', icon: '⚔️', cat: 'Constância', title: 'Hábito de Aço', desc: '14 dias de estudo', target: 14, value: ctx => ctx.studyDays },
     { id: 'time60', icon: '⏱️', cat: 'Constância', title: 'Maratona 1h+', desc: '60+ min de estudo líquido', target: 60, value: ctx => ctx.totalMinutes },
 
-    { id: 'firstMock', icon: '📝', cat: 'Simulados & Domínio', title: 'Batismo de Fogo', desc: 'Conclua 1 simulado oficial', target: 1, value: ctx => ctx.mockCount },
-    { id: 'mockPass', icon: '🏆', cat: 'Simulados & Domínio', title: 'Acima do Corte', desc: 'Passe no corte do simulado', target: 1, value: ctx => ctx.passedMocks },
-    { id: 'consolidated3', icon: '◆', cat: 'Simulados & Domínio', title: 'Base Consolidada', desc: '3 tópicos consolidados (75%+)', target: 3, value: ctx => ctx.consolidatedCanonical },
-    { id: 'multiTrack', icon: '🗺️', cat: 'Simulados & Domínio', title: 'Estrategista', desc: 'Pratique em 2 trilhas/concursos', target: 2, value: ctx => ctx.productsStudied }
+    { id: 'firstMock', icon: '📝', cat: 'Mestre', title: 'Batismo de Fogo', desc: 'Conclua 1 simulado oficial', target: 1, value: ctx => ctx.mockCount },
+    { id: 'mockPass', icon: '🏆', cat: 'Mestre', title: 'Acima do Corte', desc: 'Passe no corte do simulado', target: 1, value: ctx => ctx.passedMocks },
+    { id: 'consolidated3', icon: '◆', cat: 'Mestre', title: 'Base Consolidada', desc: '3 tópicos consolidados (75%+)', target: 3, value: ctx => ctx.consolidatedCanonical },
+    { id: 'multiTrack', icon: '🗺️', cat: 'Trilha', title: 'Estrategista', desc: 'Pratique em 2 trilhas/concursos', target: 2, value: ctx => ctx.productsStudied },
+
+    { id: 'mission1', icon: '🚀', cat: 'Trilha', title: 'Primeira Missão', desc: 'Conclua 1 missão na trilha', target: 1, value: ctx => ctx.missionsCompleted },
+    { id: 'mission10', icon: '🧭', cat: 'Trilha', title: 'Explorador', desc: 'Conclua 10 missões na trilha', target: 10, value: ctx => ctx.missionsCompleted },
+    { id: 'mission30', icon: '⚡', cat: 'Trilha', title: 'Veterano', desc: 'Conclua 30 missões na trilha', target: 30, value: ctx => ctx.missionsCompleted },
+    { id: 'mission60', icon: '🏔️', cat: 'Trilha', title: 'Escalador', desc: 'Conclua 60 missões na trilha', target: 60, value: ctx => ctx.missionsCompleted },
+    { id: 'boss1', icon: '👑', cat: 'Trilha', title: 'Caça-Chefão', desc: 'Derrote 1 Chefão da trilha', target: 1, value: ctx => ctx.bossesDefeated },
+    { id: 'boss5', icon: '🐉', cat: 'Trilha', title: 'Mestre de Fases', desc: 'Derrote 5 Chefões da trilha', target: 5, value: ctx => ctx.bossesDefeated },
+
+    { id: 'perf1', icon: '🌟', cat: 'Estrelas', title: 'Perfeição!', desc: 'Faça 100% em 1 missão', target: 1, value: ctx => ctx.perfectMissions },
+    { id: 'perf10', icon: '💫', cat: 'Estrelas', title: 'Impecável', desc: 'Faça 100% em 10 missões', target: 10, value: ctx => ctx.perfectMissions },
+    { id: 'stars25', icon: '⭐', cat: 'Estrelas', title: '25 Estrelas', desc: 'Acumule 25 estrelas na trilha', target: 25, value: ctx => ctx.totalStars },
+    { id: 'stars100', icon: '🌠', cat: 'Estrelas', title: '100 Estrelas', desc: 'Acumule 100 estrelas na trilha', target: 100, value: ctx => ctx.totalStars },
+
+    { id: 'survivor', icon: '❤️', cat: 'Mestre', title: 'Intacto', desc: 'Vença missão sem perder vidas', target: 1, value: ctx => ctx.cleanSurvivalMissions },
+    { id: 'noHint10', icon: '🎓', cat: 'Mestre', title: 'Raiz Pura', desc: '10 missões sem usar dicas', target: 10, value: ctx => ctx.noHintMissions },
+    { id: 'streak30', icon: '🌋', cat: 'Ofensiva', title: 'Mês de Fogo', desc: '30 dias diferentes de estudo', target: 30, value: ctx => ctx.studyDays },
+    { id: 'time300', icon: '⏳', cat: 'Ofensiva', title: '5 Horas', desc: '300 min de estudo líquido', target: 300, value: ctx => ctx.totalMinutes },
+    { id: 'coins500', icon: '🪙', cat: 'Coleção', title: 'Cofre Cheio', desc: 'Tenha 500+ moedas no saldo', target: 500, value: ctx => ctx.coins },
+    { id: 'avatar2', icon: '🦉', cat: 'Coleção', title: 'Colecionador', desc: 'Desbloqueie 2+ avatares na loja', target: 2, value: ctx => ctx.avatarsOwned }
   ];
 
   function achievementContext(state, now = Date.now()) {
     let totalDone = 0, totalCorrect = 0, totalReviewed = 0, recoveredCount = 0, mockCount = 0, passedMocks = 0, totalStudyMs = 0, productsStudied = 0;
+    let missionsCompleted = 0, bossesDefeated = 0, perfectMissions = 0, totalStars = 0;
     const daysSet = new Set();
     for (const p of Object.values(state.products || {})) {
       if ((p.done || 0) > 0) productsStudied++;
       totalDone += p.done || 0;
       totalCorrect += p.correct || 0;
       totalStudyMs += p.totalStudyMs || 0;
+      missionsCompleted += Number(p.campaignIndex || 0);
+      for (const [mIdx, st] of Object.entries(p.missionStars || {})) {
+        totalStars += Number(st?.stars || 0);
+        if (st?.perfect) perfectMissions++;
+        if ((Number(mIdx) + 1) % 5 === 0 && (st?.stars || 0) > 0) bossesDefeated++;
+      }
       for (const mh of (p.mockHistory || [])) {
         mockCount++;
         if (mh.passed) passedMocks++;
@@ -790,7 +816,15 @@
       mockCount,
       passedMocks,
       consolidatedCanonical,
-      productsStudied
+      productsStudied,
+      missionsCompleted,
+      bossesDefeated,
+      perfectMissions,
+      totalStars,
+      cleanSurvivalMissions: Number(state.cleanSurvivalMissions || 0),
+      noHintMissions: Number(state.noHintMissions || 0),
+      coins: Number(state.coins || 0),
+      avatarsOwned: (state.ownedAvatars || ['default']).length
     };
   }
 
