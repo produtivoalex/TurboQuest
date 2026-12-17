@@ -381,6 +381,26 @@
     .achievement .icon{font-size:23px}
     .achievement strong{font-size:11px}
     .achievement small{font-size:10px}
+    .carousel-track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 2px 10px;scrollbar-width:none}
+    .carousel-track::-webkit-scrollbar{display:none}
+    .carousel-track .product-card{flex:0 0 min(84vw,330px);scroll-snap-align:start;min-height:215px}
+    .product-card.is-soon{opacity:.86;filter:saturate(.85)}
+    .product-card .badge.soon{background:rgba(245,158,11,0.24);border:1px solid rgba(251,191,36,0.45);color:#fde047}
+    .studying-wrap{margin-top:16px}
+    .sync-top-card{background:linear-gradient(135deg,rgba(30,58,138,0.68),rgba(19,28,49,0.94));border:1px solid rgba(96,165,250,0.42);border-radius:18px;padding:12px 14px;margin-bottom:12px;display:grid;gap:8px}
+    .sync-top-card[hidden]{display:none}
+    .sync-top-head{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12.5px;font-weight:800;color:#93c5fd}
+    .profile-id-card{background:linear-gradient(145deg,rgba(19,28,49,0.95),rgba(15,23,42,0.97));border:1px solid #26334d;border-radius:18px;padding:14px;margin-bottom:12px;display:grid;gap:12px}
+    .profile-id-top{display:flex;align-items:center;gap:12px}
+    .profile-avatar-lg{width:54px;height:54px;border-radius:16px;background:rgba(59,130,246,0.2);border:1.5px solid rgba(96,165,250,0.5);display:grid;place-items:center;font-size:28px;flex:none}
+    .profile-name-row{flex:1;display:flex;gap:8px;min-width:0}
+    .profile-name-row input{flex:1;min-width:0;border:1px solid #334155;background:#0f172a;color:#fff;border-radius:11px;padding:9px 11px;font-size:13.5px;font-weight:750}
+    .avatar-picker{display:flex;gap:7px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
+    .avatar-picker::-webkit-scrollbar{display:none}
+    .avatar-opt{flex:none;border:1.5px solid #26334d;background:rgba(15,23,42,0.88);color:#e2e8f0;border-radius:13px;padding:7px 10px;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;min-width:64px}
+    .avatar-opt span{font-size:20px}
+    .avatar-opt.is-active{border-color:#60a5fa;background:rgba(37,99,235,0.25);color:#fff}
+    .avatar-opt.is-locked{opacity:.55}
     @media(max-width:820px){.hero-wrap,.library-grid,.mission-grid,.stats,.routine-grid{grid-template-columns:1fr}.game-stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{border-right:0;border-bottom:1px solid var(--line)}.stat:last-child{border-bottom:0}.mock-shell{grid-template-columns:1fr}.mock-nav-card{position:static}.metric-grid{grid-template-columns:repeat(2,1fr)}.shortcut-flow{flex-direction:column}.shortcut-arrow{transform:rotate(90deg);align-self:center}}
     @media(max-width:460px){.shell{padding:12px 12px 96px}.nav{padding:8px 10px}}
   </style>
@@ -403,9 +423,15 @@
 
   <section id="home" class="view active">
     <div class="library-title">
-      <h2>🎮 Missões</h2>
+      <h2>🎯 Oportunidades</h2>
     </div>
-    <div class="library-grid" id="libraryCards"></div>
+    <div class="carousel-track" id="libraryCards"></div>
+    <div class="studying-wrap" id="studyingNowWrap" hidden>
+      <div class="library-title">
+        <h2>📚 Estudando no momento</h2>
+      </div>
+      <div class="carousel-track" id="studyingNowCards"></div>
+    </div>
   </section>
 
   <section id="product" class="view dashboard">
@@ -570,6 +596,26 @@
   </section>
 
   <section id="achievementsView" class="view dashboard">
+    <div class="sync-top-card" id="syncTopCard">
+      <div class="sync-top-head"><span>☁️ Conectar seu ID de 4 dígitos</span><span style="font-size:11px;color:#cbd5e1">Salve na nuvem</span></div>
+      <div class="sync-discreet-row" style="margin-top:0">
+        <input class="sync-pin-input" id="syncPinTopInput" type="text" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" placeholder="0000" aria-label="ID de 4 dígitos">
+        <button class="blue" id="syncPinTopBtn" type="button" style="padding:8px 14px;font-size:12.5px">Conectar</button>
+        <button class="outline" id="genPinTopBtn" type="button" style="padding:8px 12px;font-size:12.5px">Gerar ID</button>
+      </div>
+    </div>
+
+    <div class="profile-id-card">
+      <div class="profile-id-top">
+        <div class="profile-avatar-lg" id="profileAvatarPreview">⚡</div>
+        <div class="profile-name-row">
+          <input id="playerNameInput" type="text" maxlength="24" placeholder="Seu nome no ranking..." aria-label="Seu nome">
+          <button class="blue" id="saveProfileBtn" type="button" style="padding:8px 13px;font-size:12.5px">Salvar</button>
+        </div>
+      </div>
+      <div class="avatar-picker" id="avatarPickerGrid"></div>
+    </div>
+
     <div class="trophy-banner" style="padding:12px 14px;margin-bottom:10px">
       <div>
         <b id="achievementsSummary">🏆 0 / 40</b>
@@ -581,19 +627,21 @@
     <div class="pill-tabs" id="achFilterBar"></div>
     <div class="achievement-grid" id="achievementGrid"></div>
 
-    <details class="sync-discreet" id="syncDiscreetBox">
-      <summary>⚙️ Som, Notificações &amp; Sincronizar (ID de 4 dígitos)</summary>
-      <div class="sync-discreet-row" style="margin-bottom:8px">
-        <button class="hud-btn" id="soundToggle" type="button" aria-label="Ativar ou silenciar sons" title="Som">🔊</button>
-        <button class="hud-btn" id="notifToggle" type="button" aria-label="Notificações inteligentes" title="Notificações">🔔</button>
+    <div class="sync-discreet" id="syncDiscreetBox">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px">
+        <span style="font-weight:800;color:#cbd5e1;font-size:12px">☁️ ID de Sincronização <b id="currentPinBadge" style="color:#60a5fa"></b></span>
+        <div style="display:flex;gap:6px">
+          <button class="hud-btn" id="soundToggle" type="button" aria-label="Ativar ou silenciar sons" title="Som" style="width:32px;height:32px;font-size:14px">🔊</button>
+          <button class="hud-btn" id="notifToggle" type="button" aria-label="Notificações inteligentes" title="Notificações" style="width:32px;height:32px;font-size:14px">🔔</button>
+        </div>
       </div>
-      <div class="sync-discreet-row">
-        <input class="sync-pin-input" id="syncPinInput" type="text" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" placeholder="0000" aria-label="ID de 4 dígitos">
-        <button class="outline" id="syncPinBtn" type="button">Sincronizar</button>
-        <button class="textbtn" id="genPinBtn" type="button">Gerar ID</button>
+      <div class="sync-discreet-row" style="margin-top:0">
+        <input class="sync-pin-input" id="syncPinInput" type="text" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" placeholder="0000" aria-label="Trocar ID de 4 dígitos">
+        <button class="outline" id="syncPinBtn" type="button" style="padding:7px 12px;font-size:12px">Trocar ID</button>
+        <button class="textbtn" id="genPinBtn" type="button" style="font-size:12px">Gerar novo</button>
       </div>
-      <p id="syncPinStatus" class="quiet" style="margin:8px 0 0;font-size:12px">Use um ID de 4 dígitos em qualquer aparelho.</p>
-    </details>
+      <p id="syncPinStatus" class="quiet" style="margin:6px 0 0;font-size:11.5px">Use um ID de 4 dígitos em qualquer aparelho.</p>
+    </div>
   </section>
 
   <div class="footer" id="footerStatus">⚡ TurboQuest</div>
@@ -601,7 +649,7 @@
 <nav class="bottom-nav" id="bottomNav" aria-label="Navegação principal">
   <button class="bnav-btn is-active" id="navHome" type="button"><span class="bnav-ico">🏠</span><span>Missões</span></button>
   <button class="bnav-btn" id="openProfile" type="button"><span class="bnav-ico">📊</span><span>Progresso</span></button>
-  <button class="bnav-btn" id="openAchievements" type="button"><span class="bnav-ico">🏆</span><span>Conquistas</span></button>
+  <button class="bnav-btn" id="openAchievements" type="button"><span class="bnav-ico">👤</span><span>Perfil</span></button>
 </nav>
 <div class="modal-backdrop" id="victoryModal" hidden>
   <div class="game-modal">

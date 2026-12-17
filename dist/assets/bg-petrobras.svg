@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="skyPetro" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#030917"/><stop offset="56%" stop-color="#0c2d48"/><stop offset="100%" stop-color="#041221"/></linearGradient>
+    <radialGradient id="rigGlow" cx="74%" cy="42%" r="36%"><stop offset="0%" stop-color="#fbbf24" stop-opacity=".5"/><stop offset="55%" stop-color="#10b981" stop-opacity=".18"/><stop offset="100%" stop-color="#10b981" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#skyPetro)"/>
+  <rect width="1280" height="720" fill="url(#rigGlow)"/>
+  <g transform="translate(740,210)" fill="#091526" stroke="#334155" stroke-width="2">
+    <rect x="50" y="180" width="320" height="40" rx="4"/>
+    <rect x="85" y="220" width="26" height="120"/><rect x="305" y="220" width="26" height="120"/><rect x="195" y="220" width="24" height="120"/>
+    <polygon points="180,180 205,20 225,20 250,180"/>
+    <rect x="90" y="120" width="90" height="60" rx="4"/>
+    <circle cx="215" cy="24" r="6" fill="#fbbf24"/>
+  </g>
+  <rect x="0" y="510" width="1280" height="210" fill="#03101e" opacity=".9"/>
+  <g stroke="#fbbf24" stroke-width="3" opacity=".32">
+    <line x1="820" y1="530" x2="1040" y2="530"/><line x1="840" y1="555" x2="1020" y2="555"/><line x1="860" y1="580" x2="990" y2="580"/>
+  </g>
+</svg>

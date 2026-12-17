@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="skyPira" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#060d1f"/><stop offset="60%" stop-color="#172554"/><stop offset="100%" stop-color="#090e1a"/></linearGradient>
+    <radialGradient id="greenSig" cx="76%" cy="32%" r="26%"><stop offset="0%" stop-color="#34d399" stop-opacity=".5"/><stop offset="100%" stop-color="#34d399" stop-opacity="0"/></radialGradient>
+    <radialGradient id="amberSig" cx="62%" cy="48%" r="28%"><stop offset="0%" stop-color="#fbbf24" stop-opacity=".35"/><stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#skyPira)"/>
+  <rect width="1280" height="720" fill="url(#greenSig)"/><rect width="1280" height="720" fill="url(#amberSig)"/>
+  <polygon points="180,720 560,470 760,470 1160,720" fill="#0b1324"/>
+  <g fill="#e2e8f0" opacity=".45">
+    <polygon points="440,610 510,610 495,645 415,645"/><polygon points="560,610 630,610 630,645 555,645"/><polygon points="680,610 750,610 770,645 690,645"/>
+  </g>
+  <g transform="translate(945,175)">
+    <rect x="0" y="0" width="44" height="118" rx="12" fill="#0f172a" stroke="#334155" stroke-width="3"/>
+    <circle cx="22" cy="26" r="11" fill="#ef4444" opacity=".35"/><circle cx="22" cy="59" r="11" fill="#fbbf24" opacity=".55"/><circle cx="22" cy="92" r="11" fill="#34d399"/>
+    <rect x="17" y="118" width="10" height="240" fill="#1e293b"/>
+  </g>
+</svg>

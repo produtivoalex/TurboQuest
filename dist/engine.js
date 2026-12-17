@@ -1308,12 +1308,37 @@
     };
   }
 
-  function computeLeagueLeaderboard(state, now = Date.now()) {
+  function diversifySessionOptions(questions) {
+    if (!Array.isArray(questions) || !questions.length) return [];
+    let prevAns = -1;
+    return questions.map((q, idx) => {
+      const opts = Array.isArray(q.options) ? q.options : [];
+      if (opts.length < 2 || !Number.isInteger(q.answer) || q.answer < 0 || q.answer >= opts.length) return q;
+      const candidates = opts.map((_, i) => i).filter(i => i !== prevAns);
+      // Pick a target index deterministically varied from prevAns
+      const seed = (String(q.id || '').split('').reduce((s, ch) => s + ch.charCodeAt(0), 0) + idx * 7) % candidates.length;
+      const targetAns = candidates[seed];
+      prevAns = targetAns;
+      if (targetAns === q.answer) return q;
+      // Swap q.answer with targetAns, and shuffle remaining indices lightly
+      const perm = opts.map((_, i) => i);
+      const tmp = perm[targetAns];
+      perm[targetAns] = perm[q.answer];
+      perm[q.answer] = tmp;
+      const newOpts = perm.map(oldIdx => opts[oldIdx]);
+      const newWhyWrong = Array.isArray(q.whyWrong) && q.whyWrong.length === opts.length
+        ? perm.map(oldIdx => q.whyWrong[oldIdx])
+        : q.whyWrong;
+      return { ...q, options: newOpts, answer: targetAns, whyWrong: newWhyWrong };
+    });
+  }
+
+  function computeLeagueLeaderboard(state, now = Date.now(), realPlayers = [], selfId = '') {
     const lg = computeLeague(state, now);
     const dt = new Date(now);
     const dayOfWeek = (dt.getDay() + 6) % 7 + 1;
     const tierMult = lg.name === 'Bronze' ? 1 : lg.name === 'Prata' ? 1.8 : lg.name === 'Ouro' ? 2.8 : lg.name === 'Diamante' ? 4.2 : 6;
-    const bots = [
+    const rawBots = [
       { name: 'Ana Beatriz', icon: '🦊', pace: 18 },
       { name: 'Lucas M.', icon: '🧑‍✈️', pace: 15 },
       { name: 'Mariana S.', icon: '🏦', pace: 13 },
@@ -1324,22 +1349,40 @@
       { name: 'Thiago N.', icon: '🛡️', pace: 5 },
       { name: 'Larissa P.', icon: '🎯', pace: 4 },
       { name: 'Bruno Silva', icon: '📘', pace: 2 }
-    ].map((b, i) => ({
+    ];
+    const realOthers = (Array.isArray(realPlayers) ? realPlayers : [])
+      .filter(p => p && p.id && p.id !== selfId)
+      .slice(0, 10)
+      .map(p => ({
+        name: String(p.name || 'Concurseiro').slice(0, 24),
+        icon: AVATARS.find(a => a.id === p.avatar)?.icon || '⚡',
+        isUser: false,
+        isReal: true,
+        xp: Math.max(0, Number(p.xp || 0))
+      }));
+
+    // Gradually replace fictional bots as real users join
+    const botsNeeded = Math.max(0, 10 - realOthers.length);
+    const bots = rawBots.slice(0, botsNeeded).map((b, i) => ({
       name: b.name,
       icon: b.icon,
       isUser: false,
+      isReal: false,
       xp: Math.round(b.pace * dayOfWeek * tierMult + ((i * 7) % 11))
     }));
 
+    const rows = [...realOthers, ...bots];
     const userAv = AVATARS.find(a => a.id === state?.avatar)?.icon || '⚡';
-    bots.push({ name: 'Você', icon: userAv, isUser: true, xp: lg.weekXp });
-    bots.sort((a, b) => b.xp - a.xp || (a.isUser ? -1 : 1));
+    const userName = String(state?.playerName || '').trim() || 'Você';
+    rows.push({ name: userName, icon: userAv, isUser: true, isReal: true, xp: lg.weekXp });
+    rows.sort((a, b) => b.xp - a.xp || (a.isUser ? -1 : 1));
     return {
       league: lg,
-      rows: bots.map((r, i) => ({
+      realCount: realOthers.length + 1,
+      rows: rows.map((r, i) => ({
         ...r,
         rank: i + 1,
-        zone: i < 3 ? 'promo' : i >= bots.length - 3 ? 'risk' : 'safe'
+        zone: i < 3 ? 'promo' : i >= rows.length - 3 ? 'risk' : 'safe'
       }))
     };
   }
@@ -1352,6 +1395,7 @@
     ensureEconomyState,
     buildCampaignDeck,
     getCampaignPhaseState,
+    diversifySessionOptions,
     computeLeagueLeaderboard,
     localDay,
     freshState,

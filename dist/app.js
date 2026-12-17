@@ -275,54 +275,108 @@
     }, 620);
   }
 
+  const COMING_SOON_OPPORTUNITIES = [
+    { id: 'soon-inss', title: 'INSS · Técnico do Seguro Social', icon: '🏛️', badge: 'Em breve', boardLabel: 'Previdenciário · Em breve', bg: '/assets/bg-inss.jpg', isPre: true },
+    { id: 'soon-prf', title: 'PRF · Policial Rodoviário Federal', icon: '🚓', badge: 'Em breve', boardLabel: 'Policial · Em breve', bg: '/assets/bg-prf.svg', isPre: false },
+    { id: 'soon-bb', title: 'Banco do Brasil · Escriturário', icon: '💛', badge: 'Em breve', boardLabel: 'Bancário · Em breve', bg: '/assets/bg-bb.jpg', isPre: true },
+    { id: 'soon-caixa', title: 'Caixa Econômica Federal', icon: '💙', badge: 'Em breve', boardLabel: 'Bancário · Em breve', bg: '/assets/bg-caixa.jpg', isPre: true },
+    { id: 'soon-bnb', title: 'Banco do Nordeste (BNB)', icon: '🌵', badge: 'Em breve', boardLabel: 'Bancário · Em breve', bg: '/assets/bg-bnb.svg', isPre: true },
+    { id: 'soon-piracuruca', title: 'Agente de Trânsito · Piracuruca', icon: '🚦', badge: 'Em breve', boardLabel: 'Municipal · Em breve', bg: '/assets/bg-piracuruca.svg', isPre: false },
+    { id: 'soon-petrobras', title: 'Petrobras · Técnico / Analista', icon: '🛢️', badge: 'Em breve', boardLabel: 'Estatal · Em breve', bg: '/assets/bg-petrobras.svg', isPre: false }
+  ];
+
+  let oppCarouselTimer = null;
+  let oppCarouselPausedUntil = 0;
+
+  function makeContestCard(entry, isSoon = false) {
+    const card = document.createElement('article');
+    card.className = `product-card ${entry.mode === 'pre_edital' || entry.isPre ? 'is-pre' : 'is-pos'}${isSoon ? ' is-soon' : ''}`;
+    card.tabIndex = 0;
+
+    const cardBg = document.createElement('div');
+    cardBg.className = 'card-bg';
+    const bgUrl = isSoon
+      ? entry.bg
+      : (entry.id === 'gcm-parnaiba-2026' ? '/assets/bg-gcm-parnaiba.jpg' : '/assets/bg-arcade-hub.jpg');
+    cardBg.style.backgroundImage = `url('${bgUrl}')`;
+
+    const top = document.createElement('div');
+    const topRow = document.createElement('div');
+    topRow.className = 'card-top-row';
+    const badge = document.createElement('span');
+    badge.className = `badge${isSoon ? ' soon' : ''}`;
+    badge.textContent = isSoon ? 'Em breve' : (entry.id.includes('bancarias') ? 'Combo · Bancos' : entry.badge);
+    const art = document.createElement('div');
+    art.className = 'card-art';
+    art.setAttribute('aria-hidden', 'true');
+    art.textContent = isSoon ? entry.icon : (entry.id.includes('bancarias') ? '🏦' : entry.mode === 'pre_edital' ? '🛡️' : '🚨');
+    topRow.append(badge, art);
+
+    const h3 = document.createElement('h3');
+    h3.textContent = isSoon ? entry.title : (entry.id.includes('bancarias') ? 'Combo Carreiras Bancárias · BNB · BB · Caixa' : entry.title);
+    top.append(topRow, h3);
+
+    const foot = document.createElement('div');
+    foot.className = 'product-card-foot';
+    const cta = document.createElement('button');
+    cta.type = 'button';
+    cta.className = 'hero-cta';
+    const ps = isSoon ? null : E.getProductState(state, entry.id);
+    const acc = ps?.done ? `${Math.round((ps.correct / ps.done) * 100)}%` : 'Novo';
+    cta.innerHTML = isSoon
+      ? `<span>⏳ Em breve</span><span class="cta-arrow" aria-hidden="true">★</span>`
+      : `<span>${ps.activeSession ? '⏯️ Continuar' : '⚡ Jogar'}</span><span class="cta-arrow" aria-hidden="true">→</span>`;
+    const meta = document.createElement('span');
+    meta.className = 'card-meta';
+    meta.textContent = isSoon ? entry.boardLabel : (ps.done ? `${ps.done} · ${acc}` : entry.boardLabel);
+    foot.append(cta, meta);
+
+    card.append(cardBg, top, foot);
+    if (isSoon) {
+      card.addEventListener('click', () => { sfx()?.click(); toast(`🚀 ${entry.title}: em breve no TurboQuest!`); });
+    } else {
+      card.addEventListener('click', () => { sfx()?.click(); selectProduct(entry.id, true); });
+      card.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sfx()?.click(); selectProduct(entry.id, true); } });
+    }
+    return card;
+  }
+
+  function startOppCarouselAuto() {
+    const track = $('#libraryCards');
+    if (!track || oppCarouselTimer) return;
+    const pause = () => { oppCarouselPausedUntil = Date.now() + 7000; };
+    track.addEventListener('touchstart', pause, { passive: true });
+    track.addEventListener('pointerdown', pause);
+    track.addEventListener('wheel', pause, { passive: true });
+    oppCarouselTimer = setInterval(() => {
+      if (document.hidden || !$('#home')?.classList.contains('active') || Date.now() < oppCarouselPausedUntil) return;
+      const firstCard = track.querySelector('.product-card');
+      if (!firstCard) return;
+      const step = firstCard.getBoundingClientRect().width + 14;
+      const atEnd = track.scrollLeft + track.clientWidth >= track.scrollWidth - 16;
+      track.scrollTo({ left: atEnd ? 0 : track.scrollLeft + step, behavior: 'smooth' });
+    }, 3600);
+  }
+
   function renderHome() {
     if (!catalog) return;
     renderHud();
     if ($('#catalogSummary')) $('#catalogSummary').textContent = `${catalog.products.length} trilhas`;
-    $('#libraryCards').replaceChildren(...catalog.products.map(entry => {
-      const card = document.createElement('article');
-      card.className = `product-card ${entry.mode === 'pre_edital' ? 'is-pre' : 'is-pos'}`;
-      card.tabIndex = 0;
+    const activeCards = catalog.products.map(entry => makeContestCard(entry, false));
+    const soonCards = COMING_SOON_OPPORTUNITIES.map(item => makeContestCard(item, true));
+    $('#libraryCards').replaceChildren(...activeCards, ...soonCards);
+    startOppCarouselAuto();
 
-      const ps = E.getProductState(state, entry.id);
-      const acc = ps.done ? `${Math.round((ps.correct / ps.done) * 100)}%` : 'Novo';
-
-      const cardBg = document.createElement('div');
-      cardBg.className = 'card-bg';
-      cardBg.style.backgroundImage = `url('${entry.id === 'gcm-parnaiba-2026' ? '/assets/bg-gcm-parnaiba.jpg' : '/assets/bg-arcade-hub.jpg'}')`;
-
-      const top = document.createElement('div');
-      const topRow = document.createElement('div');
-      topRow.className = 'card-top-row';
-      const badge = document.createElement('span');
-      badge.className = 'badge';
-      badge.textContent = entry.badge;
-      const art = document.createElement('div');
-      art.className = 'card-art';
-      art.setAttribute('aria-hidden', 'true');
-      art.textContent = entry.id.includes('bancarias') ? '🏦' : entry.mode === 'pre_edital' ? '🛡️' : '🚨';
-      topRow.append(badge, art);
-
-      const h3 = document.createElement('h3');
-      h3.textContent = entry.title;
-      top.append(topRow, h3);
-
-      const foot = document.createElement('div');
-      foot.className = 'product-card-foot';
-      const cta = document.createElement('button');
-      cta.type = 'button';
-      cta.className = 'hero-cta';
-      cta.innerHTML = `<span>${ps.activeSession ? '⏯️ Continuar' : '⚡ Jogar'}</span><span class="cta-arrow" aria-hidden="true">→</span>`;
-      const meta = document.createElement('span');
-      meta.className = 'card-meta';
-      meta.textContent = ps.done ? `${ps.done} · ${acc}` : entry.boardLabel;
-      foot.append(cta, meta);
-
-      card.append(cardBg, top, foot);
-      card.addEventListener('click', () => { sfx()?.click(); selectProduct(entry.id, true); });
-      card.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sfx()?.click(); selectProduct(entry.id, true); } });
-      return card;
-    }));
+    const studyingEntries = catalog.products.filter(entry => {
+      const eps = E.getProductState(state, entry.id);
+      return Boolean((eps.done || 0) > 0 || (eps.campaignIndex || 0) > 0 || eps.activeSession);
+    });
+    if ($('#studyingNowWrap') && $('#studyingNowCards')) {
+      $('#studyingNowWrap').hidden = studyingEntries.length === 0;
+      if (studyingEntries.length) {
+        $('#studyingNowCards').replaceChildren(...studyingEntries.map(entry => makeContestCard(entry, false)));
+      }
+    }
 
     const ps = pState();
     if ($('#available')) $('#available').textContent = bank.length || '—';
@@ -1197,6 +1251,9 @@
   }
 
   function beginSession(minutes, kind, opts = {}) {
+    if (E.diversifySessionOptions && Array.isArray(queue)) {
+      queue = E.diversifySessionOptions(queue);
+    }
     session = {
       minutes,
       kind,
@@ -1322,7 +1379,7 @@
       ps.activeSession = null; save(); renderResume();
       return toast('Sessão antiga incompatível removida.');
     }
-    queue = saved.queueIds.map(id => byId.get(id));
+    queue = E.diversifySessionOptions ? E.diversifySessionOptions(saved.queueIds.map(id => byId.get(id))) : saved.queueIds.map(id => byId.get(id));
     at = saved.at;
     let restoredMission = saved.campaignMission || null;
     if (restoredMission && Array.isArray(restoredMission.bonusQuestionIds)) {
@@ -1753,10 +1810,56 @@
   let leagueExpanded = false;
   let progressTabId = null;
   let achFilter = 'Todas';
+  let realLeaderboardPlayers = [];
+
+  function getLeaderboardSelfId() {
+    const pin = localStorage.getItem('tq-sync-pin') || '';
+    if (/^\d{4}$/.test(pin)) return `pin:${pin}`;
+    let cid = localStorage.getItem('tq-client-id');
+    if (!cid) {
+      cid = 'u_' + Math.random().toString(36).slice(2, 10);
+      localStorage.setItem('tq-client-id', cid);
+    }
+    return cid;
+  }
+
+  function currentWeekKey() {
+    const d = new Date();
+    const dayOfWeek = (d.getDay() + 6) % 7;
+    return E.localDay(Date.now() - dayOfWeek * 86400000);
+  }
+
+  async function syncLeaderboard(pushSelf = false) {
+    const week = currentWeekKey();
+    const selfId = getLeaderboardSelfId();
+    try {
+      if (pushSelf) {
+        const lg = E.computeLeague(state);
+        const res = await fetch('/api/leaderboard', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            id: selfId,
+            name: String(state.playerName || '').trim() || 'Concurseiro',
+            avatar: state.avatar || 'default',
+            xp: lg.weekXp || 0,
+            week
+          })
+        });
+        const j = await res.json().catch(() => null);
+        if (j?.ok && Array.isArray(j.players)) realLeaderboardPlayers = j.players;
+      } else {
+        const res = await fetch(`/api/leaderboard?week=${encodeURIComponent(week)}`, { cache: 'no-store' });
+        const j = await res.json().catch(() => null);
+        if (j?.ok && Array.isArray(j.players)) realLeaderboardPlayers = j.players;
+      }
+    } catch {}
+  }
 
   async function renderProfile() {
+    await syncLeaderboard(true);
     if (E.computeLeagueLeaderboard && $('#leagueTitle')) {
-      const lb = E.computeLeagueLeaderboard(state);
+      const lb = E.computeLeagueLeaderboard(state, Date.now(), realLeaderboardPlayers, getLeaderboardSelfId());
       const lg = lb.league;
       $('#leagueTitle').textContent = `${lg.icon} Liga ${lg.name}`;
       if ($('#leagueMeta')) $('#leagueMeta').innerHTML = `${lg.weekXp}/${lg.nextMin} XP/sem · 🛡️ <span id="shieldCount">${state.shields || 0}</span>`;
@@ -1967,7 +2070,40 @@
       $('#achievementProgress').textContent = nextAward ? `Próxima: ${nextAward.icon} ${nextAward.title} (${Math.min(nextAward.target, nextAward.value(ctx))}/${nextAward.target})` : '🏆 Todas desbloqueadas!';
     }
     const savedPin = localStorage.getItem('tq-sync-pin') || '';
+    if ($('#syncTopCard')) $('#syncTopCard').hidden = /^\d{4}$/.test(savedPin);
+    if ($('#currentPinBadge')) $('#currentPinBadge').textContent = /^\d{4}$/.test(savedPin) ? `#${savedPin}` : '(não conectado)';
     if ($('#syncPinInput') && savedPin && !$('#syncPinInput').value) $('#syncPinInput').value = savedPin;
+    if ($('#playerNameInput')) $('#playerNameInput').value = state.playerName || '';
+    if ($('#profileAvatarPreview')) {
+      const curAv = E.AVATARS?.find(a => a.id === state.avatar) || { icon: '⚡' };
+      $('#profileAvatarPreview').textContent = curAv.icon;
+    }
+    if ($('#avatarPickerGrid') && E.AVATARS) {
+      $('#avatarPickerGrid').replaceChildren(...E.AVATARS.map(av => {
+        const owned = av.price === 0 || (state.ownedAvatars || []).includes(av.id);
+        const active = (state.avatar || 'default') === av.id;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = `avatar-opt${active ? ' is-active' : ''}${owned ? '' : ' is-locked'}`;
+        btn.innerHTML = `<span>${av.icon}</span><small>${owned ? av.name : `${av.price}🪙`}</small>`;
+        btn.addEventListener('click', () => {
+          sfx()?.click();
+          if (!owned) {
+            if ((state.coins || 0) < av.price) return toast(`Precisa de ${av.price} 🪙 na Loja!`);
+            state.coins -= av.price;
+            state.ownedAvatars ||= ['default'];
+            state.ownedAvatars.push(av.id);
+          }
+          state.avatar = av.id;
+          save();
+          renderHud();
+          renderAchievementsView();
+          syncLeaderboard(true);
+          toast(`${av.icon} Avatar ${av.name} selecionado!`);
+        });
+        return btn;
+      }));
+    }
     $('#footerStatus').textContent = savedPin ? `⚡ TurboQuest · ID ${savedPin}` : '⚡ TurboQuest';
   }
 
@@ -2003,6 +2139,7 @@
       renderTrailMap();
       renderHome();
       renderProfile();
+      renderAchievementsView();
       if (statusEl) statusEl.textContent = `✓ ID ${pin} sincronizado na nuvem! Use o mesmo ID em qualquer dispositivo.`;
       toast(`☁️ Progresso sincronizado (ID ${pin})`);
     } catch (err) {
@@ -2209,6 +2346,19 @@
       }
     });
   }
+  if ($('#syncPinTopBtn')) $('#syncPinTopBtn').addEventListener('click', () => syncWithFourDigitPin($('#syncPinTopInput')?.value));
+  if ($('#genPinTopBtn')) $('#genPinTopBtn').addEventListener('click', () => {
+    const pin = String(Math.floor(1000 + Math.random() * 9000));
+    if ($('#syncPinTopInput')) $('#syncPinTopInput').value = pin;
+    syncWithFourDigitPin(pin);
+  });
+  if ($('#saveProfileBtn')) $('#saveProfileBtn').addEventListener('click', () => {
+    const name = String($('#playerNameInput')?.value || '').trim().slice(0, 24);
+    state.playerName = name;
+    save();
+    syncLeaderboard(true);
+    toast(name ? `✓ Nome "${name}" salvo no Perfil e Ranking!` : 'Nome removido.');
+  });
   if ($('#genPinBtn')) $('#genPinBtn').addEventListener('click', () => {
     const pin = String(Math.floor(1000 + Math.random() * 9000));
     if ($('#syncPinInput')) $('#syncPinInput').value = pin;
@@ -2570,6 +2720,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-17-progach').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-17-carouselprofile').then(r => r.update()).catch(() => {});
   }
 })();
