@@ -129,6 +129,8 @@
     $(`#${id}`).classList.add('active');
     document.body.classList.toggle('in-quiz', id === 'quiz');
     document.body.classList.toggle('in-study', id === 'study');
+    document.body.classList.toggle('in-profile', id === 'profile');
+    document.body.classList.toggle('in-achievements', id === 'achievementsView');
     if (id === 'study') renderTrailMap();
     syncBgScene(id);
     syncBottomNav(id);
@@ -2487,6 +2489,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-16-owltrail').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-16-progressfix').then(r => r.update()).catch(() => {});
   }
 })();
