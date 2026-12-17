@@ -277,11 +277,11 @@
 
   const COMING_SOON_OPPORTUNITIES = [
     { id: 'soon-inss', title: 'INSS · Técnico do Seguro Social', icon: '🏛️', badge: 'Em breve', boardLabel: 'Previdenciário · Em breve', bg: '/assets/bg-inss.jpg', isPre: true },
-    { id: 'soon-prf', title: 'PRF · Policial Rodoviário Federal', icon: '🚓', badge: 'Em breve', boardLabel: 'Policial · Em breve', bg: '/assets/bg-prf.svg', isPre: false },
+    { id: 'soon-prf', title: 'PRF · Policial Rodoviário Federal', icon: '🚓', badge: 'Em breve', boardLabel: 'Policial · Em breve', bg: '/assets/bg-prf.jpg', isPre: false },
     { id: 'soon-bb', title: 'Banco do Brasil · Escriturário', icon: '💛', badge: 'Em breve', boardLabel: 'Bancário · Em breve', bg: '/assets/bg-bb.jpg', isPre: true },
     { id: 'soon-caixa', title: 'Caixa Econômica Federal', icon: '💙', badge: 'Em breve', boardLabel: 'Bancário · Em breve', bg: '/assets/bg-caixa.jpg', isPre: true },
-    { id: 'soon-bnb', title: 'Banco do Nordeste (BNB)', icon: '🌵', badge: 'Em breve', boardLabel: 'Bancário · Em breve', bg: '/assets/bg-bnb.svg', isPre: true },
-    { id: 'soon-piracuruca', title: 'Agente de Trânsito · Piracuruca', icon: '🚦', badge: 'Em breve', boardLabel: 'Municipal · Em breve', bg: '/assets/bg-piracuruca.svg', isPre: false },
+    { id: 'soon-bnb', title: 'Banco do Nordeste (BNB)', icon: '🌵', badge: 'Em breve', boardLabel: 'Bancário · Em breve', bg: '/assets/bg-bnb.jpg', isPre: true },
+    { id: 'soon-piracuruca', title: 'Agente de Trânsito · Piracuruca', icon: '🚦', badge: 'Em breve', boardLabel: 'Municipal · Em breve', bg: '/assets/bg-piracuruca.jpg', isPre: false },
     { id: 'soon-petrobras', title: 'Petrobras · Técnico / Analista', icon: '🛢️', badge: 'Em breve', boardLabel: 'Estatal · Em breve', bg: '/assets/bg-petrobras.svg', isPre: false }
   ];
 
@@ -2720,6 +2720,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-17-carouselprofile').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-17-netflixhyperreal').then(r => r.update()).catch(() => {});
   }
 })();

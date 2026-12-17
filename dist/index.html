@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#0b1120">
+  <meta name="theme-color" content="#08080c">
   <link rel="icon" type="image/svg+xml" href="/assets/owl-icon.svg">
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/owl-192.png">
   <link rel="apple-touch-icon" href="/assets/owl-192.png">
@@ -11,25 +11,25 @@
   <title>TurboQuest</title>
   <style>
     :root{
-      --bg:#0b1120;--ink:#f1f5f9;--soft:#94a3b8;--line:#26334d;--card:#131c31;--card2:#18233c;
-      --blue:#3b82f6;--blue2:#6366f1;--green:#10b981;--red:#f43f5e;--amber:#f59e0b;--purple:#8b5cf6;
-      --shadow:0 20px 50px #02061780
+      --bg:#08080c;--ink:#f4f4f6;--soft:#a1a1aa;--line:#23232f;--card:#121218;--card2:#181822;
+      --blue:#e50914;--blue2:#b20710;--green:#22c55e;--red:#ef4444;--amber:#f59e0b;--purple:#8b5cf6;
+      --shadow:0 20px 50px #000000b3
     }
     *{box-sizing:border-box}[hidden]{display:none!important}
     body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;min-height:100vh}
     button,select,input{font:inherit}button{cursor:pointer;transition:transform .12s,box-shadow .15s,background .15s,border-color .15s}
     button:active:not(:disabled){transform:translateY(1px) scale(.99)}
-    button:focus-visible,select:focus-visible,input:focus-visible,.product-card:focus-visible{outline:2px solid #60a5fa;outline-offset:2px}
+    button:focus-visible,select:focus-visible,input:focus-visible,.product-card:focus-visible{outline:2px solid #e50914;outline-offset:2px}
     .shell{max-width:1040px;margin:auto;padding:16px 20px 102px;position:relative;z-index:1}
 
-    /* Static Deep Dark 3D Stage */
-    .bg-stage{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;background:#070b14}
-    .bg-layer{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity .7s ease;filter:brightness(.55) saturate(1.1)}
+    /* Netflix Cinema Dark Stage */
+    .bg-stage{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;background:#07070a}
+    .bg-layer{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity .7s ease;filter:brightness(.32) contrast(1.12) saturate(.9)}
     .bg-layer.active{opacity:1}
-    .bg-veil{position:absolute;inset:0;background:radial-gradient(circle at 75% 15%,rgba(15,23,42,0.58) 0%,rgba(9,14,26,0.86) 55%,rgba(7,11,20,0.95) 100%)}
+    .bg-veil{position:absolute;inset:0;background:radial-gradient(circle at 75% 15%,rgba(229,9,20,0.08) 0%,rgba(8,8,12,0.88) 55%,rgba(6,6,9,0.98) 100%)}
 
     /* Immersive Game HUD */
-    .nav{min-height:54px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;background:rgba(15,23,42,0.78);backdrop-filter:blur(12px);border:1px solid var(--line);border-bottom:2px solid #1e293b;border-radius:18px;padding:8px 14px;box-shadow:0 10px 28px #02061766}
+    .nav{min-height:54px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;background:rgba(12,12,18,0.86);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,0.08);border-bottom:2px solid #1b1b26;border-radius:16px;padding:8px 14px;box-shadow:0 10px 28px #00000080}
     .logo{font-weight:900;letter-spacing:-.03em;font-size:19px;cursor:pointer;display:flex;align-items:center;gap:9px;color:#fff}
     .owl-logo{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:11px;background:radial-gradient(circle at 30% 25%,rgba(59,130,246,0.35),rgba(15,23,42,0.9));border:1px solid rgba(96,165,250,0.45);box-shadow:0 0 18px #3b82f655;overflow:hidden}
     .owl-svg{width:100%;height:100%;display:block;overflow:visible}
@@ -52,7 +52,7 @@
     .hud-xp-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#38bdf8,#818cf8);border-radius:999px;transition:width .35s;position:relative;overflow:hidden}
     @keyframes streakPulse{0%,100%{box-shadow:0 0 0 0 rgba(251,113,133,0.35)}50%{box-shadow:0 0 0 6px rgba(251,113,133,0)}}
     .hud-btn{width:36px;height:36px;border:1px solid #334155;border-radius:11px;display:grid;place-items:center;background:rgba(30,41,59,0.9);color:#e2e8f0;font-size:15px}
-    .bottom-nav{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);width:min(520px,calc(100vw - 24px));z-index:25;display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:6px;background:rgba(11,17,32,0.92);backdrop-filter:blur(16px);border:1px solid #26334d;border-radius:22px;box-shadow:0 18px 45px #020617cc}
+    .bottom-nav{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);width:min(520px,calc(100vw - 24px));z-index:25;display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:6px;background:rgba(12,12,17,0.94);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,0.1);border-radius:20px;box-shadow:0 18px 45px #000000cc}
     .bnav-btn{border:1px solid transparent;background:transparent;color:#94a3b8;border-radius:16px;padding:8px 6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:11px;font-weight:800;letter-spacing:.01em}
     .bnav-btn .bnav-ico{font-size:19px;line-height:1}
     .bnav-btn:hover{color:#e2e8f0;background:rgba(30,41,59,0.55)}
@@ -82,13 +82,13 @@
     .library-title h2{font-size:18px;letter-spacing:-.02em;margin:0;color:#f8fafc}
     .library-title span{font-size:12.5px;color:var(--soft)}
     .library-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-    .product-card{color:#fff;border-radius:24px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;min-height:230px;box-shadow:var(--shadow);cursor:pointer;position:relative;overflow:hidden;border:1px solid #334155}
-    .product-card .card-bg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.28;transition:transform .45s ease,opacity .3s ease;z-index:0}
-    .product-card:hover .card-bg{transform:scale(1.05);opacity:.38}
+    .product-card{color:#fff;border-radius:16px;padding:18px;display:flex;flex-direction:column;justify-content:space-between;min-height:215px;box-shadow:0 16px 36px rgba(0,0,0,0.75);cursor:pointer;position:relative;overflow:hidden;border:1px solid rgba(255,255,255,0.1);background:#111118}
+    .product-card .card-bg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.82;transition:transform .5s ease,opacity .35s ease;z-index:0}
+    .product-card:hover .card-bg{transform:scale(1.06);opacity:.95}
+    .product-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,8,12,0.18) 0%,rgba(8,8,12,0.48) 50%,rgba(6,6,10,0.94) 100%);z-index:0;pointer-events:none}
     .product-card>*:not(.card-bg){position:relative;z-index:1}
-    .product-card.is-pre{background:linear-gradient(145deg,rgba(15,23,42,0.92),rgba(30,58,138,0.88))}
-    .product-card.is-pos{background:linear-gradient(145deg,rgba(15,23,42,0.92),rgba(17,94,89,0.88))}
-    .product-card:hover{transform:translateY(-3px);border-color:#60a5fa}
+    .product-card.is-pre,.product-card.is-pos{background:#111118}
+    .product-card:hover{transform:translateY(-3px);border-color:rgba(229,9,20,0.65)}
     .card-top-row{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
     .card-art{width:48px;height:48px;border-radius:14px;background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.16);display:grid;place-items:center;font-size:24px;flex:none;animation:floatSlow 3.5s ease-in-out infinite}
     @keyframes floatSlow{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
