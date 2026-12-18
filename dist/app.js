@@ -87,8 +87,7 @@
 
   let bgUseA = true, currentView = 'home';
 
-  function bgSceneFor(viewId) {
-    if (viewId !== 'home' && viewId !== 'achievementsView' && activeProductId === 'gcm-parnaiba-2026') return '/assets/bg-gcm-parnaiba.jpg';
+  function bgSceneFor() {
     return '/assets/bg-netflix-stage.svg';
   }
 
@@ -2869,6 +2868,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-18-netflixv2').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-18-allnetflixbg').then(r => r.update()).catch(() => {});
   }
 })();
