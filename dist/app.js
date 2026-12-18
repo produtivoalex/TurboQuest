@@ -445,38 +445,33 @@
       card.append(cardBg, top, playOv, lockup);
     }
 
-    const infoSheet = document.createElement('div');
-    infoSheet.className = 'nf-info-sheet';
-    infoSheet.innerHTML = `
-      <div style="display:flex;justify-content:space-between;align-items:start;gap:6px">
-        <h4>${metaInfo.title || entry.title}</h4>
-        <button class="nf-info-close" type="button" aria-label="Fechar detalhes">✕</button>
-      </div>
-      <div class="nf-info-meta">
-        <div><b>💰 Salário:</b> ${metaInfo.salary || 'A definir'}</div>
-        <div><b>📅</b> ${metaInfo.forecast || 'Previsão em breve'}</div>
-        <div><b>📚 Matérias:</b> ${metaInfo.subjects || 'Principais disciplinas'}</div>
-      </div>
-      <button class="${isSoon ? 'outline' : 'blue'}" type="button" style="width:100%;padding:7px 10px;font-size:12px">${isSoon ? '🔒 Em breve' : '▶ Entrar na trilha'}</button>
-    `;
-    const closeBtn = infoSheet.querySelector('.nf-info-close');
-    closeBtn.addEventListener('click', e => {
+    const infoBtn = document.createElement('button');
+    infoBtn.type = 'button';
+    infoBtn.className = 'nf-info-btn';
+    infoBtn.setAttribute('aria-label', 'Ver detalhes do concurso');
+    infoBtn.textContent = 'i';
+    infoBtn.addEventListener('click', e => {
       e.stopPropagation();
-      card.classList.remove('is-info-open');
-    });
-    const actionBtn = infoSheet.querySelector('button:last-child');
-    actionBtn.addEventListener('click', e => {
-      e.stopPropagation();
-      sfx()?.click();
-      if (isSoon) toast(`🚀 ${metaInfo.title || entry.title}: em breve no TurboQuest!`);
-      else selectProduct(entry.id, true);
-    });
-    card.append(infoSheet);
-
-    card.addEventListener('click', () => {
       oppCarouselPausedUntil = Date.now() + 7000;
       document.querySelectorAll('.product-card.is-info-open').forEach(el => { if (el !== card) el.classList.remove('is-info-open'); });
       card.classList.toggle('is-info-open');
+    });
+
+    const infoSheet = document.createElement('div');
+    infoSheet.className = 'nf-info-sheet';
+    infoSheet.innerHTML = `
+      <div class="nf-info-meta">
+        <div><b>💰</b> ${metaInfo.salary || 'A definir'}</div>
+        <div><b>📅</b> ${metaInfo.forecast || 'Em breve'}</div>
+        <div class="nf-info-subjects"><b>📚</b> ${metaInfo.subjects || 'Principais matérias'}</div>
+      </div>
+    `;
+    card.append(infoBtn, infoSheet);
+
+    card.addEventListener('click', () => {
+      sfx()?.click();
+      if (isSoon) toast(`🚀 ${metaInfo.title || entry.title}: em breve no TurboQuest!`);
+      else selectProduct(entry.id, true);
     });
     card.addEventListener('keydown', e => {
       if (e.key === 'Enter' || e.key === ' ') {
@@ -2868,6 +2863,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-18-allnetflixbg').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-18-cardclick').then(r => r.update()).catch(() => {});
   }
 })();
