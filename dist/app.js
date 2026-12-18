@@ -293,7 +293,7 @@
       font: "'Anton', sans-serif",
       bg: '/assets/bg-gcm-parnaiba.jpg',
       lockupAlign: 'left',
-      lockupHtml: `<span style="font-size:8.5px;font-weight:900;letter-spacing:.16em;color:#38bdf8">EDITAL ATIVO</span><span style="font-family:'Anton',sans-serif;font-style:italic;font-size:29px;line-height:.92;color:#fff">GCM</span><span style="font-family:'Oswald',sans-serif;font-size:17px;letter-spacing:.08em;color:#7dd3fc">PARNAÍBA</span>`,
+      lockupHtml: `<span style="font-size:8.5px;font-weight:900;letter-spacing:.16em;color:#38bdf8">SEGURANÇA MUNICIPAL</span><span style="font-family:'Anton',sans-serif;font-style:italic;font-size:29px;line-height:.92;color:#fff">GCM</span><span style="font-family:'Oswald',sans-serif;font-size:17px;letter-spacing:.08em;color:#7dd3fc">PARNAÍBA</span>`,
       salary: 'R$ 1.850 + gratificações',
       forecast: 'Prova oficial: 11/04/2027',
       subjects: 'Trânsito (CTB), Português, RLM, Informática, Regionais, Leg. Municipal, Constitucional e Penal'
@@ -410,6 +410,7 @@
     cardBg.style.backgroundImage = `url('${metaInfo.bg || '/assets/bg-bb.jpg'}')`;
 
     const top = document.createElement('div');
+    top.className = 'card-top';
     const topRow = document.createElement('div');
     topRow.className = 'card-top-row';
     const badge = document.createElement('span');
@@ -426,7 +427,7 @@
       const lockOv = document.createElement('div');
       lockOv.className = 'soon-lock-overlay';
       lockOv.setAttribute('aria-hidden', 'true');
-      lockOv.innerHTML = '<span class="soon-lock-pill">🔒</span>';
+      lockOv.innerHTML = '<span class="soon-lock-pill"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>';
       card.append(cardBg, top, lockOv, lockup);
     } else {
       const playOv = document.createElement('div');
@@ -2863,6 +2864,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-18-bgphototopbar').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-18-cardlayoutfix').then(r => r.update()).catch(() => {});
   }
 })();
