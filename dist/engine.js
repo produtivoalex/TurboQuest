@@ -1256,9 +1256,16 @@
 
     const totalMissions = Math.max(1, chunks.length);
     const totalPhases = Math.max(1, Math.ceil(totalMissions / MISSIONS_PER_PHASE));
-    const idx = Math.min(totalMissions, Math.max(0, Number(productState?.campaignIndex || 0)));
-    const activePhaseIdx = Math.min(totalPhases - 1, Math.floor(idx / MISSIONS_PER_PHASE));
+    const attemptedCount = pool.filter(q => (productState?.records?.[q.id]?.attempts || 0) > 0).length;
+    const inferredIndex = Math.floor(attemptedCount / MISSION_SIZE);
+    const storedIndex = Number(productState?.campaignIndex || 0);
+    const idx = Math.min(totalMissions, Math.max(0, storedIndex, inferredIndex));
+    if (productState && idx > storedIndex) {
+      productState.campaignIndex = idx;
+      productState.missionStars ||= {};
+    }
     const bonusSet = new Set(productState?.bonusDone || []);
+    const activePhaseIdx = Math.min(totalPhases - 1, Math.floor(idx / MISSIONS_PER_PHASE));
     const isGcm = String(manifest?.id || '').includes('gcm');
     const names = isGcm ? GCM_PHASE_NAMES : BANK_PHASE_NAMES;
     const missionIcons = ['🎯', '⚡', '🧭', '🔥', '👑'];
@@ -1269,7 +1276,18 @@
       const isMidChest = mInPhase === 2;
       const isBoss = mInPhase === MISSIONS_PER_PHASE - 1 || globalIdx === totalMissions - 1;
       const status = globalIdx < idx ? 'done' : globalIdx === idx ? 'active' : 'locked';
-      const starInfo = productState?.missionStars?.[globalIdx] || null;
+      let starInfo = productState?.missionStars?.[globalIdx] || null;
+      if (status === 'done' && !starInfo) {
+        const recs = chunk.questions.map(q => productState?.records?.[q.id]).filter(r => r && r.attempts > 0);
+        const okCount = recs.filter(r => r.correct > 0).length;
+        const estPct = recs.length ? Math.round((okCount / recs.length) * 100)
+          : (productState?.done ? Math.round((productState.correct / productState.done) * 100) : 80);
+        starInfo = { stars: estPct >= 80 ? 3 : estPct >= 60 ? 2 : 1, perfect: estPct === 100 };
+        if (productState) {
+          productState.missionStars ||= {};
+          productState.missionStars[globalIdx] = starInfo;
+        }
+      }
       const topicsList = [...new Set(chunk.questions.map(q => q.topic).filter(Boolean))];
       const topicsLabel = topicsList.slice(0, 2).join(' · ') + (topicsList.length > 2 ? ` (+${topicsList.length - 2})` : '');
       return {

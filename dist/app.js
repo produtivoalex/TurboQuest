@@ -88,9 +88,8 @@
   let bgUseA = true, currentView = 'home';
 
   function bgSceneFor(viewId) {
-    if (viewId === 'quiz' || viewId === 'mockView') return '/assets/bg-quiz-arena.jpg';
-    if (viewId !== 'home' && activeProductId === 'gcm-parnaiba-2026') return '/assets/bg-gcm-parnaiba.jpg';
-    return '/assets/bg-arcade-hub.jpg';
+    if (viewId !== 'home' && viewId !== 'achievementsView' && activeProductId === 'gcm-parnaiba-2026') return '/assets/bg-gcm-parnaiba.jpg';
+    return '/assets/bg-netflix-stage.svg';
   }
 
   function applyBgUrl(url) {
@@ -418,7 +417,7 @@
       playBtn.type = 'button';
       playBtn.className = 'nf-play-btn';
       playBtn.setAttribute('aria-label', `Estudar ${metaInfo.title || entry.title}`);
-      playBtn.textContent = '▶';
+      playBtn.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" style="margin-left:2px" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
       playBtn.addEventListener('click', e => {
         e.stopPropagation();
         sfx()?.click();
@@ -2851,6 +2850,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-18-netflixposters').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-18-netflixbgrecover').then(r => r.update()).catch(() => {});
   }
 })();

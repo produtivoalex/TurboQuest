@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="nfBase" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#050508"/>
+      <stop offset="50%" stop-color="#0b0b12"/>
+      <stop offset="100%" stop-color="#040407"/>
+    </linearGradient>
+    <radialGradient id="nfCrimson" cx="18%" cy="14%" r="48%">
+      <stop offset="0%" stop-color="#e50914" stop-opacity=".22"/>
+      <stop offset="55%" stop-color="#7f1d1d" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="#050508" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nfBlue" cx="84%" cy="22%" r="44%">
+      <stop offset="0%" stop-color="#1d4ed8" stop-opacity=".14"/>
+      <stop offset="60%" stop-color="#0f172a" stop-opacity=".05"/>
+      <stop offset="100%" stop-color="#050508" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nfAmber" cx="52%" cy="88%" r="46%">
+      <stop offset="0%" stop-color="#b45309" stop-opacity=".1"/>
+      <stop offset="100%" stop-color="#050508" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#nfBase)"/>
+  <rect width="1920" height="1080" fill="url(#nfCrimson)"/>
+  <rect width="1920" height="1080" fill="url(#nfBlue)"/>
+  <rect width="1920" height="1080" fill="url(#nfAmber)"/>
+  <path d="M0 780 Q480 720 960 770 T1920 740 L1920 1080 L0 1080 Z" fill="#06060a" opacity=".65"/>
+  <path d="M0 890 Q540 850 1080 885 T1920 865 L1920 1080 L0 1080 Z" fill="#030305" opacity=".85"/>
+</svg>
