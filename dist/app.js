@@ -281,6 +281,8 @@
       accent: '#facc15',
       font: "'Montserrat', sans-serif",
       bg: '/assets/bg-bb.jpg',
+      lockupAlign: 'center',
+      lockupHtml: `<span style="font-size:8.5px;font-weight:900;letter-spacing:.2em;color:#fde047">COMBO · 3 BANCOS</span><span style="font-family:'Playfair Display',serif;font-style:italic;font-size:15px;color:#f4f4f5">Carreiras</span><span style="font-family:'Montserrat',sans-serif;font-weight:900;font-size:21px;line-height:1;background:linear-gradient(180deg,#fef08a,#f59e0b);-webkit-background-clip:text;color:transparent">BANCÁRIAS</span>`,
       salary: 'R$ 6.000+ (salário + benefícios)',
       forecast: 'Previsão: 2026/2027 (Pré-Edital)',
       subjects: 'Conhec. Bancários, Português, Mat. Financeira, Vendas, TI, Atualidades e Inglês'
@@ -291,6 +293,8 @@
       accent: '#38bdf8',
       font: "'Anton', sans-serif",
       bg: '/assets/bg-gcm-parnaiba.jpg',
+      lockupAlign: 'left',
+      lockupHtml: `<span style="font-size:8.5px;font-weight:900;letter-spacing:.16em;color:#38bdf8">EDITAL ATIVO</span><span style="font-family:'Anton',sans-serif;font-style:italic;font-size:29px;line-height:.92;color:#fff">GCM</span><span style="font-family:'Oswald',sans-serif;font-size:17px;letter-spacing:.08em;color:#7dd3fc">PARNAÍBA</span>`,
       salary: 'R$ 1.850 + gratificações',
       forecast: 'Prova oficial: 11/04/2027',
       subjects: 'Trânsito (CTB), Português, RLM, Informática, Regionais, Leg. Municipal, Constitucional e Penal'
@@ -301,6 +305,8 @@
       accent: '#f59e0b',
       font: "'Cinzel', serif",
       bg: '/assets/bg-inss.jpg',
+      lockupAlign: 'center',
+      lockupHtml: `<span style="font-family:'Playfair Display',serif;font-style:italic;font-size:13px;color:#fcd34d">Previdência</span><span style="font-family:'Cinzel',serif;font-weight:900;font-size:30px;letter-spacing:.12em;line-height:.98;color:#fff">INSS</span>`,
       salary: 'R$ 5.905,79 inicial',
       forecast: 'Previsão: 2026/2027',
       subjects: 'Seguridade Social, Português, Ética, Constitucional, Administrativo, RLM e Informática'
@@ -311,6 +317,8 @@
       accent: '#ef4444',
       font: "'Bebas Neue', sans-serif",
       bg: '/assets/bg-prf.jpg',
+      lockupAlign: 'left',
+      lockupHtml: `<span style="font-size:8.5px;font-weight:900;letter-spacing:.18em;color:#ef4444">OPERAÇÃO RODOVIA</span><span style="font-family:'Bebas Neue',sans-serif;font-size:36px;letter-spacing:.08em;line-height:.9;color:#fff">PRF</span>`,
       salary: 'R$ 10.790,87 inicial',
       forecast: 'Previsão: 2026/2027',
       subjects: 'Leg. de Trânsito, Português, RLM, Informática, Física, Direito Penal, Processo Penal e Const.'
@@ -321,6 +329,8 @@
       accent: '#fde047',
       font: "'Montserrat', sans-serif",
       bg: '/assets/bg-bb.jpg',
+      lockupAlign: 'center',
+      lockupHtml: `<span style="font-family:'Oswald',sans-serif;font-size:13px;letter-spacing:.2em;color:#fef08a">BANCO DO</span><span style="font-family:'Montserrat',sans-serif;font-weight:900;font-size:24px;line-height:.95;color:#facc15">BRASIL</span>`,
       salary: 'R$ 5.436+ (com benefícios)',
       forecast: 'Previsão: 2026',
       subjects: 'Conhecimentos Bancários, Vendas e Negociação, Português, Mat. Financeira, TI e Inglês'
@@ -331,6 +341,8 @@
       accent: '#60a5fa',
       font: "'Oswald', sans-serif",
       bg: '/assets/bg-caixa.jpg',
+      lockupAlign: 'left',
+      lockupHtml: `<span style="font-family:'Montserrat',sans-serif;font-weight:900;font-size:25px;line-height:.95;color:#fff">CAIXA</span><span style="font-family:'Oswald',sans-serif;font-size:14px;letter-spacing:.18em;color:#60a5fa">ECONÔMICA</span>`,
       salary: 'R$ 5.575+ (com benefícios)',
       forecast: 'Previsão: 2026/2027',
       subjects: 'Conhecimentos Bancários, Atendimento, Português, Mat. Financeira, Probabilidade e TI'
@@ -341,6 +353,8 @@
       accent: '#fb923c',
       font: "'Cinzel', serif",
       bg: '/assets/bg-bnb.jpg',
+      lockupAlign: 'center',
+      lockupHtml: `<span style="font-family:'Dancing Script',cursive;font-size:20px;line-height:1;color:#fdba74">Banco do</span><span style="font-family:'Cinzel',serif;font-weight:900;font-size:19px;letter-spacing:.1em;color:#fff">NORDESTE</span>`,
       salary: 'R$ 6.100+ (com benefícios)',
       forecast: 'Previsão: 2026/2027',
       subjects: 'Conhecimentos Bancários, Português e Matemática / RLM'
@@ -351,6 +365,8 @@
       accent: '#34d399',
       font: "'Oswald', sans-serif",
       bg: '/assets/bg-piracuruca.jpg',
+      lockupAlign: 'left',
+      lockupHtml: `<span style="font-size:8.5px;font-weight:800;letter-spacing:.14em;color:#34d399">AGENTE DE TRÂNSITO</span><span style="font-family:'Bebas Neue',sans-serif;font-size:26px;letter-spacing:.06em;line-height:.95;color:#fff">PIRACURUCA</span>`,
       salary: 'R$ 1.800 a R$ 2.600',
       forecast: 'Previsão: 2026',
       subjects: 'Código de Trânsito (CTB), Português, RLM, Noções de Direito e Legislação Municipal'
@@ -361,6 +377,8 @@
       accent: '#2dd4bf',
       font: "'Bebas Neue', sans-serif",
       bg: '/assets/bg-petrobras.svg',
+      lockupAlign: 'center',
+      lockupHtml: `<span style="font-size:8.5px;font-weight:800;letter-spacing:.16em;color:#5eead4">ENERGIA & CARREIRA</span><span style="font-family:'Bebas Neue',sans-serif;font-size:28px;letter-spacing:.09em;line-height:.95;color:#fff">PETROBRAS</span>`,
       salary: 'R$ 5.878 a R$ 13.800+',
       forecast: 'Previsão: 2026/2027',
       subjects: 'Português, Inglês, Matemática / RLM e Conhecimentos Específicos da Área'
@@ -401,15 +419,16 @@
     topRow.append(badge);
     top.append(topRow);
 
-    const h3 = document.createElement('h3');
-    h3.textContent = metaInfo.title || entry.title;
+    const lockup = document.createElement('div');
+    lockup.className = `poster-lockup align-${metaInfo.lockupAlign || 'left'}`;
+    lockup.innerHTML = metaInfo.lockupHtml || `<b>${metaInfo.title || entry.title}</b>`;
 
     if (isSoon) {
       const lockOv = document.createElement('div');
       lockOv.className = 'soon-lock-overlay';
       lockOv.setAttribute('aria-hidden', 'true');
       lockOv.innerHTML = '<span class="soon-lock-pill">🔒</span>';
-      card.append(cardBg, top, lockOv, h3);
+      card.append(cardBg, top, lockOv, lockup);
     } else {
       const playOv = document.createElement('div');
       playOv.className = 'nf-play-center';
@@ -417,14 +436,14 @@
       playBtn.type = 'button';
       playBtn.className = 'nf-play-btn';
       playBtn.setAttribute('aria-label', `Estudar ${metaInfo.title || entry.title}`);
-      playBtn.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" style="margin-left:2px" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
+      playBtn.innerHTML = '<svg viewBox="0 0 24 24" width="54" height="54" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8" fill="currentColor"/></svg>';
       playBtn.addEventListener('click', e => {
         e.stopPropagation();
         sfx()?.click();
         selectProduct(entry.id, true);
       });
       playOv.append(playBtn);
-      card.append(cardBg, top, playOv, h3);
+      card.append(cardBg, top, playOv, lockup);
     }
 
     const infoSheet = document.createElement('div');
@@ -2850,6 +2869,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-18-netflixbgrecover').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-18-netflixv2').then(r => r.update()).catch(() => {});
   }
 })();
