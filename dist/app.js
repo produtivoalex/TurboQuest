@@ -275,76 +275,200 @@
     }, 620);
   }
 
+  const CONTEST_POSTER_META = {
+    'carreiras-bancarias-2026': {
+      title: 'Carreiras Bancárias',
+      badge: 'Combo · 3 Bancos',
+      accent: '#facc15',
+      font: "'Montserrat', sans-serif",
+      bg: '/assets/bg-bb.jpg',
+      salary: 'R$ 6.000+ (salário + benefícios)',
+      forecast: 'Previsão: 2026/2027 (Pré-Edital)',
+      subjects: 'Conhec. Bancários, Português, Mat. Financeira, Vendas, TI, Atualidades e Inglês'
+    },
+    'gcm-parnaiba-2026': {
+      title: 'GCM Parnaíba',
+      badge: 'Edital Ativo',
+      accent: '#38bdf8',
+      font: "'Anton', sans-serif",
+      bg: '/assets/bg-gcm-parnaiba.jpg',
+      salary: 'R$ 1.850 + gratificações',
+      forecast: 'Prova oficial: 11/04/2027',
+      subjects: 'Trânsito (CTB), Português, RLM, Informática, Regionais, Leg. Municipal, Constitucional e Penal'
+    },
+    'soon-inss': {
+      title: 'INSS',
+      badge: 'Em breve',
+      accent: '#f59e0b',
+      font: "'Cinzel', serif",
+      bg: '/assets/bg-inss.jpg',
+      salary: 'R$ 5.905,79 inicial',
+      forecast: 'Previsão: 2026/2027',
+      subjects: 'Seguridade Social, Português, Ética, Constitucional, Administrativo, RLM e Informática'
+    },
+    'soon-prf': {
+      title: 'PRF',
+      badge: 'Em breve',
+      accent: '#ef4444',
+      font: "'Bebas Neue', sans-serif",
+      bg: '/assets/bg-prf.jpg',
+      salary: 'R$ 10.790,87 inicial',
+      forecast: 'Previsão: 2026/2027',
+      subjects: 'Leg. de Trânsito, Português, RLM, Informática, Física, Direito Penal, Processo Penal e Const.'
+    },
+    'soon-bb': {
+      title: 'Banco do Brasil',
+      badge: 'Em breve',
+      accent: '#fde047',
+      font: "'Montserrat', sans-serif",
+      bg: '/assets/bg-bb.jpg',
+      salary: 'R$ 5.436+ (com benefícios)',
+      forecast: 'Previsão: 2026',
+      subjects: 'Conhecimentos Bancários, Vendas e Negociação, Português, Mat. Financeira, TI e Inglês'
+    },
+    'soon-caixa': {
+      title: 'Caixa Econômica',
+      badge: 'Em breve',
+      accent: '#60a5fa',
+      font: "'Oswald', sans-serif",
+      bg: '/assets/bg-caixa.jpg',
+      salary: 'R$ 5.575+ (com benefícios)',
+      forecast: 'Previsão: 2026/2027',
+      subjects: 'Conhecimentos Bancários, Atendimento, Português, Mat. Financeira, Probabilidade e TI'
+    },
+    'soon-bnb': {
+      title: 'Banco do Nordeste',
+      badge: 'Em breve',
+      accent: '#fb923c',
+      font: "'Cinzel', serif",
+      bg: '/assets/bg-bnb.jpg',
+      salary: 'R$ 6.100+ (com benefícios)',
+      forecast: 'Previsão: 2026/2027',
+      subjects: 'Conhecimentos Bancários, Português e Matemática / RLM'
+    },
+    'soon-piracuruca': {
+      title: 'Trânsito Piracuruca',
+      badge: 'Em breve',
+      accent: '#34d399',
+      font: "'Oswald', sans-serif",
+      bg: '/assets/bg-piracuruca.jpg',
+      salary: 'R$ 1.800 a R$ 2.600',
+      forecast: 'Previsão: 2026',
+      subjects: 'Código de Trânsito (CTB), Português, RLM, Noções de Direito e Legislação Municipal'
+    },
+    'soon-petrobras': {
+      title: 'Petrobras',
+      badge: 'Em breve',
+      accent: '#2dd4bf',
+      font: "'Bebas Neue', sans-serif",
+      bg: '/assets/bg-petrobras.svg',
+      salary: 'R$ 5.878 a R$ 13.800+',
+      forecast: 'Previsão: 2026/2027',
+      subjects: 'Português, Inglês, Matemática / RLM e Conhecimentos Específicos da Área'
+    }
+  };
+
   const COMING_SOON_OPPORTUNITIES = [
-    { id: 'soon-inss', title: 'INSS · Técnico do Seguro Social', icon: '🏛️', badge: 'Em breve', boardLabel: 'Previdenciário · Em breve', bg: '/assets/bg-inss.jpg', isPre: true },
-    { id: 'soon-prf', title: 'PRF · Policial Rodoviário Federal', icon: '🚓', badge: 'Em breve', boardLabel: 'Policial · Em breve', bg: '/assets/bg-prf.jpg', isPre: false },
-    { id: 'soon-bb', title: 'Banco do Brasil · Escriturário', icon: '💛', badge: 'Em breve', boardLabel: 'Bancário · Em breve', bg: '/assets/bg-bb.jpg', isPre: true },
-    { id: 'soon-caixa', title: 'Caixa Econômica Federal', icon: '💙', badge: 'Em breve', boardLabel: 'Bancário · Em breve', bg: '/assets/bg-caixa.jpg', isPre: true },
-    { id: 'soon-bnb', title: 'Banco do Nordeste (BNB)', icon: '🌵', badge: 'Em breve', boardLabel: 'Bancário · Em breve', bg: '/assets/bg-bnb.jpg', isPre: true },
-    { id: 'soon-piracuruca', title: 'Agente de Trânsito · Piracuruca', icon: '🚦', badge: 'Em breve', boardLabel: 'Municipal · Em breve', bg: '/assets/bg-piracuruca.jpg', isPre: false },
-    { id: 'soon-petrobras', title: 'Petrobras · Técnico / Analista', icon: '🛢️', badge: 'Em breve', boardLabel: 'Estatal · Em breve', bg: '/assets/bg-petrobras.svg', isPre: false }
+    { id: 'soon-inss', title: 'INSS · Técnico do Seguro Social', isPre: true },
+    { id: 'soon-prf', title: 'PRF · Policial Rodoviário Federal', isPre: false },
+    { id: 'soon-bb', title: 'Banco do Brasil · Escriturário', isPre: true },
+    { id: 'soon-caixa', title: 'Caixa Econômica Federal', isPre: true },
+    { id: 'soon-bnb', title: 'Banco do Nordeste (BNB)', isPre: true },
+    { id: 'soon-piracuruca', title: 'Agente de Trânsito · Piracuruca', isPre: false },
+    { id: 'soon-petrobras', title: 'Petrobras · Técnico / Analista', isPre: false }
   ];
 
   let oppCarouselTimer = null;
   let oppCarouselPausedUntil = 0;
 
   function makeContestCard(entry, isSoon = false) {
+    const metaInfo = CONTEST_POSTER_META[entry.id] || {};
     const card = document.createElement('article');
     card.className = `product-card ${entry.mode === 'pre_edital' || entry.isPre ? 'is-pre' : 'is-pos'}${isSoon ? ' is-soon' : ''}`;
+    card.style.setProperty('--accent', metaInfo.accent || '#e50914');
+    card.style.setProperty('--poster-font', metaInfo.font || "'Montserrat', sans-serif");
     card.tabIndex = 0;
 
     const cardBg = document.createElement('div');
     cardBg.className = 'card-bg';
-    const bgUrl = isSoon
-      ? entry.bg
-      : (entry.id === 'gcm-parnaiba-2026' ? '/assets/bg-gcm-parnaiba.jpg' : '/assets/bg-arcade-hub.jpg');
-    cardBg.style.backgroundImage = `url('${bgUrl}')`;
+    cardBg.style.backgroundImage = `url('${metaInfo.bg || '/assets/bg-bb.jpg'}')`;
 
     const top = document.createElement('div');
     const topRow = document.createElement('div');
     topRow.className = 'card-top-row';
     const badge = document.createElement('span');
     badge.className = `badge${isSoon ? ' soon' : ''}`;
-    badge.textContent = isSoon ? 'Em breve' : (entry.id.includes('bancarias') ? 'Combo · Bancos' : entry.badge);
-    const art = document.createElement('div');
-    art.className = 'card-art';
-    art.setAttribute('aria-hidden', 'true');
-    art.textContent = isSoon ? entry.icon : (entry.id.includes('bancarias') ? '🏦' : entry.mode === 'pre_edital' ? '🛡️' : '🚨');
-    topRow.append(badge, art);
+    badge.textContent = metaInfo.badge || (isSoon ? 'Em breve' : entry.badge);
+    topRow.append(badge);
+    top.append(topRow);
 
     const h3 = document.createElement('h3');
-    h3.textContent = isSoon ? entry.title : (entry.id.includes('bancarias') ? 'Combo Carreiras Bancárias · BNB · BB · Caixa' : entry.title);
-    top.append(topRow, h3);
+    h3.textContent = metaInfo.title || entry.title;
 
-    const foot = document.createElement('div');
-    foot.className = 'product-card-foot';
-    const cta = document.createElement('button');
-    cta.type = 'button';
-    cta.className = 'hero-cta';
-    const ps = isSoon ? null : E.getProductState(state, entry.id);
-    const acc = ps?.done ? `${Math.round((ps.correct / ps.done) * 100)}%` : 'Novo';
-    cta.innerHTML = isSoon
-      ? `<span>🔒 Em breve</span><span class="cta-arrow" aria-hidden="true">🔒</span>`
-      : `<span>${ps.activeSession ? '⏯️ Continuar' : '⚡ Jogar'}</span><span class="cta-arrow" aria-hidden="true">→</span>`;
-    const meta = document.createElement('span');
-    meta.className = 'card-meta';
-    meta.textContent = isSoon ? entry.boardLabel : (ps.done ? `${ps.done} · ${acc}` : entry.boardLabel);
-    foot.append(cta, meta);
-
-    card.append(cardBg, top, foot);
     if (isSoon) {
       const lockOv = document.createElement('div');
       lockOv.className = 'soon-lock-overlay';
       lockOv.setAttribute('aria-hidden', 'true');
       lockOv.innerHTML = '<span class="soon-lock-pill">🔒</span>';
-      card.append(lockOv);
-    }
-    if (isSoon) {
-      card.addEventListener('click', () => { sfx()?.click(); toast(`🚀 ${entry.title}: em breve no TurboQuest!`); });
+      card.append(cardBg, top, lockOv, h3);
     } else {
-      card.addEventListener('click', () => { sfx()?.click(); selectProduct(entry.id, true); });
-      card.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sfx()?.click(); selectProduct(entry.id, true); } });
+      const playOv = document.createElement('div');
+      playOv.className = 'nf-play-center';
+      const playBtn = document.createElement('button');
+      playBtn.type = 'button';
+      playBtn.className = 'nf-play-btn';
+      playBtn.setAttribute('aria-label', `Estudar ${metaInfo.title || entry.title}`);
+      playBtn.textContent = '▶';
+      playBtn.addEventListener('click', e => {
+        e.stopPropagation();
+        sfx()?.click();
+        selectProduct(entry.id, true);
+      });
+      playOv.append(playBtn);
+      card.append(cardBg, top, playOv, h3);
     }
+
+    const infoSheet = document.createElement('div');
+    infoSheet.className = 'nf-info-sheet';
+    infoSheet.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:start;gap:6px">
+        <h4>${metaInfo.title || entry.title}</h4>
+        <button class="nf-info-close" type="button" aria-label="Fechar detalhes">✕</button>
+      </div>
+      <div class="nf-info-meta">
+        <div><b>💰 Salário:</b> ${metaInfo.salary || 'A definir'}</div>
+        <div><b>📅</b> ${metaInfo.forecast || 'Previsão em breve'}</div>
+        <div><b>📚 Matérias:</b> ${metaInfo.subjects || 'Principais disciplinas'}</div>
+      </div>
+      <button class="${isSoon ? 'outline' : 'blue'}" type="button" style="width:100%;padding:7px 10px;font-size:12px">${isSoon ? '🔒 Em breve' : '▶ Entrar na trilha'}</button>
+    `;
+    const closeBtn = infoSheet.querySelector('.nf-info-close');
+    closeBtn.addEventListener('click', e => {
+      e.stopPropagation();
+      card.classList.remove('is-info-open');
+    });
+    const actionBtn = infoSheet.querySelector('button:last-child');
+    actionBtn.addEventListener('click', e => {
+      e.stopPropagation();
+      sfx()?.click();
+      if (isSoon) toast(`🚀 ${metaInfo.title || entry.title}: em breve no TurboQuest!`);
+      else selectProduct(entry.id, true);
+    });
+    card.append(infoSheet);
+
+    card.addEventListener('click', () => {
+      oppCarouselPausedUntil = Date.now() + 7000;
+      document.querySelectorAll('.product-card.is-info-open').forEach(el => { if (el !== card) el.classList.remove('is-info-open'); });
+      card.classList.toggle('is-info-open');
+    });
+    card.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        sfx()?.click();
+        if (isSoon) toast(`🚀 ${metaInfo.title || entry.title}: em breve no TurboQuest!`);
+        else selectProduct(entry.id, true);
+      }
+    });
     return card;
   }
 
@@ -2727,6 +2851,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-17-soonlocked').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-18-netflixposters').then(r => r.update()).catch(() => {});
   }
 })();
