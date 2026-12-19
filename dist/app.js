@@ -2571,6 +2571,7 @@
   if ($('#resume')) $('#resume').addEventListener('click', resume);
   if ($('#endPaused')) $('#endPaused').addEventListener('click', () => { resume(); if (session) finish(); });
   if ($('#quit')) $('#quit').addEventListener('click', pause);
+  if ($('#quizBackBtn')) $('#quizBackBtn').addEventListener('click', () => { sfx()?.click(); pause(); });
   if ($('#next')) $('#next').addEventListener('click', next);
   if ($('#easy')) $('#easy').addEventListener('click', () => setConfidence('easy'));
   if ($('#hard')) $('#hard').addEventListener('click', () => setConfidence('hard'));
@@ -2899,6 +2900,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-19-hollowplay').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-19-arrowsquizback').then(r => r.update()).catch(() => {});
   }
 })();

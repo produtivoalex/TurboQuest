@@ -387,9 +387,11 @@
     .carousel-track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 2px 10px;scrollbar-width:none}
     .carousel-track::-webkit-scrollbar{display:none}
     .carousel-shell{position:relative}
-    .carousel-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:6;width:34px;height:54px;border:1px solid rgba(255,255,255,0.16);background:rgba(8,8,12,0.52);backdrop-filter:blur(6px);color:rgba(255,255,255,0.88);border-radius:12px;font-size:22px;line-height:1;display:grid;place-items:center;padding:0;box-shadow:0 8px 20px rgba(0,0,0,0.55)}
-    .carousel-arrow:hover{background:rgba(229,9,20,0.75);border-color:#fff;color:#fff}
-    .carousel-arrow.prev{left:4px}.carousel-arrow.next{right:4px}
+    .carousel-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:6;width:38px;height:38px;border:1px solid rgba(255,255,255,0.34);background:transparent;color:rgba(255,255,255,0.74);border-radius:50%;display:grid;place-items:center;padding:0;filter:drop-shadow(0 4px 12px rgba(0,0,0,0.85));transition:transform .16s,color .16s,border-color .16s}
+    .carousel-arrow:hover{transform:translateY(-50%) scale(1.08);border-color:rgba(255,255,255,0.75);color:#fff}
+    .carousel-arrow.prev{left:6px}.carousel-arrow.next{right:6px}
+    .quiz-back-btn{width:32px;height:32px;border-radius:50%;border:1px solid rgba(255,255,255,0.28);background:transparent;color:rgba(255,255,255,0.78);display:grid;place-items:center;padding:0;flex:none;transition:transform .14s,border-color .14s,color .14s}
+    .quiz-back-btn:hover{border-color:rgba(255,255,255,0.72);color:#fff}
     .carousel-track .product-card{flex:0 0 min(54vw,210px);aspect-ratio:2 / 3;min-height:295px;padding:14px;border-radius:14px;scroll-snap-align:start;justify-content:space-between}
     .poster-lockup{display:grid;gap:1px;z-index:2;margin-top:auto;text-shadow:0 4px 18px rgba(0,0,0,0.98)}
     .poster-lockup.align-center{text-align:center;justify-items:center}
@@ -444,18 +446,18 @@
       <h2>🎯 Oportunidades</h2>
     </div>
     <div class="carousel-shell">
-      <button class="carousel-arrow prev" id="oppPrev" type="button" aria-label="Anterior">‹</button>
+      <button class="carousel-arrow prev" id="oppPrev" type="button" aria-label="Anterior"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></button>
       <div class="carousel-track" id="libraryCards"></div>
-      <button class="carousel-arrow next" id="oppNext" type="button" aria-label="Próximo">›</button>
+      <button class="carousel-arrow next" id="oppNext" type="button" aria-label="Próximo"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button>
     </div>
     <div class="studying-wrap" id="studyingNowWrap" hidden>
       <div class="library-title">
         <h2>📚 Estudando no momento</h2>
       </div>
       <div class="carousel-shell">
-        <button class="carousel-arrow prev" id="studPrev" type="button" aria-label="Anterior">‹</button>
+        <button class="carousel-arrow prev" id="studPrev" type="button" aria-label="Anterior"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></button>
         <div class="carousel-track" id="studyingNowCards"></div>
-        <button class="carousel-arrow next" id="studNext" type="button" aria-label="Próximo">›</button>
+        <button class="carousel-arrow next" id="studNext" type="button" aria-label="Próximo"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button>
       </div>
     </div>
   </section>
@@ -515,6 +517,7 @@
   <section id="quiz" class="view quiz">
     <div class="quiz-top">
       <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+        <button class="quiz-back-btn" id="quizBackBtn" type="button" aria-label="Voltar e pausar"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></button>
         <span id="counter"></span>
         <span class="lives-pill" id="livesPill">❤️❤️❤️</span>
         <div class="q-emoji-tools">
