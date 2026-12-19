@@ -488,7 +488,7 @@
     const metaInfo = CONTEST_POSTER_META[entry.id] || {};
     const card = document.createElement('article');
     card.className = `product-card ${entry.mode === 'pre_edital' || entry.isPre ? 'is-pre' : 'is-pos'}${isSoon ? ' is-soon' : ''}`;
-    card.style.setProperty('--accent', metaInfo.accent || '#e50914');
+    card.style.setProperty('--accent', metaInfo.accent || '#3b82f6');
     card.style.setProperty('--poster-font', metaInfo.font || "'Montserrat', sans-serif");
     card.tabIndex = 0;
 
@@ -837,16 +837,121 @@
       window.__tqWalkTo = null;
     }
 
-    const WORLD_ELEMENTS = [
-      ['☁️', '✦', '☁️', '✨', '✦'],
-      ['〰️', '✨', '🐚', '✦', '〰️'],
-      ['✨', '✦', '🌙', '✨', '✦'],
-      ['✦', '✨', '🌟', '✦', '✨'],
-      ['🛡️', '✦', '✨', '✦', '✨'],
-      ['✦', '〰️', '✨', '✦', '〰️'],
-      ['✨', '☁️', '✦', '✨', '✦'],
-      ['👑', '✨', '✦', '✨', '🌟']
+    const TRAIL_WORLDS = [
+      { name: 'Deserto Dourado', arch: 'desert', top: '#1e1b2e', mid: '#7c2d12', bot: '#1c1410', acc: '#fbbf24', fx: ['🌵', '☀️', '💨', '✨', '🦂'] },
+      { name: 'Lua Silenciosa', arch: 'moon', top: '#050816', mid: '#1e293b', bot: '#090d16', acc: '#93c5fd', fx: ['🌙', '✨', '🛸', '✦', '🪨'] },
+      { name: 'Paraíso Tropical', arch: 'paradise', top: '#082f49', mid: '#0e7490', bot: '#064e3b', acc: '#34d399', fx: ['🌴', '🦜', '✨', '🐚', '☁️'] },
+      { name: 'Vulcão Ativo', arch: 'volcano', top: '#1a0b0e', mid: '#7f1d1d', bot: '#180c08', acc: '#fb923c', fx: ['🌋', '🔥', '💨', '✨', '🪨'] },
+      { name: 'Escritório Central', arch: 'office', top: '#0b132b', mid: '#1e3a8a', bot: '#0f172a', acc: '#60a5fa', fx: ['💼', '📊', '☕', '✦', '💡'] },
+      { name: 'Apocalipse Zumbi', arch: 'zombie', top: '#0b1510', mid: '#1f2937', bot: '#09110d', acc: '#84cc16', fx: ['🧟', '🌫️', '⚠️', '🦇', '🌙'] },
+      { name: 'Espaço Profundo', arch: 'space', top: '#030712', mid: '#312e81', bot: '#090b1a', acc: '#c084fc', fx: ['🪐', '🚀', '✨', '☄️', '🌟'] },
+      { name: 'Fundo do Mar', arch: 'ocean', top: '#041e30', mid: '#0369a1', bot: '#082f49', acc: '#22d3ee', fx: ['🐠', '🫧', '🐙', '🪸', '🫧'] },
+      { name: 'Cidade Cyberpunk', arch: 'cyber', top: '#0f0728', mid: '#4c1d95', bot: '#090d1e', acc: '#f472b6', fx: ['⚡', '🤖', '💠', '✨', '🌆'] },
+      { name: 'Castelo Medieval', arch: 'castle', top: '#111827', mid: '#3730a3', bot: '#141524', acc: '#fcd34d', fx: ['🏰', '🛡️', '⚔️', '🐉', '✨'] },
+      { name: 'Floresta Samurai', arch: 'bamboo', top: '#052e16', mid: '#15803d', bot: '#0b1f15', acc: '#f87171', fx: ['🎋', '🌸', '⛩️', '🍃', '✨'] },
+      { name: 'Pirâmides Antigas', arch: 'pyramid', top: '#271708', mid: '#92400e', bot: '#17110b', acc: '#fde047', fx: ['🔺', '🐪', '☀️', '✨', '🏺'] },
+      { name: 'Pico Nevado', arch: 'snow', top: '#0c1b33', mid: '#1d4ed8', bot: '#0f172a', acc: '#e0f2fe', fx: ['❄️', '🏔️', '🌨️', '✨', '🦌'] },
+      { name: 'Templo na Selva', arch: 'jungle', top: '#042f2e', mid: '#0f766e', bot: '#071c1b', acc: '#a3e635', fx: ['🌿', '🐒', '✨', '🦜', '🏛️'] },
+      { name: 'Enseada Pirata', arch: 'pirate', top: '#0c192c', mid: '#1e3a5f', bot: '#0a1420', acc: '#fbbf24', fx: ['🏴‍☠️', '⛵', '🪙', '🧭', '🌊'] },
+      { name: 'Caverna de Cristal', arch: 'crystal', top: '#1a0b2e', mid: '#6d28d9', bot: '#110820', acc: '#67e8f9', fx: ['💎', '✨', '🔮', '✦', '🦇'] },
+      { name: 'Marte Vermelho', arch: 'moon', top: '#1f0808', mid: '#991b1b', bot: '#160909', acc: '#fca5a5', fx: ['🔴', '🛸', '🚀', '✨', '🪨'] },
+      { name: 'Aurora Boreal', arch: 'snow', top: '#041c24', mid: '#0d9488', bot: '#071324', acc: '#5eead4', fx: ['🌌', '❄️', '✨', '🐺', '🌲'] },
+      { name: 'Fliperama Neon', arch: 'cyber', top: '#140826', mid: '#7e22ce', bot: '#0d091c', acc: '#38bdf8', fx: ['🕹️', '👾', '⚡', '✨', '🎮'] },
+      { name: 'Oásis Noturno', arch: 'desert', top: '#0a1026', mid: '#1e40af', bot: '#121826', acc: '#fde047', fx: ['🌴', '🌙', '✨', '🐪', '💧'] },
+      { name: 'Metrópole Chuvosa', arch: 'office', top: '#090d16', mid: '#334155', bot: '#0b101b', acc: '#38bdf8', fx: ['🌧️', '🏙️', '⚡', '🚕', '☂️'] },
+      { name: 'Laboratório Secreto', arch: 'zombie', top: '#071b18', mid: '#065f46', bot: '#081214', acc: '#34d399', fx: ['🧪', '🔬', '⚛️', '✨', '🧬'] },
+      { name: 'Estação Orbital', arch: 'space', top: '#020617', mid: '#1e3a8a', bot: '#090d1c', acc: '#60a5fa', fx: ['🛰️', '🌍', '✨', '👨‍🚀', '✦'] },
+      { name: 'Canyon Dourado', arch: 'desert', top: '#2b1205', mid: '#b45309', bot: '#1a0d06', acc: '#fdba74', fx: ['🏜️', '🦅', '☀️', '💨', '✨'] },
+      { name: 'Ilha Vulcânica', arch: 'volcano', top: '#180c18', mid: '#9f1239', bot: '#110a16', acc: '#fb7185', fx: ['🌋', '🔥', '🌴', '✨', '🌊'] },
+      { name: 'Biblioteca Mágica', arch: 'castle', top: '#191026', mid: '#5b21b6', bot: '#110b1c', acc: '#fde047', fx: ['📚', '🕯️', '✨', '🦉', '🪄'] },
+      { name: 'Jardim de Cerejeiras', arch: 'bamboo', top: '#260b1c', mid: '#9d174d', bot: '#170916', acc: '#fbcfe8', fx: ['🌸', '🏮', '🍃', '✨', '🦋'] },
+      { name: 'Cidade Submersa', arch: 'ocean', top: '#061830', mid: '#1d4ed8', bot: '#071226', acc: '#67e8f9', fx: ['🏛️', '🫧', '🐬', '✨', '🐚'] },
+      { name: 'Ruínas Maias', arch: 'pyramid', top: '#092218', mid: '#166534', bot: '#0a1712', acc: '#facc15', fx: ['🗿', '🌿', '☀️', '✨', '🐆'] },
+      { name: 'Dirigível Steampunk', arch: 'office', top: '#1f150c', mid: '#78350f', bot: '#140e0a', acc: '#f59e0b', fx: ['⚙️', '🎈', '☁️', '🧭', '✨'] },
+      { name: 'Savana ao Entardecer', arch: 'paradise', top: '#2c1008', mid: '#c2410c', bot: '#170d08', acc: '#fde047', fx: ['🦒', '🌳', '☀️', '✨', '🦁'] },
+      { name: 'Glaciar Azul', arch: 'snow', top: '#061a2e', mid: '#0284c7', bot: '#081426', acc: '#7dd3fc', fx: ['🧊', '❄️', '🐧', '✨', '🌊'] },
+      { name: 'Beco Neon', arch: 'cyber', top: '#081226', mid: '#0f766e', bot: '#090f1c', acc: '#2dd4bf', fx: ['🏮', '⚡', '🛵', '✨', '💠'] },
+      { name: 'Pantanal Vivo', arch: 'jungle', top: '#082018', mid: '#15803d', bot: '#081512', acc: '#bef264', fx: ['🐊', '🌿', '🐦', '💧', '✨'] },
+      { name: 'Farol da Tempestade', arch: 'pirate', top: '#070f20', mid: '#1e3a8a', bot: '#080e1a', acc: '#fde047', fx: ['🗼', '⚡', '🌊', '☁️', '⛵'] },
+      { name: 'Mina de Esmeraldas', arch: 'crystal', top: '#05221a', mid: '#047857', bot: '#061410', acc: '#6ee7b7', fx: ['💚', '⛏️', '✨', '💎', '🕯️'] },
+      { name: 'Nebulosa Violeta', arch: 'space', top: '#130726', mid: '#6b21a8', bot: '#0a0718', acc: '#e879f9', fx: ['🌌', '✨', '🪐', '☄️', '🌟'] },
+      { name: 'Sertão Estrelado', arch: 'desert', top: '#0c1026', mid: '#7c2d12', bot: '#0d0e1a', acc: '#fbbf24', fx: ['🌵', '⭐', '🌙', '✨', '🔥'] },
+      { name: 'Fábrica de Robôs', arch: 'office', top: '#0b1422', mid: '#1e40af', bot: '#0a101c', acc: '#38bdf8', fx: ['🤖', '⚙️', '⚡', '🔧', '✨'] },
+      { name: 'Cemitério Espectral', arch: 'zombie', top: '#0b0e1a', mid: '#312e81', bot: '#080a12', acc: '#a5b4fc', fx: ['👻', '🕯️', '🌙', '🦇', '🌫️'] },
+      { name: 'Ilhas Flutuantes', arch: 'paradise', top: '#0a1e38', mid: '#2563eb', bot: '#0b162c', acc: '#67e8f9', fx: ['🏝️', '☁️', '🦅', '✨', '🌈'] },
+      { name: 'Fornalha do Dragão', arch: 'volcano', top: '#1c070b', mid: '#991b1b', bot: '#12080a', acc: '#fbbf24', fx: ['🐉', '🔥', '🌋', '⚔️', '✨'] },
+      { name: 'Palácio de Gelo', arch: 'castle', top: '#071c30', mid: '#0369a1', bot: '#091426', acc: '#bae6fd', fx: ['🏰', '❄️', '💎', '✨', '👑'] },
+      { name: 'Bosque de Outono', arch: 'bamboo', top: '#241108', mid: '#b45309', bot: '#160c08', acc: '#fb923c', fx: ['🍁', '🍂', '🦊', '✨', '🌲'] },
+      { name: 'Vale dos Dinossauros', arch: 'jungle', top: '#0c2214', mid: '#3f6212', bot: '#0a160e', acc: '#fde047', fx: ['🦕', '🌋', '🌿', '✨', '🦴'] },
+      { name: 'Porto dos Tesouros', arch: 'pirate', top: '#10182b', mid: '#0f766e', bot: '#0a121f', acc: '#fcd34d', fx: ['🪙', '⚓', '⛵', '✨', '🗺️'] },
+      { name: 'Gruta de Rubis', arch: 'crystal', top: '#220714', mid: '#9f1239', bot: '#14080e', acc: '#fda4af', fx: ['♦️', '💎', '✨', '🕯️', '✦'] },
+      { name: 'Cratera Lunar', arch: 'moon', top: '#070b18', mid: '#334155', bot: '#090d16', acc: '#e2e8f0', fx: ['🌕', '👨‍🚀', '🚀', '✨', '🛰️'] },
+      { name: 'Tóquio Futurista', arch: 'cyber', top: '#090a24', mid: '#be185d', bot: '#0a0b1c', acc: '#f472b6', fx: ['🗼', '⚡', '🚝', '✨', '💠'] },
+      { name: 'Banco Central', arch: 'office', top: '#091428', mid: '#1e3a8a', bot: '#081020', acc: '#fbbf24', fx: ['🏛️', '💰', '📈', '✨', '🔐'] },
+      { name: 'Recife de Corais', arch: 'ocean', top: '#082032', mid: '#0e7490', bot: '#071726', acc: '#f472b6', fx: ['🪸', '🐠', '🫧', '🐢', '✨'] },
+      { name: 'Templo do Sol', arch: 'pyramid', top: '#261404', mid: '#d97706', bot: '#170d06', acc: '#fef08a', fx: ['☀️', '🏛️', '✨', '🦅', '🔥'] },
+      { name: 'Vila Alpina', arch: 'snow', top: '#0b182e', mid: '#1d4ed8', bot: '#0b1324', acc: '#93c5fd', fx: ['🏔️', '🏡', '❄️', '🌲', '✨'] },
+      { name: 'Cidade Abandonada', arch: 'zombie', top: '#0e1318', mid: '#374151', bot: '#090d12', acc: '#a3e635', fx: ['🏚️', '🌫️', '🧟', '⚠️', '🌙'] },
+      { name: 'Praia dos Coqueiros', arch: 'paradise', top: '#072438', mid: '#0284c7', bot: '#071926', acc: '#fde047', fx: ['🏖️', '🌴', '🦀', '🌊', '☀️'] },
+      { name: 'Cidadela das Estrelas', arch: 'space', top: '#04091e', mid: '#4338ca', bot: '#080c1c', acc: '#93c5fd', fx: ['🌟', '🏰', '✨', '🪐', '🚀'] }
     ];
+
+    function buildWorldSceneSvg(w) {
+      const a = w.acc, m = w.mid;
+      let art = '';
+      if (w.arch === 'desert' || w.arch === 'pyramid') {
+        art = `<circle cx="315" cy="95" r="42" fill="${a}" opacity=".22"/><circle cx="315" cy="95" r="24" fill="${a}" opacity=".42"/>
+          <path d="M0 440 Q120 380 240 430 T400 410 L400 620 L0 620 Z" fill="${m}" opacity=".5"/>
+          <path d="M0 500 Q150 450 290 505 T400 485 L400 620 L0 620 Z" fill="#000" opacity=".28"/>
+          ${w.arch === 'pyramid'
+            ? `<polygon points="75,455 170,295 265,455" fill="${a}" opacity=".24"/><polygon points="225,465 305,335 385,465" fill="${a}" opacity=".16"/>`
+            : `<path d="M62 455 L62 390 M62 420 Q46 420 46 402 M62 412 Q78 412 78 396" stroke="${a}" stroke-width="6" stroke-linecap="round" fill="none" opacity=".32"/>`}`;
+      } else if (w.arch === 'moon' || w.arch === 'space') {
+        art = `<circle cx="95" cy="110" r="36" fill="${a}" opacity=".22"/>
+          <ellipse cx="95" cy="110" rx="64" ry="14" transform="rotate(-18 95 110)" fill="none" stroke="${a}" stroke-width="3" opacity=".38"/>
+          <circle cx="320" cy="80" r="3" fill="#fff" opacity=".7"/><circle cx="240" cy="52" r="2" fill="#fff" opacity=".6"/><circle cx="48" cy="210" r="2.5" fill="#fff" opacity=".5"/>
+          <path d="M0 485 Q130 445 250 480 T400 460 L400 620 L0 620 Z" fill="${m}" opacity=".45"/>
+          <ellipse cx="115" cy="520" rx="44" ry="12" fill="#000" opacity=".3"/><ellipse cx="290" cy="535" rx="56" ry="15" fill="#000" opacity=".28"/>`;
+      } else if (w.arch === 'volcano') {
+        art = `<polygon points="45,510 175,260 225,260 355,510" fill="#111" opacity=".55"/>
+          <path d="M180 260 Q200 285 220 260 L235 340 Q210 315 198 355 L178 310 Z" fill="${a}" opacity=".55"/>
+          <circle cx="200" cy="220" r="46" fill="${a}" opacity=".18"/>
+          <path d="M0 500 Q190 470 400 505 L400 620 L0 620 Z" fill="${a}" opacity=".22"/>`;
+      } else if (w.arch === 'office' || w.arch === 'cyber' || w.arch === 'zombie') {
+        art = `<circle cx="300" cy="100" r="38" fill="${a}" opacity=".18"/>
+          <rect x="20" y="290" width="58" height="330" fill="#050814" opacity=".55"/>
+          <rect x="92" y="235" width="70" height="385" fill="#080d1e" opacity=".62"/>
+          <rect x="176" y="310" width="54" height="310" fill="#050814" opacity=".52"/>
+          <rect x="244" y="210" width="78" height="410" fill="#090f24" opacity=".65"/>
+          <rect x="334" y="280" width="60" height="340" fill="#050814" opacity=".55"/>
+          <rect x="108" y="260" width="12" height="12" fill="${a}" opacity=".45"/><rect x="134" y="260" width="12" height="12" fill="${a}" opacity=".35"/>
+          <rect x="260" y="240" width="14" height="14" fill="${a}" opacity=".45"/><rect x="290" y="275" width="14" height="14" fill="${a}" opacity=".38"/>`;
+      } else if (w.arch === 'paradise' || w.arch === 'jungle' || w.arch === 'bamboo') {
+        art = `<circle cx="290" cy="115" r="44" fill="${a}" opacity=".25"/>
+          <path d="M0 470 Q110 435 230 468 T400 455 L400 620 L0 620 Z" fill="${m}" opacity=".45"/>
+          <path d="M58 490 Q70 370 96 310" stroke="#041510" stroke-width="8" fill="none" opacity=".55"/>
+          <path d="M96 310 Q45 290 25 322 M96 310 Q145 288 165 320 M96 310 Q95 260 65 275" stroke="${a}" stroke-width="6" stroke-linecap="round" fill="none" opacity=".36"/>`;
+      } else if (w.arch === 'ocean' || w.arch === 'pirate') {
+        art = `<circle cx="110" cy="105" r="34" fill="${a}" opacity=".2"/>
+          <path d="M0 410 Q80 390 160 410 T320 410 T400 410 L400 620 L0 620 Z" fill="${m}" opacity=".42"/>
+          <path d="M0 480 Q95 455 190 480 T380 480 T400 480 L400 620 L0 620 Z" fill="#000" opacity=".25"/>
+          <circle cx="80" cy="300" r="8" fill="none" stroke="${a}" stroke-width="2" opacity=".45"/><circle cx="310" cy="240" r="11" fill="none" stroke="${a}" stroke-width="2" opacity=".38"/>`;
+      } else {
+        // castle, snow, crystal
+        art = `<circle cx="295" cy="100" r="36" fill="${a}" opacity=".22"/>
+          <polygon points="0,490 95,305 185,490" fill="${m}" opacity=".48"/>
+          <polygon points="135,495 245,270 355,495" fill="${m}" opacity=".56"/>
+          <polygon points="275,500 360,335 410,500" fill="${m}" opacity=".42"/>
+          <polygon points="215,328 245,270 275,328" fill="${a}" opacity=".24"/>`;
+      }
+      return `<svg class="world-scene-svg" viewBox="0 0 400 620" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs><linearGradient id="wg-${w.arch}-${w.top.slice(1)}" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="${w.top}"/><stop offset="52%" stop-color="${w.mid}"/><stop offset="100%" stop-color="${w.bot}"/>
+        </linearGradient></defs>
+        <rect width="400" height="620" fill="url(#wg-${w.arch}-${w.top.slice(1)})"/>
+        ${art}
+      </svg>`;
+    }
 
     const phaseMap = new Map();
     for (const m of missions) {
@@ -857,13 +962,16 @@
 
     const phaseBlocks = [];
     for (const [pIdx, pData] of phaseMap.entries()) {
+      const world = TRAIL_WORLDS[pIdx % TRAIL_WORLDS.length];
       const block = document.createElement('div');
-      block.className = `trail-phase-block theme-${pIdx % 8}`;
+      block.className = 'trail-phase-block';
+      block.style.background = world.bot;
+      block.insertAdjacentHTML('afterbegin', buildWorldSceneSvg(world));
 
       const fxLayer = document.createElement('div');
       fxLayer.className = 'world-fx-layer';
       fxLayer.setAttribute('aria-hidden', 'true');
-      const elems = WORLD_ELEMENTS[pIdx % WORLD_ELEMENTS.length];
+      const elems = world.fx;
       const positions = [
         { left: '8%', top: '12%', cls: 'drift', dur: '14s', size: '24px' },
         { left: '82%', top: '18%', cls: 'twinkle', dur: '3.2s', size: '16px' },
@@ -881,7 +989,7 @@
 
       const banner = document.createElement('div');
       banner.style.textAlign = 'center';
-      banner.innerHTML = `<span class="trail-phase-banner">🗺️ Fase ${pIdx + 1} · ${pData.title}</span>`;
+      banner.innerHTML = `<span class="trail-phase-banner">🗺️ Fase ${pIdx + 1} · ${world.name} · ${pData.title}</span>`;
 
       const stage = document.createElement('div');
       stage.className = 'trail-stage';
@@ -1238,79 +1346,105 @@
     lastTick = performance.now();
   }
 
-  function simplifyChalkSentence(txt) {
-    return String(txt || '')
+  function simplifyChalkMicro(txt, maxWords = 6) {
+    let s = String(txt || '')
       .replace(/\*\*([^*]+)\*\*/g, '$1')
-      .replace(/\([^)]{18,}\)/g, '')
+      .replace(/\([^)]*\)/g, '')
+      .replace(/\b(em conformidade com|de acordo com|caracteriza-se por|basicamente|portanto|nesse sentido|vale lembrar que)\b/gi, '')
       .replace(/\s+/g, ' ')
-      .trim()
-      .slice(0, 92);
+      .trim();
+    const words = s.split(' ').filter(Boolean);
+    if (words.length > maxWords) s = words.slice(0, maxWords).join(' ') + '…';
+    return s.slice(0, 42);
   }
 
   function buildChalkSteps(q, ok) {
     const steps = [];
     const sc = E.studyShortcut(q);
-    if (Array.isArray(q.stepByStep) && q.stepByStep.length) {
-      q.stepByStep.slice(0, 3).forEach(s => {
-        const clean = simplifyChalkSentence(s);
-        const isCalc = /(\d+\s*[+\-×x*÷/=]\s*\d+|%|\bR\$)/.test(clean);
-        if (clean) steps.push({ text: clean, isCalc });
+    const rawPool = Array.isArray(q.stepByStep) && q.stepByStep.length
+      ? q.stepByStep
+      : [q.explanation || '', sc.text || ''];
+
+    // Extract step-by-step math expressions first (one calculation piece per step!)
+    const fullText = rawPool.join(' ');
+    const eqMatches = fullText.match(/(\d+(?:[.,]\d+)?\s*(?:%|×|x|\*|\/|÷|\+|-)\s*\d+(?:[.,]\d+)?(?:\s*=\s*\d+(?:[.,]\d+)?)?)/g);
+    if (eqMatches && eqMatches.length) {
+      eqMatches.slice(0, 2).forEach((eq, idx) => {
+        const cleanEq = eq.replace(/\s+/g, ' ').trim();
+        if (cleanEq.includes('=') && idx === 0) {
+          const [left, right] = cleanEq.split('=').map(v => v.trim());
+          steps.push({ text: `Conta: ${left}`, isCalc: true });
+          steps.push({ text: `= ${right}`, isCalc: true });
+        } else {
+          steps.push({ text: idx === 0 ? `Conta: ${cleanEq}` : `Passo: ${cleanEq}`, isCalc: true });
+        }
       });
     } else {
-      const raw = simplifyChalkSentence(q.explanation || sc.text || '');
-      const parts = raw.split(/(?<=[.!?])\s+/).filter(Boolean);
-      parts.slice(0, 2).forEach(p => {
-        const isCalc = /(\d+\s*[+\-×x*÷/=]\s*\d+|%|\bR\$)/.test(p);
-        steps.push({ text: p, isCalc });
+      rawPool.filter(Boolean).slice(0, 2).forEach((item, idx) => {
+        const micro = simplifyChalkMicro(item, 6);
+        if (micro) steps.push({ text: `${idx === 0 ? '💡 ' : '👉 '}${micro}`, isCalc: false });
       });
-      if (sc.text && steps.length < 2) {
-        steps.push({ text: simplifyChalkSentence(sc.text), isCalc: false });
-      }
     }
-    const rightOpt = simplifyChalkSentence(`${String.fromCharCode(65 + q.answer)}) ${q.options?.[q.answer] || ''}`);
-    if (!steps.length) steps.push({ text: rightOpt, isCalc: false, isAns: true });
-    else steps.push({ text: `Resposta: ${rightOpt}`, isCalc: false, isAns: true });
+
+    const ansText = simplifyChalkMicro(q.options?.[q.answer] || '', 5);
+    const letter = String.fromCharCode(65 + q.answer);
+    steps.push({ text: `✓ ${letter}) ${ansText}`, isCalc: false, isAns: true });
     return steps.slice(0, 3);
   }
 
   function drawChalkSketch(q, stepIdx) {
     const txt = `${q.subject || ''} ${q.statement || ''} ${q.explanation || ''}`.toLowerCase();
-    if (/maçã|diferença|soma|menos|mais|subtra|restam|sobram/.test(txt)) {
+    // Step 2 (last): Victory / Checkmark target drawing!
+    if (stepIdx >= 2) {
       return `<svg class="chalk-svg" viewBox="0 0 100 80" aria-hidden="true">
-        <path class="c-draw" d="M28 30 C16 30 14 58 28 62 C34 64 38 60 40 58 C42 60 46 64 52 62 C64 58 62 30 50 30 C44 30 42 33 40 33 C38 33 34 30 28 30 Z" fill="rgba(248,113,113,0.22)" stroke="#fda4af" stroke-width="2.2" stroke-linecap="round"/>
-        <path class="c-draw" d="M40 30 Q42 20 48 18" fill="none" stroke="#fde047" stroke-width="2" stroke-linecap="round"/>
-        <path class="c-draw" d="M68 34 C58 34 56 58 68 62 C73 64 76 60 78 58 C80 60 83 64 88 62 C98 58 96 34 86 34 C81 34 79 36 78 36 C77 36 73 34 68 34 Z" fill="rgba(134,239,172,0.22)" stroke="#86efac" stroke-width="2.2" stroke-linecap="round"/>
-        <path class="c-draw" d="M78 34 Q80 24 85 22" fill="none" stroke="#fde047" stroke-width="2" stroke-linecap="round"/>
+        <circle class="c-draw" cx="50" cy="40" r="28" fill="rgba(34,197,94,0.12)" stroke="#86efac" stroke-width="2.4"/>
+        <path class="c-draw" d="M34 41 L45 52 L68 28" fill="none" stroke="#fde047" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path class="c-draw" d="M16 18 L20 22 M84 18 L80 22 M50 6 L50 11" stroke="#67e8f9" stroke-width="2" stroke-linecap="round"/>
       </svg>`;
     }
-    if (/matem|juros|%|calcul|taxa|rlm|razão|propor/.test(txt) || /(\d+\s*[+\-×x*÷/=]\s*\d+)/.test(txt)) {
+    // Apples (red & green lightly filled inside outline) for comparisons / differences / fractions
+    if (/maçã|diferença|soma|menos|mais|subtra|restam|sobram|fração|metade|dobro/.test(txt)) {
       return `<svg class="chalk-svg" viewBox="0 0 100 80" aria-hidden="true">
-        <rect class="c-draw" x="12" y="16" width="32" height="24" rx="4" fill="none" stroke="#fde047" stroke-width="2.2"/>
-        <circle class="c-draw" cx="72" cy="28" r="14" fill="none" stroke="#67e8f9" stroke-width="2.2"/>
-        <polygon class="c-draw" points="30,68 48,44 66,68" fill="none" stroke="#86efac" stroke-width="2.2" stroke-linejoin="round"/>
-        <line class="c-draw" x1="70" y1="54" x2="88" y2="54" stroke="#f4f4ef" stroke-width="2.4" stroke-linecap="round"/>
-        <line class="c-draw" x1="70" y1="62" x2="88" y2="62" stroke="#f4f4ef" stroke-width="2.4" stroke-linecap="round"/>
+        <path class="c-draw" d="M26 30 C14 30 12 58 26 62 C32 64 36 60 38 58 C40 60 44 64 50 62 C62 58 60 30 48 30 C42 30 40 33 38 33 C36 33 32 30 26 30 Z" fill="rgba(248,113,113,0.28)" stroke="#fda4af" stroke-width="2.2" stroke-linecap="round"/>
+        <path class="c-draw" d="M38 30 Q40 20 46 18" fill="none" stroke="#fde047" stroke-width="2" stroke-linecap="round"/>
+        ${stepIdx === 0
+          ? `<path class="c-draw" d="M68 34 C58 34 56 58 68 62 C73 64 76 60 78 58 C80 60 83 64 88 62 C98 58 96 34 86 34 C81 34 79 36 78 36 C77 36 73 34 68 34 Z" fill="rgba(134,239,172,0.28)" stroke="#86efac" stroke-width="2.2" stroke-linecap="round"/>`
+          : `<path class="c-draw" d="M60 46 L86 46 M78 38 L86 46 L78 54" fill="none" stroke="#67e8f9" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>`}
       </svg>`;
     }
+    // Math / Finance / Geometry / %
+    if (/matem|juros|%|calcul|taxa|rlm|razão|propor|banco|valor/.test(txt) || /(\d+\s*[+\-×x*÷/=]\s*\d+)/.test(txt)) {
+      return stepIdx === 0
+        ? `<svg class="chalk-svg" viewBox="0 0 100 80" aria-hidden="true">
+            <rect class="c-draw" x="12" y="18" width="30" height="24" rx="4" fill="none" stroke="#fde047" stroke-width="2.2"/>
+            <circle class="c-draw" cx="72" cy="30" r="14" fill="none" stroke="#67e8f9" stroke-width="2.2"/>
+            <polygon class="c-draw" points="30,68 48,46 66,68" fill="none" stroke="#86efac" stroke-width="2.2" stroke-linejoin="round"/>
+          </svg>`
+        : `<svg class="chalk-svg" viewBox="0 0 100 80" aria-hidden="true">
+            <line class="c-draw" x1="20" y1="62" x2="82" y2="62" stroke="#f4f4ef" stroke-width="2.2" stroke-linecap="round"/>
+            <rect class="c-draw" x="24" y="40" width="12" height="22" fill="rgba(103,232,249,0.2)" stroke="#67e8f9" stroke-width="2"/>
+            <rect class="c-draw" x="44" y="28" width="12" height="34" fill="rgba(253,224,71,0.2)" stroke="#fde047" stroke-width="2"/>
+            <rect class="c-draw" x="64" y="16" width="12" height="46" fill="rgba(134,239,172,0.2)" stroke="#86efac" stroke-width="2"/>
+          </svg>`;
+    }
+    // Traffic / Law / Rules
     if (/trânsito|ctb|veículo|via|sinal|placa|condutor|guarda/.test(txt)) {
       return `<svg class="chalk-svg" viewBox="0 0 100 80" aria-hidden="true">
         <path class="c-draw" d="M14 50 L24 34 L56 34 L68 48 L74 50 L74 60 L12 60 Z" fill="none" stroke="#67e8f9" stroke-width="2.2" stroke-linejoin="round"/>
         <circle class="c-draw" cx="26" cy="61" r="6" fill="none" stroke="#f4f4ef" stroke-width="2.2"/>
         <circle class="c-draw" cx="60" cy="61" r="6" fill="none" stroke="#f4f4ef" stroke-width="2.2"/>
         <rect class="c-draw" x="78" y="16" width="14" height="34" rx="4" fill="none" stroke="#f4f4ef" stroke-width="2"/>
-        <circle class="c-draw" cx="85" cy="24" r="3" fill="rgba(248,113,113,0.4)" stroke="#fda4af" stroke-width="1.5"/>
-        <circle class="c-draw" cx="85" cy="33" r="3" fill="rgba(253,224,71,0.4)" stroke="#fde047" stroke-width="1.5"/>
-        <circle class="c-draw" cx="85" cy="42" r="3" fill="rgba(134,239,172,0.4)" stroke="#86efac" stroke-width="1.5"/>
+        <circle class="c-draw" cx="85" cy="${stepIdx === 0 ? '24' : '42'}" r="3.5" fill="${stepIdx === 0 ? 'rgba(248,113,113,0.45)' : 'rgba(134,239,172,0.45)'}" stroke="${stepIdx === 0 ? '#fda4af' : '#86efac'}" stroke-width="1.6"/>
       </svg>`;
     }
     // Default friendly chalk stick-figure + lightbulb
     return `<svg class="chalk-svg" viewBox="0 0 100 80" aria-hidden="true">
       <circle class="c-draw" cx="30" cy="22" r="8" fill="none" stroke="#f4f4ef" stroke-width="2.2"/>
       <line class="c-draw" x1="30" y1="30" x2="30" y2="52" stroke="#f4f4ef" stroke-width="2.2" stroke-linecap="round"/>
-      <line class="c-draw" x1="18" y1="40" x2="44" y2="36" stroke="#f4f4ef" stroke-width="2.2" stroke-linecap="round"/>
+      <line class="c-draw" x1="18" y1="40" x2="44" y2="${stepIdx === 0 ? '40' : '32'}" stroke="#f4f4ef" stroke-width="2.2" stroke-linecap="round"/>
       <line class="c-draw" x1="30" y1="52" x2="20" y2="68" stroke="#f4f4ef" stroke-width="2.2" stroke-linecap="round"/>
       <line class="c-draw" x1="30" y1="52" x2="40" y2="68" stroke="#f4f4ef" stroke-width="2.2" stroke-linecap="round"/>
-      <circle class="c-draw" cx="72" cy="26" r="11" fill="rgba(253,224,71,0.12)" stroke="#fde047" stroke-width="2.2"/>
+      <circle class="c-draw" cx="72" cy="26" r="11" fill="rgba(253,224,71,0.14)" stroke="#fde047" stroke-width="2.2"/>
       <line class="c-draw" x1="68" y1="40" x2="76" y2="40" stroke="#fde047" stroke-width="2.2" stroke-linecap="round"/>
       <path class="c-draw" d="M56 14 L52 10 M88 14 L92 10 M72 10 L72 6" stroke="#67e8f9" stroke-width="2" stroke-linecap="round"/>
     </svg>`;
@@ -3043,6 +3177,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-19-chalkworlds').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-19-56worlds-blue').then(r => r.update()).catch(() => {});
   }
 })();

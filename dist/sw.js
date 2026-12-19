@@ -1,4 +1,4 @@
-const CACHE = 'turboquest-v75-sync-worlds-chalkboard';
+const CACHE = 'turboquest-v76-56worlds-chalk-blue';
 const CORE = ['/', '/engine.js', '/sfx.js', '/app.js', '/manifest.webmanifest', '/assets/owl-icon.svg', '/assets/owl-192.png', '/assets/owl-512.png', '/assets/bg-arcade-hub.jpg', '/assets/bg-gcm-parnaiba.jpg', '/assets/bg-quiz-arena.jpg'];
 self.addEventListener('install', event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(CORE)).then(() => self.skipWaiting())));
 self.addEventListener('activate', event => event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key !== CACHE).map(key => caches.delete(key)))).then(() => self.clients.claim())));
