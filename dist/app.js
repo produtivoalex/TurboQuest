@@ -64,6 +64,37 @@
     return E.DEFAULT_DAILY_GOAL;
   }
 
+  let pinSyncInFlight = false;
+  async function pullAndMergePinSync(pushAfter = false) {
+    const savedPin = localStorage.getItem('tq-sync-pin') || '';
+    if (!/^\d{4}$/.test(savedPin) || pinSyncInFlight) return;
+    pinSyncInFlight = true;
+    try {
+      const getRes = await fetch(`/api/sync?pin=${encodeURIComponent(savedPin)}`, { cache: 'no-store' });
+      const getJson = await getRes.json().catch(() => null);
+      if (getRes.ok && getJson?.found && getJson?.payload?.products) {
+        const beforeCoins = state.coins;
+        const merged = E.mergeStates(state, getJson.payload);
+        Object.assign(state, merged);
+        localStorage.setItem(E.STORAGE_KEY, JSON.stringify(state));
+        if (state.coins !== beforeCoins || (getJson.payload.updatedAt || 0) > (state.updatedAt || 0)) {
+          renderHud();
+          renderHome();
+          if ($('#study')?.classList.contains('active')) renderTrailMap();
+        }
+      }
+      if (pushAfter) {
+        await fetch('/api/sync', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ pin: savedPin, payload: state })
+        });
+      }
+    } catch {} finally {
+      pinSyncInFlight = false;
+    }
+  }
+
   function save() {
     state.updatedAt = Date.now();
     localStorage.setItem(E.STORAGE_KEY, JSON.stringify(state));
@@ -75,13 +106,7 @@
     const savedPin = localStorage.getItem('tq-sync-pin') || '';
     if (/^\d{4}$/.test(savedPin)) {
       clearTimeout(pinSyncTimer);
-      pinSyncTimer = setTimeout(() => {
-        fetch('/api/sync', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ pin: savedPin, payload: state })
-        }).catch(() => {});
-      }, 1500);
+      pinSyncTimer = setTimeout(() => pullAndMergePinSync(true), 1100);
     }
   }
 
@@ -803,6 +828,26 @@
       return wrap;
     }
 
+    let justUnlockedFromIdx = null;
+    let justUnlockedToIdx = null;
+    if (typeof window.__tqWalkFrom === 'number' && typeof window.__tqWalkTo === 'number') {
+      justUnlockedFromIdx = window.__tqWalkFrom;
+      justUnlockedToIdx = window.__tqWalkTo;
+      window.__tqWalkFrom = null;
+      window.__tqWalkTo = null;
+    }
+
+    const WORLD_ELEMENTS = [
+      ['☁️', '✦', '☁️', '✨', '✦'],
+      ['〰️', '✨', '🐚', '✦', '〰️'],
+      ['✨', '✦', '🌙', '✨', '✦'],
+      ['✦', '✨', '🌟', '✦', '✨'],
+      ['🛡️', '✦', '✨', '✦', '✨'],
+      ['✦', '〰️', '✨', '✦', '〰️'],
+      ['✨', '☁️', '✦', '✨', '✦'],
+      ['👑', '✨', '✦', '✨', '🌟']
+    ];
+
     const phaseMap = new Map();
     for (const m of missions) {
       const pIdx = m.phaseIdx ?? Math.floor(m.globalIdx / 5);
@@ -814,6 +859,25 @@
     for (const [pIdx, pData] of phaseMap.entries()) {
       const block = document.createElement('div');
       block.className = `trail-phase-block theme-${pIdx % 8}`;
+
+      const fxLayer = document.createElement('div');
+      fxLayer.className = 'world-fx-layer';
+      fxLayer.setAttribute('aria-hidden', 'true');
+      const elems = WORLD_ELEMENTS[pIdx % WORLD_ELEMENTS.length];
+      const positions = [
+        { left: '8%', top: '12%', cls: 'drift', dur: '14s', size: '24px' },
+        { left: '82%', top: '18%', cls: 'twinkle', dur: '3.2s', size: '16px' },
+        { left: '14%', top: '48%', cls: '', dur: '8.5s', size: '20px' },
+        { left: '86%', top: '64%', cls: 'drift', dur: '17s', size: '22px' },
+        { left: '18%', top: '84%', cls: 'twinkle', dur: '4.1s', size: '15px' }
+      ];
+      elems.forEach((sym, ei) => {
+        const span = document.createElement('span');
+        span.className = `world-elem ${positions[ei].cls}`;
+        span.textContent = sym;
+        span.style.cssText = `left:${positions[ei].left};top:${positions[ei].top};font-size:${positions[ei].size};animation-duration:${positions[ei].dur};animation-delay:${ei * 0.6}s`;
+        fxLayer.append(span);
+      });
 
       const banner = document.createElement('div');
       banner.style.textAlign = 'center';
@@ -840,6 +904,7 @@
         }
         const btn = document.createElement('button');
         btn.type = 'button';
+        btn.dataset.globalIdx = String(m.globalIdx);
         btn.className = `duo-node is-${m.status}${m.isBoss ? ' is-boss' : ''}`;
         btn.disabled = m.status === 'locked';
         btn.innerHTML = `
@@ -861,7 +926,7 @@
       const inlineOwl = createInlineOwl(owlSide, hasActiveInPhase ? speechText : '');
 
       stage.append(svg, inlineOwl, pathCol);
-      block.append(banner, stage);
+      block.append(fxLayer, banner, stage);
       phaseBlocks.push({ block, stage, svg, inlineOwl, list: pData.list });
     }
     mapEl.replaceChildren(...phaseBlocks.map(p => p.block));
@@ -891,6 +956,30 @@
         }
       }
       if ($('#study')?.classList.contains('active')) {
+        if (justUnlockedFromIdx !== null && justUnlockedToIdx !== null) {
+          const fromBtn = mapEl.querySelector(`.duo-node[data-global-idx="${justUnlockedFromIdx}"]`);
+          const toBtn = mapEl.querySelector(`.duo-node[data-global-idx="${justUnlockedToIdx}"]`);
+          if (fromBtn && toBtn && fromBtn.closest('.trail-stage') === toBtn.closest('.trail-stage')) {
+            const st = toBtn.closest('.trail-stage');
+            const sr = st.getBoundingClientRect();
+            const fr = fromBtn.getBoundingClientRect();
+            const tr = toBtn.getBoundingClientRect();
+            const walker = document.createElement('div');
+            walker.className = 'trail-walker-owl';
+            walker.textContent = '🦉';
+            walker.style.left = `${fr.left - sr.left + fr.width / 2}px`;
+            walker.style.top = `${fr.top - sr.top + fr.height / 2}px`;
+            st.append(walker);
+            requestAnimationFrame(() => {
+              walker.style.left = `${tr.left - sr.left + tr.width / 2}px`;
+              walker.style.top = `${tr.top - sr.top + tr.height / 2}px`;
+            });
+            setTimeout(() => {
+              walker.remove();
+              sfx()?.chestOpen?.();
+            }, 950);
+          }
+        }
         const activeBtn = mapEl.querySelector('.duo-node.is-active');
         if (activeBtn) activeBtn.scrollIntoView({ block: 'center', behavior: 'smooth' });
       }
@@ -1149,6 +1238,84 @@
     lastTick = performance.now();
   }
 
+  function simplifyChalkSentence(txt) {
+    return String(txt || '')
+      .replace(/\*\*([^*]+)\*\*/g, '$1')
+      .replace(/\([^)]{18,}\)/g, '')
+      .replace(/\s+/g, ' ')
+      .trim()
+      .slice(0, 92);
+  }
+
+  function buildChalkSteps(q, ok) {
+    const steps = [];
+    const sc = E.studyShortcut(q);
+    if (Array.isArray(q.stepByStep) && q.stepByStep.length) {
+      q.stepByStep.slice(0, 3).forEach(s => {
+        const clean = simplifyChalkSentence(s);
+        const isCalc = /(\d+\s*[+\-×x*÷/=]\s*\d+|%|\bR\$)/.test(clean);
+        if (clean) steps.push({ text: clean, isCalc });
+      });
+    } else {
+      const raw = simplifyChalkSentence(q.explanation || sc.text || '');
+      const parts = raw.split(/(?<=[.!?])\s+/).filter(Boolean);
+      parts.slice(0, 2).forEach(p => {
+        const isCalc = /(\d+\s*[+\-×x*÷/=]\s*\d+|%|\bR\$)/.test(p);
+        steps.push({ text: p, isCalc });
+      });
+      if (sc.text && steps.length < 2) {
+        steps.push({ text: simplifyChalkSentence(sc.text), isCalc: false });
+      }
+    }
+    const rightOpt = simplifyChalkSentence(`${String.fromCharCode(65 + q.answer)}) ${q.options?.[q.answer] || ''}`);
+    if (!steps.length) steps.push({ text: rightOpt, isCalc: false, isAns: true });
+    else steps.push({ text: `Resposta: ${rightOpt}`, isCalc: false, isAns: true });
+    return steps.slice(0, 3);
+  }
+
+  function drawChalkSketch(q, stepIdx) {
+    const txt = `${q.subject || ''} ${q.statement || ''} ${q.explanation || ''}`.toLowerCase();
+    if (/maçã|diferença|soma|menos|mais|subtra|restam|sobram/.test(txt)) {
+      return `<svg class="chalk-svg" viewBox="0 0 100 80" aria-hidden="true">
+        <path class="c-draw" d="M28 30 C16 30 14 58 28 62 C34 64 38 60 40 58 C42 60 46 64 52 62 C64 58 62 30 50 30 C44 30 42 33 40 33 C38 33 34 30 28 30 Z" fill="rgba(248,113,113,0.22)" stroke="#fda4af" stroke-width="2.2" stroke-linecap="round"/>
+        <path class="c-draw" d="M40 30 Q42 20 48 18" fill="none" stroke="#fde047" stroke-width="2" stroke-linecap="round"/>
+        <path class="c-draw" d="M68 34 C58 34 56 58 68 62 C73 64 76 60 78 58 C80 60 83 64 88 62 C98 58 96 34 86 34 C81 34 79 36 78 36 C77 36 73 34 68 34 Z" fill="rgba(134,239,172,0.22)" stroke="#86efac" stroke-width="2.2" stroke-linecap="round"/>
+        <path class="c-draw" d="M78 34 Q80 24 85 22" fill="none" stroke="#fde047" stroke-width="2" stroke-linecap="round"/>
+      </svg>`;
+    }
+    if (/matem|juros|%|calcul|taxa|rlm|razão|propor/.test(txt) || /(\d+\s*[+\-×x*÷/=]\s*\d+)/.test(txt)) {
+      return `<svg class="chalk-svg" viewBox="0 0 100 80" aria-hidden="true">
+        <rect class="c-draw" x="12" y="16" width="32" height="24" rx="4" fill="none" stroke="#fde047" stroke-width="2.2"/>
+        <circle class="c-draw" cx="72" cy="28" r="14" fill="none" stroke="#67e8f9" stroke-width="2.2"/>
+        <polygon class="c-draw" points="30,68 48,44 66,68" fill="none" stroke="#86efac" stroke-width="2.2" stroke-linejoin="round"/>
+        <line class="c-draw" x1="70" y1="54" x2="88" y2="54" stroke="#f4f4ef" stroke-width="2.4" stroke-linecap="round"/>
+        <line class="c-draw" x1="70" y1="62" x2="88" y2="62" stroke="#f4f4ef" stroke-width="2.4" stroke-linecap="round"/>
+      </svg>`;
+    }
+    if (/trânsito|ctb|veículo|via|sinal|placa|condutor|guarda/.test(txt)) {
+      return `<svg class="chalk-svg" viewBox="0 0 100 80" aria-hidden="true">
+        <path class="c-draw" d="M14 50 L24 34 L56 34 L68 48 L74 50 L74 60 L12 60 Z" fill="none" stroke="#67e8f9" stroke-width="2.2" stroke-linejoin="round"/>
+        <circle class="c-draw" cx="26" cy="61" r="6" fill="none" stroke="#f4f4ef" stroke-width="2.2"/>
+        <circle class="c-draw" cx="60" cy="61" r="6" fill="none" stroke="#f4f4ef" stroke-width="2.2"/>
+        <rect class="c-draw" x="78" y="16" width="14" height="34" rx="4" fill="none" stroke="#f4f4ef" stroke-width="2"/>
+        <circle class="c-draw" cx="85" cy="24" r="3" fill="rgba(248,113,113,0.4)" stroke="#fda4af" stroke-width="1.5"/>
+        <circle class="c-draw" cx="85" cy="33" r="3" fill="rgba(253,224,71,0.4)" stroke="#fde047" stroke-width="1.5"/>
+        <circle class="c-draw" cx="85" cy="42" r="3" fill="rgba(134,239,172,0.4)" stroke="#86efac" stroke-width="1.5"/>
+      </svg>`;
+    }
+    // Default friendly chalk stick-figure + lightbulb
+    return `<svg class="chalk-svg" viewBox="0 0 100 80" aria-hidden="true">
+      <circle class="c-draw" cx="30" cy="22" r="8" fill="none" stroke="#f4f4ef" stroke-width="2.2"/>
+      <line class="c-draw" x1="30" y1="30" x2="30" y2="52" stroke="#f4f4ef" stroke-width="2.2" stroke-linecap="round"/>
+      <line class="c-draw" x1="18" y1="40" x2="44" y2="36" stroke="#f4f4ef" stroke-width="2.2" stroke-linecap="round"/>
+      <line class="c-draw" x1="30" y1="52" x2="20" y2="68" stroke="#f4f4ef" stroke-width="2.2" stroke-linecap="round"/>
+      <line class="c-draw" x1="30" y1="52" x2="40" y2="68" stroke="#f4f4ef" stroke-width="2.2" stroke-linecap="round"/>
+      <circle class="c-draw" cx="72" cy="26" r="11" fill="rgba(253,224,71,0.12)" stroke="#fde047" stroke-width="2.2"/>
+      <line class="c-draw" x1="68" y1="40" x2="76" y2="40" stroke="#fde047" stroke-width="2.2" stroke-linecap="round"/>
+      <path class="c-draw" d="M56 14 L52 10 M88 14 L92 10 M72 10 L72 6" stroke="#67e8f9" stroke-width="2" stroke-linecap="round"/>
+    </svg>`;
+  }
+
   function renderFeedback(index) {
     const q = queue[at], ok = index === q.answer;
     answered = true;
@@ -1159,42 +1326,44 @@
       if (i === index && !ok) button.classList.add('wrong');
     });
 
-    const shortcut = E.studyShortcut(q);
-    const learning = document.createElement('section');
-    learning.className = `learning-card ${ok ? 'is-correct' : 'is-wrong'}`;
+    const steps = buildChalkSteps(q, ok);
+    let stepCursor = 0;
 
-    const head = document.createElement('div');
-    head.className = 'learning-head';
-    head.innerHTML = `<span class="learning-icon" aria-hidden="true">${ok ? '✓' : '✕'}</span><div><b>${ok ? 'Boa! Você acertou!' : 'Ops! Veja por quê:'}</b></div>`;
-    learning.append(head);
+    const board = document.createElement('section');
+    board.className = 'chalkboard';
 
-    const simpleExp = document.createElement('p');
-    simpleExp.className = 'learning-quick';
-    simpleExp.style.fontWeight = '500';
-    simpleExp.style.fontSize = '14.5px';
-    const rawExp = q.explanation || shortcut.text || '';
-    simpleExp.innerHTML = formatBoardHtml(rawExp, false);
-    learning.append(simpleExp);
-
-    if (shortcut.text && !rawExp.includes(shortcut.text.slice(0, 24))) {
-      const tipNote = document.createElement('p');
-      tipNote.className = 'answer-explanation';
-      tipNote.style.fontSize = '13px';
-      tipNote.innerHTML = `💡 <b>Resumo fácil:</b> ${formatBoardHtml(shortcut.text, false)}`;
-      learning.append(tipNote);
+    function renderStep() {
+      const s = steps[stepCursor];
+      const isLast = stepCursor >= steps.length - 1;
+      board.innerHTML = `
+        <div class="chalk-head ${ok ? 'is-ok' : 'is-bad'}">
+          <b>${ok ? '✓ Boa! Vamos ver na lousa:' : '✕ Resolva comigo:'}</b>
+          <span class="chalk-step-tag">Parte ${stepCursor + 1}/${steps.length}</span>
+        </div>
+        <div class="chalk-stage">
+          ${drawChalkSketch(q, stepCursor)}
+          <div class="chalk-lines">
+            ${steps.slice(0, stepCursor + 1).map(item =>
+              `<div class="chalk-line${item.isCalc ? ' is-calc' : item.isAns ? ' is-ans' : ''}">${item.text}</div>`
+            ).join('')}
+          </div>
+        </div>
+        <button class="chalk-btn${isLast ? ' is-done' : ''}" id="understoodBtn" type="button">${isLast ? 'Entendi ✓' : 'Continuar →'}</button>
+      `;
+      board.querySelector('#understoodBtn').addEventListener('click', () => {
+        sfx()?.click();
+        if (!isLast) {
+          stepCursor++;
+          renderStep();
+        } else {
+          next();
+        }
+      });
     }
 
-    const okBtn = document.createElement('button');
-    okBtn.id = 'understoodBtn';
-    okBtn.type = 'button';
-    okBtn.className = 'blue';
-    okBtn.style.cssText = 'width:100%;margin-top:12px;padding:12px;font-size:15px';
-    okBtn.textContent = 'Entendi →';
-    okBtn.addEventListener('click', () => { sfx()?.click(); next(); });
-    learning.append(okBtn);
-
-    $('#explain').replaceChildren(learning);
-    requestAnimationFrame(() => learning.scrollIntoView({ block: 'nearest', behavior: 'smooth' }));
+    renderStep();
+    $('#explain').replaceChildren(board);
+    requestAnimationFrame(() => board.scrollIntoView({ block: 'nearest', behavior: 'smooth' }));
   }
 
   function answer(index) {
@@ -1600,7 +1769,12 @@
           sfx()?.burstConfetti(32);
           showOverlayFx(`💎 +3 BÔNUS! +${bonusCoins} 🪙 + 1 ✂️!`, 'gold');
         } else if (passedBoss) {
-          ps.campaignIndex = Math.max(ps.campaignIndex || 0, m.globalIdx + 1);
+          const prevIdx = ps.campaignIndex || 0;
+          ps.campaignIndex = Math.max(prevIdx, m.globalIdx + 1);
+          if (ps.campaignIndex > prevIdx) {
+            window.__tqWalkFrom = m.globalIdx;
+            window.__tqWalkTo = m.globalIdx + 1;
+          }
           ps.missionStars ||= {};
           const prevSt = ps.missionStars[m.globalIdx] || { stars: 0, perfect: false };
           const earnedStars = accPct >= 80 ? 3 : accPct >= 60 ? 2 : 1;
@@ -2639,7 +2813,7 @@
     const keyMap = { '1': 0, '2': 1, '3': 2, '4': 3, '5': 4, a: 0, b: 1, c: 2, d: 3, e: 4 };
     const idx = keyMap[String(e.key || '').toLowerCase()];
     if (idx !== undefined && !answered) { e.preventDefault(); answer(idx); }
-    else if (e.key === 'Enter' && answered) { e.preventDefault(); next(); }
+    else if (e.key === 'Enter' && answered) { e.preventDefault(); if ($('#understoodBtn')) $('#understoodBtn').click(); else next(); }
   });
   function renderShop() {
     if (!E.SHOP_ITEMS || !E.AVATARS) return;
@@ -2832,7 +3006,10 @@
     if (session) persistSession();
     flushPinSyncKeepalive();
   });
-  window.addEventListener('online', () => { if (dirty) syncProgress(); });
+  window.addEventListener('online', () => { if (dirty) syncProgress(); pullAndMergePinSync(true); });
+  window.addEventListener('focus', () => pullAndMergePinSync(false));
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) pullAndMergePinSync(false); });
+  setInterval(() => pullAndMergePinSync(false), 25000);
 
   try { history.replaceState({ tqView: 'home' }, ''); } catch {}
   window.addEventListener('popstate', () => {
@@ -2866,6 +3043,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-19-fixedback').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-19-chalkworlds').then(r => r.update()).catch(() => {});
   }
 })();

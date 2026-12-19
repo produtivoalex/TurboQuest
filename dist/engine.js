@@ -140,6 +140,9 @@
     merged.shields = localNewer ? (localState.shields ?? remoteState.shields ?? 1) : (remoteState.shields ?? localState.shields ?? 1);
     merged.powerups = localNewer ? { ...(remoteState.powerups || {}), ...(localState.powerups || {}) } : { ...(localState.powerups || {}), ...(remoteState.powerups || {}) };
     merged.avatar = localNewer ? (localState.avatar || remoteState.avatar || 'default') : (remoteState.avatar || localState.avatar || 'default');
+    merged.playerName = localNewer ? (localState.playerName || remoteState.playerName || '') : (remoteState.playerName || localState.playerName || '');
+    merged.noHintMissions = Math.max(localState.noHintMissions || 0, remoteState.noHintMissions || 0);
+    merged.cleanSurvivalMissions = Math.max(localState.cleanSurvivalMissions || 0, remoteState.cleanSurvivalMissions || 0);
     merged.ownedAvatars = [...new Set([...(localState.ownedAvatars || ['default']), ...(remoteState.ownedAvatars || ['default'])])];
     merged.xpBoostUntil = Math.max(localState.xpBoostUntil || 0, remoteState.xpBoostUntil || 0);
     merged.bestCombo = Math.max(localState.bestCombo || 0, remoteState.bestCombo || 0);
