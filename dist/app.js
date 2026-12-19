@@ -2506,6 +2506,7 @@
   if ($('#openTheoryHub')) $('#openTheoryHub').addEventListener('click', openTheoryHub);
   $('#theoryBack').addEventListener('click', () => show('study'));
   if ($('#back')) $('#back').addEventListener('click', () => show('home'));
+  if ($('#studyBackBtn')) $('#studyBackBtn').addEventListener('click', () => { sfx()?.click(); show('home'); });
   $('#openProfile').addEventListener('click', () => { sfx()?.click(); if (session) pause(); renderProfile(); show('profile'); });
   if ($('#profileBack')) $('#profileBack').addEventListener('click', () => show(activeProductId ? 'study' : 'home'));
   if ($('#leagueExpandBtn')) $('#leagueExpandBtn').addEventListener('click', () => { leagueExpanded = !leagueExpanded; renderProfile(); });
@@ -2900,6 +2901,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-19-gcmposter').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-19-boldarrows').then(r => r.update()).catch(() => {});
   }
 })();
