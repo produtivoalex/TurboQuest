@@ -1346,107 +1346,183 @@
     lastTick = performance.now();
   }
 
-  function simplifyChalkMicro(txt, maxWords = 6) {
-    let s = String(txt || '')
-      .replace(/\*\*([^*]+)\*\*/g, '$1')
-      .replace(/\([^)]*\)/g, '')
-      .replace(/\b(em conformidade com|de acordo com|caracteriza-se por|basicamente|portanto|nesse sentido|vale lembrar que)\b/gi, '')
-      .replace(/\s+/g, ' ')
-      .trim();
-    const words = s.split(' ').filter(Boolean);
-    if (words.length > maxWords) s = words.slice(0, maxWords).join(' ') + '…';
-    return s.slice(0, 42);
+  function escapeSvgTxt(str) {
+    return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   }
 
-  function buildChalkSteps(q, ok) {
-    const steps = [];
-    const sc = E.studyShortcut(q);
-    const rawPool = Array.isArray(q.stepByStep) && q.stepByStep.length
-      ? q.stepByStep
-      : [q.explanation || '', sc.text || ''];
-
-    // Extract step-by-step math expressions first (one calculation piece per step!)
-    const fullText = rawPool.join(' ');
-    const eqMatches = fullText.match(/(\d+(?:[.,]\d+)?\s*(?:%|×|x|\*|\/|÷|\+|-)\s*\d+(?:[.,]\d+)?(?:\s*=\s*\d+(?:[.,]\d+)?)?)/g);
-    if (eqMatches && eqMatches.length) {
-      eqMatches.slice(0, 2).forEach((eq, idx) => {
-        const cleanEq = eq.replace(/\s+/g, ' ').trim();
-        if (cleanEq.includes('=') && idx === 0) {
-          const [left, right] = cleanEq.split('=').map(v => v.trim());
-          steps.push({ text: `Conta: ${left}`, isCalc: true });
-          steps.push({ text: `= ${right}`, isCalc: true });
-        } else {
-          steps.push({ text: idx === 0 ? `Conta: ${cleanEq}` : `Passo: ${cleanEq}`, isCalc: true });
-        }
-      });
-    } else {
-      rawPool.filter(Boolean).slice(0, 2).forEach((item, idx) => {
-        const micro = simplifyChalkMicro(item, 6);
-        if (micro) steps.push({ text: `${idx === 0 ? '💡 ' : '👉 '}${micro}`, isCalc: false });
-      });
+  function getQuestionChalkScene(q) {
+    if (q.chalkScene && Array.isArray(q.chalkScene.steps) && q.chalkScene.steps.length) {
+      return q.chalkScene;
     }
-
-    const ansText = simplifyChalkMicro(q.options?.[q.answer] || '', 5);
-    const letter = String.fromCharCode(65 + q.answer);
-    steps.push({ text: `✓ ${letter}) ${ansText}`, isCalc: false, isAns: true });
-    return steps.slice(0, 3);
+    const letter = String.fromCharCode(65 + (q.answer ?? 0));
+    const rightOpt = String(q.options?.[q.answer] || '').replace(/\s+/g, ' ').trim().slice(0, 28);
+    return {
+      sceneType: 'law_story',
+      subj: String(q.subject || 'Tema').slice(0, 22),
+      steps: [
+        { title: `O que cai: ${String(q.subject || 'Tema').slice(0, 20)}`, labels: [String(q.topic || 'Conceito').slice(0, 26)], calcLines: [] },
+        { title: 'Resolva comigo', labels: [rightOpt, 'Armadilha da banca'], calcLines: [] },
+        { title: `Gabarito: Letra ${letter}`, labels: [`✓ ${rightOpt}`], calcLines: [] }
+      ]
+    };
   }
 
-  function drawChalkSketch(q, stepIdx) {
-    const txt = `${q.subject || ''} ${q.statement || ''} ${q.explanation || ''}`.toLowerCase();
-    // Step 2 (last): Victory / Checkmark target drawing!
+  function drawSuperChalkScene(scene, stepIdx) {
+    const st = scene.steps[stepIdx] || scene.steps[0];
+    const l1 = escapeSvgTxt(st.labels?.[0] || scene.subj || 'Conceito');
+    const l2 = escapeSvgTxt(st.labels?.[1] || '');
+    const t = scene.sceneType || 'law_story';
+
     if (stepIdx >= 2) {
-      return `<svg class="chalk-svg" viewBox="0 0 100 80" aria-hidden="true">
-        <circle class="c-draw" cx="50" cy="40" r="28" fill="rgba(34,197,94,0.12)" stroke="#86efac" stroke-width="2.4"/>
-        <path class="c-draw" d="M34 41 L45 52 L68 28" fill="none" stroke="#fde047" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-        <path class="c-draw" d="M16 18 L20 22 M84 18 L80 22 M50 6 L50 11" stroke="#67e8f9" stroke-width="2" stroke-linecap="round"/>
+      return `<svg class="chalk-scene-svg" viewBox="0 0 360 160" aria-hidden="true">
+        <circle class="c-draw" cx="85" cy="80" r="46" fill="rgba(34,197,94,0.12)" stroke="#86efac" stroke-width="3"/>
+        <path class="c-draw" d="M62 82 L78 98 L112 60" fill="none" stroke="#fde047" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect class="c-draw" x="150" y="34" width="194" height="44" rx="10" fill="rgba(34,197,94,0.12)" stroke="#86efac" stroke-width="2"/>
+        <text class="c-pop" x="164" y="61" fill="#86efac" font-size="16" font-weight="700">${l1}</text>
+        ${l2 ? `<rect class="c-draw" x="150" y="92" width="194" height="38" rx="10" fill="rgba(248,113,113,0.08)" stroke="#fda4af" stroke-width="1.8" stroke-dasharray="5 4"/>
+        <text class="c-pop" x="164" y="116" fill="#fda4af" font-size="14">${l2}</text>` : ''}
       </svg>`;
     }
-    // Apples (red & green lightly filled inside outline) for comparisons / differences / fractions
-    if (/maçã|diferença|soma|menos|mais|subtra|restam|sobram|fração|metade|dobro/.test(txt)) {
-      return `<svg class="chalk-svg" viewBox="0 0 100 80" aria-hidden="true">
-        <path class="c-draw" d="M26 30 C14 30 12 58 26 62 C32 64 36 60 38 58 C40 60 44 64 50 62 C62 58 60 30 48 30 C42 30 40 33 38 33 C36 33 32 30 26 30 Z" fill="rgba(248,113,113,0.28)" stroke="#fda4af" stroke-width="2.2" stroke-linecap="round"/>
-        <path class="c-draw" d="M38 30 Q40 20 46 18" fill="none" stroke="#fde047" stroke-width="2" stroke-linecap="round"/>
-        ${stepIdx === 0
-          ? `<path class="c-draw" d="M68 34 C58 34 56 58 68 62 C73 64 76 60 78 58 C80 60 83 64 88 62 C98 58 96 34 86 34 C81 34 79 36 78 36 C77 36 73 34 68 34 Z" fill="rgba(134,239,172,0.28)" stroke="#86efac" stroke-width="2.2" stroke-linecap="round"/>`
-          : `<path class="c-draw" d="M60 46 L86 46 M78 38 L86 46 L78 54" fill="none" stroke="#67e8f9" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>`}
+
+    if (t === 'percent_bar') {
+      return `<svg class="chalk-scene-svg" viewBox="0 0 360 160" aria-hidden="true">
+        <text class="c-pop" x="24" y="30" fill="#93c5fd" font-size="15">${escapeSvgTxt(st.title)}</text>
+        <rect class="c-draw" x="24" y="48" width="312" height="38" rx="8" fill="none" stroke="#f4f4ef" stroke-width="2.4"/>
+        <rect class="c-draw" x="26" y="50" width="${stepIdx === 0 ? 78 : 156}" height="34" rx="6" fill="rgba(253,224,71,0.28)" stroke="#fde047" stroke-width="2"/>
+        <line class="c-draw" x1="102" y1="48" x2="102" y2="86" stroke="#f4f4ef" stroke-width="1.8" stroke-dasharray="4 3"/>
+        <line class="c-draw" x1="180" y1="48" x2="180" y2="86" stroke="#f4f4ef" stroke-width="1.8" stroke-dasharray="4 3"/>
+        <line class="c-draw" x1="258" y1="48" x2="258" y2="86" stroke="#f4f4ef" stroke-width="1.8" stroke-dasharray="4 3"/>
+        <text class="c-pop" x="24" y="118" fill="#fde047" font-size="16">● ${l1}</text>
+        ${l2 ? `<text class="c-pop" x="24" y="142" fill="#67e8f9" font-size="14">➔ ${l2}</text>` : ''}
       </svg>`;
     }
-    // Math / Finance / Geometry / %
-    if (/matem|juros|%|calcul|taxa|rlm|razão|propor|banco|valor/.test(txt) || /(\d+\s*[+\-×x*÷/=]\s*\d+)/.test(txt)) {
-      return stepIdx === 0
-        ? `<svg class="chalk-svg" viewBox="0 0 100 80" aria-hidden="true">
-            <rect class="c-draw" x="12" y="18" width="30" height="24" rx="4" fill="none" stroke="#fde047" stroke-width="2.2"/>
-            <circle class="c-draw" cx="72" cy="30" r="14" fill="none" stroke="#67e8f9" stroke-width="2.2"/>
-            <polygon class="c-draw" points="30,68 48,46 66,68" fill="none" stroke="#86efac" stroke-width="2.2" stroke-linejoin="round"/>
-          </svg>`
-        : `<svg class="chalk-svg" viewBox="0 0 100 80" aria-hidden="true">
-            <line class="c-draw" x1="20" y1="62" x2="82" y2="62" stroke="#f4f4ef" stroke-width="2.2" stroke-linecap="round"/>
-            <rect class="c-draw" x="24" y="40" width="12" height="22" fill="rgba(103,232,249,0.2)" stroke="#67e8f9" stroke-width="2"/>
-            <rect class="c-draw" x="44" y="28" width="12" height="34" fill="rgba(253,224,71,0.2)" stroke="#fde047" stroke-width="2"/>
-            <rect class="c-draw" x="64" y="16" width="12" height="46" fill="rgba(134,239,172,0.2)" stroke="#86efac" stroke-width="2"/>
-          </svg>`;
-    }
-    // Traffic / Law / Rules
-    if (/trânsito|ctb|veículo|via|sinal|placa|condutor|guarda/.test(txt)) {
-      return `<svg class="chalk-svg" viewBox="0 0 100 80" aria-hidden="true">
-        <path class="c-draw" d="M14 50 L24 34 L56 34 L68 48 L74 50 L74 60 L12 60 Z" fill="none" stroke="#67e8f9" stroke-width="2.2" stroke-linejoin="round"/>
-        <circle class="c-draw" cx="26" cy="61" r="6" fill="none" stroke="#f4f4ef" stroke-width="2.2"/>
-        <circle class="c-draw" cx="60" cy="61" r="6" fill="none" stroke="#f4f4ef" stroke-width="2.2"/>
-        <rect class="c-draw" x="78" y="16" width="14" height="34" rx="4" fill="none" stroke="#f4f4ef" stroke-width="2"/>
-        <circle class="c-draw" cx="85" cy="${stepIdx === 0 ? '24' : '42'}" r="3.5" fill="${stepIdx === 0 ? 'rgba(248,113,113,0.45)' : 'rgba(134,239,172,0.45)'}" stroke="${stepIdx === 0 ? '#fda4af' : '#86efac'}" stroke-width="1.6"/>
+
+    if (t === 'rule3') {
+      return `<svg class="chalk-scene-svg" viewBox="0 0 360 160" aria-hidden="true">
+        <rect class="c-draw" x="24" y="26" width="118" height="44" rx="8" fill="none" stroke="#67e8f9" stroke-width="2.2"/>
+        <rect class="c-draw" x="218" y="26" width="118" height="44" rx="8" fill="none" stroke="#fde047" stroke-width="2.2"/>
+        <rect class="c-draw" x="24" y="96" width="118" height="44" rx="8" fill="none" stroke="#86efac" stroke-width="2.2"/>
+        <rect class="c-draw" x="218" y="96" width="118" height="44" rx="8" fill="none" stroke="#fda4af" stroke-width="2.2"/>
+        <line class="c-draw" x1="146" y1="48" x2="214" y2="118" stroke="#fde047" stroke-width="2.5" stroke-linecap="round"/>
+        <line class="c-draw" x1="146" y1="118" x2="214" y2="48" stroke="#67e8f9" stroke-width="2.5" stroke-linecap="round"/>
+        <text class="c-pop" x="34" y="53" fill="#67e8f9" font-size="14">${l1.slice(0, 14)}</text>
+        <text class="c-pop" x="228" y="53" fill="#fde047" font-size="14">${(l2 || 'Valor').slice(0, 14)}</text>
+        <text class="c-pop" x="76" y="123" fill="#86efac" font-size="15">100%</text>
+        <text class="c-pop" x="270" y="124" fill="#fda4af" font-size="17">X ?</text>
       </svg>`;
     }
-    // Default friendly chalk stick-figure + lightbulb
-    return `<svg class="chalk-svg" viewBox="0 0 100 80" aria-hidden="true">
-      <circle class="c-draw" cx="30" cy="22" r="8" fill="none" stroke="#f4f4ef" stroke-width="2.2"/>
-      <line class="c-draw" x1="30" y1="30" x2="30" y2="52" stroke="#f4f4ef" stroke-width="2.2" stroke-linecap="round"/>
-      <line class="c-draw" x1="18" y1="40" x2="44" y2="${stepIdx === 0 ? '40' : '32'}" stroke="#f4f4ef" stroke-width="2.2" stroke-linecap="round"/>
-      <line class="c-draw" x1="30" y1="52" x2="20" y2="68" stroke="#f4f4ef" stroke-width="2.2" stroke-linecap="round"/>
-      <line class="c-draw" x1="30" y1="52" x2="40" y2="68" stroke="#f4f4ef" stroke-width="2.2" stroke-linecap="round"/>
-      <circle class="c-draw" cx="72" cy="26" r="11" fill="rgba(253,224,71,0.14)" stroke="#fde047" stroke-width="2.2"/>
-      <line class="c-draw" x1="68" y1="40" x2="76" y2="40" stroke="#fde047" stroke-width="2.2" stroke-linecap="round"/>
-      <path class="c-draw" d="M56 14 L52 10 M88 14 L92 10 M72 10 L72 6" stroke="#67e8f9" stroke-width="2" stroke-linecap="round"/>
+
+    if (t === 'venn') {
+      return `<svg class="chalk-scene-svg" viewBox="0 0 360 160" aria-hidden="true">
+        <circle class="c-draw" cx="142" cy="82" r="54" fill="rgba(103,232,249,0.1)" stroke="#67e8f9" stroke-width="2.6"/>
+        <circle class="c-draw" cx="218" cy="82" r="54" fill="rgba(253,224,71,0.1)" stroke="#fde047" stroke-width="2.6"/>
+        <text class="c-pop" x="88" y="85" fill="#67e8f9" font-size="14">${l1.slice(0, 14)}</text>
+        <text class="c-pop" x="208" y="85" fill="#fde047" font-size="14">${(l2 || 'Grupo B').slice(0, 14)}</text>
+        <text class="c-pop" x="167" y="148" fill="#86efac" font-size="13">Interseção</text>
+      </svg>`;
+    }
+
+    if (t === 'pt_crase' || t === 'pt_arrows') {
+      return `<svg class="chalk-scene-svg" viewBox="0 0 360 160" aria-hidden="true">
+        <rect class="c-draw" x="20" y="34" width="136" height="44" rx="10" fill="rgba(103,232,249,0.1)" stroke="#67e8f9" stroke-width="2.2"/>
+        <rect class="c-draw" x="204" y="34" width="136" height="44" rx="10" fill="rgba(253,224,71,0.1)" stroke="#fde047" stroke-width="2.2"/>
+        <path class="c-draw" d="M88 32 Q180 4 272 32" fill="none" stroke="#86efac" stroke-width="2.6" stroke-linecap="round"/>
+        <path class="c-draw" d="M262 24 L272 32 L260 36" fill="none" stroke="#86efac" stroke-width="2.6" stroke-linecap="round"/>
+        <text class="c-pop" x="28" y="61" fill="#67e8f9" font-size="13">${l1.slice(0, 18)}</text>
+        <text class="c-pop" x="212" y="61" fill="#fde047" font-size="13">${(l2 || 'Retoma').slice(0, 18)}</text>
+        <text class="c-pop" x="24" y="124" fill="#f4f4ef" font-size="15">👉 ${l1}</text>
+      </svg>`;
+    }
+
+    if (t === 'traffic_cross') {
+      return `<svg class="chalk-scene-svg" viewBox="0 0 360 160" aria-hidden="true">
+        <line class="c-draw" x1="20" y1="112" x2="340" y2="112" stroke="#94a3b8" stroke-width="2.2" stroke-dasharray="10 8"/>
+        <path class="c-draw" d="M48 94 L66 64 L132 64 L154 90 L166 94 L166 110 L44 110 Z" fill="rgba(103,232,249,0.14)" stroke="#67e8f9" stroke-width="2.4" stroke-linejoin="round"/>
+        <circle class="c-draw" cx="72" cy="112" r="10" fill="#09110d" stroke="#f4f4ef" stroke-width="2.4"/>
+        <circle class="c-draw" cx="138" cy="112" r="10" fill="#09110d" stroke="#f4f4ef" stroke-width="2.4"/>
+        <rect class="c-draw" x="292" y="24" width="28" height="72" rx="7" fill="none" stroke="#f4f4ef" stroke-width="2.2"/>
+        <circle class="c-draw" cx="306" cy="40" r="7" fill="${stepIdx === 0 ? 'rgba(248,113,113,0.45)' : 'none'}" stroke="#fda4af" stroke-width="1.8"/>
+        <circle class="c-draw" cx="306" cy="60" r="7" fill="none" stroke="#fde047" stroke-width="1.8"/>
+        <circle class="c-draw" cx="306" cy="80" r="7" fill="${stepIdx > 0 ? 'rgba(134,239,172,0.45)' : 'none'}" stroke="#86efac" stroke-width="1.8"/>
+        <text class="c-pop" x="22" y="34" fill="#fde047" font-size="15">🚦 ${l1}</text>
+        ${l2 ? `<text class="c-pop" x="22" y="144" fill="#67e8f9" font-size="14">➔ ${l2}</text>` : ''}
+      </svg>`;
+    }
+
+    if (t === 'bank_flow') {
+      return `<svg class="chalk-scene-svg" viewBox="0 0 360 160" aria-hidden="true">
+        <circle class="c-draw" cx="56" cy="66" r="24" fill="rgba(103,232,249,0.12)" stroke="#67e8f9" stroke-width="2.2"/>
+        <text class="c-pop" x="38" y="71" fill="#67e8f9" font-size="13">Cliente</text>
+        <path class="c-draw" d="M84 66 L132 66 M124 58 L132 66 L124 74" fill="none" stroke="#fde047" stroke-width="2.4" stroke-linecap="round"/>
+        <polygon class="c-draw" points="140,48 180,26 220,48" fill="none" stroke="#fde047" stroke-width="2.2"/>
+        <rect class="c-draw" x="144" y="48" width="72" height="42" fill="rgba(253,224,71,0.1)" stroke="#fde047" stroke-width="2.2"/>
+        <text class="c-pop" x="160" y="74" fill="#fde047" font-size="13">Banco</text>
+        <path class="c-draw" d="M224 66 L272 66 M264 58 L272 66 L264 74" fill="none" stroke="#86efac" stroke-width="2.4" stroke-linecap="round"/>
+        <circle class="c-draw" cx="304" cy="66" r="26" fill="rgba(134,239,172,0.12)" stroke="#86efac" stroke-width="2.2"/>
+        <text class="c-pop" x="285" y="71" fill="#86efac" font-size="13">Bacen</text>
+        <text class="c-pop" x="24" y="124" fill="#f4f4ef" font-size="15">💰 ${l1}</text>
+        ${l2 ? `<text class="c-pop" x="24" y="146" fill="#67e8f9" font-size="13">➔ ${l2}</text>` : ''}
+      </svg>`;
+    }
+
+    if (t === 'tech_net') {
+      return `<svg class="chalk-scene-svg" viewBox="0 0 360 160" aria-hidden="true">
+        <rect class="c-draw" x="28" y="40" width="66" height="48" rx="6" fill="none" stroke="#67e8f9" stroke-width="2.2"/>
+        <line class="c-draw" x1="20" y1="96" x2="102" y2="96" stroke="#67e8f9" stroke-width="2.4" stroke-linecap="round"/>
+        <path class="c-draw" d="M104 66 L146 66 M138 58 L146 66 L138 74" fill="none" stroke="#fde047" stroke-width="2.4" stroke-linecap="round"/>
+        <rect class="c-draw" x="156" y="56" width="44" height="36" rx="6" fill="rgba(134,239,172,0.14)" stroke="#86efac" stroke-width="2.2"/>
+        <path class="c-draw" d="M166 56 V44 A12 12 0 0 1 190 44 V56" fill="none" stroke="#86efac" stroke-width="2.2"/>
+        <path class="c-draw" d="M210 66 L252 66 M244 58 L252 66 L244 74" fill="none" stroke="#fde047" stroke-width="2.4" stroke-linecap="round"/>
+        <path class="c-draw" d="M270 84 A20 20 0 0 1 286 50 A24 24 0 0 1 326 62 A16 16 0 0 1 322 84 Z" fill="rgba(103,232,249,0.1)" stroke="#67e8f9" stroke-width="2.2"/>
+        <text class="c-pop" x="24" y="132" fill="#fde047" font-size="15">🔐 ${l1}</text>
+      </svg>`;
+    }
+
+    if (t === 'timeline') {
+      return `<svg class="chalk-scene-svg" viewBox="0 0 360 160" aria-hidden="true">
+        <line class="c-draw" x1="42" y1="68" x2="318" y2="68" stroke="#f4f4ef" stroke-width="2.4" stroke-linecap="round"/>
+        <circle class="c-draw" cx="56" cy="68" r="14" fill="rgba(103,232,249,0.22)" stroke="#67e8f9" stroke-width="2.4"/>
+        <circle class="c-draw" cx="180" cy="68" r="14" fill="rgba(253,224,71,0.22)" stroke="#fde047" stroke-width="2.4"/>
+        <circle class="c-draw" cx="304" cy="68" r="14" fill="rgba(134,239,172,0.22)" stroke="#86efac" stroke-width="2.4"/>
+        <text class="c-pop" x="34" y="40" fill="#67e8f9" font-size="14">Início</text>
+        <text class="c-pop" x="156" y="40" fill="#fde047" font-size="14">Prazo</text>
+        <text class="c-pop" x="284" y="40" fill="#86efac" font-size="14">Fim</text>
+        <text class="c-pop" x="24" y="116" fill="#fde047" font-size="15">⏱️ ${l1}</text>
+        ${l2 ? `<text class="c-pop" x="24" y="140" fill="#67e8f9" font-size="13">➔ ${l2}</text>` : ''}
+      </svg>`;
+    }
+
+    if (t === 'law_compare') {
+      return `<svg class="chalk-scene-svg" viewBox="0 0 360 160" aria-hidden="true">
+        <rect class="c-draw" x="16" y="24" width="156" height="114" rx="12" fill="rgba(34,197,94,0.08)" stroke="#86efac" stroke-width="2.2"/>
+        <rect class="c-draw" x="188" y="24" width="156" height="114" rx="12" fill="rgba(248,113,113,0.08)" stroke="#fda4af" stroke-width="2.2" stroke-dasharray="6 4"/>
+        <text class="c-pop" x="30" y="50" fill="#86efac" font-size="15">✓ REGRA</text>
+        <text class="c-pop" x="28" y="84" fill="#f4f4ef" font-size="13">${l1.slice(0, 20)}</text>
+        <text class="c-pop" x="202" y="50" fill="#fda4af" font-size="15">✕ PEGADINHA</text>
+        <text class="c-pop" x="200" y="84" fill="#fda4af" font-size="13">${(l2 || 'Erro comum').slice(0, 20)}</text>
+      </svg>`;
+    }
+
+    if (t === 'math_calc') {
+      return `<svg class="chalk-scene-svg" viewBox="0 0 360 160" aria-hidden="true">
+        <path class="c-draw" d="M46 54 C30 54 28 96 46 102 C54 105 60 99 63 96 C66 99 72 105 80 102 C96 96 94 54 78 54 C70 54 66 58 63 58 C60 58 54 54 46 54 Z" fill="rgba(248,113,113,0.28)" stroke="#fda4af" stroke-width="2.4"/>
+        <path class="c-draw" d="M120 58 C106 58 104 96 120 102 C127 104 132 99 135 96 C138 99 143 104 150 102 C164 96 162 58 148 58 C141 58 138 61 135 61 C132 61 127 58 120 58 Z" fill="rgba(134,239,172,0.28)" stroke="#86efac" stroke-width="2.4"/>
+        <rect class="c-draw" x="196" y="34" width="144" height="86" rx="10" fill="rgba(253,224,71,0.08)" stroke="#fde047" stroke-width="2"/>
+        <text class="c-pop" x="210" y="66" fill="#fde047" font-size="15">${l1.slice(0, 18)}</text>
+        ${l2 ? `<text class="c-pop" x="210" y="96" fill="#67e8f9" font-size="14">${l2.slice(0, 18)}</text>` : ''}
+      </svg>`;
+    }
+
+    return `<svg class="chalk-scene-svg" viewBox="0 0 360 160" aria-hidden="true">
+      <circle class="c-draw" cx="56" cy="40" r="12" fill="none" stroke="#67e8f9" stroke-width="2.4"/>
+      <line class="c-draw" x1="56" y1="52" x2="56" y2="90" stroke="#67e8f9" stroke-width="2.4" stroke-linecap="round"/>
+      <line class="c-draw" x1="36" y1="68" x2="76" y2="64" stroke="#67e8f9" stroke-width="2.4" stroke-linecap="round"/>
+      <line class="c-draw" x1="56" y1="90" x2="40" y2="120" stroke="#67e8f9" stroke-width="2.4" stroke-linecap="round"/>
+      <line class="c-draw" x1="56" y1="90" x2="72" y2="120" stroke="#67e8f9" stroke-width="2.4" stroke-linecap="round"/>
+      <path class="c-draw" d="M98 68 L142 68 M134 60 L142 68 L134 76" fill="none" stroke="#fde047" stroke-width="2.4" stroke-linecap="round"/>
+      <rect class="c-draw" x="156" y="30" width="186" height="86" rx="12" fill="rgba(253,224,71,0.08)" stroke="#fde047" stroke-width="2.2"/>
+      <text class="c-pop" x="170" y="62" fill="#fde047" font-size="15">💡 ${l1}</text>
+      ${l2 ? `<text class="c-pop" x="170" y="92" fill="#86efac" font-size="13">👉 ${l2}</text>` : ''}
     </svg>`;
   }
 
@@ -1460,36 +1536,128 @@
       if (i === index && !ok) button.classList.add('wrong');
     });
 
-    const steps = buildChalkSteps(q, ok);
+    const bar = document.createElement('div');
+    bar.className = `post-answer-bar ${ok ? 'is-ok' : 'is-bad'}`;
+    bar.innerHTML = `
+      <span class="post-status">${ok ? '✓ Boa! Resposta certa' : `✕ Resposta certa: ${String.fromCharCode(65 + q.answer)}`}</span>
+      <div class="post-actions">
+        <button class="post-chalk-btn${ok ? '' : ' is-pulse'}" id="openChalkBtn" type="button">🎨 Ver na Lousa</button>
+        <button class="post-next-btn" id="fastNextBtn" type="button">Próxima →</button>
+      </div>
+    `;
+    $('#explain').replaceChildren(bar);
+
+    bar.querySelector('#fastNextBtn').addEventListener('click', () => {
+      sfx()?.click();
+      window.speechSynthesis?.cancel?.();
+      next();
+    });
+    bar.querySelector('#openChalkBtn').addEventListener('click', () => {
+      sfx()?.click();
+      openSuperChalkboard(q, ok);
+    });
+  }
+
+  function openSuperChalkboard(q, ok) {
+    const scene = getQuestionChalkScene(q);
     let stepCursor = 0;
+    let padOpen = false;
+    let challengeAnswered = false;
 
     const board = document.createElement('section');
     board.className = 'chalkboard';
 
+    function speakStep(st) {
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(`${st.title}. ${(st.labels || []).join('. ')}. ${(st.calcLines || []).join('. ')}`);
+      utter.lang = 'pt-BR';
+      utter.rate = 1.04;
+      window.speechSynthesis.speak(utter);
+    }
+
+    function wireSketchPad() {
+      const canvas = board.querySelector('#chalkPad');
+      const clearBtn = board.querySelector('#clearPadBtn');
+      const wrap = board.querySelector('#chalkWrap');
+      if (!canvas || !wrap) return;
+      const rect = wrap.getBoundingClientRect();
+      canvas.width = Math.max(300, Math.round(rect.width));
+      canvas.height = Math.max(160, Math.round(rect.height));
+      const ctx = canvas.getContext('2d');
+      ctx.strokeStyle = '#fde047';
+      ctx.lineWidth = 3;
+      ctx.lineCap = 'round';
+      let drawing = false;
+      const getPos = e => {
+        const r = canvas.getBoundingClientRect();
+        const pt = e.touches ? e.touches[0] : e;
+        return { x: pt.clientX - r.left, y: pt.clientY - r.top };
+      };
+      canvas.onpointerdown = e => { drawing = true; const p = getPos(e); ctx.beginPath(); ctx.moveTo(p.x, p.y); };
+      canvas.onpointermove = e => { if (!drawing) return; const p = getPos(e); ctx.lineTo(p.x, p.y); ctx.stroke(); };
+      canvas.onpointerup = canvas.onpointercancel = () => { drawing = false; };
+      clearBtn.onclick = () => ctx.clearRect(0, 0, canvas.width, canvas.height);
+    }
+
     function renderStep() {
-      const s = steps[stepCursor];
-      const isLast = stepCursor >= steps.length - 1;
+      const st = scene.steps[stepCursor];
+      const isLast = stepCursor >= scene.steps.length - 1;
+      challengeAnswered = false;
+      const ch = st.challenge;
+      const chHtml = ch ? `
+        <div class="chalk-challenge">
+          <div class="chalk-challenge-q">🤔 ${escapeSvgTxt(ch.prompt)}</div>
+          <div class="chalk-challenge-opts">
+            ${ch.choices.map((c, ci) => `<button class="chalk-pill" data-ci="${ci}" type="button">${escapeSvgTxt(c)}</button>`).join('')}
+          </div>
+        </div>` : '';
+
       board.innerHTML = `
         <div class="chalk-head ${ok ? 'is-ok' : 'is-bad'}">
-          <b>${ok ? '✓ Boa! Vamos ver na lousa:' : '✕ Resolva comigo:'}</b>
-          <span class="chalk-step-tag">Parte ${stepCursor + 1}/${steps.length}</span>
-        </div>
-        <div class="chalk-stage">
-          ${drawChalkSketch(q, stepCursor)}
-          <div class="chalk-lines">
-            ${steps.slice(0, stepCursor + 1).map(item =>
-              `<div class="chalk-line${item.isCalc ? ' is-calc' : item.isAns ? ' is-ans' : ''}">${item.text}</div>`
-            ).join('')}
+          <b>${ok ? '✓ Super Lousa' : '🧑‍🏫 Resolva Comigo'}</b>
+          <div class="chalk-tools">
+            <span class="chalk-step-tag">${stepCursor + 1}/${scene.steps.length}</span>
+            ${stepCursor > 0 ? '<button class="chalk-tool" id="prevChalkBtn" type="button" title="Voltar passo">◀</button>' : ''}
+            <button class="chalk-tool" id="replayChalkBtn" type="button" title="Redesenhar">↺</button>
+            <button class="chalk-tool${padOpen ? ' is-on' : ''}" id="togglePadBtn" type="button" title="Rascunhar com o dedo">✏️</button>
+            <button class="chalk-tool" id="speakChalkBtn" type="button" title="Ouvir explicação">🔊</button>
           </div>
         </div>
-        <button class="chalk-btn${isLast ? ' is-done' : ''}" id="understoodBtn" type="button">${isLast ? 'Entendi ✓' : 'Continuar →'}</button>
+        <div class="chalk-canvas-wrap" id="chalkWrap">
+          ${drawSuperChalkScene(scene, stepCursor)}
+          <canvas class="chalk-sketch-pad${padOpen ? ' is-active' : ''}" id="chalkPad"></canvas>
+          <button class="chalk-clear-pad${padOpen ? ' is-active' : ''}" id="clearPadBtn" type="button">Limpar</button>
+        </div>
+        ${st.calcLines?.length ? `<div class="chalk-calc-strip">${st.calcLines.map(c => `<div class="chalk-line is-calc">${escapeSvgTxt(c)}</div>`).join('')}</div>` : ''}
+        ${chHtml}
+        <button class="chalk-btn${isLast ? ' is-done' : ''}" id="understoodBtn" type="button">${isLast ? 'Entendi · Próxima ✓' : 'Continuar →'}</button>
       `;
+
+      wireSketchPad();
+      board.querySelector('#prevChalkBtn')?.addEventListener('click', () => { stepCursor--; renderStep(); });
+      board.querySelector('#replayChalkBtn')?.addEventListener('click', () => renderStep());
+      board.querySelector('#speakChalkBtn')?.addEventListener('click', () => speakStep(st));
+      board.querySelector('#togglePadBtn')?.addEventListener('click', () => { padOpen = !padOpen; renderStep(); });
+      board.querySelectorAll('.chalk-pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          if (challengeAnswered) return;
+          challengeAnswered = true;
+          const ci = Number(btn.dataset.ci);
+          board.querySelectorAll('.chalk-pill').forEach(b => {
+            const bci = Number(b.dataset.ci);
+            if (bci === ch.correctIdx) b.classList.add('is-right');
+            else if (bci === ci) b.classList.add('is-wrong');
+          });
+        });
+      });
       board.querySelector('#understoodBtn').addEventListener('click', () => {
         sfx()?.click();
         if (!isLast) {
           stepCursor++;
           renderStep();
         } else {
+          window.speechSynthesis?.cancel?.();
           next();
         }
       });
@@ -3177,6 +3345,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-19-56worlds-blue').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-19-superlousa').then(r => r.update()).catch(() => {});
   }
 })();
