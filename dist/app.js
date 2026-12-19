@@ -484,7 +484,7 @@
       playBtn.type = 'button';
       playBtn.className = 'nf-play-btn';
       playBtn.setAttribute('aria-label', `Estudar ${metaInfo.title || entry.title}`);
-      playBtn.innerHTML = '<svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="10.2 8.2 15.8 12 10.2 15.8 10.2 8.2" fill="currentColor" stroke="none"/></svg>';
+      playBtn.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" style="margin-left:2px" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>';
       playBtn.addEventListener('click', e => {
         e.stopPropagation();
         handleOpen();
@@ -2899,6 +2899,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-19-uxfinal').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-19-hollowplay').then(r => r.update()).catch(() => {});
   }
 })();
