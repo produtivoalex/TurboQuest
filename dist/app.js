@@ -409,22 +409,42 @@
     'soon-petrobras': 'Petrobras · Técnico e Analista de Operações'
   };
 
+  function renderCompactFacts(facts, subjects) {
+    if ($('#productFactsGrid')) {
+      $('#productFactsGrid').replaceChildren(...facts.map(f => {
+        const el = document.createElement('div');
+        el.className = 'product-fact';
+        el.innerHTML = `<span class="ico">${f.ico}</span><div style="min-width:0"><small>${f.label}</small><b>${f.value}</b></div>`;
+        return el;
+      }));
+    }
+    if ($('#productSubjectChips')) {
+      $('#productSubjectChips').replaceChildren(...subjects.map(s => {
+        const chip = document.createElement('span');
+        chip.className = 'subject-chip';
+        chip.textContent = s;
+        return chip;
+      }));
+    }
+  }
+
   function openOpportunityDetails(entry, isSoon = false) {
     const metaInfo = CONTEST_POSTER_META[entry.id] || {};
+    if ($('#productHeroBg')) $('#productHeroBg').style.backgroundImage = `url('${metaInfo.bg || '/assets/bg-bb.jpg'}')`;
     if (isSoon) {
-      $('#productKicker').textContent = 'Oportunidade · Em breve';
-      $('#productTitle').textContent = CONTEST_SHORT_DESC[entry.id] || metaInfo.title || entry.title;
-      $('#productAvailability').textContent = `${metaInfo.forecast || 'Previsão 2026/2027'} · Salário estimado: ${metaInfo.salary || 'A definir'}.`;
-      $('#productMeta').textContent = 'Conteúdo autoral e simulados sendo preparados seguindo o padrão oficial da banca.';
-      $('#productRoles').replaceChildren(Object.assign(document.createElement('div'), {
-        className: 'subject-row',
-        innerHTML: `<strong>Matérias previstas</strong><small>${metaInfo.subjects || 'Principais disciplinas do edital'}</small>`
-      }));
-      $('#productIntel').replaceChildren();
-      $('#productCoverage').textContent = 'Este concurso será liberado em breve no TurboQuest.';
+      $('#productKicker').textContent = '⏳ Em breve';
+      $('#productTitle').textContent = metaInfo.title || entry.title;
+      $('#productMeta').textContent = CONTEST_SHORT_DESC[entry.id] || entry.title;
+      const subjList = String(metaInfo.subjects || '').split(',').map(s => s.trim()).filter(Boolean);
+      renderCompactFacts([
+        { ico: '💰', label: 'Salário', value: metaInfo.salary || 'A definir' },
+        { ico: '📅', label: 'Previsão', value: (metaInfo.forecast || '2026/2027').replace(/^Previsão:\s*/i, '') },
+        { ico: '🏛️', label: 'Status', value: 'Em preparação' },
+        { ico: '📝', label: 'Questões', value: 'Em breve' }
+      ], subjList);
       if ($('#productStart')) {
         $('#productStart').disabled = true;
-        $('#productStart').textContent = '🔒 Em breve';
+        $('#productStart').textContent = '🔒 Em breve no TurboQuest';
       }
       show('product');
       return;
@@ -584,76 +604,21 @@
 
   function renderProductDetails() {
     if (!manifest) return;
-    $('#productKicker').textContent = manifest.mode === 'pre_edital' ? 'Trilha Pré-Edital' : 'Concurso Público · Pós-Edital';
-    $('#productTitle').textContent = manifest.title;
-    $('#productAvailability').textContent = manifest.mode === 'pre_edital'
-      ? 'TRILHA CONTÍNUA PRÉ-EDITAL · Foco em base sólida e revisão espaçada de longo prazo. Seu domínio por tópico é aproveitado automaticamente ao abrir editais da mesma área.'
-      : `EDITAL ATIVO · Banca ${manifest.exam.board} · Prova prevista em ${manifest.exam.examDate || 'a definir'} · ${manifest.exam.totalQuestions} questões (${manifest.exam.totalPoints || 100} pts · corte ${manifest.exam.minimumTotalPoints || 0} pts).`;
-    $('#productMeta').textContent = `${manifest.exam.notice}${manifest.exam.examTime ? ` · ${manifest.exam.examTime}` : ''}`;
-
-    $('#productRoles').replaceChildren(...manifest.roles.map(role => {
-      const row = document.createElement('div');
-      row.className = 'subject-row';
-      const title = document.createElement('strong');
-      title.textContent = `${role.name}${role.vacancies ? ` · ${role.vacancies} vagas (+ ${role.reserveVacancies || 0} CR)` : ''}`;
-      const details = document.createElement('small');
-      details.textContent = role.subjects.map(s => {
-        const avail = bank.filter(q => q.subject === s.name).length;
-        return `${s.name}: ${s.questions}q (${s.points} pts · ${avail} no banco)`;
-      }).join(' · ');
-      row.append(title, details);
-      return row;
-    }));
-
-    $('#productCoverage').textContent = `${bank.length} questões autorais revisadas (com passo a passo, análise dos 5 distratores, atalho de prova e fontes oficiais). ${manifest.saleReadiness?.note || ''}`;
-
-    const radar = E.computeStrategicRadar(manifest, taxonomy, bank, pState(), state, pState().role || manifest.roles[0]?.id);
-    const intelCards = [];
-    if (radar.researchSummary || radar.questionStyle?.length) {
-      const styleCard = document.createElement('div');
-      styleCard.className = 'subject-row';
-      styleCard.innerHTML = `<strong>Como a banca ${radar.boardName} cobra</strong><small>${radar.researchSummary}</small>`;
-      if (radar.questionStyle?.length) {
-        const ul = document.createElement('ul');
-        ul.style.cssText = 'margin:8px 0 0;padding-left:18px;font-size:13px;color:var(--soft);display:grid;gap:4px';
-        radar.questionStyle.forEach(item => {
-          const li = document.createElement('li');
-          li.textContent = item;
-          ul.append(li);
-        });
-        styleCard.append(ul);
-      }
-      intelCards.push(styleCard);
-    }
-    if (radar.topTopics?.length) {
-      const topCard = document.createElement('div');
-      topCard.className = 'subject-row';
-      topCard.innerHTML = `<strong>Assuntos com maior probabilidade e peso (${radar.counts.highYield} questões de alta incidência)</strong>`;
-      const list = document.createElement('div');
-      list.className = 'layer-list';
-      radar.topTopics.slice(0, 6).forEach(t => {
-        const item = document.createElement('div');
-        item.className = 'layer-card';
-        item.innerHTML = `<div class="layer-head"><b>${t.label}<span class="tier-pill ${t.yieldTier === 'core' ? 'core' : ''}">${t.incidencePct}% incidência</span></b><span>${t.subject} · ${t.points} pts na prova</span></div>` +
-          (t.boardPattern ? `<small class="quiet">${t.boardPattern}</small>` : '');
-        list.append(item);
-      });
-      topCard.append(list);
-      intelCards.push(topCard);
-    }
-    if (radar.commonTraps?.length) {
-      const trapCard = document.createElement('div');
-      trapCard.className = 'subject-row';
-      trapCard.innerHTML = `<strong>Pegadinhas clássicas da banca (${radar.counts.traps} questões armadilha no banco)</strong>`;
-      radar.commonTraps.forEach(tr => {
-        const box = document.createElement('div');
-        box.className = 'trap-box';
-        box.innerHTML = `<b>${tr.subject}:</b> ${tr.trap}`;
-        trapCard.append(box);
-      });
-      intelCards.push(trapCard);
-    }
-    $('#productIntel').replaceChildren(...intelCards);
+    const metaInfo = CONTEST_POSTER_META[manifest.id] || {};
+    if ($('#productHeroBg')) $('#productHeroBg').style.backgroundImage = `url('${metaInfo.bg || '/assets/bg-bb.jpg'}')`;
+    $('#productKicker').textContent = manifest.mode === 'pre_edital' ? '🛡️ Pré-Edital' : '🚨 Edital Ativo';
+    $('#productTitle').textContent = metaInfo.title || manifest.title;
+    $('#productMeta').textContent = CONTEST_SHORT_DESC[manifest.id] || manifest.title;
+    const examDateText = manifest.exam?.examDate
+      ? new Date(`${manifest.exam.examDate}T08:00:00`).toLocaleDateString('pt-BR')
+      : (metaInfo.forecast || '2026/2027').replace(/^Previsão:\s*/i, '');
+    const subjSet = [...new Set(manifest.roles.flatMap(r => r.subjects.map(s => s.name)))];
+    renderCompactFacts([
+      { ico: '💰', label: 'Salário', value: metaInfo.salary || 'Conforme edital' },
+      { ico: '📅', label: manifest.exam?.examDate ? 'Data da prova' : 'Previsão', value: examDateText },
+      { ico: '🏛️', label: 'Banca', value: manifest.exam?.board || 'A definir' },
+      { ico: '📝', label: 'Questões', value: `${bank.length} questões` }
+    ], subjSet);
   }
 
   function renderStudyHub() {
@@ -2901,6 +2866,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-19-boldarrows').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-19-compactdetail').then(r => r.update()).catch(() => {});
   }
 })();
