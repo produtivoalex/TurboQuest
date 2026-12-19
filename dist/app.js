@@ -135,7 +135,7 @@
     if (!fromPopstate && id !== prev && id !== 'home') {
       try { history.pushState({ tqView: id }, ''); } catch {}
     }
-    scrollTo(0, 0);
+    if (id !== 'study') scrollTo(0, 0);
   }
 
   function toast(message) {
@@ -397,7 +397,49 @@
   let oppCarouselTimer = null;
   let oppCarouselPausedUntil = 0;
 
-  function makeContestCard(entry, isSoon = false) {
+  const CONTEST_SHORT_DESC = {
+    'carreiras-bancarias-2026': 'Combo BNB, BB e Caixa · Escriturário / Técnico Bancário',
+    'gcm-parnaiba-2026': 'Guarda Civil Municipal · Segurança e Trânsito Urbano',
+    'soon-inss': 'INSS · Técnico do Seguro Social (Atendimento e Benefícios)',
+    'soon-prf': 'PRF · Policial Rodoviário Federal (Fiscalização e Patrulha)',
+    'soon-bb': 'Banco do Brasil · Escriturário (Agente Comercial e TI)',
+    'soon-caixa': 'Caixa Econômica Federal · Técnico Bancário Novo',
+    'soon-bnb': 'Banco do Nordeste · Analista Bancário I',
+    'soon-piracuruca': 'Agente de Trânsito de Piracuruca · Fiscalização Viária',
+    'soon-petrobras': 'Petrobras · Técnico e Analista de Operações'
+  };
+
+  function openOpportunityDetails(entry, isSoon = false) {
+    const metaInfo = CONTEST_POSTER_META[entry.id] || {};
+    if (isSoon) {
+      $('#productKicker').textContent = 'Oportunidade · Em breve';
+      $('#productTitle').textContent = CONTEST_SHORT_DESC[entry.id] || metaInfo.title || entry.title;
+      $('#productAvailability').textContent = `${metaInfo.forecast || 'Previsão 2026/2027'} · Salário estimado: ${metaInfo.salary || 'A definir'}.`;
+      $('#productMeta').textContent = 'Conteúdo autoral e simulados sendo preparados seguindo o padrão oficial da banca.';
+      $('#productRoles').replaceChildren(Object.assign(document.createElement('div'), {
+        className: 'subject-row',
+        innerHTML: `<strong>Matérias previstas</strong><small>${metaInfo.subjects || 'Principais disciplinas do edital'}</small>`
+      }));
+      $('#productIntel').replaceChildren();
+      $('#productCoverage').textContent = 'Este concurso será liberado em breve no TurboQuest.';
+      if ($('#productStart')) {
+        $('#productStart').disabled = true;
+        $('#productStart').textContent = '🔒 Em breve';
+      }
+      show('product');
+      return;
+    }
+    selectProduct(entry.id, false).then(() => {
+      renderProductDetails();
+      if ($('#productStart')) {
+        $('#productStart').disabled = false;
+        $('#productStart').textContent = '⚡ Estudar →';
+      }
+      show('product');
+    });
+  }
+
+  function makeContestCard(entry, isSoon = false, inStudyingNow = false) {
     const metaInfo = CONTEST_POSTER_META[entry.id] || {};
     const card = document.createElement('article');
     card.className = `product-card ${entry.mode === 'pre_edital' || entry.isPre ? 'is-pre' : 'is-pos'}${isSoon ? ' is-soon' : ''}`;
@@ -421,13 +463,19 @@
 
     const lockup = document.createElement('div');
     lockup.className = `poster-lockup align-${metaInfo.lockupAlign || 'left'}`;
-    lockup.innerHTML = metaInfo.lockupHtml || `<b>${metaInfo.title || entry.title}</b>`;
+    lockup.innerHTML = `${metaInfo.lockupHtml || `<b>${metaInfo.title || entry.title}</b>`}<p class="poster-sub">${CONTEST_SHORT_DESC[entry.id] || entry.title}</p>`;
+
+    const handleOpen = () => {
+      sfx()?.click();
+      if (inStudyingNow && !isSoon) selectProduct(entry.id, true);
+      else openOpportunityDetails(entry, isSoon);
+    };
 
     if (isSoon) {
       const lockOv = document.createElement('div');
       lockOv.className = 'soon-lock-overlay';
       lockOv.setAttribute('aria-hidden', 'true');
-      lockOv.innerHTML = '<span class="soon-lock-pill"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>';
+      lockOv.innerHTML = '<span class="soon-lock-pill"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>';
       card.append(cardBg, top, lockOv, lockup);
     } else {
       const playOv = document.createElement('div');
@@ -436,53 +484,32 @@
       playBtn.type = 'button';
       playBtn.className = 'nf-play-btn';
       playBtn.setAttribute('aria-label', `Estudar ${metaInfo.title || entry.title}`);
-      playBtn.innerHTML = '<svg viewBox="0 0 24 24" width="54" height="54" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8" fill="currentColor"/></svg>';
+      playBtn.innerHTML = '<svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="10.2 8.2 15.8 12 10.2 15.8 10.2 8.2" fill="currentColor" stroke="none"/></svg>';
       playBtn.addEventListener('click', e => {
         e.stopPropagation();
-        sfx()?.click();
-        selectProduct(entry.id, true);
+        handleOpen();
       });
       playOv.append(playBtn);
       card.append(cardBg, top, playOv, lockup);
     }
 
-    const infoBtn = document.createElement('button');
-    infoBtn.type = 'button';
-    infoBtn.className = 'nf-info-btn';
-    infoBtn.setAttribute('aria-label', 'Ver detalhes do concurso');
-    infoBtn.textContent = 'i';
-    infoBtn.addEventListener('click', e => {
-      e.stopPropagation();
-      oppCarouselPausedUntil = Date.now() + 7000;
-      document.querySelectorAll('.product-card.is-info-open').forEach(el => { if (el !== card) el.classList.remove('is-info-open'); });
-      card.classList.toggle('is-info-open');
-    });
-
-    const infoSheet = document.createElement('div');
-    infoSheet.className = 'nf-info-sheet';
-    infoSheet.innerHTML = `
-      <div class="nf-info-meta">
-        <div><b>💰</b> ${metaInfo.salary || 'A definir'}</div>
-        <div><b>📅</b> ${metaInfo.forecast || 'Em breve'}</div>
-        <div class="nf-info-subjects"><b>📚</b> ${metaInfo.subjects || 'Principais matérias'}</div>
-      </div>
-    `;
-    card.append(infoBtn, infoSheet);
-
-    card.addEventListener('click', () => {
-      sfx()?.click();
-      if (isSoon) toast(`🚀 ${metaInfo.title || entry.title}: em breve no TurboQuest!`);
-      else selectProduct(entry.id, true);
-    });
+    card.addEventListener('click', handleOpen);
     card.addEventListener('keydown', e => {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        sfx()?.click();
-        if (isSoon) toast(`🚀 ${metaInfo.title || entry.title}: em breve no TurboQuest!`);
-        else selectProduct(entry.id, true);
+        handleOpen();
       }
     });
     return card;
+  }
+
+  function scrollCarousel(trackId, dir) {
+    const track = $(trackId);
+    if (!track) return;
+    oppCarouselPausedUntil = Date.now() + 7000;
+    const firstCard = track.querySelector('.product-card');
+    const step = (firstCard ? firstCard.getBoundingClientRect().width + 14 : 220) * dir;
+    track.scrollBy({ left: step, behavior: 'smooth' });
   }
 
   function startOppCarouselAuto() {
@@ -499,15 +526,15 @@
       const step = firstCard.getBoundingClientRect().width + 14;
       const atEnd = track.scrollLeft + track.clientWidth >= track.scrollWidth - 16;
       track.scrollTo({ left: atEnd ? 0 : track.scrollLeft + step, behavior: 'smooth' });
-    }, 3600);
+    }, 5200);
   }
 
   function renderHome() {
     if (!catalog) return;
     renderHud();
     if ($('#catalogSummary')) $('#catalogSummary').textContent = `${catalog.products.length} trilhas`;
-    const activeCards = catalog.products.map(entry => makeContestCard(entry, false));
-    const soonCards = COMING_SOON_OPPORTUNITIES.map(item => makeContestCard(item, true));
+    const activeCards = catalog.products.map(entry => makeContestCard(entry, false, false));
+    const soonCards = COMING_SOON_OPPORTUNITIES.map(item => makeContestCard(item, true, false));
     $('#libraryCards').replaceChildren(...activeCards, ...soonCards);
     startOppCarouselAuto();
 
@@ -518,7 +545,7 @@
     if ($('#studyingNowWrap') && $('#studyingNowCards')) {
       $('#studyingNowWrap').hidden = studyingEntries.length === 0;
       if (studyingEntries.length) {
-        $('#studyingNowCards').replaceChildren(...studyingEntries.map(entry => makeContestCard(entry, false)));
+        $('#studyingNowCards').replaceChildren(...studyingEntries.map(entry => makeContestCard(entry, false, true)));
       }
     }
 
@@ -897,6 +924,10 @@
         if (pts[anchorIdx]) {
           p.inlineOwl.style.top = `${pts[anchorIdx].y}px`;
         }
+      }
+      if ($('#study')?.classList.contains('active')) {
+        const activeBtn = mapEl.querySelector('.duo-node.is-active');
+        if (activeBtn) activeBtn.scrollIntoView({ block: 'center', behavior: 'smooth' });
       }
     });
   }
@@ -2466,8 +2497,12 @@
   if ($('#logoHome')) $('#logoHome').addEventListener('click', () => { sfx()?.click(); if (session) pause(); show('home'); });
   if ($('#navHome')) $('#navHome').addEventListener('click', () => { sfx()?.click(); if (session) pause(); show('home'); });
   if ($('#openProduct')) $('#openProduct').addEventListener('click', () => { renderProductDetails(); show('product'); });
-  $('#productBack').addEventListener('click', () => show('study'));
-  $('#productStart').addEventListener('click', () => show('study'));
+  $('#productBack').addEventListener('click', () => show('home'));
+  $('#productStart').addEventListener('click', () => { renderTrailMap(); show('study'); });
+  if ($('#oppPrev')) $('#oppPrev').addEventListener('click', () => scrollCarousel('#libraryCards', -1));
+  if ($('#oppNext')) $('#oppNext').addEventListener('click', () => scrollCarousel('#libraryCards', 1));
+  if ($('#studPrev')) $('#studPrev').addEventListener('click', () => scrollCarousel('#studyingNowCards', -1));
+  if ($('#studNext')) $('#studNext').addEventListener('click', () => scrollCarousel('#studyingNowCards', 1));
   if ($('#openTheoryHub')) $('#openTheoryHub').addEventListener('click', openTheoryHub);
   $('#theoryBack').addEventListener('click', () => show('study'));
   if ($('#back')) $('#back').addEventListener('click', () => show('home'));
@@ -2864,6 +2899,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-18-cardlayoutfix').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-19-uxfinal').then(r => r.update()).catch(() => {});
   }
 })();
