@@ -1,0 +1,242 @@
+{
+ "id": "prf-agente-administrativo-2026",
+ "title": "PRF · Agente Administrativo · Pré-Edital",
+ "mode": "pre_edital",
+ "area": "seguranca_publica",
+ "status": "published",
+ "catalogAuditDate": "2026-12-20",
+ "saleReadiness": {
+  "status": "ready",
+  "blockers": [],
+  "audioIncluded": false,
+  "note": "Produto pré-edital publicado para estudo em 20/12/2026: 945 questões aprovadas, 40 tópicos com micro-teoria e packs de lousa, simulado 60q/100pts validado. Página de vendas (Etapa 7) e piloto observado (Etapa 8) pendentes; áudio da lousa em produção — não anunciar como incluído até revisar."
+ },
+ "ownerOnlyPublishing": true,
+ "productScope": {
+  "saleUnit": "one_exam_edition",
+  "cargoSelection": "inside_product",
+  "typeLabel": "Concurso Público · Pré-Edital",
+  "positioning": "Rota de preparação para Agente Administrativo da PRF a partir do conteúdo programático dos materiais enviados, com foco em Língua Portuguesa, Raciocínio Lógico, Direito e Arquivologia."
+ },
+ "exam": {
+  "board": "Cebraspe (esperada; confirmar no edital)",
+  "category": "concurso_publico",
+  "categoryLabel": "Concurso Público · PRF · Agente Administrativo",
+  "notice": "Pré-edital — matriz de estudo 80/20 a partir do conteúdo programático dos materiais enviados e do padrão Cebraspe; ajustar ao edital quando publicado",
+  "consolidatedNoticeDate": "2026-12-20",
+  "totalQuestions": 60,
+  "alternatives": 5,
+  "totalPoints": 100,
+  "minimumTotalPoints": 50,
+  "minimumPerSubjectPoint": 0,
+  "durationHours": 4,
+  "examDate": "",
+  "examTime": "Simulado de estudo pré-edital"
+ },
+ "roles": [
+  {
+   "id": "prf-agente-administrativo",
+   "name": "Agente Administrativo — Polícia Rodoviária Federal",
+   "vacancies": 0,
+   "reserveVacancies": 0,
+   "salary": "A confirmar no edital",
+   "requirements": "Ensino médio completo (confirmar no edital)",
+   "subjects": [
+    {
+     "name": "Língua Portuguesa",
+     "questions": 12,
+     "points": 20,
+     "pointsPerQuestion": 1.67,
+     "layer": "base"
+    },
+    {
+     "name": "Direito Administrativo",
+     "questions": 10,
+     "points": 16,
+     "pointsPerQuestion": 1.6,
+     "layer": "base"
+    },
+    {
+     "name": "Direito Constitucional",
+     "questions": 7,
+     "points": 12,
+     "pointsPerQuestion": 1.71,
+     "layer": "base"
+    },
+    {
+     "name": "Raciocínio Lógico",
+     "questions": 6,
+     "points": 10,
+     "pointsPerQuestion": 1.67,
+     "layer": "base"
+    },
+    {
+     "name": "Informática",
+     "questions": 6,
+     "points": 10,
+     "pointsPerQuestion": 1.67,
+     "layer": "base"
+    },
+    {
+     "name": "Noções de Administração",
+     "questions": 6,
+     "points": 10,
+     "pointsPerQuestion": 1.67,
+     "layer": "base"
+    },
+    {
+     "name": "Noções de Arquivologia",
+     "questions": 5,
+     "points": 8,
+     "pointsPerQuestion": 1.6,
+     "layer": "base"
+    },
+    {
+     "name": "Legislação Relativa à PRF",
+     "questions": 5,
+     "points": 8,
+     "pointsPerQuestion": 1.6,
+     "layer": "base"
+    },
+    {
+     "name": "Ética e Conduta Pública",
+     "questions": 3,
+     "points": 6,
+     "pointsPerQuestion": 2,
+     "layer": "base"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "PDFs de estudo enviados pelo aluno (PJ Treinamentos / prf_educacional)",
+   "locator": "Língua Portuguesa (30 págs.), Raciocínio Lógico (47 págs.), Arquivologia (20 págs.), Manual do Aprendizado (22 págs.) — recebidos em 20/12/2026",
+   "url": ""
+  }
+ ],
+ "qualityGates": {},
+ "boardIntelligence": {
+  "boardName": "Cebraspe",
+  "analyzedProfile": "Banca tradicional dos concursos da PRF; itens objetivos com armadilhas de troca de papéis e extrapolação.",
+  "researchSummary": "Raio-X preliminar a partir do padrão Cebraspe em provas administrativas; atualizar com o edital e provas anteriores quando disponíveis.",
+  "questionStyle": "Itens objetivos com comando direto, distratores plausíveis e cobrança de aplicação prática.",
+  "scoringLeverage": "Estratégia 80/20: Língua Portuguesa (20 pts) e Direito Administrativo (16 pts) concentram 36% da matriz; somados a Constitucional, RLM, Informática e Administração chegam a 78%. A trilha começa pelos tópicos core (incidência 88%+) em nível fácil e só depois desce para os demais.",
+  "commonTraps": [
+   "Alternativa verdadeira no mundo real, mas sem apoio no texto",
+   "Troca de papéis entre órgãos e institutos",
+   "Negação incorreta de proposição condicional"
+  ],
+  "topicIntelligence": [],
+  "highYieldTopics": [
+   {
+    "topicId": "prf-pt-interpretacao",
+    "subject": "Língua Portuguesa",
+    "label": "Compreensão e interpretação de texto, funções da linguagem e variação linguística",
+    "incidencePct": 95
+   },
+   {
+    "topicId": "prf-pt-coesao",
+    "subject": "Língua Portuguesa",
+    "label": "Coesão textual: referência, substituição e elipse",
+    "incidencePct": 92
+   },
+   {
+    "topicId": "prf-pt-sintaxe",
+    "subject": "Língua Portuguesa",
+    "label": "Sintaxe: funções sintáticas, sujeito e predicado",
+    "incidencePct": 90
+   },
+   {
+    "topicId": "prf-rlm-argumentacao",
+    "subject": "Raciocínio Lógico",
+    "label": "Argumentação, dedução e validade",
+    "incidencePct": 88
+   },
+   {
+    "topicId": "prf-rlm-conectivos",
+    "subject": "Raciocínio Lógico",
+    "label": "Conectivos, tabela-verdade e equivalências",
+    "incidencePct": 92
+   },
+   {
+    "topicId": "prf-arq-conceitos",
+    "subject": "Noções de Arquivologia",
+    "label": "Arquivística: princípios e conceitos",
+    "incidencePct": 88
+   },
+   {
+    "topicId": "prf-arq-gestao",
+    "subject": "Noções de Arquivologia",
+    "label": "Gestão de documentos e tabela de temporalidade",
+    "incidencePct": 92
+   },
+   {
+    "topicId": "prf-const-direitos-fundamentais",
+    "subject": "Direito Constitucional",
+    "label": "Direitos e deveres fundamentais e remédios constitucionais",
+    "incidencePct": 95
+   },
+   {
+    "topicId": "prf-etica-funcao-publica",
+    "subject": "Ética e Conduta Pública",
+    "label": "Ética e função pública: código de ética e deveres do servidor",
+    "incidencePct": 92
+   },
+   {
+    "topicId": "prf-etica-transparencia",
+    "subject": "Ética e Conduta Pública",
+    "label": "Ética e democracia: transparência, LAI e conflito de interesses",
+    "incidencePct": 88
+   },
+   {
+    "topicId": "prf-tic-seguranca-cloud",
+    "subject": "Informática",
+    "label": "Proteção, segurança da informação e computação em nuvem",
+    "incidencePct": 90
+   },
+   {
+    "topicId": "prf-adm-evolucao",
+    "subject": "Noções de Administração",
+    "label": "Evolução da Administração Pública e reforma do Estado",
+    "incidencePct": 90
+   },
+   {
+    "topicId": "prf-leg-art144",
+    "subject": "Legislação Relativa à PRF",
+    "label": "Art. 144 da CF: segurança pública e a PRF",
+    "incidencePct": 90
+   },
+   {
+    "topicId": "prf-leg-ctb-art20",
+    "subject": "Legislação Relativa à PRF",
+    "label": "Art. 20 do CTB: competências da PRF",
+    "incidencePct": 92
+   },
+   {
+    "topicId": "prf-dadm-organizacao",
+    "subject": "Direito Administrativo",
+    "label": "Organização administrativa: centralização, descentralização e entidades",
+    "incidencePct": 88
+   },
+   {
+    "topicId": "prf-dadm-atos",
+    "subject": "Direito Administrativo",
+    "label": "Atos administrativos: requisitos, atributos e espécies",
+    "incidencePct": 95
+   },
+   {
+    "topicId": "prf-dadm-agentes",
+    "subject": "Direito Administrativo",
+    "label": "Agentes públicos e regime jurídico do servidor",
+    "incidencePct": 92
+   },
+   {
+    "topicId": "prf-dadm-poderes",
+    "subject": "Direito Administrativo",
+    "label": "Poderes administrativos",
+    "incidencePct": 90
+   }
+  ]
+ }
+}

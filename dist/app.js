@@ -1559,7 +1559,7 @@
     const covered = new Set();
     // Etapas 2 e 3: pacotes completos da lousa (GCM e Bancárias) têm
     // precedência sobre o piloto da Etapa 1.
-    for (const file of ['./data/lousa-gcm.json', './data/lousa-bancarias.json']) {
+    for (const file of ['./data/lousa-gcm.json', './data/lousa-bancarias.json', './data/lousa-prf.json']) {
       try {
         const res = await fetch(file, { cache: 'no-store' });
         if (res.ok) {
@@ -1821,6 +1821,89 @@
       if (sceneKey === 'q_fila') return wrap(`${fig(60, '#f8fafc')}${fig(120, '#93c5fd')}${fig(180, '#f8fafc')}${fig(240, '#4ade80')}<line class="c-draw" x1="30" y1="94" x2="310" y2="94" stroke="#64748b" stroke-width="2.2"/>${plate(16, 8, 110, L1, '#fde047')}${plate(214, 8, 110, L2, '#4ade80')}`);
       if (sceneKey === 'q_mapa') return wrap(`<path class="c-draw" d="M36 24 L110 14 L190 26 L268 16 L304 28 V84 L232 94 L154 82 L76 92 L36 82 Z" fill="rgba(255,255,255,0.04)" stroke="${W}" stroke-width="2.2"/><path class="c-draw" d="M110 14 V92 M190 26 V82" stroke="#64748b" stroke-width="1.8"/><circle class="c-draw" cx="232" cy="52" r="9" fill="rgba(248,113,113,0.15)" stroke="#f87171" stroke-width="2.4"/><path class="c-draw" d="M232 61 L232 74" stroke="#f87171" stroke-width="2.4"/>${plate(16, 84, 120, L1, '#fde047')}${plate(196, 84, 120, L2, '#fda4af')}`);
       return wrap(`${fig(110, '#f8fafc')}${fig(230, '#4ade80')}${plate(40, 12, 110, L1, '#fde047')}${plate(190, 12, 110, L2, '#4ade80')}`);
+    }
+    if (sceneKey === 'prf_estrada') {
+      return `<svg class="cv-svg" viewBox="0 0 340 120" aria-hidden="true">
+        <path class="c-draw" d="M140 108 L162 24 H178 L200 108" fill="none" stroke="#64748b" stroke-width="2.4"/>
+        <line class="c-draw" x1="170" y1="34" x2="170" y2="46" stroke="#fde047" stroke-width="3"/>
+        <line class="c-draw" x1="170" y1="58" x2="170" y2="72" stroke="#fde047" stroke-width="3"/>
+        <line class="c-draw" x1="170" y1="86" x2="170" y2="102" stroke="#fde047" stroke-width="3"/>
+        <rect class="c-draw" x="36" y="52" width="72" height="40" rx="5" fill="rgba(255,255,255,0.04)" stroke="#60a5fa" stroke-width="2.2"/>
+        <text x="72" y="70" fill="#60a5fa" font-size="11" text-anchor="middle" font-weight="800">BR-101</text>
+        <text x="72" y="85" fill="#f8fafc" font-size="9.5" text-anchor="middle">RODOVIA FEDERAL</text>
+        <path class="c-draw" d="M236 84 L248 66 H292 L304 80 H310 V92 H234 Z" fill="none" stroke="#f87171" stroke-width="2.4"/>
+        <circle class="c-draw" cx="254" cy="94" r="6" fill="#181b23" stroke="#f8fafc" stroke-width="2"/>
+        <circle class="c-draw" cx="294" cy="94" r="6" fill="#181b23" stroke="#f8fafc" stroke-width="2"/>
+        <circle class="c-draw" cx="272" cy="60" r="5" fill="rgba(248,113,113,0.2)" stroke="#f87171" stroke-width="2"/>
+        <text x="272" y="44" fill="#f87171" font-size="10.5" text-anchor="middle" font-weight="800">PRF</text>
+      </svg>`;
+    }
+    if (sceneKey === 'prf_escudo') {
+      return `<svg class="cv-svg" viewBox="0 0 340 120" aria-hidden="true">
+        <path class="c-draw" d="M170 12 L224 30 V62 C224 88 200 102 170 110 C140 102 116 88 116 62 V30 Z" fill="rgba(59,130,246,0.08)" stroke="#60a5fa" stroke-width="2.4"/>
+        <path class="c-draw" d="M170 26 L210 40 V62 C210 80 193 91 170 97 C147 91 130 80 130 62 V40 Z" fill="none" stroke="#fde047" stroke-width="2"/>
+        <text x="170" y="66" fill="#f8fafc" font-size="15" text-anchor="middle" font-weight="900">PRF</text>
+        <text x="60" y="52" fill="#4ade80" font-size="10.5" text-anchor="middle" font-weight="700">SEGURANÇA</text>
+        <text x="60" y="68" fill="#f8fafc" font-size="9.5" text-anchor="middle">PÚBLICA</text>
+        <text x="282" y="52" fill="#4ade80" font-size="10.5" text-anchor="middle" font-weight="700">ART. 144</text>
+        <text x="282" y="68" fill="#f8fafc" font-size="9.5" text-anchor="middle">DA CF</text>
+      </svg>`;
+    }
+    if (sceneKey === 'prf_arquivo') {
+      return `<svg class="cv-svg" viewBox="0 0 340 120" aria-hidden="true">
+        <rect class="c-draw" x="96" y="14" width="148" height="94" rx="6" fill="rgba(255,255,255,0.04)" stroke="${W}" stroke-width="2.2"/>
+        <line class="c-draw" x1="96" y1="45" x2="244" y2="45" stroke="${W}" stroke-width="2"/>
+        <line class="c-draw" x1="96" y1="76" x2="244" y2="76" stroke="${W}" stroke-width="2"/>
+        <rect class="c-draw" x="152" y="26" width="36" height="8" rx="4" fill="none" stroke="#fde047" stroke-width="2"/>
+        <rect class="c-draw" x="152" y="57" width="36" height="8" rx="4" fill="none" stroke="#4ade80" stroke-width="2"/>
+        <rect class="c-draw" x="152" y="88" width="36" height="8" rx="4" fill="none" stroke="#93c5fd" stroke-width="2"/>
+        <text x="54" y="34" fill="#fde047" font-size="10" text-anchor="middle" font-weight="700">CORRENTE</text>
+        <text x="54" y="65" fill="#4ade80" font-size="10" text-anchor="middle" font-weight="700">INTERMED.</text>
+        <text x="54" y="96" fill="#93c5fd" font-size="10" text-anchor="middle" font-weight="700">PERMANENTE</text>
+        <text x="288" y="60" fill="#f8fafc" font-size="10" text-anchor="middle">3 IDADES</text>
+        <text x="288" y="76" fill="#f8fafc" font-size="10" text-anchor="middle">DO ARQUIVO</text>
+      </svg>`;
+    }
+    if (sceneKey === 'prf_servidor') {
+      return `<svg class="cv-svg" viewBox="0 0 340 120" aria-hidden="true">
+        <rect class="c-draw" x="120" y="16" width="100" height="26" rx="5" fill="rgba(255,255,255,0.04)" stroke="#60a5fa" stroke-width="2.2"/>
+        <rect class="c-draw" x="120" y="48" width="100" height="26" rx="5" fill="rgba(255,255,255,0.04)" stroke="#60a5fa" stroke-width="2.2"/>
+        <rect class="c-draw" x="120" y="80" width="100" height="26" rx="5" fill="rgba(255,255,255,0.04)" stroke="#60a5fa" stroke-width="2.2"/>
+        <circle class="c-draw" cx="136" cy="29" r="4" fill="#4ade80"/>
+        <circle class="c-draw" cx="136" cy="61" r="4" fill="#4ade80"/>
+        <circle class="c-draw" cx="136" cy="93" r="4" fill="#fde047"/>
+        <text x="60" y="64" fill="#f8fafc" font-size="10.5" text-anchor="middle" font-weight="700">SERVIDOR</text>
+        <path class="c-draw" d="M252 92 a16 12 0 0 1 2-24 a20 15 0 0 1 38-4 a15 12 0 0 1 6 28 Z" fill="rgba(147,197,253,0.08)" stroke="#93c5fd" stroke-width="2.2"/>
+        <text x="272" y="80" fill="#93c5fd" font-size="10" text-anchor="middle" font-weight="800">NUVEM</text>
+      </svg>`;
+    }
+    if (sceneKey === 'prf_engrenagem') {
+      return `<svg class="cv-svg" viewBox="0 0 340 120" aria-hidden="true">
+        <circle class="c-draw" cx="140" cy="60" r="26" fill="none" stroke="#60a5fa" stroke-width="2.4"/>
+        <circle class="c-draw" cx="140" cy="60" r="10" fill="none" stroke="#60a5fa" stroke-width="2.2"/>
+        <path class="c-draw" d="M140 26 v10 M140 84 v10 M106 60 h10 M164 60 h10 M116 36 l7 7 M157 77 l7 7 M164 36 l-7 7 M123 77 l-7 7" stroke="#60a5fa" stroke-width="2.4"/>
+        <circle class="c-draw" cx="216" cy="42" r="17" fill="none" stroke="#fde047" stroke-width="2.2"/>
+        <circle class="c-draw" cx="216" cy="42" r="6" fill="none" stroke="#fde047" stroke-width="2"/>
+        <path class="c-draw" d="M216 19 v7 M216 58 v7 M193 42 h7 M232 42 h7" stroke="#fde047" stroke-width="2.2"/>
+        <text x="140" y="112" fill="#f8fafc" font-size="10" text-anchor="middle">PLANEJAR · ORGANIZAR</text>
+        <text x="272" y="92" fill="#4ade80" font-size="10" text-anchor="middle" font-weight="700">GESTÃO</text>
+        <text x="272" y="107" fill="#f8fafc" font-size="9.5" text-anchor="middle">QUE FUNCIONA</text>
+      </svg>`;
+    }
+    if (sceneKey === 'prf_cracha') {
+      return `<svg class="cv-svg" viewBox="0 0 340 120" aria-hidden="true">
+        <rect class="c-draw" x="112" y="18" width="116" height="86" rx="8" fill="rgba(255,255,255,0.04)" stroke="${W}" stroke-width="2.2"/>
+        <circle class="c-draw" cx="142" cy="50" r="11" fill="none" stroke="#60a5fa" stroke-width="2.2"/>
+        <path class="c-draw" d="M128 76 c3-8 25-8 28 0" fill="none" stroke="#60a5fa" stroke-width="2.2"/>
+        <line class="c-draw" x1="166" y1="44" x2="214" y2="44" stroke="#f8fafc" stroke-width="2.4"/>
+        <line class="c-draw" x1="166" y1="56" x2="206" y2="56" stroke="#94a3b8" stroke-width="2.2"/>
+        <line class="c-draw" x1="166" y1="68" x2="212" y2="68" stroke="#94a3b8" stroke-width="2.2"/>
+        <text x="170" y="96" fill="#4ade80" font-size="10" text-anchor="middle" font-weight="800">SERVIDOR PÚBLICO</text>
+        <text x="56" y="58" fill="#fde047" font-size="10" text-anchor="middle" font-weight="700">CARGO</text>
+        <text x="56" y="74" fill="#f8fafc" font-size="9.5" text-anchor="middle">EFETIVO</text>
+        <text x="286" y="58" fill="#fde047" font-size="10" text-anchor="middle" font-weight="700">DEVERES</text>
+        <text x="286" y="74" fill="#f8fafc" font-size="9.5" text-anchor="middle">E DIREITOS</text>
+      </svg>`;
     }
     if (sceneKey === 'crase_conta') {
       return `<svg class="cv-svg" viewBox="0 0 340 100" aria-hidden="true">

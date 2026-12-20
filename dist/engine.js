@@ -1219,6 +1219,10 @@
     'Agência Inicial', 'Mesa de Crédito', 'Cofre Central', 'Sala de Câmbio',
     'Tesouraria', 'Open Finance', 'Mercado de Capitais', 'Banco Central'
   ];
+  const PRF_PHASE_NAMES = [
+    'Posto de Fiscalização', 'Rodovia Federal', 'Base Operacional', 'Patrulha Ostensiva',
+    'Comando de Operações', 'Escolta e Resgate', 'Fronteira Segura', 'Quartel-General PRF'
+  ];
 
   function getCampaignPhaseState(bank, manifest, role, productState, fullState) {
     const official = manifest?.roles?.find(r => r.id === role)?.subjects?.map(s => s.name);
@@ -1290,7 +1294,8 @@
     const bonusSet = new Set(productState?.bonusDone || []);
     const activePhaseIdx = Math.min(totalPhases - 1, Math.floor(idx / MISSIONS_PER_PHASE));
     const isGcm = String(manifest?.id || '').includes('gcm');
-    const names = isGcm ? GCM_PHASE_NAMES : BANK_PHASE_NAMES;
+    const isPrf = String(manifest?.id || '').includes('prf');
+    const names = isGcm ? GCM_PHASE_NAMES : (isPrf ? PRF_PHASE_NAMES : BANK_PHASE_NAMES);
     const missionIcons = ['🎯', '⚡', '🧭', '🔥', '👑'];
 
     const allMissions = chunks.map((chunk, globalIdx) => {

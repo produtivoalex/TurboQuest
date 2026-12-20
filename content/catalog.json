@@ -1,29 +1,41 @@
 {
-  "version": 2,
-  "defaultProductId": "gcm-parnaiba-2026",
-  "products": [
-    {
-      "id": "carreiras-bancarias-2026",
-      "mode": "pre_edital",
-      "area": "carreiras_bancarias",
-      "badge": "Pré-Edital · Bancos",
-      "title": "Carreiras Bancárias · BNB · BB · Caixa",
-      "subtitle": "Núcleo comum compartilhado + desempenho, pesos Cesgranrio e tópicos exclusivos separados para BNB, Banco do Brasil e Caixa.",
-      "boardLabel": "Fundação Cesgranrio · 3 Bancos",
-      "accent": "#2563eb",
-      "basePath": "/content/carreiras-bancarias-2026",
-      "bridgeTargets": []
-    },
-    {
-      "id": "gcm-parnaiba-2026",
-      "mode": "pos_edital",
-      "area": "seguranca_publica",
-      "badge": "Pós-Edital · Prova 11/04/2027",
-      "title": "GCM Parnaíba (PI) · Edital 001/2026",
-      "subtitle": "Rota cirúrgica pela matriz oficial do Instituto IGEDUC (60 questões, 100 pontos com pesos reais, 25 vagas imediatas — 10 ampla + 5 feminino + 2 PcD + 8 Pessoas Negras — + 75 CR).",
-      "boardLabel": "Instituto IGEDUC · Prova 11/04/2027",
-      "accent": "#0f766e",
-      "basePath": "/content/gcm-parnaiba-2026"
-    }
-  ]
+ "version": 2,
+ "defaultProductId": "gcm-parnaiba-2026",
+ "products": [
+  {
+   "id": "carreiras-bancarias-2026",
+   "mode": "pre_edital",
+   "area": "carreiras_bancarias",
+   "badge": "Pré-Edital · Bancos",
+   "title": "Carreiras Bancárias · BNB · BB · Caixa",
+   "subtitle": "Núcleo comum compartilhado + desempenho, pesos Cesgranrio e tópicos exclusivos separados para BNB, Banco do Brasil e Caixa.",
+   "boardLabel": "Fundação Cesgranrio · 3 Bancos",
+   "accent": "#2563eb",
+   "basePath": "/content/carreiras-bancarias-2026",
+   "bridgeTargets": []
+  },
+  {
+   "id": "gcm-parnaiba-2026",
+   "mode": "pos_edital",
+   "area": "seguranca_publica",
+   "badge": "Pós-Edital · Prova 11/04/2027",
+   "title": "GCM Parnaíba (PI) · Edital 001/2026",
+   "subtitle": "Rota cirúrgica pela matriz oficial do Instituto IGEDUC (60 questões, 100 pontos com pesos reais, 25 vagas imediatas — 10 ampla + 5 feminino + 2 PcD + 8 Pessoas Negras — + 75 CR).",
+   "boardLabel": "Instituto IGEDUC · Prova 11/04/2027",
+   "accent": "#0f766e",
+   "basePath": "/content/gcm-parnaiba-2026"
+  },
+  {
+   "id": "prf-agente-administrativo-2026",
+   "mode": "pre_edital",
+   "area": "seguranca_publica",
+   "badge": "Pré-Edital · PRF Administrativa",
+   "title": "PRF · Agente Administrativo",
+   "subtitle": "945 questões · trilha 80/20 Cebraspe · 9 matérias",
+   "boardLabel": "Cebraspe · Pré-Edital",
+   "accent": "#dc2626",
+   "basePath": "/content/prf-agente-administrativo-2026",
+   "bridgeTargets": []
+  }
+ ]
 }
