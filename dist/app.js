@@ -1540,8 +1540,21 @@
     return null;
   }
 
-  function findCadernoPack(qOrTopic) {
+  // Packs do produto ativo: por topicId do banco ou por palavras-chave
+  // presentes nos assuntos/tópicos do banco (evita misturar produtos).
+  function productLousaPacks() {
     const list = cadernoPilotoCache || [];
+    const bankTopicIds = new Set((bank || []).map(q => q.topicId).filter(Boolean));
+    const bankSubjects = [...new Set((bank || []).map(q => String(q.subject || '').toLowerCase()).filter(Boolean))];
+    return list.filter(p => {
+      if (p.topicId) return bankTopicIds.has(p.topicId);
+      const subj = String(p.subject || '').toLowerCase();
+      return bankSubjects.some(s => subj.includes(s) || s.includes(subj));
+    });
+  }
+
+  function findCadernoPack(qOrTopic) {
+    const list = productLousaPacks();
     if (qOrTopic && typeof qOrTopic === 'object') {
       const byTopic = list.find(p => p.topicId && (p.topicId === qOrTopic.topicId || p.topicId === qOrTopic.canonicalTopicId || p.id === qOrTopic.topicId));
       if (byTopic) return byTopic;
@@ -3213,9 +3226,10 @@
     const revMap = ps.cadernoReviews || {};
     const pilotList = cadernoPilotoCache || [];
 
-    // Build unified topic list from bank + pilot packs
+    // Build unified topic list from bank + pilot packs (só os do produto ativo)
+    const productPacks = productLousaPacks();
     const topicMap = new Map();
-    for (const p of pilotList) {
+    for (const p of productPacks) {
       topicMap.set(p.topicTitle, { key: p.id, title: p.topicTitle, subject: p.subject, isPilot: true, pack: p, count: 0 });
     }
     for (const q of bank) {
@@ -3280,7 +3294,7 @@
       if (revFilterMode === 'pilot') return t.isPilot;
       if (revFilterMode === 'due') return t.status === 'due' || t.status === 'today';
       return true;
-    }).slice(0, 18);
+    });
 
     if ($('#revTopicsList')) {
       $('#revTopicsList').replaceChildren(...filtered.map(t => {
@@ -4119,6 +4133,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa2b').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa2c').then(r => r.update()).catch(() => {});
   }
 })();
