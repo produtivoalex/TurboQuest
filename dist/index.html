@@ -467,6 +467,13 @@
     .floating-resume-wrap{position:sticky;top:10px;z-index:20;display:flex;justify-content:flex-end;margin-bottom:8px;pointer-events:none}
     .floating-resume-wrap[hidden]{display:none}
     .floating-resume-btn{pointer-events:auto;border:1px solid rgba(96,165,250,0.6);background:linear-gradient(135deg,rgba(37,99,235,0.94),rgba(79,70,229,0.94));color:#fff;border-radius:999px;padding:7px 14px;font-size:12.5px;font-weight:850;box-shadow:0 8px 22px #1d4ed855;backdrop-filter:blur(10px)}
+    .floating-resume-btn.is-restart{background:rgba(15,23,42,0.85);border-color:rgba(148,163,184,0.5);color:#e2e8f0;box-shadow:none;margin-left:6px}
+    .mission-choice-overlay{position:fixed;inset:0;background:rgba(2,6,23,0.72);display:flex;align-items:center;justify-content:center;z-index:120;padding:18px}
+    .mission-choice-card{background:#111827;border:1px solid rgba(96,165,250,0.35);border-radius:18px;padding:20px;max-width:340px;width:100%;display:flex;flex-direction:column;gap:10px;box-shadow:0 24px 60px rgba(0,0,0,0.55)}
+    .mission-choice-card b{font-size:17px;color:#f8fafc}
+    .mission-choice-card p{margin:0;color:#cbd5e1;font-size:14px;line-height:1.45}
+    .mission-choice-card button{padding:11px 14px;font-size:14px;border-radius:12px}
+    .mission-choice-cancel{background:none;border:none;color:#94a3b8;font-size:13px;padding:6px}
     .subj-energy-list{display:grid;grid-template-columns:minmax(0,1fr);gap:9px;margin-top:10px;min-width:0;max-width:100%}
     .subj-energy-row{display:grid;gap:4px;min-width:0;max-width:100%}
     .subj-energy-head{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px;color:#e2e8f0;min-width:0}
@@ -619,6 +626,7 @@
       <button class="trail-back-btn" id="studyBackBtn" type="button" aria-label="Voltar para tela inicial"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></button>
       <div class="floating-resume-wrap" id="resumePanel" hidden style="margin-bottom:0">
         <button class="floating-resume-btn" id="resume" type="button">⚡ Continuar missão</button>
+        <button class="floating-resume-btn is-restart" id="resumeRestart" type="button">↺ Recomeçar</button>
       </div>
     </div>
 
@@ -917,8 +925,8 @@
 </div>
 <div class="fx-overlay" id="fxOverlay" aria-hidden="true"></div>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
-<script src="/sfx.js?v=20261220e3f" defer></script>
-<script src="/engine.js?v=20261220e3f" defer></script>
-<script src="/app.js?v=20261220e3f" defer></script>
+<script src="/sfx.js?v=20261220e3g" defer></script>
+<script src="/engine.js?v=20261220e3g" defer></script>
+<script src="/app.js?v=20261220e3g" defer></script>
 </body>
 </html>

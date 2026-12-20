@@ -1096,13 +1096,46 @@
     });
   }
 
+  // Folha de escolha da missão pausada: continuar de onde parou ou
+  // recomeçar do zero (o histórico de questões respondidas é mantido).
+  function showMissionChoice(mission, isBonus) {
+    document.querySelector('.mission-choice-overlay')?.remove();
+    const saved = pState().activeSession;
+    const total = saved?.queueIds?.length || mission.questions?.length || 0;
+    const atQ = Math.min(total, (saved?.at || 0) + 1);
+    const ov = document.createElement('div');
+    ov.className = 'mission-choice-overlay';
+    ov.innerHTML = `
+      <div class="mission-choice-card" role="dialog" aria-modal="true">
+        <b>${escapeSvgTxt(mission.title || 'Missão')}</b>
+        <p>Missão pausada na questão ${atQ} de ${total}. Como você quer seguir?</p>
+        <button class="blue" id="mcContinue" type="button">⚡ Continuar de onde parei</button>
+        <button class="outline" id="mcRestart" type="button">↺ Recomeçar do zero</button>
+        <button class="mission-choice-cancel" id="mcCancel" type="button">Cancelar</button>
+      </div>`;
+    document.body.appendChild(ov);
+    const close = () => ov.remove();
+    ov.addEventListener('click', e => { if (e.target === ov) close(); });
+    ov.querySelector('#mcCancel').addEventListener('click', () => { sfx()?.click(); close(); });
+    ov.querySelector('#mcContinue').addEventListener('click', () => { sfx()?.click(); close(); resume(); });
+    ov.querySelector('#mcRestart').addEventListener('click', () => {
+      sfx()?.click();
+      close();
+      const ps = pState();
+      ps.activeSession = null;
+      save();
+      renderResume();
+      startTrailNode(mission, isBonus);
+    });
+  }
+
   function startTrailNode(mission, isBonus = false) {
     if (!bank.length) return toast('Banco ainda carregando.');
-    // Clicar na missão pausada continua de onde parou, igual ao botão
-    // "Continuar missão" — sem reiniciar do zero.
+    // Missão pausada: o aluno escolhe continuar de onde parou ou
+    // recomeçar do zero.
     const saved = pState().activeSession;
     if (saved?.campaignMission && saved.campaignMission.globalIdx === mission.globalIdx && Boolean(saved.isBonus) === Boolean(isBonus)) {
-      resume();
+      showMissionChoice(mission, isBonus);
       return;
     }
     if (saved && !confirm('Há uma missão pausada. Iniciar outra encerrará a anterior. Continuar?')) return;
@@ -4099,6 +4132,25 @@
   if ($('#reviewNow')) $('#reviewNow').addEventListener('click', startReview);
   if ($('#reviewKind')) $('#reviewKind').addEventListener('change', renderReviewCount);
   if ($('#resume')) $('#resume').addEventListener('click', resume);
+  if ($('#resumeRestart')) $('#resumeRestart').addEventListener('click', () => {
+    const saved = pState().activeSession;
+    const mission = saved?.campaignMission
+      ? { globalIdx: saved.campaignMission.globalIdx, title: saved.campaignMission.title, isBoss: saved.campaignMission.isBoss, questions: [] }
+      : null;
+    if (mission) {
+      // Abre a mesma folha de escolha do nó da trilha (continuar/recomeçar).
+      const node = document.querySelector(`.duo-node[data-global-idx="${mission.globalIdx}"]`);
+      if (node) { node.click(); return; }
+    }
+    if (saved && confirm('Recomeçar a missão do zero? O progresso das questões respondidas é mantido.')) {
+      const ps = pState();
+      ps.activeSession = null;
+      save();
+      renderResume();
+      renderHome();
+      toast('Missão liberada para recomeçar na trilha.');
+    }
+  });
   if ($('#endPaused')) $('#endPaused').addEventListener('click', () => { resume(); if (session) finish(); });
   if ($('#quit')) $('#quit').addEventListener('click', pause);
   if ($('#quizBackBtn')) $('#quizBackBtn').addEventListener('click', () => { sfx()?.click(); pause(); });
@@ -4433,6 +4485,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa3f').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa3g').then(r => r.update()).catch(() => {});
   }
 })();
