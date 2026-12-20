@@ -1542,6 +1542,7 @@
       // gabarito dela) e depois as do tópico, da mais próxima para a menos.
       // Assim duas questões seguidas do mesmo tópico não mostram a mesma
       // explicação.
+      await loadQuestionExpl();
       openCadernoVivo(packForQuestion(pack, q), 0, () => next());
     });
   }
@@ -1672,15 +1673,50 @@
     };
   }
 
-  // Explicação montada da própria questão, no mesmo modelo dos packs:
-  // título-frase (o caminho do atalho), dúvida do Caio, explicação
-  // declarativa com o fluxo e o segredo da questão com o gabarito —
-  // 3 partes com "Toque na tela" e um clipe gravado em 3 segmentos
-  // (scripts/generate-question-audio-v2.py), na mesma voz dos packs.
-  function questionLousaExplanation(q) {
+  // Explicações de questão escritas uma a uma (analogia própria, linguagem
+  // simples, ilustração com placas da questão), em data/lousa-questoes.json.
+  let lousaQExpl = null;
+  async function loadQuestionExpl() {
+    if (lousaQExpl) return lousaQExpl;
+    try {
+      const res = await fetch('./data/lousa-questoes.json', { cache: 'no-store' });
+      if (res.ok) lousaQExpl = await res.json();
+    } catch {}
+    return lousaQExpl || {};
+  }
+
+  // Explicação da própria questão no modelo dos packs: título com analogia
+  // do cotidiano, dúvida do Caio na ilustração da questão, explicação com
+  // exemplo da vida real e o segredo da banca com o gabarito — 3 partes
+  // com "Toque na tela" e clipe gravado em 3 segmentos na voz dos packs.
+  function questionLousaExplanation(q, authored) {
     const cs = getQuestionChalkScene(q);
     const letter = String.fromCharCode(65 + (q.answer ?? 0));
     const rightOpt = String(q.options?.[q.answer] || '').trim().replace(/\.$/, '');
+    if (authored) {
+      const bullets = (authored.bullets || []).filter(Boolean);
+      return {
+        title: authored.title,
+        isQuestionExpl: true,
+        qid: q.id,
+        audioSegs: [
+          `${authored.title}. ${authored.speech}`,
+          `${authored.analogy} ${bullets.join('. ')}`,
+          `${authored.trap} Gabarito: ${rightOpt}.`
+        ],
+        parts: [
+          { scene: `q_${authored.scene || 'placa'}`, labels: authored.labels || [], speaker: 'Caio', speech: authored.speech },
+          {
+            text: authored.analogy,
+            ...(bullets.length ? { bullets: bullets.map((f, i) => `<span class='cv-schema-badge'>${i + 1}</span> ${escapeSvgTxt(f)}`) } : {})
+          },
+          {
+            calloutTag: 'NA PROVA',
+            calloutText: `${authored.trap} Gabarito ${letter}: <mark class='cv-hl is-green'>${escapeSvgTxt(rightOpt)}</mark>.`
+          }
+        ]
+      };
+    }
     const flow = (q.shortcut?.flow || []).filter(Boolean);
     const topicShort = String(q.topic || 'Questão').split('(')[0].trim();
     const title = flow.length ? flow.join(' → ') : topicShort;
@@ -1731,7 +1767,7 @@
       ...pack,
       _qOffset: 1,
       _audioOrder: scored.map(s => s.i),
-      explanations: [questionLousaExplanation(q), ...scored.map(s => s.e)]
+      explanations: [questionLousaExplanation(q, (lousaQExpl || {})[q.id]), ...scored.map(s => s.e)]
     };
   }
 
@@ -1766,6 +1802,25 @@
         </svg>
         <div style="flex:1;border:1.8px solid #60a5fa;border-radius:12px;padding:8px 11px;font-size:16.5px;color:#f8fafc;background:rgba(59,130,246,0.08)">"${escapeSvgTxt(part.speech || '')}"</div>
       </div>`;
+    }
+    // Ilustrações das explicações de questão: moldura do cotidiano com as
+    // placas escritas para aquela questão (part.labels).
+    if (sceneKey.startsWith('q_')) {
+      const L1 = escapeSvgTxt(part.labels?.[0] || '');
+      const L2 = escapeSvgTxt(part.labels?.[1] || '');
+      const fig = (x, c) => `<circle class="c-draw" cx="${x}" cy="30" r="9" fill="none" stroke="${c}" stroke-width="2.2"/><line class="c-draw" x1="${x}" y1="39" x2="${x}" y2="64" stroke="${c}" stroke-width="2.2"/><line class="c-draw" x1="${x - 13}" y1="48" x2="${x + 13}" y2="48" stroke="${c}" stroke-width="2.2"/><line class="c-draw" x1="${x}" y1="64" x2="${x - 11}" y2="84" stroke="${c}" stroke-width="2.2"/><line class="c-draw" x1="${x}" y1="64" x2="${x + 11}" y2="84" stroke="${c}" stroke-width="2.2"/>`;
+      const plate = (x, y, w, txt, c) => `<rect class="c-draw" x="${x}" y="${y}" width="${w}" height="24" rx="5" fill="rgba(255,255,255,0.05)" stroke="${c}" stroke-width="2"/><text x="${x + w / 2}" y="${y + 16}" fill="${c}" font-size="11.5" text-anchor="middle" font-weight="800">${txt}</text>`;
+      const bubble = part.speech ? `<div style="flex:1;border:1.8px solid #60a5fa;border-radius:12px;padding:8px 11px;font-size:16.5px;color:#f8fafc;background:rgba(59,130,246,0.08)">"${escapeSvgTxt(part.speech)}"</div>` : '';
+      const wrap = svg => `<div><svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">${svg}</svg><div style="display:flex;align-items:center;gap:10px;margin-top:2px"><svg style="width:40px;height:52px;flex:none" viewBox="0 0 60 80" aria-hidden="true"><circle class="c-draw" cx="30" cy="18" r="10" fill="none" stroke="#60a5fa" stroke-width="2.4"/><line class="c-draw" x1="30" y1="28" x2="30" y2="54" stroke="#60a5fa" stroke-width="2.4"/><line class="c-draw" x1="14" y1="38" x2="46" y2="38" stroke="#60a5fa" stroke-width="2.4"/><line class="c-draw" x1="30" y1="54" x2="18" y2="74" stroke="#60a5fa" stroke-width="2.4"/><line class="c-draw" x1="30" y1="54" x2="42" y2="74" stroke="#60a5fa" stroke-width="2.4"/></svg>${bubble}</div></div>`;
+      if (sceneKey === 'q_placa') return wrap(`${plate(28, 16, 130, L1, '#fde047')}<line class="c-draw" x1="93" y1="40" x2="93" y2="92" stroke="#fde047" stroke-width="2.4"/>${fig(196, '#f8fafc')}${plate(224, 52, 96, L2, '#4ade80')}`);
+      if (sceneKey === 'q_balcao') return wrap(`${fig(62, '#f8fafc')}<rect class="c-draw" x="116" y="58" width="108" height="12" rx="3" fill="rgba(96,165,250,0.15)" stroke="#60a5fa" stroke-width="2.2"/><line class="c-draw" x1="128" y1="70" x2="128" y2="92" stroke="#60a5fa" stroke-width="2.2"/><line class="c-draw" x1="212" y1="70" x2="212" y2="92" stroke="#60a5fa" stroke-width="2.2"/>${fig(278, '#4ade80')}${plate(120, 16, 100, L1, '#fde047')}${plate(228, 86, 100, L2, '#93c5fd')}`);
+      if (sceneKey === 'q_cruzamento') return wrap(`<line class="c-draw" x1="16" y1="76" x2="324" y2="76" stroke="#64748b" stroke-width="2.4"/><line class="c-draw" x1="196" y1="10" x2="196" y2="100" stroke="#64748b" stroke-width="2.4"/><path class="c-draw" d="M36 64 L50 46 H100 L114 60 H120 V72 H34 Z" fill="none" stroke="#60a5fa" stroke-width="2.4"/><circle class="c-draw" cx="56" cy="74" r="6" fill="#181b23" stroke="#f8fafc" stroke-width="2"/><circle class="c-draw" cx="102" cy="74" r="6" fill="#181b23" stroke="#f8fafc" stroke-width="2"/><path class="c-draw" d="M238 30 L252 16 H296 L308 28 H312 V38 H236 Z" fill="none" stroke="#4ade80" stroke-width="2.4"/><circle class="c-draw" cx="256" cy="40" r="5" fill="#181b23" stroke="#f8fafc" stroke-width="2"/><circle class="c-draw" cx="296" cy="40" r="5" fill="#181b23" stroke="#f8fafc" stroke-width="2"/>${plate(20, 8, 110, L1, '#fde047')}${plate(216, 78, 110, L2, '#4ade80')}`);
+      if (sceneKey === 'q_cofre') return wrap(`<rect class="c-draw" x="52" y="16" width="104" height="76" rx="8" fill="rgba(255,255,255,0.04)" stroke="${W}" stroke-width="2.4"/><circle class="c-draw" cx="104" cy="54" r="17" fill="none" stroke="#fde047" stroke-width="2.4"/><text x="104" y="59" fill="#fde047" font-size="12" text-anchor="middle" font-weight="800">R$</text>${fig(212, '#f8fafc')}${plate(196, 12, 110, L1, '#fde047')}${plate(196, 84, 110, L2, '#4ade80')}`);
+      if (sceneKey === 'q_balanca') return wrap(`<line class="c-draw" x1="170" y1="16" x2="170" y2="76" stroke="#f8fafc" stroke-width="2.6"/><line class="c-draw" x1="76" y1="26" x2="264" y2="26" stroke="#f8fafc" stroke-width="2.6"/><path class="c-draw" d="M76 26 L58 52 H94 Z" fill="none" stroke="#60a5fa" stroke-width="2.2"/><path class="c-draw" d="M264 26 L246 52 H282 Z" fill="none" stroke="#4ade80" stroke-width="2.2"/><line class="c-draw" x1="132" y1="92" x2="208" y2="92" stroke="#f8fafc" stroke-width="2.6"/>${plate(22, 62, 108, L1, '#93c5fd')}${plate(210, 62, 108, L2, '#4ade80')}`);
+      if (sceneKey === 'q_livro') return wrap(`<path class="c-draw" d="M76 22 C110 12 146 16 170 28 C194 16 230 12 264 22 V82 C230 72 194 76 170 88 C146 76 110 72 76 82 Z" fill="rgba(255,255,255,0.04)" stroke="${W}" stroke-width="2.4"/><line class="c-draw" x1="170" y1="28" x2="170" y2="88" stroke="${W}" stroke-width="2"/><line class="c-draw" x1="92" y1="38" x2="152" y2="34" stroke="#94a3b8" stroke-width="2.2"/><line class="c-draw" x1="92" y1="52" x2="152" y2="48" stroke="#94a3b8" stroke-width="2.2"/><line class="c-draw" x1="188" y1="34" x2="248" y2="38" stroke="#94a3b8" stroke-width="2.2"/><line class="c-draw" x1="188" y1="48" x2="248" y2="52" stroke="#fde047" stroke-width="2.6"/>${plate(16, 84, 120, L1, '#fde047')}${plate(204, 84, 120, L2, '#4ade80')}`);
+      if (sceneKey === 'q_fila') return wrap(`${fig(60, '#f8fafc')}${fig(120, '#93c5fd')}${fig(180, '#f8fafc')}${fig(240, '#4ade80')}<line class="c-draw" x1="30" y1="94" x2="310" y2="94" stroke="#64748b" stroke-width="2.2"/>${plate(16, 8, 110, L1, '#fde047')}${plate(214, 8, 110, L2, '#4ade80')}`);
+      if (sceneKey === 'q_mapa') return wrap(`<path class="c-draw" d="M36 24 L110 14 L190 26 L268 16 L304 28 V84 L232 94 L154 82 L76 92 L36 82 Z" fill="rgba(255,255,255,0.04)" stroke="${W}" stroke-width="2.2"/><path class="c-draw" d="M110 14 V92 M190 26 V82" stroke="#64748b" stroke-width="1.8"/><circle class="c-draw" cx="232" cy="52" r="9" fill="rgba(248,113,113,0.15)" stroke="#f87171" stroke-width="2.4"/><path class="c-draw" d="M232 61 L232 74" stroke="#f87171" stroke-width="2.4"/>${plate(16, 84, 120, L1, '#fde047')}${plate(196, 84, 120, L2, '#fda4af')}`);
+      return wrap(`${fig(110, '#f8fafc')}${fig(230, '#4ade80')}${plate(40, 12, 110, L1, '#fde047')}${plate(190, 12, 110, L2, '#4ade80')}`);
     }
     if (sceneKey === 'crase_conta') {
       return `<svg class="cv-svg" viewBox="0 0 340 100" aria-hidden="true">
@@ -4522,6 +4577,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa3h').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa3i').then(r => r.update()).catch(() => {});
   }
 })();

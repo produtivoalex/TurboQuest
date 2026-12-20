@@ -1,0 +1,4722 @@
+{
+ "phb-pt-001": {
+  "analogy": "Pensa no goleiro do futebol: ele não é um muro, mas protege o gol como se fosse. Na frase, a guarda também não é um escudo de metal. Ela protege as pessoas do mesmo jeito que um escudo protege quem está atrás dele.",
+  "bullets": [
+   "Sem a palavra como",
+   "Protege igual escudo",
+   "É metáfora"
+  ],
+  "labels": [
+   "Comparou sem dizer",
+   "Metáfora"
+  ],
+  "scene": "livro",
+  "speech": "Chamar a guarda de escudo, é escudo de verdade?",
+  "title": "O goleiro que protege o bairro inteiro",
+  "trap": "A banca tenta fazer você procurar a palavra como. Sem ela, a comparação fica escondida e vira metáfora."
+ },
+ "phb-pt-002": {
+  "analogy": "Na sala de aula, você aponta para o colega do fundo e diz aquele, e para o do seu lado diz este. Na frase é igual: aquele volta para o primeiro citado, que ficou longe. Este volta para o último citado, que está perto.",
+  "bullets": [
+   "1º citado é longe",
+   "2º citado é perto",
+   "aquele / este"
+  ],
+  "labels": [
+   "Longe: aquele",
+   "Perto: este"
+  ],
+  "scene": "livro",
+  "speech": "Dois livros citados, qual é aquele e qual é este?",
+  "title": "Apontar para longe e para perto",
+  "trap": "A banca inverte a ordem para confundir. Quem foi citado primeiro sempre pede aquele."
+ },
+ "phb-pt-003": {
+  "analogy": "No mercado, você vê o preço baixar e decide comprar mais. Primeiro vem o fato, depois vem a decisão. O portanto funciona assim: ele mostra a conclusão que nasceu do fato anterior.",
+  "bullets": [
+   "Fato primeiro",
+   "Decisão depois",
+   "Portanto conclui"
+  ],
+  "labels": [
+   "Por isso",
+   "Conclusão"
+  ],
+  "scene": "placa",
+  "speech": "Reduziu os furtos, portanto, isso é decisão?",
+  "title": "A placa que anuncia a decisão",
+  "trap": "A banca troca conclusão por causa. O portanto não explica o motivo, ele fecha a ideia."
+ },
+ "phb-pt-004": {
+  "analogy": "Pensa na fila da escola: quem está na frente mantém o lugar, quem está no meio perdeu. Herói tem a força no fim, então mantém o acento. Ideia tem a força antes do fim, então perdeu o acento na nova regra.",
+  "bullets": [
+   "Força no fim mantém",
+   "Força no meio perde",
+   "Parnaíba tem acento"
+  ],
+  "labels": [
+   "Ideia sem acento",
+   "Herói com acento"
+  ],
+  "scene": "livro",
+  "speech": "Ideia sem acento, herói com acento, qual é a regra?",
+  "title": "O acento que ficou e o que saiu",
+  "trap": "A banca mistura palavra antiga com regra nova. Voo e ideia perderam o acento, herói não."
+ },
+ "phb-pt-005": {
+  "analogy": "Numa fila de três pessoas, a força está sempre na terceira de trás para frente. Público, trânsito e código seguem esse desenho. Quando a força está nessa posição, a palavra sempre ganha acento.",
+  "bullets": [
+   "Conte de trás",
+   "Força na 3ª sílaba",
+   "Sempre tem acento"
+  ],
+  "labels": [
+   "Força na 3ª",
+   "Sempre acentua"
+  ],
+  "scene": "fila",
+  "speech": "Público, trânsito, código, o que têm em comum?",
+  "title": "Três palavras com o passo forte atrás",
+  "trap": "A banca coloca palavras parecidas com força em outro lugar. Só ganha sempre quem tem força na terceira."
+ },
+ "phb-pt-006": {
+  "analogy": "Na porta do prédio, duas pessoas se encontram e viram uma só entrada. Na frase, o a de quem chega encontra o a de a sede e vira à. Antes de sua, o encontro é opcional, por isso pode ou não ter crase.",
+  "bullets": [
+   "Chegar pede a",
+   "A sede pede a",
+   "Sua aceita os dois"
+  ],
+  "labels": [
+   "a + a vira à",
+   "Sua pode variar"
+  ],
+  "scene": "balcao",
+  "speech": "Chegou à sede, apoio à comunidade, por que crase?",
+  "title": "O encontro de dois a na porta",
+  "trap": "A banca faz parecer que toda vez é obrigatório. Antes de sua, a crase pode aparecer ou não."
+ },
+ "phb-pt-007": {
+  "analogy": "Pensa na turma da escola: você pode falar da turma como um grupo só ou dos alunos um por um. Com a maioria dos candidatos é igual. O verbo pode combinar com maioria ou com candidatos, os dois estão certos.",
+  "bullets": [
+   "Maioria é grupo",
+   "Candidatos são vários",
+   "Os dois valem"
+  ],
+  "labels": [
+   "Maioria aceita 1",
+   "Aceita vários"
+  ],
+  "scene": "fila",
+  "speech": "A maioria dos candidatos compareceu ou compareceram?",
+  "title": "A turma que aceita dois jeitos",
+  "trap": "A banca tenta obrigar um jeito só. Com maioria de, singular e plural estão certos."
+ },
+ "phb-pt-008": {
+  "analogy": "O vigia da noite usa o mesmo colete, esteja sozinho ou com colegas. Alerta funciona assim: ele mostra o jeito de estar, não muda no plural. Por isso agentes permaneceram alerta está certo.",
+  "bullets": [
+   "Alerta é jeito",
+   "Não ganha s",
+   "Permaneceram alerta"
+  ],
+  "labels": [
+   "Alerta não muda",
+   "Vale para todos"
+  ],
+  "scene": "placa",
+  "speech": "Agentes permaneceram alerta ou alertas?",
+  "title": "O vigia que não muda de roupa",
+  "trap": "A banca quer colocar s em alerta como se fosse adjetivo comum. Aqui ele fica igual para um ou vários."
+ },
+ "phb-pt-009": {
+  "analogy": "No mapa, você marca primeiro o lugar e depois conta o que acontece lá. Na frase, Em Parnaíba vem no início como o lugar. A vírgula separa esse lugar do resto, sem quebrar quem faz a ação.",
+  "bullets": [
+   "Lugar veio antes",
+   "Vírgula separa",
+   "Frase segue normal"
+  ],
+  "labels": [
+   "Lugar no início",
+   "Vírgula separa"
+  ],
+  "scene": "mapa",
+  "speech": "Em Parnaíba, a guarda atua, essa vírgula pode ficar?",
+  "title": "A vírgula que abre a rua",
+  "trap": "A banca coloca vírgula entre quem faz e o verbo. Isso nunca pode, mas separar o lugar pode."
+ },
+ "phb-pt-010": {
+  "analogy": "Na oficina, retificar é consertar a peça com defeito, não confirmar que está boa. Mandado é a ordem do juiz no papel. Mandato é o tempo que a pessoa fica no cargo.",
+  "bullets": [
+   "Retificar corrige",
+   "Mandado com d",
+   "Mandato com t"
+  ],
+  "labels": [
+   "Retificar corrige",
+   "Mandado é ordem"
+  ],
+  "scene": "livro",
+  "speech": "Retificar ou ratificar? Mandado ou mandato?",
+  "title": "Corrigir o papel e cumprir a ordem",
+  "trap": "A banca troca letras parecidas. Ratificar confirma, retificar corrige, e mandato não é ordem."
+ },
+ "phb-pt-011": {
+  "analogy": "Na fila do banco, cada senha está ligada a um guichê. Quem está sujeito também está ligado a uma norma. Por isso a frase guarda o a antes do que, mostrando essa ligação.",
+  "bullets": [
+   "Sujeito pede a",
+   "A norma recebe",
+   "a que está certo"
+  ],
+  "labels": [
+   "Sujeito a algo",
+   "a que está certo"
+  ],
+  "scene": "balcao",
+  "speech": "Sujeito a quê? Por que tem esse a antes do que?",
+  "title": "A chave que pede a preposição certa",
+  "trap": "A banca tenta tirar o a antes do que. Sem ele, a ligação com sujeito se perde."
+ },
+ "phb-pt-012": {
+  "analogy": "No cruzamento, o guarda vê o carro passar no vermelho bem na hora. Isso é flagrante, pego no ato. Fragrante é cheiro bom, como perfume, e não tem nada a ver com a prisão.",
+  "bullets": [
+   "Flagrante é na hora",
+   "Fragrante é perfume",
+   "Delito pede flagrante"
+  ],
+  "labels": [
+   "Pego na hora",
+   "Flagrante delito"
+  ],
+  "scene": "cruzamento",
+  "speech": "Flagrante delito, isso tem a ver com perfume?",
+  "title": "Pego na hora, sem perfume",
+  "trap": "A banca troca uma letra para mudar o sentido. Flagrante é ato pego na hora, fragrante é perfume."
+ },
+ "phb-rlm-001": {
+  "analogy": "Na escola, a professora manda abrir o livro: isso é uma ordem, não uma afirmação. Proposição, ou seja, frase que pode ser verdade ou mentira, precisa afirmar algo. Verifique é ordem, por isso não é proposição.",
+  "bullets": [
+   "Afirmação tem V/F",
+   "Ordem não tem",
+   "Verifique é ordem"
+  ],
+  "labels": [
+   "Ordem não afirma",
+   "Sem V ou F"
+  ],
+  "scene": "balcao",
+  "speech": "Verifique o documento! Isso pode ser verdade ou mentira?",
+  "title": "A ordem que não é verdade nem mentira",
+  "trap": "A banca coloca frase falsa como armadilha. Mesmo falsa, afirmação ainda é proposição."
+ },
+ "phb-rlm-002": {
+  "analogy": "Na rua, a viatura só pode estar em um lugar de cada vez nessa escolha. Ou um ou outro só é verdade quando um é verdade e o outro é mentira. Se a frase é falsa, os dois lados têm o mesmo valor.",
+  "bullets": [
+   "Um verdade, outro não",
+   "Falso junta iguais",
+   "VV ou FF"
+  ],
+  "labels": [
+   "Ou um ou outro",
+   "Falso: iguais"
+  ],
+  "scene": "cruzamento",
+  "speech": "Ou foi para um lugar, ou ficou, se é falso, e aí?",
+  "title": "Dois caminhos que andam juntos",
+  "trap": "A banca faz pensar que falso quer dizer os dois falsos. Pode ser os dois verdadeiros também."
+ },
+ "phb-rlm-003": {
+  "analogy": "Pensa numa promessa do pai: se estudar, ganha o passeio. Dizer igual é falar não estudou ou ganhou o passeio. Na frase do cinto, nega a primeira parte, troca por ou e mantém a segunda.",
+  "bullets": [
+   "Nega o cinto",
+   "Usa ou no meio",
+   "Mantém o risco"
+  ],
+  "labels": [
+   "Nega a primeira",
+   "Troca por ou"
+  ],
+  "scene": "cruzamento",
+  "speech": "Se usa cinto, reduz o risco, como dizer com ou?",
+  "title": "A promessa dita de outro jeito",
+  "trap": "A banca nega as duas partes ou troca a ordem. Só a primeira é negada, a segunda fica igual."
+ },
+ "phb-rlm-004": {
+  "analogy": "Na feira, o tomate custava um preço e subiu um pedaço. Os 180 já são o preço com aumento, ou seja, 120% do antigo. Dividindo 180 por 120%, o preço antigo aparece: 150 reais.",
+  "bullets": [
+   "180 vale 120%",
+   "Divida por 1,20",
+   "Antes: 150 reais"
+  ],
+  "labels": [
+   "180 é 120%",
+   "Antes era 150"
+  ],
+  "scene": "balanca",
+  "speech": "Subiu 20% e virou 180, quanto era antes?",
+  "title": "O preço da feira depois do aumento",
+  "trap": "A banca tenta tirar 20% de 180. O aumento foi sobre o preço antigo, não sobre 180."
+ },
+ "phb-rlm-005": {
+  "analogy": "Indo para a escola, se você anda mais devagar, demora mais para chegar. A viatura faz o mesmo caminho a 48 em vez de 60. Como a velocidade caiu, o tempo sobe de 24 para 30 minutos.",
+  "bullets": [
+   "Distância é igual",
+   "Velocidade caiu",
+   "Tempo: 30 minutos"
+  ],
+  "labels": [
+   "Mesma distância",
+   "Tempo sobe"
+  ],
+  "scene": "cruzamento",
+  "speech": "A 60 levou 24 minutos, a 48 leva quanto?",
+  "title": "Andar devagar leva mais tempo",
+  "trap": "A banca trata como se os dois subissem juntos. Aqui um cai e o outro sobe."
+ },
+ "phb-rlm-006": {
+  "analogy": "Duas crianças têm brinquedos repetidos na caixa. Tirando os que as duas têm, sobram os exclusivos de cada uma. Em A sobram 1 e 2, em B sobram 6 e 7, total de 4.",
+  "bullets": [
+   "Só A: 1 e 2",
+   "Só B: 6 e 7",
+   "Total: 4"
+  ],
+  "labels": [
+   "Só em A: 1, 2",
+   "Só em B: 6, 7"
+  ],
+  "scene": "fila",
+  "speech": "A tem 1 a 5, B tem 3 a 7, quem fica só de um lado?",
+  "title": "Os brinquedos que não se repetem",
+  "trap": "A banca conta os repetidos 3, 4 e 5. A diferença quer só quem está de um lado."
+ },
+ "phb-rlm-007": {
+  "analogy": "Desenha dois círculos no papel: guardas dentro do círculo de quem conhece a lei. Moradores só cruzam esse círculo um pouco. Esse cruzamento pode ficar longe dos guardas, então nada se garante.",
+  "bullets": [
+   "Guarda está dentro",
+   "Morador só cruza",
+   "Nada se garante"
+  ],
+  "labels": [
+   "Guarda dentro",
+   "Morador cruza"
+  ],
+  "scene": "mapa",
+  "speech": "Guardas conhecem, moradores também, dá para juntar?",
+  "title": "Os círculos que podem não se tocar",
+  "trap": "A banca junta moradores e guardas só porque os dois conhecem a lei. Conhecer o mesmo não junta os grupos."
+ },
+ "phb-tic-001": {
+  "analogy": "Em casa, jogar no lixo comum deixa recuperar depois. Rasgar e queimar o papel apaga de vez. Shift com Delete faz o segundo: pula a lixeira e exclui o arquivo para sempre.",
+  "bullets": [
+   "Delete vai à lixeira",
+   "Shift pula a etapa",
+   "Apaga permanente"
+  ],
+  "labels": [
+   "Shift pula lixeira",
+   "Apaga de vez"
+  ],
+  "scene": "cofre",
+  "speech": "Shift mais Delete, o arquivo vai para a lixeira?",
+  "title": "A lixeira que foi pulada",
+  "trap": "A banca troca Delete comum por Shift Delete. Só com Shift o arquivo não passa pela lixeira."
+ },
+ "phb-tic-002": {
+  "analogy": "Na mochila, cada caderno tem uma capa diferente para não confundir. No LibreOffice é igual: texto salva como .odt, planilha como .ods. Apresentação salva como .odp, cada um com seu final.",
+  "bullets": [
+   "Writer: .odt",
+   "Calc: .ods",
+   "Impress: .odp"
+  ],
+  "labels": [
+   "Texto .odt",
+   "Planilha .ods"
+  ],
+  "scene": "livro",
+  "speech": "Writer, Calc e Impress, cada um salva com que nome?",
+  "title": "Cada caderno com sua capa",
+  "trap": "A banca troca pelos formatos do Office pago. O LibreOffice usa .odt, .ods e .odp."
+ },
+ "phb-tic-003": {
+  "analogy": "Na sala, a média da turma só conta quem fez a prova. Quem faltou ou não tem nota fica fora da conta. Na planilha, texto e vazio ficam fora, sobram 10 e 20, média 15.",
+  "bullets": [
+   "Some 10 mais 20",
+   "Conte só 2 números",
+   "Média: 15"
+  ],
+  "labels": [
+   "Só números contam",
+   "30 dividido por 2"
+  ],
+  "scene": "balanca",
+  "speech": "10, texto, 20 e vazio, a média divide por quantos?",
+  "title": "A média só conta quem tem nota",
+  "trap": "A banca divide por 4 células. A média divide só pelas células com número."
+ },
+ "phb-tic-004": {
+  "analogy": "Um estranho entrega um presente bonito na porta, mas dentro tem alguém escondido. O programa falso parece um atualizador de boletos. Ao abrir, ele libera a entrada escondida para o invasor.",
+  "bullets": [
+   "Disfarce de útil",
+   "Você executa",
+   "Abre acesso oculto"
+  ],
+  "labels": [
+   "Parece oficial",
+   "Esconde invasor"
+  ],
+  "scene": "cofre",
+  "speech": "Atualizador oficial de boletos, posso confiar e abrir?",
+  "title": "O presente com surpresa escondida",
+  "trap": "A banca troca disfarce por espalhar sozinho. Quem se disfarça de programa bom é o cavalo de Troia."
+ },
+ "phb-tic-005": {
+  "analogy": "O carrapato precisa de um cachorro para viver e se espalhar. O vírus é assim: precisa de um arquivo hospedeiro, ou seja, um arquivo para morar. O worm anda sozinho pela rede, sem precisar de hospedeiro.",
+  "bullets": [
+   "Vírus mora em arquivo",
+   "Worm anda sozinho",
+   "Rede espalha worm"
+  ],
+  "labels": [
+   "Vírus: hospedeiro",
+   "Worm: sozinho"
+  ],
+  "scene": "mapa",
+  "speech": "Vírus e worm, qual precisa de arquivo para viver?",
+  "title": "O carrapato e a minhoca da rede",
+  "trap": "A banca inverte os dois. Quem precisa de hospedeiro é o vírus, quem anda sozinho é o worm."
+ },
+ "phb-tic-006": {
+  "analogy": "Na festa, você entrega convites sem mostrar a lista de convidados para todos. No e-mail, o campo Cco, ou seja, cópia oculta, faz isso. Cada guarda recebe sem ver o endereço dos colegas.",
+  "bullets": [
+   "Para mostra todos",
+   "Cc mostra todos",
+   "Cco esconde todos"
+  ],
+  "labels": [
+   "Cco esconde",
+   "Ninguém vê lista"
+  ],
+  "scene": "balcao",
+  "speech": "Mandar para 40 guardas sem um ver o outro, onde coloco?",
+  "title": "A carta que esconde os endereços",
+  "trap": "A banca troca Cc por Cco. Só o Cco, com o de oculta, esconde os endereços."
+ },
+ "phb-tic-007": {
+  "analogy": "Pensa na copa da firma: só funcionário com crachá entra, mas lá dentro tem a mesma tomada e o mesmo café da rua. A intranet é assim: usa a mesma tecnologia da internet, mas só quem é autorizado da prefeitura entra. Quem é de fora, com senha liberada, entra pela extranet.",
+  "bullets": [
+   "Mesma tecnologia da web",
+   "Só gente autorizada",
+   "Fora com senha: extranet"
+  ],
+  "labels": [
+   "Só autorizados",
+   "Intranet"
+  ],
+  "scene": "placa",
+  "speech": "Se usa a mesma internet, por que só quem é da casa entra?",
+  "title": "A portaria que só libera quem trabalha aqui",
+  "trap": "A banca faz parecer que intranet é aberta igual à internet. O que muda é a porta: ela fica fechada para quem não é da casa."
+ },
+ "phb-reg-001": {
+  "analogy": "É como o aniversário de uma pessoa: vale a data do registro, não a de uma festa antiga. Parnaíba virou cidade em 14 de agosto de 1844, pela Lei 166. É essa data que a cidade comemora todo ano.",
+  "bullets": [
+   "Virou cidade: 1844",
+   "Dia 14 de agosto",
+   "Lei Provincial 166"
+  ],
+  "labels": [
+   "14 ago 1844",
+   "Lei 166"
+  ],
+  "scene": "livro",
+  "speech": "Parnaíba tem duas datas famosas, qual é o aniversário?",
+  "title": "O bolo de aniversário da cidade",
+  "trap": "A banca troca com 19 de outubro de 1822. Essa outra data é da adesão à Independência, não do aniversário da cidade."
+ },
+ "phb-reg-002": {
+  "analogy": "Pensa numa feira na beira do rio: quem traz mercadoria de longe precisa de um lugar para embarcar. O gado do interior chegava ali e virava charque, a carne seca e salgada. Esse comércio fez o Porto das Barcas crescer.",
+  "bullets": [
+   "Gado vinha do interior",
+   "Virava charque",
+   "Rio levava a mercadoria"
+  ],
+  "labels": [
+   "Porto das Barcas",
+   "Carne salgada"
+  ],
+  "scene": "mapa",
+  "speech": "Por que esse porto antigo cresceu tanto na beira do rio?",
+  "title": "O porto que cheirava a carne salgada",
+  "trap": "A banca troca o charque por açúcar ou café. Naquele porto, o negócio forte era o gado e a carne salgada."
+ },
+ "phb-reg-003": {
+  "analogy": "É como apelidar alguém pelo que a gente vê: o rio tinha água turva e forte, então ganhou nome de rio de águas barrentas. Quem já morava nessa costa eram os Tremembés, povo que conhecia bem o mar e o rio.",
+  "bullets": [
+   "Povo: Tremembés",
+   "Nome fala do rio",
+   "Águas barrentas"
+  ],
+  "labels": [
+   "Tremembés",
+   "Rio barrento"
+  ],
+  "scene": "mapa",
+  "speech": "Quem morava aqui antes e o que Parnaíba quer dizer?",
+  "title": "O nome que descreve o rio barrento",
+  "trap": "A banca troca o povo e o significado do nome. Guarde a dupla certa: Tremembés e rio de águas barrentas."
+ },
+ "phb-reg-004": {
+  "analogy": "Num bairro, sempre tem uma pessoa respeitada que reúne todo mundo para uma decisão grande. Em Parnaíba, essa pessoa foi Simplício Dias da Silva. Ele liderou a adesão à Independência em 19 de outubro de 1822.",
+  "bullets": [
+   "Líder: Simplício Dias",
+   "Data: 19 out 1822",
+   "Adesão à Independência"
+  ],
+  "labels": [
+   "19 out 1822",
+   "Simplício Dias"
+  ],
+  "scene": "livro",
+  "speech": "Quem puxou a decisão de Parnaíba pela Independência?",
+  "title": "O vizinho que chamou a cidade para a festa",
+  "trap": "A banca troca o nome por outro herói de outra cidade. Na história de Parnaíba, o nome ligado a 1822 é Simplício Dias."
+ },
+ "phb-reg-005": {
+  "analogy": "Pensa num quintal com vizinhos bem definidos: em cima fica o mar, do lado do rio fica o Maranhão. Parnaíba é assim: ao norte, o Oceano Atlântico; a oeste, Araioses, separada pelo rio; a leste, Luís Correia e Ilha Grande.",
+  "bullets": [
+   "Norte: Oceano Atlântico",
+   "Oeste: Araioses no MA",
+   "Leste: Luís Correia"
+  ],
+  "labels": [
+   "Norte: mar",
+   "Oeste: rio"
+  ],
+  "scene": "mapa",
+  "speech": "Se eu olhar o mapa, quem fica de cada lado da cidade?",
+  "title": "O quintal cercado pelo rio e pelo mar",
+  "trap": "A banca troca os lados do mapa. O rio fica a oeste, o mar ao norte e Luís Correia a leste."
+ },
+ "phb-reg-006": {
+  "analogy": "Imagina um rio que, perto do mar, se abre em vários braços, como os dedos de uma mão. Isso forma dezenas de ilhas entre Piauí e Maranhão. É o único delta em mar aberto das Américas.",
+  "bullets": [
+   "Único nas Américas",
+   "Em mar aberto",
+   "Dezenas de ilhas"
+  ],
+  "labels": [
+   "Delta único",
+   "Dezenas de ilhas"
+  ],
+  "scene": "mapa",
+  "speech": "Por que esse delta é tão famoso no mundo todo?",
+  "title": "O rio que se abre como uma mão",
+  "trap": "A banca troca o lugar e fala de outro rio famoso. Delta em mar aberto nas Américas é só o do Parnaíba."
+ },
+ "phb-reg-007": {
+  "analogy": "É como aproveitar o vento da praia para girar um cata-vento bem grande e fazer energia. A Praia da Pedra do Sal fica em Parnaíba e tem parque de energia eólica. Ela também recebe quem vem passear no litoral.",
+  "bullets": [
+   "Praia em Parnaíba",
+   "Tem parque eólico",
+   "Também é turística"
+  ],
+  "labels": [
+   "Pedra do Sal",
+   "Energia do vento"
+  ],
+  "scene": "mapa",
+  "speech": "Aquela praia com cataventos gigantes fica onde mesmo?",
+  "title": "A praia onde o vento vira luz",
+  "trap": "A banca troca a praia de cidade ou diz que Parnaíba é a capital. A capital é Teresina, e a Pedra do Sal é de Parnaíba."
+ },
+ "phb-reg-008": {
+  "analogy": "Pensa numa excursão que visita três casas na mesma rua: cada parada é diferente, mas a viagem é uma só. A Rota das Emoções liga Jericoacoara, no Ceará, o Delta, no Piauí, e os Lençóis, no Maranhão.",
+  "bullets": [
+   "Ceará: Jericoacoara",
+   "Piauí: Delta",
+   "Maranhão: Lençóis"
+  ],
+  "labels": [
+   "Rota das Emoções",
+   "CE PI MA"
+  ],
+  "scene": "mapa",
+  "speech": "Jericoacoara, Delta e Lençóis juntos têm que nome?",
+  "title": "A viagem que passa por três estados",
+  "trap": "A banca troca o nome da rota ou mistura os estados. São três: Ceará, Piauí e Maranhão, na Rota das Emoções."
+ },
+ "phb-legmun-001": {
+  "analogy": "É como uma festa que pede idade mínima na porta, mas não barra quem é mais velho. Para a Guarda de Parnaíba, precisa ter 18 anos até a matrícula no curso. Não existe idade máxima para entrar.",
+  "bullets": [
+   "Mínimo: 18 anos",
+   "Conta até a matrícula",
+   "Sem idade máxima"
+  ],
+  "labels": [
+   "Mínimo: 18 anos",
+   "Sem teto de idade"
+  ],
+  "scene": "fila",
+  "speech": "Depois dos 35, ainda posso entrar na Guarda?",
+  "title": "A porta sem placa de idade máxima",
+  "trap": "A banca inventa um teto de 30, 35 ou 40 anos. A regra nova tirou esse teto e manteve só os 18 anos."
+ },
+ "phb-legmun-002": {
+  "analogy": "Pensa em dois times do bairro que se juntam e passam a jogar com a mesma camisa. Em Parnaíba, a lei de 2017 juntou os agentes de trânsito e os guardas municipais num quadro só. Por isso trânsito pesa tanto na prova.",
+  "bullets": [
+   "Lei de 2017",
+   "Trânsito mais Guarda",
+   "Um quadro só"
+  ],
+  "labels": [
+   "LC 010/2017",
+   "Times unidos"
+  ],
+  "scene": "cruzamento",
+  "speech": "Guarda e agente de trânsito aqui são a mesma equipe?",
+  "title": "Dois times que viraram um só",
+  "trap": "A banca troca essa lei por uma de salário ou de idade. A de 2017 é a que uniu trânsito e Guarda."
+ },
+ "phb-legmun-003": {
+  "analogy": "Toda pessoa tem uma certidão que diz onde e quando nasceu. A Guarda de Parnaíba também tem a sua: a lei municipal de 2003. É ela que cria a Guarda e organiza jornada, escalas e tarefas.",
+  "bullets": [
+   "Lei 1.989 de 2003",
+   "Cria a Guarda",
+   "Organiza escalas"
+  ],
+  "labels": [
+   "Lei 1.989/2003",
+   "Criou a Guarda"
+  ],
+  "scene": "livro",
+  "speech": "Qual lei criou a Guarda aqui de Parnaíba?",
+  "title": "A certidão de nascimento da Guarda",
+  "trap": "A banca coloca leis federais no meio para confundir. Quem criou a Guarda da cidade foi a lei municipal de 2003."
+ },
+ "phb-legmun-004": {
+  "analogy": "Pensa num molho de chaves: quem trabalha na rua precisa abrir duas portas, a da moto e a do carro. Por isso a Guarda pede carteira AB, ou maior. Também precisa ter o ensino médio completo.",
+  "bullets": [
+   "Carteira AB ou maior",
+   "Moto e carro",
+   "Ensino médio completo"
+  ],
+  "labels": [
+   "CNH AB",
+   "Moto e carro"
+  ],
+  "scene": "cruzamento",
+  "speech": "Só com carteira de carro eu consigo entrar?",
+  "title": "A chave que serve para moto e carro",
+  "trap": "A banca aceita só a categoria B ou só a A. O serviço pede as duas: moto e carro, ou seja, AB."
+ },
+ "phb-legmun-005": {
+  "analogy": "Numa escola, o inspetor cuida do pátio, mas quem resolve a prova final é o professor. A Guarda protege bens, pessoas e ajuda no trânsito. Investigar crime e presidir inquérito, ou seja, apurar o caso, é trabalho da polícia judiciária.",
+  "bullets": [
+   "Guarda protege e previne",
+   "Não preside inquérito",
+   "Investigar é da polícia"
+  ],
+  "labels": [
+   "Não investiga",
+   "Isso é da polícia"
+  ],
+  "scene": "balcao",
+  "speech": "A Guarda pode investigar um homicídio sozinha?",
+  "title": "Quem apura o crime usa outra farda",
+  "trap": "A questão pede a exceção, ou seja, o que não é da Guarda. A banca esconde ali uma tarefa de delegado."
+ },
+ "phb-legmun-006": {
+  "analogy": "Pensa numa balança de feira: não importa o peso de cada item sozinho, importa o total da compra. Na prova, precisa somar 60 pontos de 100 no conjunto. Depois, o curso de formação tem 200 horas e também elimina.",
+  "bullets": [
+   "Prova vale 100 pontos",
+   "Mínimo: 60 no total",
+   "Curso de 200 horas"
+  ],
+  "labels": [
+   "Mínimo: 60 pontos",
+   "Curso: 200 horas"
+  ],
+  "scene": "balanca",
+  "speech": "Quanto preciso tirar e quanto dura o curso depois?",
+  "title": "A nota de corte e o curso de formação",
+  "trap": "A banca inventa nota mínima em cada matéria. A regra olha o total: 60 pontos somando tudo."
+ },
+ "phb-legmun-007": {
+  "analogy": "É como achar uma carteira caída na rua: você não resolve sozinho, entrega para quem cuida disso e não mexe na cena. No flagrante, a Guarda leva a pessoa ao delegado. Também preserva o local do crime quando dá.",
+  "bullets": [
+   "Flagrante no serviço",
+   "Leva ao delegado",
+   "Preserva o local"
+  ],
+  "labels": [
+   "Leva ao delegado",
+   "Preserva o local"
+  ],
+  "scene": "balcao",
+  "speech": "Vi o crime acontecendo no serviço, faço o quê agora?",
+  "title": "Pegou no flagra, entrega para o delegado",
+  "trap": "A banca faz a Guarda soltar a pessoa ou investigar por conta própria. O certo é entregar ao delegado e cuidar do local."
+ },
+ "phb-legmun-008": {
+  "analogy": "Hospital e Guarda não fecham à noite, então o trabalho é dividido em turnos, como um revezamento. A jornada é de 40 horas por semana. Esse total é cumprido em plantões e escalas.",
+  "bullets": [
+   "40 horas semanais",
+   "Trabalho em plantão",
+   "Escala revezada"
+  ],
+  "labels": [
+   "40h por semana",
+   "Regime de plantão"
+  ],
+  "scene": "placa",
+  "speech": "A Guarda trabalha quantas horas por semana?",
+  "title": "A escala de quem não pode parar",
+  "trap": "A banca troca por 30 ou 44 horas, ou por horário fixo de escritório. O certo é 40 horas em escala."
+ },
+ "phb-ctb-001": {
+  "analogy": "Pensa em ruas de bairro: na avenida larga dá para andar mais rápido, na ruazinha de casa é bem devagar. Sem placa, vale 80 na via rápida, 60 na arterial, 40 na coletora e 30 na local. Quanto menor a rua, menor a velocidade.",
+  "bullets": [
+   "Rápida: 80",
+   "Arterial: 60",
+   "Coletora 40, local 30"
+  ],
+  "labels": [
+   "80 60 40 30",
+   "Sem placa, é isso"
+  ],
+  "scene": "cruzamento",
+  "speech": "Sem placa de velocidade, até quanto posso ir?",
+  "title": "Cada rua tem seu ritmo de andar",
+  "trap": "A banca embaralha a ordem dos números. Guarde a descida: 80, 60, 40 e 30, da rua maior para a menor."
+ },
+ "phb-ctb-002": {
+  "analogy": "É como passar por alguém carregando uma caixa larga na calçada: você deixa um espaço para não esbarrar. Ao passar ou ultrapassar uma bicicleta, deixe 1,50 metro de lado. Chegar perto demais é infração média.",
+  "bullets": [
+   "Distância: 1,50 metro",
+   "Vale ao ultrapassar",
+   "Infração média"
+  ],
+  "labels": [
+   "1,50 metro",
+   "Da bicicleta"
+  ],
+  "scene": "cruzamento",
+  "speech": "Ao passar por uma bicicleta, que distância eu deixo?",
+  "title": "O espaço de um abraço para a bicicleta",
+  "trap": "A banca troca por 1 metro ou por meio metro. O número certo é um metro e meio."
+ },
+ "phb-ctb-003": {
+  "analogy": "Pensa numa fila do banco: só passa na frente quem tem uma emergência de verdade e mostra isso. Ambulância, polícia e bombeiros têm passagem livre quando estão em urgência ou policiamento. Precisam estar com sirene e luz piscando ligadas.",
+  "bullets": [
+   "Urgência ou policiamento",
+   "Sirene e luz ligadas",
+   "Aí tem preferência"
+  ],
+  "labels": [
+   "Só na urgência",
+   "Sirene ligada"
+  ],
+  "scene": "cruzamento",
+  "speech": "Ambulância com sirene ligada sempre tem preferência?",
+  "title": "A sirene só abre caminho na urgência",
+  "trap": "A banca dá preferência para qualquer viatura, mesmo passeando. Sem urgência e sem sirene e luz, não há privilégio."
+ },
+ "phb-ctb-004": {
+  "analogy": "É como andar na esteira da academia: nem rápido demais, nem parado no meio do caminho. A velocidade mínima é a metade da máxima. Numa arterial de 60, o mínimo é 30 por hora.",
+  "bullets": [
+   "Máxima da arterial: 60",
+   "Metade dela: 30",
+   "Mínimo é 30"
+  ],
+  "labels": [
+   "Metade de 60",
+   "Mínimo: 30"
+  ],
+  "scene": "cruzamento",
+  "speech": "Posso ir a 10 por hora numa avenida de 60?",
+  "title": "Andar devagar demais também atrapalha",
+  "trap": "A banca troca a conta e oferece 20 ou 40. A regra é simples: divida a máxima por dois."
+ },
+ "phb-ctb-005": {
+  "analogy": "Pensa em quem anda de bicicleta na rua do bairro: ele segue o mesmo rumo dos carros, encostado na beirada. Sem ciclovia, a bicicleta vai pelos bordos da pista, no mesmo sentido da via. E ela tem preferência sobre os carros.",
+  "bullets": [
+   "Mesmo sentido da via",
+   "Pelos bordos da pista",
+   "Preferência da bicicleta"
+  ],
+  "labels": [
+   "Mesmo sentido",
+   "Na borda da pista"
+  ],
+  "scene": "cruzamento",
+  "speech": "Sem ciclovia, a bicicleta vai na contramão ou junto?",
+  "title": "A bicicleta anda junto com o trânsito",
+  "trap": "A banca manda a bicicleta para a contramão, como se fosse pedestre. Bicicleta segue o sentido dos carros."
+ },
+ "phb-ctb-006": {
+  "analogy": "Pensa num documento que vence mais rápido conforme a idade avança, como um remédio que pede revisão mais cedo. Quem tem menos de 50 anos renova o exame a cada 10 anos. Aos 35, vale 10 anos.",
+  "bullets": [
+   "Menos de 50 anos",
+   "Exame vale 10 anos",
+   "Depois, prazo cai"
+  ],
+  "labels": [
+   "Até 50 anos",
+   "Vale 10 anos"
+  ],
+  "scene": "balcao",
+  "speech": "Tenho 35 anos, por quanto tempo vale meu exame?",
+  "title": "A carteira que dura uma década",
+  "trap": "A banca troca pelas faixas de 5 ou 3 anos. Essas valem para quem tem 50 anos ou mais, não para os 35."
+ },
+ "phb-ctb-007": {
+  "analogy": "É como o lugar reservado no ônibus: ele fica guardado para quem realmente precisa. Parar na vaga de pessoa com deficiência sem o cartão é infração gravíssima. Além da multa, o carro é removido do lugar.",
+  "bullets": [
+   "Sem cartão na vaga",
+   "Infração gravíssima",
+   "Multa e remoção"
+  ],
+  "labels": [
+   "Vaga especial",
+   "Exige o cartão"
+  ],
+  "scene": "placa",
+  "speech": "Parei na vaga especial sem o cartão, e agora?",
+  "title": "A vaga guardada para quem precisa",
+  "trap": "A banca diminui para infração leve ou média. Vaga especial sem cartão é gravíssima e o carro sai dali."
+ },
+ "phb-ctb-008": {
+  "analogy": "Pensa num jogo em que recusar a conferência já conta como falta grave. Recusar o bafômetro é infração gravíssima, com multa bem alta. A carteira fica suspensa por 12 meses e o carro é retido.",
+  "bullets": [
+   "Recusa é gravíssima",
+   "Multa multiplicada",
+   "12 meses sem dirigir"
+  ],
+  "labels": [
+   "Recusou o teste",
+   "Um ano sem dirigir"
+  ],
+  "scene": "cruzamento",
+  "speech": "Se eu recusar o teste, saio livre da blitz?",
+  "title": "Recusar o bafômetro também tem preço",
+  "trap": "A banca diz que, sem sinal de bebida, recusar não dá nada. A recusa sozinha já gera a punição."
+ },
+ "phb-ctb-009": {
+  "analogy": "Pensa num carro puxando só uma carretinha leve na feira: é uma coisa. Quando a parte puxada é bem pesada, com 6 mil quilos ou mais, ou leva muita gente, vira um conjunto pesado. Para esse conjunto, a carteira pedida é a E.",
+  "bullets": [
+   "Parte puxada é pesada",
+   "6 mil quilos ou mais",
+   "Carteira certa: E"
+  ],
+  "labels": [
+   "Carreta pesada",
+   "Categoria E"
+  ],
+  "scene": "cruzamento",
+  "speech": "Se o caminhão puxa uma carreta bem pesada, a carteira é a mesma?",
+  "title": "O caminhão com carreta pesada",
+  "trap": "A banca mostra só o veículo da frente. O que decide aqui é o peso da parte que vem atrás, acoplada."
+ },
+ "phb-ctb-010": {
+  "analogy": "É como o período de experiência no emprego novo: você já trabalha, mas ainda está sendo avaliado. Na PPD, que é a permissão do primeiro ano, uma falta grave ou gravíssima reprova. Repetir falta média também reprova.",
+  "bullets": [
+   "Primeiro ano é teste",
+   "Zero grave ou gravíssima",
+   "Não repetir média"
+  ],
+  "labels": [
+   "1 ano de teste",
+   "PPD"
+  ],
+  "scene": "balcao",
+  "speech": "Passei no exame, mas ainda não é a carteira definitiva?",
+  "title": "O ano de teste do motorista novo",
+  "trap": "A banca tenta punir até falta leve. Uma falta leve, ou uma média só, não tira a carteira definitiva."
+ },
+ "phb-ctb-011": {
+  "analogy": "Numa rua escura, você reconhece o amigo pelo chapéu diferente, mesmo de costas. Com as placas é igual: o PARE tem 8 lados e o Dê a Preferência é um triângulo virado para baixo. A forma avisa antes de ler.",
+  "bullets": [
+   "Regra: placa redonda",
+   "PARE tem 8 lados",
+   "Preferência: triângulo"
+  ],
+  "labels": [
+   "PARE: 8 lados",
+   "Triângulo: ceda"
+  ],
+  "scene": "placa",
+  "speech": "Por que duas placas têm forma diferente das redondas?",
+  "title": "As duas placas reconhecidas de costas",
+  "trap": "A banca mistura com outras placas redondas. Só essas duas fogem do formato redondo."
+ },
+ "phb-ctb-012": {
+  "analogy": "Pensa no juiz de futebol apitando para organizar o jogo. No trânsito, um apito curto manda seguir e dois curtos mandam parar. Já o apito longo pede para ir mais devagar, diminuindo a marcha.",
+  "bullets": [
+   "1 curto: siga",
+   "2 curtos: pare",
+   "1 longo: devagar"
+  ],
+  "labels": [
+   "1 curto: siga",
+   "2 curtos: pare"
+  ],
+  "scene": "cruzamento",
+  "speech": "Um apito curto, dois curtos, um longo: o que cada um quer dizer?",
+  "title": "O apito que manda no cruzamento",
+  "trap": "A banca troca a ordem dos apitos. Guarde a sequência siga, pare e diminua, nessa ordem."
+ },
+ "phb-ctb-013": {
+  "analogy": "É como numa briga na escola: quem separa e ajuda quem caiu não é tratado como quem piorou a briga. No trânsito, prestar socorro rápido e completo à vítima não agrava a pena. Piora é fugir, dirigir sem carteira ou sobre a faixa.",
+  "bullets": [
+   "Pede o que não agrava",
+   "Socorrer é o certo",
+   "Socorro não agrava"
+  ],
+  "labels": [
+   "Socorrer ajuda",
+   "Não agrava"
+  ],
+  "scene": "cruzamento",
+  "speech": "Socorrer a vítima depois da batida piora a situação de quem bateu?",
+  "title": "Quem ajuda não recebe castigo maior",
+  "trap": "A banca coloca o socorro junto de coisas ruins. Socorrer é conduta boa, por isso é a exceção."
+ },
+ "phb-ctb-014": {
+  "analogy": "Pensa em quebrar o vidro da casa do vizinho e sair correndo para não pagar. Fugir não apaga o que aconteceu. No trânsito, ir embora do acidente para escapar da responsabilidade é crime, e a Justiça maior já confirmou essa regra.",
+  "bullets": [
+   "Fugiu para escapar",
+   "Isso é crime",
+   "Regra foi confirmada"
+  ],
+  "labels": [
+   "Fugiu do local",
+   "Art. 305"
+  ],
+  "scene": "cruzamento",
+  "speech": "Bati, não houve feridos, e eu fui embora. Isso é crime mesmo assim?",
+  "title": "Fugir da batida não apaga a culpa",
+  "trap": "A banca diz que fugir seria um direito de não se incriminar. A Justiça maior já decidiu que a regra vale."
+ },
+ "phb-const-001": {
+  "analogy": "Pensa numa casa: o alicerce é a base que já segura tudo, e terminar a pintura é uma meta. Na Constituição, os fundamentos são a base do país. Erradicar a pobreza é uma meta, um objetivo a alcançar, não a base.",
+  "bullets": [
+   "Fundamento é a base",
+   "Erradicar é meta",
+   "Meta fica no art. 3º"
+  ],
+  "labels": [
+   "Base: fundamentos",
+   "Meta: objetivos"
+  ],
+  "scene": "livro",
+  "speech": "Erradicar a pobreza é a base do país ou é uma meta a alcançar?",
+  "title": "A base da casa não é o plano da obra",
+  "trap": "A banca mistura base com meta. Palavra de ação, como erradicar, indica objetivo, não fundamento."
+ },
+ "phb-const-002": {
+  "analogy": "É como avisar a portaria que vai receber visitas: você avisa, não pede permissão para existir a visita. Reunir-se em paz, sem armas, em lugar público só exige aviso prévio. E não pode atrapalhar outra reunião já marcada ali.",
+  "bullets": [
+   "Reunião pacífica, sem armas",
+   "Só aviso prévio",
+   "Não frustrar outra"
+  ],
+  "labels": [
+   "Só avisar",
+   "Sem armas"
+  ],
+  "scene": "fila",
+  "speech": "Para reunir o pessoal na praça, preciso de autorização ou só avisar?",
+  "title": "Avisar a festa não é pedir permissão",
+  "trap": "A banca troca aviso por autorização. A Constituição pede aviso, e dispensa autorização."
+ },
+ "phb-const-003": {
+  "analogy": "Pensa numa escola: para ser professor concursado, entra por prova. Mas o diretor pode escolher um ajudante de confiança para chefiar um setor. Esse cargo em comissão, de livre escolha e troca, é a exceção ao concurso.",
+  "bullets": [
+   "Regra é concurso",
+   "Exceção: cargo em comissão",
+   "É de livre escolha"
+  ],
+  "labels": [
+   "Regra: concurso",
+   "Exceção: comissão"
+  ],
+  "scene": "balcao",
+  "speech": "Todo cargo público exige concurso, ou tem uma exceção?",
+  "title": "A porta lateral do cargo de confiança",
+  "trap": "A banca oferece exceções inventadas. A única ressalva escrita é o cargo em comissão."
+ },
+ "phb-const-004": {
+  "analogy": "É como receber uma multa assinada: você tem direito de saber quem fez aquilo. Quem é preso pode saber quem o prendeu e quem o interrogou na delegacia. Isso evita prisão escondida, sem responsável conhecido.",
+  "bullets": [
+   "Preso tem direitos",
+   "Pode saber quem prendeu",
+   "Também quem interrogou"
+  ],
+  "labels": [
+   "Direito do preso",
+   "Saber quem é"
+  ],
+  "scene": "balcao",
+  "speech": "Fui preso: posso saber quem me prendeu e quem vai me interrogar?",
+  "title": "Quem prendeu tem nome e rosto",
+  "trap": "A banca erra nos detalhes: a comunicação à família e ao juiz é imediata, não depois de dias."
+ },
+ "phb-const-005": {
+  "analogy": "Pensa num time: um jogador fica na rua, visível, prevenindo a bagunça, e outro investiga depois o que aconteceu. A Polícia Militar patrulha e mantém a ordem. A Polícia Civil apura os crimes, menos os militares.",
+  "bullets": [
+   "PM patrulha a rua",
+   "PC apura crimes",
+   "Crime militar é exceção"
+  ],
+  "labels": [
+   "PC investiga",
+   "PM patrulha"
+  ],
+  "scene": "mapa",
+  "speech": "Quem investiga o crime depois e quem fica visível na rua patrulhando?",
+  "title": "Um investiga, o outro patrulha a rua",
+  "trap": "A banca troca os papéis das duas polícias. Investigar é da Civil, patrulhar é da Militar."
+ },
+ "phb-const-006": {
+  "analogy": "É como um contrato firme de aluguel: ninguém te tira de casa só por vontade. O servidor estável só perde o cargo com decisão final da Justiça, ou processo com direito de defesa. Avaliação de desempenho ruim também pode, com defesa.",
+  "bullets": [
+   "Estável tem proteção",
+   "Só com ampla defesa",
+   "Justiça ou processo"
+  ],
+  "labels": [
+   "Servidor estável",
+   "Só com defesa"
+  ],
+  "scene": "balcao",
+  "speech": "Depois de estável, posso perder o cargo só porque o chefe quis?",
+  "title": "O emprego firme não cai por vontade",
+  "trap": "A banca sugere demissão sem motivo. Sem defesa garantida e sem processo, não pode."
+ },
+ "phb-const-007": {
+  "analogy": "Pensa na praça do bairro, que é de todo mundo. Se um ato prejudica esse bem comum, qualquer cidadão pode ir à Justiça pedir para anular. Essa ação do cidadão em defesa do bem de todos é a Ação Popular.",
+  "bullets": [
+   "Quem age: cidadão",
+   "Defende bem de todos",
+   "Nome: Ação Popular"
+  ],
+  "labels": [
+   "Qualquer cidadão",
+   "Ação Popular"
+  ],
+  "scene": "livro",
+  "speech": "Se a prefeitura prejudica um bem de todos, um cidadão comum pode agir?",
+  "title": "O morador que defende a praça do bairro",
+  "trap": "A banca troca por ações que só órgãos podem mover. Aqui, quem pode agir é o cidadão comum."
+ },
+ "phb-penal-001": {
+  "analogy": "Pensa em jogar uma pedra da sua rua e ela cair na rua vizinha. O tempo do crime é o momento em que você agiu: teoria da atividade. O lugar vale nos dois pontos, onde agiu e onde caiu: ubiquidade, ou seja, os dois lugares contam.",
+  "bullets": [
+   "Tempo é o momento do ato",
+   "Lugar é ato ou resultado",
+   "Atividade e ubiquidade"
+  ],
+  "labels": [
+   "Tempo: ato",
+   "Lugar: ato ou fim"
+  ],
+  "scene": "mapa",
+  "speech": "O crime conta na hora do ato ou na hora do resultado? E o lugar?",
+  "title": "Quando atirou e onde a pedra caiu",
+  "trap": "A banca troca as teorias de tempo e de lugar. Tempo lembra ação, lugar lembra os dois pontos."
+ },
+ "phb-penal-002": {
+  "analogy": "Pensa no caixa da loja: ele só segura o dinheiro porque o trabalho manda. Se ele guarda esse dinheiro para si, ou desvia para outro, traiu a confiança do cargo. Quando o servidor faz isso, o crime se chama peculato.",
+  "bullets": [
+   "Tinha posse pelo cargo",
+   "Ficou ou desviou",
+   "Crime: peculato"
+  ],
+  "labels": [
+   "Tinha pelo cargo",
+   "Peculato"
+  ],
+  "scene": "cofre",
+  "speech": "O servidor tinha o dinheiro na mão pelo cargo e ficou com ele. Que crime é?",
+  "title": "O caixa que fica com o dinheiro da loja",
+  "trap": "A banca mistura com roubar de fora. Aqui, o bem já estava com ele por causa do cargo."
+ },
+ "phb-penal-003": {
+  "analogy": "É como oferecer propina no caixa para passar na frente: o erro já aconteceu no oferecimento. Oferecer ou prometer vantagem ao servidor para ele deixar de agir já consuma a corrupção ativa. A recusa do guarda não apaga o crime.",
+  "bullets": [
+   "Ofereceu ou prometeu",
+   "Guarda recusou",
+   "Crime já consumado"
+  ],
+  "labels": [
+   "Ofereceu vantagem",
+   "Crime consumado"
+  ],
+  "scene": "balcao",
+  "speech": "Ofereci dinheiro ao guarda e ele recusou. Mesmo assim cometi crime?",
+  "title": "Oferecer o suborno já é o crime",
+  "trap": "A banca diz que só há crime se o guarda aceitar. Na corrupção ativa, basta oferecer."
+ },
+ "phb-penal-004": {
+  "analogy": "Pensa no voluntário que ajuda na festa da escola por um dia: mesmo sem salário, ele está exercendo uma função da escola. Para o Direito Penal, quem exerce função pública, mesmo por pouco tempo ou sem remuneração, é funcionário público.",
+  "bullets": [
+   "Função pública conta",
+   "Mesmo sem remuneração",
+   "Mesmo por pouco tempo"
+  ],
+  "labels": [
+   "Mesmo sem salário",
+   "Conta sim"
+  ],
+  "scene": "balcao",
+  "speech": "Quem ajuda o poder público por pouco tempo e sem salário conta como servidor?",
+  "title": "Ajudante sem salário também conta",
+  "trap": "A banca exige cargo fixo e salário. Para fins penais, o conceito é bem mais amplo."
+ },
+ "phb-penal-005": {
+  "analogy": "Pensa em alguém ameaçado a abrir o cofre com a própria mão. Na extorsão, a vítima é obrigada a fazer algo, como digitar a senha ou transferir o valor. Sem a ação forçada da vítima, o crime não se completa desse jeito.",
+  "bullets": [
+   "Ameaça para obter vantagem",
+   "Vítima é obrigada a agir",
+   "Crime: extorsão"
+  ],
+  "labels": [
+   "Vítima obrigada",
+   "Extorsão"
+  ],
+  "scene": "cofre",
+  "speech": "Ameaçaram a vítima para ela mesma transferir o dinheiro. Isso é roubo ou extorsão?",
+  "title": "Obrigado a digitar a senha sob ameaça",
+  "trap": "A banca troca extorsão por roubo. No roubo, o ladrão pega direto, sem precisar da vítima agir."
+ },
+ "phb-penal-006": {
+  "analogy": "É como a escola cancelar uma regra que punia usar boné: ninguém segue castigado por algo que deixou de ser proibido. Se a lei nova deixa de considerar crime um fato, a punição acaba. Isso se chama abolitio criminis, ou seja, o crime foi apagado.",
+  "bullets": [
+   "Lei nova descriminaliza",
+   "Punição penal acaba",
+   "Nome: abolitio criminis"
+  ],
+  "labels": [
+   "Lei apaga crime",
+   "Punição acaba"
+  ],
+  "scene": "livro",
+  "speech": "Se uma lei nova diz que aquilo não é mais crime, continuo punido?",
+  "title": "A regra nova apaga a punição antiga",
+  "trap": "A banca diz que lei pior pode voltar no tempo. Lei mais dura não retroage, e a que apaga o crime encerra a punição."
+ },
+ "phb-penal-007": {
+  "analogy": "Pensa em dois machucados: um sara em semanas e o outro deixa marca para sempre e impede a pessoa de trabalhar. Quando a sequela é permanente, como deformidade ou incapacidade para sempre, a lesão é gravíssima. A pena é maior.",
+  "bullets": [
+   "Sequela é permanente",
+   "Deformidade permanente",
+   "Lesão gravíssima"
+  ],
+  "labels": [
+   "Sequela permanente",
+   "Gravíssima"
+  ],
+  "scene": "balanca",
+  "speech": "A agressão deixou deformidade permanente. Isso é lesão grave ou gravíssima?",
+  "title": "A marca que fica para sempre",
+  "trap": "A banca mistura grave com gravíssima. Perigo de vida é grave, sequela permanente é gravíssima."
+ },
+ "phb-adm-001": {
+  "analogy": "Pensa numa casa grande dividida em quartos: continua sendo a mesma casa, só organizaram os espaços. Quando a prefeitura cria secretarias dentro dela mesma, sem criar outra entidade, isso é desconcentração. Mudou por dentro, não criou outra pessoa jurídica.",
+  "bullets": [
+   "Mesma pessoa jurídica",
+   "Criou órgãos internos",
+   "Nome: desconcentração"
+  ],
+  "labels": [
+   "Mesma prefeitura",
+   "Desconcentração"
+  ],
+  "scene": "mapa",
+  "speech": "A prefeitura criou secretarias dentro dela mesma. Isso é descentralizar?",
+  "title": "Dividir a casa em quartos, sem mudar de casa",
+  "trap": "A banca troca com descentralização. Descentralizar cria outra entidade, desconcentrar só divide por dentro."
+ },
+ "phb-adm-002": {
+  "analogy": "Pensa numa família em que os filhos adultos têm casa e contas próprias, mas ainda são da família. Na administração indireta são quatro: autarquias, fundações públicas, empresas públicas e sociedades de economia mista. Secretarias não entram, pois são parte interna.",
+  "bullets": [
+   "Autarquia e fundação",
+   "Empresa pública e mista",
+   "Secretaria não entra"
+  ],
+  "labels": [
+   "Vida própria",
+   "Quatro entidades"
+  ],
+  "scene": "mapa",
+  "speech": "Quais entidades fazem parte da administração indireta, com vida própria?",
+  "title": "As quatro filhas com vida própria",
+  "trap": "A banca coloca secretarias e ministérios na lista. Eles são administração direta, parte interna do governo."
+ },
+ "phb-adm-003": {
+  "analogy": "Pensa na placa de proibido estacionar: ela vale mesmo que você não goste dela. O ato administrativo pode impor obrigações sem a concordância da pessoa. Essa força de impor se chama imperatividade, ou seja, obriga por si só.",
+  "bullets": [
+   "Impõe sem concordância",
+   "Obriga por si só",
+   "Nome: imperatividade"
+  ],
+  "labels": [
+   "Impõe obrigação",
+   "Imperatividade"
+  ],
+  "scene": "placa",
+  "speech": "O poder público pode me obrigar a algo mesmo se eu não concordar?",
+  "title": "A placa da rua que vale mesmo sem você querer",
+  "trap": "A banca troca com presunção de verdade. Aqui a ideia é impor obrigação, não presumir verdade."
+ },
+ "phb-adm-004": {
+  "analogy": "É como o placar do juiz no jogo: vale como certo, mas pode ser contestado com prova. O ato do agente é presumido verdadeiro e legal, mas essa presunção é relativa. Quem diz que está errado é que precisa provar.",
+  "bullets": [
+   "Presunção é relativa",
+   "Vale até prova contrária",
+   "Quem alega, prova"
+  ],
+  "labels": [
+   "Vale até prova",
+   "Presunção relativa"
+  ],
+  "scene": "balcao",
+  "speech": "O auto de infração do agente é verdade absoluta, sem chance de contestar?",
+  "title": "O papel oficial vale até prova contrária",
+  "trap": "A banca fala em verdade absoluta. A presunção pode ser derrubada com prova em contrário."
+ },
+ "phb-adm-005": {
+  "analogy": "Pensa no bairro: a praça é para todo mundo usar, o prédio da guarda serve ao trabalho público e o terreno vazio é só patrimônio guardado. Praça é bem de uso comum, prédio é de uso especial e terreno sem destinação é dominical.",
+  "bullets": [
+   "Praça: uso comum",
+   "Prédio: uso especial",
+   "Terreno: dominical"
+  ],
+  "labels": [
+   "Praça: de todos",
+   "Terreno: dominical"
+  ],
+  "scene": "mapa",
+  "speech": "Praça, prédio da guarda e terreno sem uso: cada um tem um nome?",
+  "title": "A praça, o prédio e o terreno vazio",
+  "trap": "A banca embaralha os três tipos. Lembre pelo uso: todos usam, serviço usa ou ninguém usa ainda."
+ },
+ "phb-adm-006": {
+  "analogy": "Pensa num cano da rua que estoura e alaga sua casa: a prefeitura paga o prejuízo mesmo sem ter culpa direta. Isso é o risco administrativo, ou seja, o Estado paga, mas aceita exceções. Se você mesmo furou o cano, ou caiu um raio imprevisível, a ligação quebra e ela não paga.",
+  "bullets": [
+   "Estado paga sem culpa dele",
+   "Culpa só da vítima corta",
+   "Natureza forte também corta"
+  ],
+  "labels": [
+   "Estado paga",
+   "Mas há exceção"
+  ],
+  "scene": "balanca",
+  "speech": "Se o buraco da rua estragou meu carro, a prefeitura sempre paga?",
+  "title": "Quando a prefeitura não paga o prejuízo",
+  "trap": "A banca diz que o Estado sempre paga, sem exceção. Na regra do risco administrativo, a culpa só da vítima ou a força da natureza cortam a ligação."
+ },
+ "phb-adm-007": {
+  "analogy": "É como reler seu caderno e apagar com borracha um erro antes de entregar a tarefa. A Administração faz igual com os próprios atos, e isso se chama autotutela, ou seja, cuidar da própria casa. Se o ato fere a lei, ela anula; se ficou ruim, ela revoga respeitando quem já ganhou direito.",
+  "bullets": [
+   "Ato contra a lei se anula",
+   "Ato ruim pode ser revogado",
+   "A própria casa corrige"
+  ],
+  "labels": [
+   "Apaga o erro",
+   "Autotutela"
+  ],
+  "scene": "livro",
+  "speech": "A prefeitura pode apagar um papel que ela mesma assinou errado?",
+  "title": "A borracha que apaga o próprio erro",
+  "trap": "A banca troca corrigir o próprio erro com pedir ao juiz. Quem anula ou revoga o ato é a própria Administração, sem precisar de ordem de fora."
+ },
+ "phb-dh-001": {
+  "analogy": "No futebol, o juiz não expulsa um jogador só porque a torcida gritou. Ele espera ver a jogada com calma antes de decidir. Com a pessoa acusada é igual: ela é tratada como inocente até provarem a culpa num julgamento aberto, com chance de se defender.",
+  "bullets": [
+   "Acusado é inocente no início",
+   "Prova vem no julgamento",
+   "Defesa tem vez garantida"
+  ],
+  "labels": [
+   "Inocente",
+   "Até provarem"
+  ],
+  "scene": "balanca",
+  "speech": "Se me acusam de algo, já sou tratado como culpado na hora?",
+  "title": "Inocente até provarem o contrário",
+  "trap": "A banca tenta inverter: tratar o acusado como culpado desde a acusação. A regra é o contrário, inocente até a prova no julgamento."
+ },
+ "phb-dh-002": {
+  "analogy": "Quando um jogador se machuca, levam ele logo ao médico para ver se está tudo bem. Com quem foi preso é parecido: levam rápido ao juiz, na audiência de custódia, ou seja, a apresentação rápida ao juiz. Ele confere se a prisão foi certa e se a pessoa não foi maltratada.",
+  "bullets": [
+   "Preso vai logo ao juiz",
+   "Juiz confere a prisão",
+   "Sem demora é a regra"
+  ],
+  "labels": [
+   "Juiz sem demora",
+   "Custódia"
+  ],
+  "scene": "balcao",
+  "speech": "Depois de preso, a pessoa espera dias para ver um juiz?",
+  "title": "Levar o preso logo ao juiz",
+  "trap": "A banca confunde ver o juiz com ser julgado de vez. Na custódia, o juiz só confere a prisão e o estado da pessoa, sem decidir o caso todo."
+ },
+ "phb-dh-003": {
+  "analogy": "Quem apaga um incêndio não vai embora deixando gente ferida no chão. Primeiro socorre e avisa a família de quem se machucou. Na rua é igual: se o uso da força feriu alguém, o agente tem que garantir socorro médico na hora e comunicar a família.",
+  "bullets": [
+   "Feriu, socorre na hora",
+   "Chama ajuda médica",
+   "Avisa a família"
+  ],
+  "labels": [
+   "Socorro já",
+   "Avisa a família"
+  ],
+  "scene": "cruzamento",
+  "speech": "Se alguém se machuca numa ação, o agente só vai embora?",
+  "title": "Machucou, socorre e avisa a família",
+  "trap": "A banca oferece só registrar o fato no papel. A lei manda primeiro socorrer o ferido e avisar a família, sem esperar."
+ },
+ "phb-dh-004": {
+  "analogy": "Pensa no vigia da escola que vê um aluno apanhando e vira as costas. Ele não bateu, mas tinha o dever de parar aquilo e ficou calado. Por essa omissão, ou seja, por não agir quando devia, ele também responde, com pena de um a quatro anos.",
+  "bullets": [
+   "Tinha dever de impedir",
+   "Calou e responde também",
+   "Pena de 1 a 4 anos"
+  ],
+  "labels": [
+   "Viu e calou",
+   "1 a 4 anos"
+  ],
+  "scene": "livro",
+  "speech": "E quem só assistiu à tortura calado, também é punido?",
+  "title": "Quem vê e não faz nada também responde",
+  "trap": "A banca troca a pena de quem calou pela de quem torturou. Quem se omitiu pega de um a quatro anos, menos que o autor da tortura."
+ },
+ "phb-dh-005": {
+  "analogy": "Numa escola, a primeira regra do porteiro é cuidar das crianças, não só fechar o portão. Com a Guarda é igual: antes de patrulhar ou usar força, vem proteger os direitos das pessoas. É esse o primeiro princípio da lista: cuidar da liberdade e da cidadania de todos.",
+  "bullets": [
+   "Primeiro princípio da lista",
+   "Proteger direitos de todos",
+   "Liberdade do povo conta"
+  ],
+  "labels": [
+   "Direitos primeiro",
+   "Guarda protege"
+  ],
+  "scene": "placa",
+  "speech": "Qual é a primeira regra de trabalho da Guarda Municipal?",
+  "title": "Proteger gente vem antes de tudo",
+  "trap": "A banca coloca patrulha ou força na frente da lista. O primeiro princípio escrito é proteger os direitos e a liberdade das pessoas."
+ },
+ "phb-dh-006": {
+  "analogy": "Pensa num posto de saúde: você passa primeiro na recepção, que escuta seu caso e encaminha. Só depois o médico decide o tratamento. A Comissão é a recepção, recebe a reclamação e recomenda; a Corte é quem julga e decide de vez, e quem leva o caso a ela é a Comissão.",
+  "bullets": [
+   "Pessoa reclama na Comissão",
+   "Comissão recomenda",
+   "Corte julga e decide"
+  ],
+  "labels": [
+   "Comissão recebe",
+   "Corte decide"
+  ],
+  "scene": "balcao",
+  "speech": "Posso reclamar direto no tribunal de outro país?",
+  "title": "A recepção que encaminha ao juiz",
+  "trap": "A banca manda a pessoa direto à Corte. Quem recebe a reclamação é a Comissão; a Corte só julga o que a Comissão ou um país levar."
+ },
+ "phb-dh-007": {
+  "analogy": "Quando uma criança só reclama falando alto, o pai não usa força de cara: conversa firme e mantém distância. Com o agente é igual no uso progressivo da força, ou seja, subir o degrau aos poucos. Se a pessoa só fala, a resposta é conversa firme, sem golpe e sem tiro.",
+  "bullets": [
+   "Ouça o tom da pessoa",
+   "Responda falando firme",
+   "Força só se piorar"
+  ],
+  "labels": [
+   "Só conversa",
+   "Sem golpe"
+  ],
+  "scene": "cruzamento",
+  "speech": "Se a pessoa só está falando alto, já pode usar força?",
+  "title": "Responder na mesma medida da conversa",
+  "trap": "A banca empurra tiro de advertência ou golpe forte para quem só fala. A resposta tem que acompanhar o tamanho da resistência."
+ },
+ "phb-ctb-015": {
+  "analogy": "Num corredor sem janela, você acende a luz mesmo de dia para enxergar e ser visto. No carro é igual: no túnel, na chuva e à noite, a luz baixa fica acesa. Na estrada de pista simples fora da cidade, quem não tem luz diurna automática também acende.",
+  "bullets": [
+   "Noite pede luz baixa",
+   "Túnel pede mesmo de dia",
+   "Chuva e neblina também"
+  ],
+  "labels": [
+   "Luz baixa",
+   "Túnel e chuva"
+  ],
+  "scene": "cruzamento",
+  "speech": "De dia, no túnel, preciso mesmo acender o farol?",
+  "title": "Luz acesa no túnel e na chuva",
+  "trap": "A banca diz que de dia nunca precisa de farol. No túnel e na chuva, a luz baixa é obrigatória mesmo com sol lá fora."
+ },
+ "phb-ctb-016": {
+  "analogy": "É como a cadeirinha do carrinho de mercado: a criança só sai dela quando cresce o bastante. No carro, quem tem menos de dez anos e menos de um metro e quarenta e cinco vai no banco de trás. Lá ela usa a proteção certa para o tamanho dela.",
+  "bullets": [
+   "Menos de dez anos",
+   "Menos de 1,45 de altura",
+   "Banco de trás protegido"
+  ],
+  "labels": [
+   "Menos de 10",
+   "Menos de 1,45m"
+  ],
+  "scene": "cruzamento",
+  "speech": "Meu sobrinho de nove anos pode ir no banco da frente?",
+  "title": "Criança pequena vai no banco de trás",
+  "trap": "A banca usa só a idade ou só a altura. A lei pede as duas juntas: menos de dez anos e menos de um metro e quarenta e cinco."
+ },
+ "phb-ctb-017": {
+  "analogy": "Levar criança na garupa da bicicleta já exige que ela segure firme e entenda o perigo. Na moto o risco é bem maior, por isso a lei subiu a idade mínima. Só a partir dos dez anos, e se a criança tiver condições de se cuidar, ela pode ir na garupa.",
+  "bullets": [
+   "Idade subiu de 7 para 10",
+   "Menos de 10 não pode",
+   "Falta gravíssima"
+  ],
+  "labels": [
+   "Garupa",
+   "Só com 10 anos"
+  ],
+  "scene": "cruzamento",
+  "speech": "Criança de oito anos pode andar na garupa da moto?",
+  "title": "Garupa de moto só depois dos dez",
+  "trap": "A banca mantém a idade antiga de sete anos. A lei nova subiu para dez anos a idade mínima na garupa."
+ },
+ "phb-ctb-018": {
+  "analogy": "O ônibus no ponto só para o tempo de subir e descer gente, depois segue viagem. Se ele fica parado esperando, já virou outra coisa. Com o carro é igual: parada é só o tempo de embarcar e desembarcar; passou disso, é estacionamento.",
+  "bullets": [
+   "Parada é subir e descer",
+   "Tempo só o necessário",
+   "Passou disso, estacionou"
+  ],
+  "labels": [
+   "Parada rápida",
+   "Estacionamento"
+  ],
+  "scene": "cruzamento",
+  "speech": "Parar dois minutinhos com o pisca ligado é estacionar?",
+  "title": "Parar rapidinho não é estacionar",
+  "trap": "A banca inventa minutos certos ou exige pisca ligado. O que conta é só o tempo de embarcar e desembarcar gente."
+ },
+ "phb-ctb-019": {
+  "analogy": "Dirigir segurando o celular é como jogar bola olhando para o chão: você não vê o que vem pela frente. Por isso a lei trata como infração gravíssima, ou seja, a falta mais pesada. Vale quando a mão está segurando ou mexendo no aparelho.",
+  "bullets": [
+   "Mão no celular dirigindo",
+   "Falta gravíssima",
+   "Sete pontos na carteira"
+  ],
+  "labels": [
+   "Celular na mão",
+   "Gravíssima"
+  ],
+  "scene": "cruzamento",
+  "speech": "Segurar o celular dirigindo é falta leve ou pesada?",
+  "title": "Celular na mão, falta das mais pesadas",
+  "trap": "A banca trata celular na mão como falta média. Segurando ou mexendo no aparelho, a falta sobe para gravíssima."
+ },
+ "phb-ctb-020": {
+  "analogy": "Apostar corrida na rua do bairro não é brincadeira: pode atropelar quem está passando na calçada. Por isso a lei trata a disputa sem permissão como crime, e não só como multa. A pena inclui prisão curta, multa e perda do direito de dirigir.",
+  "bullets": [
+   "Corrida sem permissão",
+   "Risco para quem passa",
+   "Crime, não só multa"
+  ],
+  "labels": [
+   "Corrida na rua",
+   "É crime"
+  ],
+  "scene": "cruzamento",
+  "speech": "Apostar corrida na rua é só multa ou vira crime?",
+  "title": "Corrida na rua vira crime",
+  "trap": "A banca trata a corrida como simples multa de trânsito. Com risco para os outros, a lei trata como crime."
+ },
+ "phb-pt-013": {
+  "analogy": "Na feira, dizer que comprou arroz e também feijão soma duas compras na sacola. Na frase é igual: os agentes fizeram duas coisas, orientaram e também reorganizaram o trânsito. Uma ação soma na outra, sem tirar nem cancelar nada.",
+  "bullets": [
+   "Não apenas soma",
+   "Mas também reforça",
+   "Duas ações juntas"
+  ],
+  "labels": [
+   "Soma as ações",
+   "Não apenas"
+  ],
+  "scene": "livro",
+  "speech": "Esse não apenas e mas também está somando ou tirando?",
+  "title": "Somando duas coisas na mesma sacola",
+  "trap": "A banca lê o mas como oposição, como se uma ação cancelasse a outra. Aqui ele soma e reforça a segunda ação."
+ },
+ "phb-pt-014": {
+  "analogy": "Quando sua mãe pergunta por que você chegou molhado, você responde: porque choveu. Esse porque junto e sem acento explica o motivo, como a palavra pois. Na frase da via interditada, ele explica o motivo do fechamento: o rompimento da rede.",
+  "bullets": [
+   "Motivo usa porque",
+   "Junto e sem acento",
+   "Vale trocar por pois"
+  ],
+  "labels": [
+   "Explica o motivo",
+   "Porque junto"
+  ],
+  "scene": "livro",
+  "speech": "Nesse caso do porque, junto ou separado, qual uso?",
+  "title": "O porque que explica o motivo",
+  "trap": "A banca separa ou acentua o porque sem motivo. Explicando a causa, ele vai junto e sem acento."
+ },
+ "phb-pt-015": {
+  "analogy": "Se você coloca a roupa na frente da frase, o verbo acompanha: a roupa será lavada. Aqui a área vai para a frente, e o verbo vira será isolada, na voz passiva, ou seja, com a coisa sofrendo a ação. O futuro continua o mesmo da frase original.",
+  "bullets": [
+   "Área vira o centro",
+   "Será mais isolada",
+   "Futuro continua igual"
+  ],
+  "labels": [
+   "Será isolada",
+   "Mesmo futuro"
+  ],
+  "scene": "livro",
+  "speech": "Como viro essa frase colocando a área na frente?",
+  "title": "Virando a frase sem mudar o futuro",
+  "trap": "A banca muda o tempo do verbo na virada da frase. O futuro continua: será isolada, e não foi ou é isolada."
+ },
+ "phb-pt-016": {
+  "analogy": "Numa lista de compras, você escreve comprar com dois-pontos e depois enumera arroz, feijão e café. Os dois-pontos anunciam que a lista vem em seguida. Na frase do kit do agente, eles anunciam os itens um a um, separados por vírgula.",
+  "bullets": [
+   "Dois-pontos anunciam",
+   "Itens vêm em seguida",
+   "Vírgula separa a lista"
+  ],
+  "labels": [
+   "Lista de itens",
+   "Dois-pontos"
+  ],
+  "scene": "livro",
+  "speech": "Posso usar dois-pontos antes de listar os itens?",
+  "title": "Os dois-pontos que abrem a lista",
+  "trap": "A banca espalha vírgula onde não pode, como entre verbo e complemento. Depois dos dois-pontos, a lista vem limpa e separada por vírgulas."
+ },
+ "phb-const-008": {
+  "analogy": "Sua carta fechada só pode ser aberta com permissão de quem manda, e por motivo sério. Com o telefone é igual: a conversa é sigilosa, ou seja, protegida e fechada. Só o juiz pode autorizar a escuta, e só para investigar crime ou tocar um processo penal.",
+  "bullets": [
+   "Telefone é sigiloso",
+   "Só juiz autoriza",
+   "Só para caso de crime"
+  ],
+  "labels": [
+   "Só com juiz",
+   "Só crime"
+  ],
+  "scene": "livro",
+  "speech": "A polícia pode escutar meu telefone por conta própria?",
+  "title": "Só o juiz pode abrir a escuta",
+  "trap": "A banca entrega a autorização à polícia ou ao promotor. Quem autoriza escutar telefone é só o juiz, e só em caso de crime."
+ },
+ "phb-const-009": {
+  "analogy": "Cuidar das ruas da cidade é trabalho de uma equipe própria, com gente contratada para isso e carreira organizada. A Constituição diz que a segurança viária, ou seja, o cuidado com o trânsito, fica com os órgãos de trânsito. São eles e seus agentes, em carreira, que educam e fiscalizam.",
+  "bullets": [
+   "Trânsito é segurança",
+   "Órgãos próprios cuidam",
+   "Agentes têm carreira"
+  ],
+  "labels": [
+   "Equipe de trânsito",
+   "Com carreira"
+  ],
+  "scene": "mapa",
+  "speech": "Quem cuida do trânsito da cidade segundo a Constituição?",
+  "title": "A equipe própria que cuida das ruas",
+  "trap": "A banca entrega o trânsito a qualquer órgão solto. A Constituição fala dos órgãos de trânsito e de agentes com carreira própria."
+ },
+ "phb-penal-008": {
+  "analogy": "Na cozinha, você pode queimar a comida por pressa, por esquecer a panela no fogo ou por não saber cozinhar. No crime culposo é igual: a pessoa não quis o resultado, mas faltou cuidado. Pressa é imprudência, esquecer é negligência e não saber é imperícia.",
+  "bullets": [
+   "Imprudência: pressa",
+   "Negligência: descuido",
+   "Imperícia: não saber"
+  ],
+  "labels": [
+   "Sem querer",
+   "Faltou cuidado"
+  ],
+  "scene": "balanca",
+  "speech": "Quando a pessoa não quis, mas faltou cuidado, é o quê?",
+  "title": "Três jeitos de faltar com o cuidado",
+  "trap": "A banca mistura querer o resultado com faltar cuidado. Culposo é sem querer, por pressa, descuido ou falta de saber."
+ },
+ "phb-penal-009": {
+  "analogy": "Se você quebra sem querer um vaso na loja e paga tudo antes do julgamento acabar, a história se encerra. No peculato culposo, ou seja, quando o funcionário por descuido deixa outro levar bem público, é igual. Pagou o prejuízo antes da decisão final, acaba a punição.",
+  "bullets": [
+   "Descuido com bem público",
+   "Pagou antes do fim",
+   "Punição se apaga"
+  ],
+  "labels": [
+   "Pagou a tempo",
+   "Sem punição"
+  ],
+  "scene": "cofre",
+  "speech": "Se devolver o dinheiro a tempo, ainda é punido?",
+  "title": "Pagou a tempo, acabou a punição",
+  "trap": "A banca diz que pagar só diminui a pena. Pagando antes da decisão final, a punição se apaga por completo."
+ },
+ "phb-adm-008": {
+  "analogy": "Um gerente pode passar uma tarefa para outro setor quando isso ajuda o serviço a andar. Já puxar de volta a tarefa do funcionário é raro e precisa de motivo forte. Delegar é passar adiante; avocar, ou seja, puxar de volta, só por exceção e de quem está abaixo.",
+  "bullets": [
+   "Delegar é passar adiante",
+   "Avocar é puxar de volta",
+   "Puxar só por motivo forte"
+  ],
+  "labels": [
+   "Delegar passa",
+   "Avocar puxa"
+  ],
+  "scene": "balcao",
+  "speech": "Passar a tarefa e puxar de volta são a mesma coisa?",
+  "title": "Passar a tarefa e puxar de volta",
+  "trap": "A banca trata avocar como coisa comum do dia a dia. Puxar de volta é exceção, com motivo forte e só de quem está abaixo."
+ },
+ "phb-dh-008": {
+  "analogy": "Pensa numa casa: primeiro você precisa da chave para entrar e sair livre. Depois precisa de comida, escola e remédio para viver bem. Os direitos seguiram essa ordem: votar e ser livre vêm na primeira dimensão; escola e saúde, na segunda, a da igualdade.",
+  "bullets": [
+   "Votar é liberdade",
+   "Escola é igualdade",
+   "Ordem vem da história"
+  ],
+  "labels": [
+   "Liberdade",
+   "Igualdade"
+  ],
+  "scene": "livro",
+  "speech": "Direito de votar e direito a escola são da mesma época?",
+  "title": "Primeiro a chave, depois o sustento",
+  "trap": "A banca troca as épocas, pondo escola antes do voto. Liberdade vem na primeira; igualdade, na segunda."
+ },
+ "phb-ctb-021": {
+  "analogy": "Pensa numa estrada de terra do interior, com poeira e buraco escondido. Mesmo sem placa, a lei põe um teto de 60 km/h para todo mundo, carro ou caminhão. É como andar devagar num caminho de pedra: quem corre perde o controle.",
+  "bullets": [
+   "Estrada é terra",
+   "Sem placa, teto fixo",
+   "60 km/h para todos"
+  ],
+  "labels": [
+   "Estrada de terra",
+   "Até 60 km/h"
+  ],
+  "scene": "mapa",
+  "speech": "Sem placa na estrada de terra, até quanto posso acelerar?",
+  "title": "A estrada de terra pede calma",
+  "trap": "A banca mistura estrada de terra com rodovia asfaltada, onde o limite é maior. Na terra, o teto é só 60 km/h."
+ },
+ "phb-ctb-022": {
+  "analogy": "Imagina uma avenida larga dividida por canteiro: o carro leve anda mais solto e o pesado vai mais devagar. Sem placa, o carro, a camioneta e a moto podem ir até 110 km/h. Os demais veículos ficam em 90 km/h.",
+  "bullets": [
+   "Pista dupla sem placa",
+   "Carro e moto: 110",
+   "Demais veículos: 90"
+  ],
+  "labels": [
+   "Pista dupla",
+   "110 e 90"
+  ],
+  "scene": "cruzamento",
+  "speech": "Na rodovia de pista dupla sem placa, carro e caminhão vão igual?",
+  "title": "Pista dupla, dois ritmos",
+  "trap": "A banca troca com a pista simples, onde o carro fica em 100 km/h. Na pista dupla, o número do carro sobe para 110."
+ },
+ "phb-ctb-023": {
+  "analogy": "É como andar na calçada com muita gente: você fica do seu lado direito para não bater de frente. Na rua é igual, o carro anda pela direita. Para passar quem vai devagar, ele usa a esquerda, como quem desvia pela esquerda no corredor.",
+  "bullets": [
+   "Andar pela direita",
+   "Passar pela esquerda",
+   "Respeitar a placa"
+  ],
+  "labels": [
+   "Andar: direita",
+   "Passar: esquerda"
+  ],
+  "scene": "cruzamento",
+  "speech": "Eu ando de que lado da rua e passo o outro carro por onde?",
+  "title": "Andar na direita, passar na esquerda",
+  "trap": "A banca inverte os lados para confundir. Lembra: andar é direita, passar é esquerda."
+ },
+ "phb-ctb-024": {
+  "analogy": "Pensa em sair de casa e entrar numa fila que já está andando na calçada. Você não empurra quem já vem, você espera uma brecha. Quem sai de garagem, posto ou estacionamento faz igual: dá preferência a carros e pedestres que já estão na via.",
+  "bullets": [
+   "Saiu de lugar privado",
+   "Quem já está passa",
+   "Você espera a brecha"
+  ],
+  "labels": [
+   "Sai da garagem",
+   "Espera a rua"
+  ],
+  "scene": "cruzamento",
+  "speech": "Saindo da garagem para a rua, quem tem que esperar quem?",
+  "title": "Quem sai da garagem espera",
+  "trap": "A banca faz parecer que quem sai pode entrar direto. A regra manda esperar quem já está na rua e na calçada."
+ },
+ "phb-ctb-025": {
+  "analogy": "É como atravessar na porta da escola com um guarda apitando: o apito organiza a vez. Na faixa sem semáforo, o pedestre tem prioridade. Onde tem semáforo, quem manda é a luz: cada um espera a sua vez verde.",
+  "bullets": [
+   "Faixa sem sinal: pedestre",
+   "Com semáforo: luz manda",
+   "Esperar o verde"
+  ],
+  "labels": [
+   "Faixa de pedestre",
+   "Vale o semáforo"
+  ],
+  "scene": "cruzamento",
+  "speech": "Na faixa de pedestre eu sempre tenho prioridade para passar?",
+  "title": "Na faixa manda o sinal",
+  "trap": "A banca esconde a exceção do semáforo. Com luz no local, não vale só a faixa, vale o sinal."
+ },
+ "phb-ctb-026": {
+  "analogy": "Pensa numa criança empurrando o carrinho de brinquedo na calçada: ela anda como quem está a pé. Com a bicicleta é igual: desmontou e está empurrando, a lei trata você como pedestre. Por isso pode usar a calçada e a faixa de pedestre.",
+  "bullets": [
+   "Desmontou da bicicleta",
+   "Empurrando a pé",
+   "Direitos de pedestre"
+  ],
+  "labels": [
+   "Empurrando a pé",
+   "Vale como pedestre"
+  ],
+  "scene": "cruzamento",
+  "speech": "Se eu descer da bicicleta e empurrar, continuo sendo ciclista?",
+  "title": "Desceu e empurrou, virou pedestre",
+  "trap": "A banca tenta manter você como ciclista mesmo a pé. Desmontou e empurrou, virou pedestre."
+ },
+ "phb-ctb-027": {
+  "analogy": "É como reclamar de uma cobrança na loja: primeiro você fala com o setor de reclamações da própria loja. No trânsito, esse primeiro julgamento é da JARI, ou seja, a junta que julga recursos de infrações. Ela fica junto ao órgão que aplicou a multa.",
+  "bullets": [
+   "Multa aplicada",
+   "Recurso em 1ª vez",
+   "JARI julga primeiro"
+  ],
+  "labels": [
+   "Recurso da multa",
+   "JARI julga"
+  ],
+  "scene": "balcao",
+  "speech": "Levei uma multa injusta, quem julga minha reclamação primeiro?",
+  "title": "Quem julga a reclamação da multa",
+  "trap": "A banca troca a JARI por outros conselhos que fazem regras. Quem julga o recurso da multa é a JARI."
+ },
+ "phb-ctb-028": {
+  "analogy": "Pensa num irmão mais velho atravessando a rua com o caçula: o maior segura a mão e protege. No trânsito, o veículo maior cuida do menor, e o motorizado cuida de quem não tem motor. Juntos, todos cuidam do pedestre, que é o mais frágil.",
+  "bullets": [
+   "Maior protege o menor",
+   "Motor protege sem motor",
+   "Todos protegem pedestre"
+  ],
+  "labels": [
+   "Maior cuida",
+   "Pedestre protegido"
+  ],
+  "scene": "balanca",
+  "speech": "Na rua, quem tem mais obrigação de cuidar de quem é menor?",
+  "title": "O maior cuida do menor",
+  "trap": "A banca inverte a ordem e põe o pedestre como responsável. A lei faz o contrário: o mais forte protege o mais fraco."
+ },
+ "phb-ctb-029": {
+  "analogy": "Imagina uma fila de mercado andando num sentido só: para sair pelo lado esquerdo, você encosta na esquerda da fila. Na rua de mão única é igual: para virar à esquerda, aproxime-se do bordo esquerdo, ou seja, da beirada esquerda da pista.",
+  "bullets": [
+   "Mão única",
+   "Virar à esquerda",
+   "Encostar na esquerda"
+  ],
+  "labels": [
+   "Mão única",
+   "Encosta à esquerda"
+  ],
+  "scene": "cruzamento",
+  "speech": "Numa rua de mão única, para virar à esquerda eu encosto onde?",
+  "title": "Virar à esquerda encostando na esquerda",
+  "trap": "A banca mistura com rua de mão dupla, onde você encosta no meio. Na mão única, é na beirada esquerda."
+ },
+ "phb-ctb-030": {
+  "analogy": "É como bater de leve na porta para avisar que chegou, sem ficar batendo sem parar. A buzina só pode ser em toque breve para evitar um acidente. Fora da cidade, ela também serve para avisar que você vai ultrapassar.",
+  "bullets": [
+   "Buzina em toque breve",
+   "Evitar acidente",
+   "Avisar ultrapassagem"
+  ],
+  "labels": [
+   "Toque breve",
+   "Só para avisar"
+  ],
+  "scene": "cruzamento",
+  "speech": "Posso buzinar quando eu quiser para chamar atenção no trânsito?",
+  "title": "Buzina é só um toque de aviso",
+  "trap": "A banca libera buzina longa ou para qualquer motivo. A lei só permite toque breve e com motivo certo."
+ },
+ "phb-ctb-031": {
+  "analogy": "Pensa num jogo de futebol: falta leve é um aviso, falta muito grave tira o jogador do jogo. Passar mais da metade acima do limite é o nível mais grave. A multa fica três vezes maior e o direito de dirigir é suspenso na hora.",
+  "bullets": [
+   "Mais de 50% acima",
+   "Infração gravíssima",
+   "Multa tripla e suspensão"
+  ],
+  "labels": [
+   "Mais de 50% acima",
+   "Perde o direito"
+  ],
+  "scene": "placa",
+  "speech": "Se eu passar muito do limite de velocidade, o que acontece comigo?",
+  "title": "Correr demais tira a carteira",
+  "trap": "A banca mistura com excesso menor, que só dá multa comum. Acima de 50 por cento, também suspende o direito de dirigir."
+ },
+ "phb-ctb-032": {
+  "analogy": "É como entrar no avião sem afivelar o cinto: a tripulação não deixa o voo seguir até você prender. No carro, andar sem cinto é infração grave. O veículo fica retido, ou seja, parado no local, até a pessoa colocar o cinto.",
+  "bullets": [
+   "Sem cinto: grave",
+   "Paga multa",
+   "Só sai com cinto posto"
+  ],
+  "labels": [
+   "Sem cinto",
+   "Carro fica parado"
+  ],
+  "scene": "placa",
+  "speech": "Esqueci o cinto de segurança, o carro pode seguir viagem assim?",
+  "title": "Sem cinto, o carro não sai",
+  "trap": "A banca troca com criança sem cadeirinha, que é ainda mais grave. Adulto sem cinto é grave e o carro fica retido."
+ },
+ "phb-ctb-033": {
+  "analogy": "Pensa em trabalhar como médico sem diploma: saber o assunto não basta, precisa de autorização. Dirigir sem nunca ter tirado a carteira é infração gravíssima, com multa três vezes maior. O carro só sai quando aparece um condutor habilitado.",
+  "bullets": [
+   "Nunca teve carteira",
+   "Infração gravíssima",
+   "Espera condutor habilitado"
+  ],
+  "labels": [
+   "Sem carteira",
+   "Carro fica retido"
+  ],
+  "scene": "placa",
+  "speech": "Nunca tirei carteira, posso dirigir se eu souber conduzir bem?",
+  "title": "Sem carteira, sem dirigir",
+  "trap": "A banca confunde com esquecer a carteira em casa. Aqui é nunca ter possuído a habilitação, e a multa é tripla."
+ },
+ "phb-ctb-034": {
+  "analogy": "É como a cancela fechada do trem: mesmo sem ver trem, você para. Avançar o sinal vermelho ou a placa de parada obrigatória é infração gravíssima. A única exceção é virar à direita onde uma placa permite essa virada livre.",
+  "bullets": [
+   "Vermelho: parar",
+   "Avançar é gravíssima",
+   "Vale 7 pontos"
+  ],
+  "labels": [
+   "Sinal vermelho",
+   "Parada obrigatória"
+  ],
+  "scene": "cruzamento",
+  "speech": "O sinal fechou e a rua está vazia, posso passar rapidinho?",
+  "title": "Vermelho não é sugestão",
+  "trap": "A banca tenta baixar a gravidade da infração. Furar o vermelho é gravíssima, salvo virada livre sinalizada."
+ },
+ "phb-ctb-035": {
+  "analogy": "Pensa numa conta de luz que veio com uso de outra casa: você tem um prazo para corrigir quem usou. Na multa, o dono do carro tem 30 dias após o aviso para indicar quem dirigia de verdade. Passou do prazo, a multa fica com o dono.",
+  "bullets": [
+   "Aviso da multa chegou",
+   "Indicar quem dirigia",
+   "Prazo: 30 dias"
+  ],
+  "labels": [
+   "Quem dirigia",
+   "Prazo de 30 dias"
+  ],
+  "scene": "balcao",
+  "speech": "A multa chegou no meu nome, mas quem dirigia era outra pessoa. E agora?",
+  "title": "Um mês para dizer quem dirigia",
+  "trap": "A banca usa o prazo antigo de 15 dias. Hoje o prazo para indicar o condutor é de 30 dias."
+ },
+ "phb-ctb-036": {
+  "analogy": "É como uma loja que só cobra depois de muito tempo sem te avisar: a cobrança perde a força. Se o aviso da autuação não for enviado em até 30 dias, o auto é arquivado. Ou seja, a multa é cancelada por demora do órgão.",
+  "bullets": [
+   "Autuação registrada",
+   "Aviso em até 30 dias",
+   "Atrasou: arquiva tudo"
+  ],
+  "labels": [
+   "Aviso da autuação",
+   "Até 30 dias"
+  ],
+  "scene": "livro",
+  "speech": "Se o órgão demorar para me avisar da multa, ela ainda vale?",
+  "title": "Aviso atrasado cancela a multa",
+  "trap": "A banca troca com o prazo da penalidade final, que é maior. Para o primeiro aviso, o limite é 30 dias."
+ },
+ "phb-ctb-037": {
+  "analogy": "Pensa num cartão de futebol: juntar cartões tira o jogador por alguns jogos, não expulsa do campeonato para sempre. Juntar pontos suspende o direito de dirigir por um tempo. Cassação, que é perder o documento, só vem em casos mais graves, como dirigir já suspenso.",
+  "bullets": [
+   "Pontos geram suspensão",
+   "Cassação é mais grave",
+   "Dirigir suspenso cassa"
+  ],
+  "labels": [
+   "Pontos na carteira",
+   "Não é cassação"
+  ],
+  "scene": "livro",
+  "speech": "Juntar muitos pontos na carteira já faz perder ela de vez?",
+  "title": "Ponto suspende, não cassa",
+  "trap": "A banca troca suspensão por cassação. Acúmulo de pontos suspende, não cassa direto."
+ },
+ "phb-ctb-038": {
+  "analogy": "É como alugar uma casa: o dono cuida do telhado e dos papéis, o morador cuida de como usa a casa. No trânsito, o proprietário responde pelo carro estar regular e conservado. Quem dirige responde pelo que faz ao volante, como correr ou furar o sinal.",
+  "bullets": [
+   "Dono: carro regular",
+   "Condutor: ato ao volante",
+   "Cada um com sua parte"
+  ],
+  "labels": [
+   "Dono: veículo",
+   "Condutor: direção"
+  ],
+  "scene": "balanca",
+  "speech": "Multa por pneu careca é do dono ou de quem estava dirigindo?",
+  "title": "Dono cuida do carro, motorista da direção",
+  "trap": "A banca joga tudo para o motorista. Problema do veículo e dos papéis é responsabilidade do proprietário."
+ },
+ "phb-ctb-039": {
+  "analogy": "Pensa em jogar lixo no chão da praça: além de sujar, pode machucar quem passa. Jogar objeto do carro ou abandonar algo na via é infração média. Vale 4 pontos na carteira, além da multa.",
+  "bullets": [
+   "Atirar objeto na via",
+   "Infração média",
+   "Vale 4 pontos"
+  ],
+  "labels": [
+   "Jogar na via",
+   "Infração média"
+  ],
+  "scene": "cruzamento",
+  "speech": "Joguei uma garrafa pela janela do carro, isso é infração leve?",
+  "title": "Jogar lixo pela janela custa pontos",
+  "trap": "A banca tenta dizer que é só leve ou grave demais. A lei classifica essa conduta como média."
+ },
+ "phb-ctb-040": {
+  "analogy": "É como jogar futebol sem caneleira num jogo duro: o risco é grande e o juiz para o jogo. Andar de moto sem capacete é infração gravíssima. Além da multa, suspende o direito de dirigir e o veículo fica retido até regularizar.",
+  "bullets": [
+   "Sem capacete na moto",
+   "Infração gravíssima",
+   "Suspende e retém"
+  ],
+  "labels": [
+   "Sem capacete",
+   "Perde o direito"
+  ],
+  "scene": "cruzamento",
+  "speech": "Posso andar de moto sem capacete só numa rua aqui perto?",
+  "title": "Moto sem capacete para tudo",
+  "trap": "A banca reduz para infração comum. Sem capacete, além da multa, há suspensão do direito de dirigir."
+ },
+ "phb-ctb-041": {
+  "analogy": "Pensa numa corda no meio de um corredor com gente indo e voltando: ela separa quem vai de quem vem. A linha amarela faz isso na rua, separando sentidos opostos. A linha branca separa faixas de quem vai no mesmo sentido.",
+  "bullets": [
+   "Amarela: frente a frente",
+   "Branca: mesmo sentido",
+   "Olhe a cor da linha"
+  ],
+  "labels": [
+   "Linha amarela",
+   "Sentidos opostos"
+  ],
+  "scene": "cruzamento",
+  "speech": "A linha amarela no meio da pista separa o quê exatamente?",
+  "title": "Amarelo separa quem vem de frente",
+  "trap": "A banca troca amarela por branca. Amarela é para sentidos opostos, branca para o mesmo sentido."
+ },
+ "phb-ctb-042": {
+  "analogy": "É como uma cerca com portão aberto de um lado e fechado do outro: só passa quem está do lado do portão. Na pista, quem está junto da linha tracejada pode ultrapassar. Quem está junto da linha contínua tem que ficar na sua faixa.",
+  "bullets": [
+   "Olhe a linha do seu lado",
+   "Tracejada: pode passar",
+   "Contínua: não pode"
+  ],
+  "labels": [
+   "Lado tracejado",
+   "Pode ultrapassar"
+  ],
+  "scene": "cruzamento",
+  "speech": "De um lado a linha é contínua e do outro tracejada, quem pode passar?",
+  "title": "Tracejado libera, contínuo segura",
+  "trap": "A banca libera os dois lados ou nenhum. Só pode ultrapassar quem está do lado tracejado."
+ },
+ "phb-ctb-043": {
+  "analogy": "Pensa num triângulo de aviso na estrada quando o carro quebra: ele alerta antes do problema. A placa de advertência faz igual, avisa um perigo à frente. Ela é um quadrado virado, em forma de losango, amarelo com desenho preto.",
+  "bullets": [
+   "Advertência é alerta",
+   "Forma de losango",
+   "Amarelo com preto"
+  ],
+  "labels": [
+   "Placa de alerta",
+   "Losango amarelo"
+  ],
+  "scene": "placa",
+  "speech": "Aquela placa amarela virada de lado quer dizer o quê?",
+  "title": "Losango amarelo avisa perigo",
+  "trap": "A banca troca com placa de regra, que é redonda e vermelha. Advertência é losango amarelo."
+ },
+ "phb-ctb-044": {
+  "analogy": "Pensa num acidente grave causado por quem sabia do risco de dirigir bêbado: a lei trata com muito mais rigor. Matar sem querer no trânsito, mas sob efeito de álcool, dá prisão de 5 a 8 anos. Além disso, a pessoa perde o direito de dirigir.",
+  "bullets": [
+   "Morte no trânsito",
+   "Com álcool no corpo",
+   "Prisão de 5 a 8 anos"
+  ],
+  "labels": [
+   "Álcool e morte",
+   "5 a 8 anos preso"
+  ],
+  "scene": "livro",
+  "speech": "Se alguém bebe, dirige e mata uma pessoa, qual é a pena?",
+  "title": "Beber, dirigir e matar pesa muito",
+  "trap": "A banca usa a pena menor do acidente sem álcool. Com álcool, a pena sobe para 5 a 8 anos."
+ },
+ "phb-ctb-045": {
+  "analogy": "É como entregar uma faca afiada para uma criança: o perigo já existe na entrega, mesmo sem corte. Entregar o carro a quem não pode dirigir já é crime por si só. Não precisa acontecer acidente nem lesão para a lei punir.",
+  "bullets": [
+   "Entregou a inabilitado",
+   "Crime na entrega",
+   "Não precisa acidente"
+  ],
+  "labels": [
+   "Entregar o carro",
+   "Já é crime"
+  ],
+  "scene": "livro",
+  "speech": "Emprestei meu carro para quem não tem carteira, mas nada aconteceu. E aí?",
+  "title": "Emprestar o carro já é crime",
+  "trap": "A banca exige acidente para punir. A lei pune a simples entrega, pelo perigo criado."
+ },
+ "phb-ctb-046": {
+  "analogy": "É como passar correndo de bicicleta bem no meio da saída da escola, com criança atravessando. Se você coloca os outros em perigo de verdade, deixa de ser só uma multa. Perto de escola e hospital, correr gerando perigo vira crime.",
+  "bullets": [
+   "Escola ou hospital perto",
+   "Correr gerando perigo",
+   "Crime, não só multa"
+  ],
+  "labels": [
+   "Perto da escola",
+   "Perigo real"
+  ],
+  "scene": "cruzamento",
+  "speech": "Passei rápido perto da escola, isso é só multa ou vira crime?",
+  "title": "Correndo perto da escola vira crime",
+  "trap": "A banca mistura com a multa comum por não reduzir a velocidade. Aqui, com perigo perto de escola, é crime."
+ },
+ "phb-ctb-047": {
+  "analogy": "É como apagar a pegada no barro antes de alguém ver o que aconteceu. Mexer no lugar do acidente para enganar polícia ou perito é fraude. Vale mesmo se a polícia ainda nem começou a apurar.",
+  "bullets": [
+   "Acidente com vítima",
+   "Mexeu para enganar",
+   "Crime mesmo sem inquérito"
+  ],
+  "labels": [
+   "Não mexa na cena",
+   "Acidente grave"
+  ],
+  "scene": "cruzamento",
+  "speech": "Se eu arrumar a cena antes da polícia chegar, dá problema?",
+  "title": "Mexer na cena do acidente é fraude",
+  "trap": "A banca diz que só vale depois que o inquérito começa. A lei pune mesmo antes de começar."
+ },
+ "phb-ctb-048": {
+  "analogy": "A calçada é a sala de visita do pedestre, não garagem de carro. Parar nela, na faixa ou na ciclovia atrapalha quem anda a pé. Por isso a falta é grave, com multa e retirada do carro.",
+  "bullets": [
+   "Calçada ou faixa ocupada",
+   "Falta grave com multa",
+   "Carro é removido"
+  ],
+  "labels": [
+   "Calçada livre",
+   "Multa e guincho"
+  ],
+  "scene": "cruzamento",
+  "speech": "Estacionei só um pouquinho na calçada, qual é a punição?",
+  "title": "A calçada não é garagem de ninguém",
+  "trap": "A banca troca estacionar com andar pela calçada. Estacionado é grave; andando por ela, a falta fica maior."
+ },
+ "phb-ctb-049": {
+  "analogy": "É como entrar num time do bairro: pedem idade e documento, não diploma de escola. Para a CNH, basta ter 18 anos, saber ler e escrever e ter identidade. Ensino médio completo não entra na lista.",
+  "bullets": [
+   "Ter 18 anos completos",
+   "Saber ler e escrever",
+   "Ter documento de identidade"
+  ],
+  "labels": [
+   "Ler e escrever",
+   "18 anos"
+  ],
+  "scene": "balcao",
+  "speech": "Preciso ter terminado o ensino médio para tirar a carteira?",
+  "title": "Para tirar a CNH não precisa diploma",
+  "trap": "A banca coloca o ensino médio como exigência. A lei só pede ler e escrever, sem diploma."
+ },
+ "phb-ctb-050": {
+  "analogy": "É como a loja que dá desconto maior para quem paga sem discutir a conta. Quem recebe a multa pelo sistema eletrônico e reconhece o erro, sem recorrer, paga bem menos. O desconto sobe para 40% do valor.",
+  "bullets": [
+   "Multa pelo sistema eletrônico",
+   "Reconheceu sem recorrer",
+   "Desconto de 40%"
+  ],
+  "labels": [
+   "Aceitou pelo app",
+   "40% de desconto"
+  ],
+  "scene": "cofre",
+  "speech": "Se eu aceitar a multa pelo celular, pago quanto a menos?",
+  "title": "Reconheceu a multa, ganhou desconto maior",
+  "trap": "A banca oferece os 20% do pagamento comum. Com o sistema eletrônico e sem recurso, são 40%."
+ },
+ "phb-ctb-051": {
+  "analogy": "É como atravessar a cozinha com uma panela quente: você vai devagar, olhando para os lados. No cruzamento, a lei pede esse cuidado especial. Vá em velocidade moderada, pronto para parar e deixar passar quem tem preferência.",
+  "bullets": [
+   "Chegou ao cruzamento",
+   "Velocidade moderada",
+   "Pronto para dar passagem"
+  ],
+  "labels": [
+   "Devagar aqui",
+   "Pronto p/ parar"
+  ],
+  "scene": "cruzamento",
+  "speech": "Chegando num cruzamento, posso só seguir no mesmo ritmo?",
+  "title": "Cruzamento pede pé leve no acelerador",
+  "trap": "A banca fala em acelerar para sair logo do cruzamento. O certo é reduzir e ficar pronto para parar."
+ },
+ "phb-ctb-052": {
+  "analogy": "O pisca-alerta é como o grito de socorro: só faz sentido parado ou em emergência. Na chuva, andando, o certo é a luz baixa acesa. Ligar o pisca em movimento só confunde quem vem atrás.",
+  "bullets": [
+   "Parado ou emergência",
+   "Chuva pede luz baixa",
+   "Pisca não é desculpa"
+  ],
+  "labels": [
+   "Só em emergência",
+   "Chuva: luz baixa"
+  ],
+  "scene": "cruzamento",
+  "speech": "Na chuva forte, ligo o pisca-alerta e sigo dirigindo?",
+  "title": "Pisca-alerta não é guarda-chuva",
+  "trap": "A banca manda usar pisca na chuva ou na fila dupla. Na chuva em movimento, vale a luz baixa."
+ },
+ "phb-ctb-053": {
+  "analogy": "É como fazer malabarismo com faca no meio da feira: além de perigoso, chama todo mundo para o risco. Exibir arrancada e derrapagem na rua é falta gravíssima. A multa é dez vezes maior e você perde o direito de dirigir.",
+  "bullets": [
+   "Exibiu manobra perigosa",
+   "Multa dez vezes maior",
+   "Perde o direito de dirigir"
+  ],
+  "labels": [
+   "Manobra perigosa",
+   "Multa dez vezes"
+  ],
+  "scene": "cruzamento",
+  "speech": "Fazer cavalo de pau na rua rende só uma multa simples?",
+  "title": "Exibir manobra perigosa custa caro",
+  "trap": "A banca troca o valor da multa por cinco vezes. Na exibição perigosa, a multa é de dez vezes."
+ },
+ "phb-ctb-054": {
+  "analogy": "É como pular a cerca sem ver o que tem do outro lado. Ultrapassar pela contramão em curva, ponte ou faixa é proibido porque ninguém enxerga o perigo. A falta é gravíssima, com multa cinco vezes maior.",
+  "bullets": [
+   "Ultrapassou na contramão",
+   "Local sem visão segura",
+   "Multa cinco vezes maior"
+  ],
+  "labels": [
+   "Contramão proibida",
+   "Multa cinco vezes"
+  ],
+  "scene": "cruzamento",
+  "speech": "Posso ultrapassar na curva se eu achar que dá tempo?",
+  "title": "Ultrapassar na curva é aposta perigosa",
+  "trap": "A banca mistura com a falta de dez vezes de outro artigo. Nesta ultrapassagem, a multa é cinco vezes."
+ },
+ "phb-ctb-055": {
+  "analogy": "É como andar de bicicleta numa rua cheia: quanto mais gente, mais devagar você vai. Não reduzir perto de passeata ou na chuva já é falta grave. Perto de escola e hospital, o cuidado é maior e a falta vira gravíssima.",
+  "bullets": [
+   "Passeata ou chuva: grave",
+   "Escola ou hospital perto",
+   "Vira gravíssima"
+  ],
+  "labels": [
+   "Velocidade menor",
+   "Escola pede mais"
+  ],
+  "scene": "cruzamento",
+  "speech": "Não reduzi perto da passeata e da escola, é a mesma falta?",
+  "title": "Perto da escola, o pé tem que aliviar",
+  "trap": "A banca trata tudo como a mesma falta. Perto de escola e hospital, a punição sobe um nível."
+ },
+ "phb-ctb-056": {
+  "analogy": "É como abrir a porta correndo para quem carrega uma criança doente. Ambulância, bombeiro e viatura em urgência precisam passar na hora. Quem não dá passagem comete falta gravíssima.",
+  "bullets": [
+   "Sirene em urgência",
+   "Não deu passagem",
+   "Falta gravíssima"
+  ],
+  "labels": [
+   "Abra caminho",
+   "Dê passagem já"
+  ],
+  "scene": "cruzamento",
+  "speech": "A ambulância vem atrás com sirene, posso seguir na frente?",
+  "title": "Ambulância pede caminho livre",
+  "trap": "A banca rebaixa a falta para grave. Bloquear veículo de emergência em urgência é gravíssima."
+ },
+ "phb-ctb-057": {
+  "analogy": "É como andar de moto dentro do corredor da escola: o lugar não foi feito para isso. Circular de carro pela calçada ou ciclovia coloca quem anda a pé em risco. A falta é gravíssima, com multa três vezes maior.",
+  "bullets": [
+   "Andou pela calçada",
+   "Falta gravíssima",
+   "Multa três vezes maior"
+  ],
+  "labels": [
+   "Passeio é a pé",
+   "Multa três vezes"
+  ],
+  "scene": "cruzamento",
+  "speech": "Passei de carro pela calçada só para cortar caminho, e aí?",
+  "title": "Calçada não é pista de carro",
+  "trap": "A banca confunde com estacionar na calçada, que é grave. Andar por ela é gravíssima, três vezes."
+ },
+ "phb-ctb-058": {
+  "analogy": "É como ignorar o juiz no meio do jogo: a partida para e a punição vem. Desobedecer a ordem do agente de trânsito é falta grave. A multa acompanha, mesmo sem outro erro ao volante.",
+  "bullets": [
+   "Agente deu uma ordem",
+   "Você desobedeceu",
+   "Falta grave com multa"
+  ],
+  "labels": [
+   "Ordem do agente",
+   "Obedeça na hora"
+  ],
+  "scene": "placa",
+  "speech": "O agente mandou parar e eu segui, isso pesa quanto?",
+  "title": "Ignorar o agente sai caro",
+  "trap": "A banca trata a desobediência como falta leve. A lei coloca essa conduta como grave."
+ },
+ "phb-ctb-059": {
+  "analogy": "É como tentar entrar no ônibus sem passagem: a viagem nem começa. Carro sem registro ou sem licenciamento não pode circular. A falta é gravíssima, com multa e retirada do veículo.",
+  "bullets": [
+   "Sem registro ou licença",
+   "Falta gravíssima",
+   "Carro vai para o pátio"
+  ],
+  "labels": [
+   "Documento em dia",
+   "Sem papel, guincho"
+  ],
+  "scene": "balcao",
+  "speech": "Meu carro está sem licenciamento, posso rodar assim mesmo?",
+  "title": "Carro sem papel não sai do lugar",
+  "trap": "A banca oferece só a multa, sem retirada do carro. Sem licenciamento, o veículo também é removido."
+ },
+ "phb-ctb-060": {
+  "analogy": "É como tirar a cadeira da porta antes de o fiscal levar a cadeira embora. Se você chega, corrige o erro e tira o carro antes da retirada, não há guincho nem cobrança dele. Mas a multa pela falta já feita continua valendo.",
+  "bullets": [
+   "Corrigiu antes do guincho",
+   "Sem cobrança de retirada",
+   "Multa segue valendo"
+  ],
+  "labels": [
+   "Tirou na hora",
+   "Multa continua"
+  ],
+  "scene": "cruzamento",
+  "speech": "Cheguei e vou tirar o carro agora, ainda pagam o guincho?",
+  "title": "Chegou antes do guincho, escapou dele",
+  "trap": "A banca diz que corrigir apaga tudo. O guincho cai, mas a multa pela falta permanece."
+ },
+ "phb-ctb-061": {
+  "analogy": "É como cuidar da turma toda na excursão: pedem alguém mais velho e experiente. Para ônibus, carreta, escolar ou emergência, a idade mínima sobe. Só com 21 anos você pode tirar essas categorias.",
+  "bullets": [
+   "Ônibus ou carreta grande",
+   "Idade mínima maior",
+   "Só a partir dos 21 anos"
+  ],
+  "labels": [
+   "Ônibus e carreta",
+   "Só aos 21 anos"
+  ],
+  "scene": "balcao",
+  "speech": "Com 18 anos já posso dirigir ônibus de passageiros?",
+  "title": "Ônibus e caminhão grande pedem 21 anos",
+  "trap": "A banca mantém os 18 anos da carteira comum. Para as categorias grandes, são 21 anos."
+ },
+ "phb-ctb-062": {
+  "analogy": "É como subir de série na escola: precisa concluir uma etapa antes da próxima. Para dirigir caminhão pesado, você deve ter um ano de categoria B. É o tempo de ganhar prática antes do veículo maior.",
+  "bullets": [
+   "Um ano de categoria B",
+   "Prática antes do pesado",
+   "Depois vem a categoria C"
+  ],
+  "labels": [
+   "Um ano de B",
+   "Depois, o caminhão"
+  ],
+  "scene": "balcao",
+  "speech": "Tirei a categoria B ontem, já posso passar para caminhão?",
+  "title": "Caminhão pede um ano de estrada",
+  "trap": "A banca estica o prazo para dois anos. Para a categoria C, basta um ano de B."
+ },
+ "phb-ctb-063": {
+  "analogy": "É como abrir uma lojinha sem permissão da prefeitura: a fiscalização fecha a porta. Cobrar para levar pessoas ou bens sem licença é falta gravíssima. Além da multa, o carro é retirado de circulação.",
+  "bullets": [
+   "Cobrou sem ter licença",
+   "Falta gravíssima",
+   "Carro é removido"
+  ],
+  "labels": [
+   "Corrida irregular",
+   "Carro removido"
+  ],
+  "scene": "cofre",
+  "speech": "Posso cobrar corrida com meu carro sem licença para isso?",
+  "title": "Carregar gente sem licença dá guincho",
+  "trap": "A banca trata o transporte clandestino como falta comum. Ele é gravíssimo e o carro é removido."
+ },
+ "phb-ctb-064": {
+  "analogy": "É como ver alguém cair na rua e virar as costas: a omissão pesa tanto quanto a queda. Depois de acidente com vítima, você deve socorrer, sinalizar e ficar no local. Fugir dessa obrigação é falta gravíssima, com multa cinco vezes maior.",
+  "bullets": [
+   "Acidente com vítima",
+   "Deixou de socorrer",
+   "Multa cinco vezes maior"
+  ],
+  "labels": [
+   "Socorra a vítima",
+   "Ficar é obrigação"
+  ],
+  "scene": "cruzamento",
+  "speech": "Depois da batida com ferido, posso ir embora sem ajudar?",
+  "title": "Bateu e fugiu sem ajudar, punição pesada",
+  "trap": "A banca reduz a punição a uma multa simples. Há também suspensão e recolhimento da carteira."
+ },
+ "phb-ctb-065": {
+  "analogy": "É como o apito antes do fim da aula: é o aviso para se preparar, não para correr. No amarelo, você deve parar o carro. Só siga se já estiver tão perto que parar seria perigoso.",
+  "bullets": [
+   "Luz amarela acendeu",
+   "Pare o veículo",
+   "Siga só sem segurança p/ parar"
+  ],
+  "labels": [
+   "Amarelo: atenção",
+   "Pare com segurança"
+  ],
+  "scene": "cruzamento",
+  "speech": "O sinal ficou amarelo bem na minha frente, acelero ou paro?",
+  "title": "Amarelo é aviso, não convite para acelerar",
+  "trap": "A banca diz que amarelo é para acelerar e passar. O certo é parar, salvo sem segurança para frear."
+ },
+ "phb-ctb-066": {
+  "analogy": "É como desenhar a curva com a mão no ar para o amigo entender. Com o braço para fora e o antebraço dobrado para cima, o sinal é virar à direita. O braço reto, sem dobrar, indicaria a esquerda.",
+  "bullets": [
+   "Braço para fora do carro",
+   "Antebraço dobrado p/ cima",
+   "Sinal de virar à direita"
+  ],
+  "labels": [
+   "Braço p/ cima",
+   "Virar à direita"
+  ],
+  "scene": "cruzamento",
+  "speech": "Dobrei o braço para cima na janela, o que eu sinalizei?",
+  "title": "Braço dobrado para cima vira à direita",
+  "trap": "A banca troca direita com esquerda nesse gesto. Dobrado para cima, o sinal é direita."
+ },
+ "phb-ctb-067": {
+  "analogy": "É como perder o desconto por ter feito a maior bagunça da turma. Quem fere alguém dirigindo com álcool, em racha ou muito acima do limite perde os benefícios de acordo simples. O caso segue com inquérito e processo comum.",
+  "bullets": [
+   "Álcool, racha ou excesso",
+   "Sem benefício de acordo",
+   "Caso segue para inquérito"
+  ],
+  "labels": [
+   "Sem acordo simples",
+   "Álcool e racha"
+  ],
+  "scene": "livro",
+  "speech": "Machuquei alguém dirigindo, posso fazer acordo simples?",
+  "title": "Álcool, racha e excesso tiram o benefício",
+  "trap": "A banca troca 50 km/h a mais por 50% a mais. A lei fala em 50 km/h acima do limite."
+ },
+ "phb-ctb-068": {
+  "analogy": "É como entrar em campo expulso no jogo seguinte: o castigo recomeça do zero. Violar a suspensão imposta pela lei é crime, com prisão de seis meses a um ano e multa. E você recebe um novo prazo de suspensão igual ao anterior.",
+  "bullets": [
+   "Dirigiu mesmo suspenso",
+   "Crime com prisão e multa",
+   "Novo prazo igual ao antigo"
+  ],
+  "labels": [
+   "Suspensão violada",
+   "Novo prazo igual"
+  ],
+  "scene": "livro",
+  "speech": "Minha carteira está suspensa, posso dirigir só um pouquinho?",
+  "title": "Dirigir suspenso dobra o castigo",
+  "trap": "A banca fala só em multa nova. Há prisão, multa e um novo prazo igual de suspensão."
+ },
+ "phb-ctb-069": {
+  "analogy": "É como o síndico que cuida das regras do próprio condomínio. Nas ruas da cidade, quem fiscaliza é o órgão de trânsito do município. A guarda municipal designada também pode atuar nessa fiscalização.",
+  "bullets": [
+   "Ruas da própria cidade",
+   "Órgão do município fiscaliza",
+   "Guarda designada atua"
+  ],
+  "labels": [
+   "Fiscal da cidade",
+   "Guarda pode atuar"
+  ],
+  "scene": "mapa",
+  "speech": "Quem pode fiscalizar o trânsito aqui nas ruas da cidade?",
+  "title": "Na cidade, quem fiscaliza é o município",
+  "trap": "A banca entrega a fiscalização da cidade ao estado. Nas vias municipais, a competência é do município."
+ },
+ "phb-ctb-070": {
+  "analogy": "É como o fiscal da prova: não precisa ser o diretor, basta estar designado para a função. Quem lavra a multa pode ser servidor civil, concursado ou contratado. Policial militar também pode, se for designado pela autoridade de trânsito.",
+  "bullets": [
+   "Servidor civil pode atuar",
+   "PM designado também pode",
+   "Designação é obrigatória"
+  ],
+  "labels": [
+   "Servidor civil",
+   "PM designado"
+  ],
+  "scene": "balcao",
+  "speech": "Só policial militar pode aplicar multa de trânsito?",
+  "title": "Quem aplica a multa tem nome na lei",
+  "trap": "A banca limita a multa ao policial militar. Servidor civil designado também pode lavrar o auto."
+ },
+ "phb-ctb-071": {
+  "title": "Vaga com horário é como senha do banco",
+  "speech": "Se a placa marca o horário, posso parar fora dele rapidinho?",
+  "scene": "placa",
+  "labels": [
+   "Placa manda",
+   "É grave"
+  ],
+  "analogy": "Pensa na senha do banco: fora da sua vez, você não entra. Na vaga regulamentada é igual: sem cartão ou fora do horário, você desobedeceu a placa. Por isso a multa é grave e o carro é removido.",
+  "bullets": [
+   "Fora da regra da placa",
+   "Infração grave",
+   "Multa e remoção"
+  ],
+  "trap": "A banca quer que você marque leve, como era antigamente. Hoje essa parada fora da regra virou grave com remoção."
+ },
+ "phb-ctb-072": {
+  "title": "Não tape a porta da garagem do vizinho",
+  "speech": "Posso parar bem na frente da garagem se for só um minuto?",
+  "scene": "cruzamento",
+  "labels": [
+   "Garagem livre",
+   "É média"
+  ],
+  "analogy": "É como deixar a bicicleta na porta da sala: quem precisa sair fica preso. Parar onde o meio-fio é rebaixado bloqueia a entrada e a saída de carros. Por isso é infração média, com multa e remoção.",
+  "bullets": [
+   "Guia rebaixada",
+   "Bloqueia a garagem",
+   "Média e remoção"
+  ],
+  "trap": "A banca tenta dizer que sem placa no portão pode parar. Não pode: a guia rebaixada já mostra que ali é passagem."
+ },
+ "phb-ctb-073": {
+  "title": "Carro da prefeitura tem crachá de oficial",
+  "speech": "Viatura da prefeitura é carro comum ou tem nome próprio?",
+  "scene": "mapa",
+  "labels": [
+   "Da prefeitura",
+   "Oficial"
+  ],
+  "analogy": "Pensa num funcionário com crachá da prefeitura: ele não é visitante comum. O carro da prefeitura também tem crachá próprio na lei. Quanto à categoria, ou seja, ao tipo de dono, ele é oficial.",
+  "bullets": [
+   "Dono é o poder público",
+   "Categoria oficial",
+   "Não é particular"
+  ],
+  "trap": "A banca mistura com carro de aluguel ou particular. Se o dono é a prefeitura, a categoria é oficial."
+ },
+ "phb-ctb-074": {
+  "title": "Exame do motorista tem data no calendário",
+  "speech": "Quem dirige caminhão precisa repetir o exame de drogas quando?",
+  "scene": "livro",
+  "labels": [
+   "Categorias C D E",
+   "30 meses"
+  ],
+  "analogy": "É como renovar a receita de um remédio: tem prazo certo para voltar. Quem tem carteira C, D ou E e menos de 70 anos repete o exame toxicológico, ou seja, o exame que procura drogas. O prazo é de 2 anos e 6 meses.",
+  "bullets": [
+   "Carteiras C D e E",
+   "Menos de 70 anos",
+   "A cada 30 meses"
+  ],
+  "trap": "A banca troca o prazo por 1 ano ou 5 anos. Guarde o número certo: 2 anos e 6 meses."
+ },
+ "phb-ctb-075": {
+  "title": "Volante também precisa de pausa para água",
+  "speech": "Motorista de ônibus pode dirigir a noite toda sem parar?",
+  "scene": "cruzamento",
+  "labels": [
+   "Parar e descansar",
+   "5h30 no máximo"
+  ],
+  "analogy": "Pensa num jogador sem pausa: o cansaço derruba o rendimento. Na estrada é igual, o sono vira perigo. Por isso o motorista profissional não pode passar de 5 horas e meia dirigindo sem parar.",
+  "bullets": [
+   "Motorista profissional",
+   "Sem parar no volante",
+   "Máximo 5h30"
+  ],
+  "trap": "A banca troca por 4 horas ou 6 horas redondas. O limite certo é 5 horas e meia seguidas."
+ },
+ "phb-ctb-076": {
+  "title": "Um tropeço leve não manda voltar à escola",
+  "speech": "Levei uma multa leve, vou ter que fazer curso de reciclagem?",
+  "scene": "livro",
+  "labels": [
+   "Uma leve só",
+   "Sem reciclagem"
+  ],
+  "analogy": "É como errar uma questão na prova: você não refaz o ano inteiro por isso. O curso de reciclagem, ou seja, voltar a estudar para dirigir, é para casos sérios. Uma única infração leve sozinha não gera esse curso.",
+  "bullets": [
+   "Curso é para caso sério",
+   "Suspenso ou contumaz",
+   "Uma leve não basta"
+  ],
+  "trap": "A questão pede a exceção. A banca lista casos graves verdadeiros e esconde a leve isolada como resposta."
+ },
+ "phb-ctb-077": {
+  "title": "Recurso tem última porta para fechar",
+  "speech": "Quando a discussão da multa acaba de vez no órgão?",
+  "scene": "balcao",
+  "labels": [
+   "Segunda instância",
+   "Prazo perdido"
+  ],
+  "analogy": "Pensa num jogo com árbitro e revisão: depois da revisão final, o apito encerra. Na multa é igual: o caso fecha quando o órgão de segunda instância julga o recurso. Também fecha se você perde o prazo para recorrer.",
+  "bullets": [
+   "Julgou o recurso",
+   "Ou perdeu o prazo",
+   "Caso encerrado"
+  ],
+  "trap": "A banca troca o fim por uma decisão inicial qualquer. O encerramento vem do julgamento final ou do prazo perdido."
+ },
+ "phb-ctb-078": {
+  "title": "Quem quebrou paga só o tamanho do estrago",
+  "speech": "A multa que ajuda a vítima pode passar do prejuízo dela?",
+  "scene": "balanca",
+  "labels": [
+   "Para a vítima",
+   "Teto é o prejuízo"
+  ],
+  "analogy": "Pensa numa vidraça quebrada: você paga o vidro que quebrou, não a casa inteira. A multa reparatória, ou seja, o valor para reparar o dano da vítima, segue essa medida. Ela nunca passa do prejuízo mostrado no processo.",
+  "bullets": [
+   "Vai para a vítima",
+   "Mede pelo prejuízo",
+   "Não passa do dano"
+  ],
+  "trap": "A banca tenta mandar esse dinheiro para o governo. Ele vai para a vítima e tem teto no prejuízo provado."
+ },
+ "phb-ctb-079": {
+  "title": "Multa boa é como receita bem anotada",
+  "speech": "O que precisa estar escrito no papel da multa para valer?",
+  "scene": "balcao",
+  "labels": [
+   "Placa e local",
+   "Data e hora"
+  ],
+  "analogy": "É como anotar um pedido no balcão: sem nome, item e hora, ninguém entende depois. O auto de infração, ou seja, o papel da multa, precisa dizer qual foi a infração, onde e quando. Também precisa da placa do carro e de quem autuou.",
+  "bullets": [
+   "Qual foi a infração",
+   "Local data e hora",
+   "Placa e agente"
+  ],
+  "trap": "A banca diz que sua assinatura é obrigatória para a multa valer. Não é: o papel vale sem ela."
+ },
+ "phb-ctb-080": {
+  "title": "Carro liberado, documento fica de garantia",
+  "speech": "Se o carro pode andar, ele sai mesmo com a falha?",
+  "scene": "balcao",
+  "labels": [
+   "Pode circular",
+   "Até 30 dias"
+  ],
+  "analogy": "Pensa em deixar o caderno com a professora até trazer a tarefa pronta. Se o carro está seguro para andar, ele é liberado para motorista habilitado. O documento de licenciamento fica recolhido e você tem até 30 dias para arrumar.",
+  "bullets": [
+   "Carro seguro anda",
+   "Documento recolhido",
+   "Arrumar em 30 dias"
+  ],
+  "trap": "A banca troca o prazo por 15 ou 60 dias e o documento por outro. Fica o licenciamento, por até 30 dias."
+ },
+ "phb-const-010": {
+  "title": "Três times jogando no mesmo campo",
+  "speech": "Quem manda no país, é um poder só ou são três?",
+  "scene": "livro",
+  "labels": [
+   "Três poderes",
+   "Cada um no seu"
+  ],
+  "analogy": "Pensa num time com goleiro, defesa e ataque: cada um tem função, mas jogam juntos. No país é igual: Legislativo faz leis, Executivo governa e Judiciário julga. São três poderes separados e em harmonia.",
+  "bullets": [
+   "Legislativo faz leis",
+   "Executivo governa",
+   "Judiciário julga"
+  ],
+  "trap": "A banca coloca Ministério Público como poder. Ele é importante, mas os poderes são só esses três."
+ },
+ "phb-const-011": {
+  "title": "Regras para conversar com outros países",
+  "speech": "Com outros países, o Brasil pode intervir quando quiser?",
+  "scene": "mapa",
+  "labels": [
+   "Não intervir",
+   "Buscar a paz"
+  ],
+  "analogy": "É como vizinhos de rua: cada um cuida da própria casa e resolve briga na conversa. Nas relações com outros países, o Brasil segue essa ideia de não intervir e buscar a paz. Pluralismo político, ou seja, aceitar ideias diferentes, é regra de dentro do país.",
+  "bullets": [
+   "Respeitar os povos",
+   "Não intervir",
+   "Solução pacífica"
+  ],
+  "trap": "A banca mistura regra interna com regra externa. Pluralismo político está nos fundamentos, não nas relações internacionais."
+ },
+ "phb-const-012": {
+  "title": "Pode falar, mas assine embaixo",
+  "speech": "Posso criticar tudo escondido, sem mostrar quem sou?",
+  "scene": "placa",
+  "labels": [
+   "Falar é livre",
+   "Sem anonimato"
+  ],
+  "analogy": "Pensa num bilhete no mural da escola: pode opinar, mas sem nome vira bagunça. A Constituição libera a manifestação do pensamento, ou seja, dizer o que pensa. Só que ela veda o anonimato, ou seja, proíbe esconder quem falou.",
+  "bullets": [
+   "Pensamento livre",
+   "Assuma o que diz",
+   "Anonimato proibido"
+  ],
+  "trap": "A banca troca anonimato por censura prévia. A proibição aqui é esconder a autoria, não falar."
+ },
+ "phb-const-013": {
+  "title": "Clube só fecha por ordem do juiz",
+  "speech": "O prefeito pode fechar uma associação de uma hora para outra?",
+  "scene": "livro",
+  "labels": [
+   "Só com juiz",
+   "Fim do processo"
+  ],
+  "analogy": "É como fechar a quadra do bairro: não basta um vizinho querer, precisa decisão de quem julga. Associação só é suspensa ou dissolvida, ou seja, encerrada à força, por decisão judicial. Para dissolver, ainda precisa o fim de todo o processo.",
+  "bullets": [
+   "Suspender pede juiz",
+   "Dissolver pede juiz",
+   "Fim do processo"
+  ],
+  "trap": "A banca troca juiz por autoridade administrativa. Quem pode fechar associação à força é só o Judiciário."
+ },
+ "phb-const-014": {
+  "title": "Em emergência, usa e depois acerta",
+  "speech": "Num perigo urgente, podem usar meu carro sem pagar nada?",
+  "scene": "cofre",
+  "labels": [
+   "Perigo público",
+   "Paga se danificar"
+  ],
+  "analogy": "Pensa num incêndio na rua: usam sua mangueira para apagar o fogo sem esperar. No perigo público iminente, ou seja, urgente e prestes a acontecer, a autoridade pode usar seu bem. Se houver dano, você recebe indenização depois.",
+  "bullets": [
+   "Perigo urgente",
+   "Uso permitido",
+   "Paga se houver dano"
+  ],
+  "trap": "A banca diz que o pagamento vem antes do uso. Na emergência, usa primeiro e indeniza depois, se danificar."
+ },
+ "phb-const-015": {
+  "title": "Brasileiro de nascença não é entregue",
+  "speech": "Brasileiro pode ser mandado para ser julgado em outro país?",
+  "scene": "mapa",
+  "labels": [
+   "Nato nunca",
+   "Naturalizado sim"
+  ],
+  "analogy": "Pensa em dois moradores: quem nasceu na casa nunca é expulso dela. Brasileiro nato, ou seja, nascido brasileiro, nunca é extraditado, ou seja, entregue a outro país. Já o naturalizado pode, em crime comum antes de virar brasileiro ou em tráfico de drogas.",
+  "bullets": [
+   "Nato nunca sai",
+   "Naturalizado tem exceção",
+   "Tráfico ou crime antigo"
+  ],
+  "trap": "A banca troca nato por naturalizado. A entrega só cabe para naturalizado, nos dois casos da lei."
+ },
+ "phb-const-016": {
+  "title": "Júri julga quem quis tirar uma vida",
+  "speech": "Acidente de trânsito sem intenção vai para o tribunal do júri?",
+  "scene": "balanca",
+  "labels": [
+   "Contra a vida",
+   "Com intenção"
+  ],
+  "analogy": "É como separar briga de propósito de esbarrão sem querer. O júri julga crimes dolosos contra a vida, ou seja, quando a pessoa quis matar ou assumiu esse risco. Crime culposo de trânsito, sem intenção de matar, fica fora do júri.",
+  "bullets": [
+   "Júri julga a vida",
+   "Só com intenção",
+   "Trânsito culposo fora"
+  ],
+  "trap": "A banca joga todo crime grave no júri. O júri é só para crime doloso contra a vida."
+ },
+ "phb-const-017": {
+  "title": "Prova roubada não entra no jogo",
+  "speech": "Se a prova foi conseguida de forma errada, o juiz pode usar?",
+  "scene": "balanca",
+  "labels": [
+   "Prova ilícita",
+   "Fora do processo"
+  ],
+  "analogy": "Pensa num gol feito com a mão: mesmo comemorado, o árbitro anula. Prova obtida por meio ilícito, ou seja, de forma ilegal, também não vale. Ela é inadmissível, ou seja, não pode entrar no processo.",
+  "bullets": [
+   "Meio ilegal",
+   "Prova não vale",
+   "Fora do processo"
+  ],
+  "trap": "A banca tenta salvar a prova se ela for verdadeira. Verdade obtida ilegalmente continua fora."
+ },
+ "phb-const-018": {
+  "title": "Chave reserva quando as outras não abrem",
+  "speech": "Quando uso mandado de segurança em vez de outros remédios?",
+  "scene": "balcao",
+  "labels": [
+   "Direito claro",
+   "Sem HC ou HD"
+  ],
+  "analogy": "Pensa numa caixa de ferramentas: cada chave serve para uma fechadura. O mandado de segurança protege direito líquido e certo, ou seja, direito claro e já provado. Ele entra quando habeas corpus e habeas data não resolvem o caso.",
+  "bullets": [
+   "Direito claro e certo",
+   "Contra abuso público",
+   "Sem HC nem HD"
+  ],
+  "trap": "A banca troca a autoridade pública por qualquer pessoa. O alvo é ilegalidade ou abuso de autoridade pública."
+ },
+ "phb-const-019": {
+  "title": "Pedir e provar sem abrir a carteira",
+  "speech": "Preciso pagar taxa para pedir certidão na repartição?",
+  "scene": "balcao",
+  "labels": [
+   "Sem taxa",
+   "Pedir e certificar"
+  ],
+  "analogy": "É como pedir a segunda via da lista de presença na secretaria sem pagar pedágio. Você pode peticionar, ou seja, pedir por escrito aos poderes públicos, de graça. Também pode obter certidões para defender seus direitos, sem taxa.",
+  "bullets": [
+   "Pedir por escrito",
+   "Certidão gratuita",
+   "Defender direitos"
+  ],
+  "trap": "A banca coloca taxa ou limita a um só pedido. São dois direitos gratuitos: petição e certidão."
+ },
+ "phb-const-020": {
+  "title": "Cargos com carimbo só de nascido aqui",
+  "speech": "Naturalizado pode ser prefeito ou governador do estado?",
+  "scene": "mapa",
+  "labels": [
+   "Só nato manda",
+   "Prefeito pode"
+  ],
+  "analogy": "Pensa em chaves da casa: algumas ficam só com quem nasceu nela, outras circulam. Presidente, ministro do Supremo e diplomata exigem brasileiro nato. Governador e prefeito não estão nessa lista, então naturalizado pode ocupar.",
+  "bullets": [
+   "Presidente exige nato",
+   "Diplomata exige nato",
+   "Prefeito não exige"
+  ],
+  "trap": "A banca alarga a lista de cargos só de nato. Governador e prefeito ficam fora dela."
+ },
+ "phb-const-021": {
+  "title": "Outro passaporte não apaga o brasileiro",
+  "speech": "Se eu virar cidadão de outro país, perco o Brasil na hora?",
+  "scene": "mapa",
+  "labels": [
+   "Não perde sozinho",
+   "Só se pedir"
+  ],
+  "analogy": "É como ter duas casas: morar na outra não vende a primeira sozinha. Desde a emenda de 2023, pegar outra nacionalidade não tira a brasileira automaticamente. Só perde quem pede expressamente ou quem fraudou a naturalização.",
+  "bullets": [
+   "Outra nacionalidade ok",
+   "Perda só a pedido",
+   "Fraude também tira"
+  ],
+  "trap": "A banca usa a regra antiga da perda automática. A emenda de 2023 acabou com essa perda automática."
+ },
+ "phb-const-022": {
+  "title": "Votar é escolha para três grupos",
+  "speech": "Quem pode decidir se vai votar ou fica em casa?",
+  "scene": "fila",
+  "labels": [
+   "Voto facultativo",
+   "16 a 18 anos"
+  ],
+  "analogy": "Pensa numa fila em que alguns são obrigados e outros são convidados. Voto facultativo, ou seja, votar se quiser, vale para analfabetos e maiores de 70 anos. Também vale para quem tem mais de 16 e menos de 18 anos.",
+  "bullets": [
+   "Analfabeto escolhe",
+   "Maior de 70 escolhe",
+   "16 a 18 escolhe"
+  ],
+  "trap": "A banca coloca estrangeiro nessa lista. Estrangeiro nem pode se alistar, então não é voto facultativo."
+ },
+ "phb-const-023": {
+  "title": "Escada de idade para cada cargo",
+  "speech": "Com 18 anos já posso tentar ser presidente?",
+  "scene": "fila",
+  "labels": [
+   "35 presidente",
+   "18 vereador"
+  ],
+  "analogy": "Pensa numa escada: quanto maior o cargo, mais degraus de idade. Presidente e senador pedem 35 anos, governador pede 30. Deputado e prefeito pedem 21, e vereador pede só 18.",
+  "bullets": [
+   "35 presidente senador",
+   "30 governador",
+   "21 deputado 18 vereador"
+  ],
+  "trap": "A banca embaralha a escada e troca os degraus. Guarde a ordem: 35, 30, 21 e 18."
+ },
+ "phb-const-024": {
+  "title": "Governo não monta igreja nem escolhe fé",
+  "speech": "A prefeitura pode criar uma igreja oficial da cidade?",
+  "scene": "mapa",
+  "labels": [
+   "Sem igreja oficial",
+   "Fé no documento"
+  ],
+  "analogy": "É como o síndico do prédio: ele cuida das áreas comuns, não escolhe a religião dos moradores. União, estados e municípios não podem criar cultos nem igrejas oficiais. Também não podem recusar fé, ou seja, duvidar sem motivo, de documento público.",
+  "bullets": [
+   "Estado sem religião",
+   "Não cria igreja",
+   "Aceita documento público"
+  ],
+  "trap": "A banca confunde autonomia com hierarquia entre entes. Todos são autônomos e nenhum cria religião oficial."
+ },
+ "phb-const-025": {
+  "analogy": "Pensa na sua casa: quem decide a cor da sala é quem mora nela, não o vizinho de longe. Na cidade é igual: o município cuida do que é da vida local, como o ônibus, e completa as regras do país no que couber.",
+  "bullets": [
+   "Município cuida do local",
+   "Completa a regra maior",
+   "Ônibus é serviço local"
+  ],
+  "labels": [
+   "Interesse local",
+   "Ônibus da cidade"
+  ],
+  "scene": "mapa",
+  "speech": "Quem decide sobre o ônibus da minha cidade?",
+  "title": "O prefeito cuida da sua rua",
+  "trap": "A banca joga para a prefeitura assuntos do país inteiro, como moeda e correio. Esses são só da União."
+ },
+ "phb-const-026": {
+  "analogy": "É como entrar num time: precisa cumprir o que a regra pede para jogar. Nos cargos públicos, brasileiro que cumpre os requisitos pode entrar. Estrangeiro também pode, do jeito que a lei permitir.",
+  "bullets": [
+   "Brasileiro com requisitos",
+   "Estrangeiro na forma da lei",
+   "Tudo conforme a lei"
+  ],
+  "labels": [
+   "Brasileiros",
+   "Estrangeiros"
+  ],
+  "scene": "balcao",
+  "speech": "Só brasileiro pode trabalhar para o governo?",
+  "title": "A porta do serviço público",
+  "trap": "A banca diz que estrangeiro nunca pode. A Constituição abre a porta, mas só do jeito que a lei definir."
+ },
+ "phb-const-027": {
+  "analogy": "Imagina o tesoureiro da festa da escola pegando o dinheiro da turma. Ele sai do cargo, devolve cada real e fica com os bens travados para pagar. Ainda fica um tempo sem votar nem ser votado, e pode responder na Justiça criminal.",
+  "bullets": [
+   "Perde o cargo",
+   "Bens ficam travados",
+   "Devolve ao cofre público"
+  ],
+  "labels": [
+   "Devolve o dinheiro",
+   "Perde o cargo"
+  ],
+  "scene": "cofre",
+  "speech": "E quem usa o dinheiro público para si, o que perde?",
+  "title": "Quem rouba o cofre da escola",
+  "trap": "A banca troca suspensão por cassação dos direitos políticos. Suspender é pausar por um tempo; cassar seria apagar de vez."
+ },
+ "phb-const-028": {
+  "analogy": "Quem trabalha numa loja pode se juntar ao sindicato e parar para pedir melhoria. O servidor civil tem esse mesmo direito. A diferença é que a greve dele segue os limites de uma lei feita só para isso.",
+  "bullets": [
+   "Civil pode sindicalizar",
+   "Greve é garantida",
+   "Limites em lei própria"
+  ],
+  "labels": [
+   "Pode sindicalizar",
+   "Greve com regras"
+  ],
+  "scene": "fila",
+  "speech": "Servidor pode fazer greve igual a quem trabalha em loja?",
+  "title": "O time pode parar para reclamar",
+  "trap": "A banca mistura servidor civil com militar. Militar não pode sindicalizar nem fazer greve; o civil pode."
+ },
+ "phb-const-029": {
+  "analogy": "Num ônibus, alguns assentos são reservados para quem mais precisa. No concurso é parecido: a lei guarda uma parte das vagas para pessoas com deficiência. Essa mesma lei diz como essas pessoas entram, sem pular a prova.",
+  "bullets": [
+   "Lei reserva vagas",
+   "Lei define a entrada",
+   "Concurso continua valendo"
+  ],
+  "labels": [
+   "Vagas reservadas",
+   "Critérios na lei"
+  ],
+  "scene": "fila",
+  "speech": "Como funciona a vaga para pessoa com deficiência?",
+  "title": "Vagas reservadas na fila do concurso",
+  "trap": "A banca sugere que a reserva dispensa o concurso. Não dispensa: só garante vagas e define os critérios de entrada."
+ },
+ "phb-const-030": {
+  "analogy": "É como ter um emprego de manhã e outro à noite: se os horários não batem, dá para ficar nos dois. Com o vereador servidor é assim: havendo compatibilidade, ele mantém o cargo e recebe dos dois. Sem compatibilidade, ele se afasta e escolhe um salário.",
+  "bullets": [
+   "Horário livre: fica nos dois",
+   "Recebe dos dois lados",
+   "Sem horário: escolhe um"
+  ],
+  "labels": [
+   "Horário compatível",
+   "Recebe dos dois"
+  ],
+  "scene": "balcao",
+  "speech": "Vereador pode continuar no cargo público dele?",
+  "title": "Dois empregos sem bater o horário",
+  "trap": "A banca trata vereador igual a prefeito ou deputado. Só o vereador pode acumular quando os horários combinam."
+ },
+ "phb-const-031": {
+  "analogy": "Imagina que tiraram você da sua cadeira por engano e colocaram outra pessoa. Quando o juiz corrige, você volta para a sua cadeira. A outra pessoa volta para o lugar dela de antes, sem receber indenização por isso.",
+  "bullets": [
+   "Demitido volta ao cargo",
+   "Ocupante volta à origem",
+   "Sem indenização"
+  ],
+  "labels": [
+   "Volta ao cargo",
+   "Outro retorna"
+  ],
+  "scene": "balcao",
+  "speech": "Se a demissão foi anulada, quem fica com a vaga?",
+  "title": "A cadeira volta para o dono",
+  "trap": "A banca promete indenização para quem ocupava a vaga. A Constituição diz que não há indenização nesse retorno."
+ },
+ "phb-const-032": {
+  "analogy": "Numa rua, a prefeitura coloca a luz, mas quem mora ali também cuida e avisa quando algo está errado. Com a segurança é igual: é dever do Estado, mas também é direito e responsabilidade de todo mundo. O objetivo é proteger as pessoas e o que elas têm.",
+  "bullets": [
+   "Dever do Estado",
+   "Direito de todos",
+   "Protege pessoa e bem"
+  ],
+  "labels": [
+   "Dever do Estado",
+   "Tarefa de todos"
+  ],
+  "scene": "cruzamento",
+  "speech": "Segurança é só problema da polícia?",
+  "title": "Segurança é tarefa de todos",
+  "trap": "A banca diz que segurança é só dever do Estado ou só da polícia. O texto junta os dois lados: Estado e todos."
+ },
+ "phb-const-033": {
+  "analogy": "Pensa em dois vigias: um cuida da estrada por onde passam os carros, outro cuida dos trilhos por onde passa o trem. A Polícia Rodoviária Federal vigia as rodovias federais. A Ferroviária vigia as ferrovias federais.",
+  "bullets": [
+   "PRF cuida da rodovia",
+   "PFF cuida da ferrovia",
+   "Ambas são federais"
+  ],
+  "labels": [
+   "Estrada federal",
+   "Linha do trem"
+  ],
+  "scene": "cruzamento",
+  "speech": "Quem vigia a estrada e quem vigia a linha do trem?",
+  "title": "Cada um vigia seu caminho",
+  "trap": "A banca troca os caminhos das duas polícias. Rodoviária é estrada; ferroviária é trilho de trem."
+ },
+ "phb-const-034": {
+  "analogy": "Numa escola estadual, quem manda é a direção do estado, não a prefeitura. Com as polícias do estado é igual: polícia militar, bombeiros, polícia civil e polícia penal obedecem ao governador. Elas não respondem ao presidente no dia a dia.",
+  "bullets": [
+   "PM e bombeiros",
+   "Polícia civil e penal",
+   "Chefe é o governador"
+  ],
+  "labels": [
+   "Governador comanda",
+   "Polícia do estado"
+  ],
+  "scene": "mapa",
+  "speech": "Quem é o chefe da polícia militar do meu estado?",
+  "title": "O governador comanda a polícia do estado",
+  "trap": "A banca coloca o presidente ou o Exército como chefe direto. Quem comanda essas polícias é o governador."
+ },
+ "phb-const-035": {
+  "analogy": "É como uma placa de proibido fumar: ela já vale, não precisa de outra placa para começar. Os direitos fundamentais também valem de imediato. E a lista não é fechada: podem existir outros direitos vindos de tratados que o Brasil assinou.",
+  "bullets": [
+   "Aplicação imediata",
+   "Lista não é fechada",
+   "Tratados também contam"
+  ],
+  "labels": [
+   "Vale na hora",
+   "Cabe mais direitos"
+  ],
+  "scene": "livro",
+  "speech": "Direito da Constituição precisa esperar outra lei?",
+  "title": "Direito que já vale hoje",
+  "trap": "A banca diz que esses direitos só valem depois de uma lei nova. Eles já valem na hora, sem esperar."
+ },
+ "phb-const-036": {
+  "analogy": "Pensa numa cesta com o essencial para viver bem: comida, casa, saúde, escola e trabalho. Os direitos sociais são essa cesta da Constituição. Nela também entram transporte, lazer, segurança e ajuda para mães, crianças e quem está desamparado.",
+  "bullets": [
+   "Saúde, escola, comida",
+   "Casa, trabalho, ônibus",
+   "Lazer e segurança"
+  ],
+  "labels": [
+   "Saúde e escola",
+   "Moradia e ônibus"
+  ],
+  "scene": "balcao",
+  "speech": "O que entra na lista dos direitos sociais?",
+  "title": "A cesta básica dos direitos",
+  "trap": "A banca tira o transporte da lista ou troca por algo de fora. Transporte entrou como direito social e faz parte da lista."
+ },
+ "phb-const-037": {
+  "analogy": "Numa empresa, ninguém da equipe ganha mais que o dono combinou como teto. Na prefeitura é parecido: o limite máximo é o salário do prefeito. Nenhum servidor municipal pode passar desse valor.",
+  "bullets": [
+   "Teto existe na cidade",
+   "Limite é o prefeito",
+   "Vale para todos"
+  ],
+  "labels": [
+   "Teto da cidade",
+   "Salário prefeito"
+  ],
+  "scene": "cofre",
+  "speech": "Existe um limite de salário na prefeitura?",
+  "title": "Ninguém ganha mais que o prefeito",
+  "trap": "A banca usa o salário de ministro do STF como teto da cidade. Na prefeitura, o teto é o salário do prefeito."
+ },
+ "phb-const-038": {
+  "analogy": "É como a nota de dois alunos: a nota alta de um não levanta a nota do outro automaticamente. No serviço público, o salário de um cargo não pode ficar amarrado ao de outro. Assim, um aumento não dispara outro em cascata.",
+  "bullets": [
+   "Proibido amarrar salário",
+   "Proibido igualar salário",
+   "Sem efeito cascata"
+  ],
+  "labels": [
+   "Sem efeito cascata",
+   "Cada cargo é um"
+  ],
+  "scene": "balanca",
+  "speech": "Se um cargo ganha aumento, o outro ganha junto?",
+  "title": "Salário de um não puxa o outro",
+  "trap": "A banca trata a equiparação como permitida para fazer justiça. A Constituição proíbe amarrar ou igualar salários."
+ },
+ "phb-const-039": {
+  "analogy": "Imagina que você ganhou um ingresso, mas ninguém abriu a porta do cinema. O mandado de injunção serve para destravar essa porta. Ele aparece quando falta a regra que permite usar um direito previsto na Constituição.",
+  "bullets": [
+   "Falta norma que regula",
+   "Direito fica inviável",
+   "Injunção destrava"
+  ],
+  "labels": [
+   "Falta a regra",
+   "Direito travado"
+  ],
+  "scene": "livro",
+  "speech": "E se falta a lei para eu usar um direito meu?",
+  "title": "O direito travado sem a regra",
+  "trap": "A banca confunde com remédio contra abuso de autoridade. Aqui o problema é a falta de regra, não o abuso."
+ },
+ "phb-const-040": {
+  "analogy": "Dever dinheiro é problema para resolver no bolso, não na cadeia. Por isso a prisão de quem guardava um bem e não devolveu foi considerada proibida. A única dívida que ainda pode levar à prisão civil é a pensão alimentícia de quem pode pagar e não paga.",
+  "bullets": [
+   "Depositário não é preso",
+   "Só pensão pode prender",
+   "Pacto de São José vale"
+  ],
+  "labels": [
+   "Dívida sem cadeia",
+   "Exceção: pensão"
+  ],
+  "scene": "cofre",
+  "speech": "Posso ser preso só porque devo dinheiro?",
+  "title": "Dívida não dá cadeia, com uma exceção",
+  "trap": "A banca usa o texto antigo que citava o depositário infiel. Hoje essa prisão é proibida; sobrou só a pensão."
+ },
+ "phb-pt-017": {
+  "analogy": "Pensa assim: a rua alagou, então o trânsito desviou. O como no início mostra o motivo do desvio, igual a dizer já que. Quem causa a mudança é a água na rua, não o contrário.",
+  "bullets": [
+   "Como no início da frase",
+   "Vale por já que",
+   "Mostra o motivo"
+  ],
+  "labels": [
+   "Como = já que",
+   "Ideia de causa"
+  ],
+  "scene": "cruzamento",
+  "speech": "Esse como no começo quer dizer o quê?",
+  "title": "A chuva fechou a rua",
+  "trap": "A banca tenta ler como comparação, como se fosse parecido com algo. Aqui ele explica o motivo: é causa."
+ },
+ "phb-pt-018": {
+  "analogy": "É como dizer a mesma coisa com outra roupa: contudo, entretanto, porém e mas mostram um porém na frase. Os guardas orientaram, mas a comunidade ainda precisa colaborar. Trocar contudo por entretanto mantém esse contraste.",
+  "bullets": [
+   "Contudo mostra contraste",
+   "Sinônimo: entretanto",
+   "Vale também por mas"
+  ],
+  "labels": [
+   "Contudo = mas",
+   "Troca: entretanto"
+  ],
+  "scene": "placa",
+  "speech": "Contudo quer dizer o mesmo que qual palavra?",
+  "title": "O mas disfarçado de palavra chique",
+  "trap": "A banca oferece palavras de conclusão, como portanto. Contudo não conclui: ele mostra oposição, um porém."
+ },
+ "phb-pt-019": {
+  "analogy": "É como colocar o dia e a noite na mesma foto para destacar a diferença. Punir e educar são ideias opostas colocadas lado a lado. Essa oposição de sentidos é a antítese, ou seja, o contraste entre opostos.",
+  "bullets": [
+   "Dois sentidos opostos",
+   "Lado a lado na frase",
+   "Isso é antítese"
+  ],
+  "labels": [
+   "Ideias opostas",
+   "Punir x educar"
+  ],
+  "scene": "balanca",
+  "speech": "Punir e educar lado a lado é qual figura?",
+  "title": "Punir de um lado, educar do outro",
+  "trap": "A banca confunde com paradoxo, que junta opostos numa ideia impossível. Na antítese, os opostos só contrastam."
+ },
+ "phb-pt-020": {
+  "analogy": "Pensa na cena: o agente pede, e quem revira o porta-luvas é o motorista. Então ele é o motorista. O que ele procura é o documento, por isso o o aponta para o documento.",
+  "bullets": [
+   "Ele retoma o motorista",
+   "O retoma o documento",
+   "Sentido guia a resposta"
+  ],
+  "labels": [
+   "Ele: motorista",
+   "O: documento"
+  ],
+  "scene": "balcao",
+  "speech": "Esse ele e esse o apontam para quem?",
+  "title": "Quem procura o documento?",
+  "trap": "A banca troca os donos dos pronomes. Quem procura é o motorista; o que é procurado é o documento."
+ },
+ "phb-pt-021": {
+  "analogy": "É como avisar uma notícia triste com voz baixa para não machucar. Em vez de dizer morreu, a frase diz deixou este mundo. Suavizar uma palavra dura assim é eufemismo, ou seja, trocar o pesado pelo leve.",
+  "bullets": [
+   "Palavra dura suavizada",
+   "Morreu vira partiu",
+   "Isso é eufemismo"
+  ],
+  "labels": [
+   "Jeito suave",
+   "Deixou este mundo"
+  ],
+  "scene": "livro",
+  "speech": "Deixou este mundo é só um jeito bonito de falar?",
+  "title": "Falar da morte com palavras leves",
+  "trap": "A banca confunde com metáfora qualquer. Aqui o ponto é suavizar algo triste ou chocante, não comparar."
+ },
+ "phb-pt-022": {
+  "analogy": "É como responder à pergunta por quê: os guardas cuidaram do patrimônio porque prevenir sai mais barato. Visto que faz esse papel de explicar o motivo. Ele vale o mesmo que já que ou porque.",
+  "bullets": [
+   "Visto que explica",
+   "Vale por porque",
+   "Ideia de causa"
+  ],
+  "labels": [
+   "Visto que = porque",
+   "Mostra o motivo"
+  ],
+  "scene": "placa",
+  "speech": "Visto que na frase serve para quê?",
+  "title": "O visto que explica o motivo",
+  "trap": "A banca lê visto que como tempo, igual a quando. Aqui ele dá o motivo, então é causa ou explicação."
+ },
+ "phb-pt-023": {
+  "analogy": "É como desdobrar um papel dobrado: a frase continua a mesma, só fica aberta. Agindo com firmeza vira quando agiu ou porque agiu com firmeza. O sentido de motivo se mantém e o verbo fica no passado, igual ao conquistou.",
+  "bullets": [
+   "Agindo vira porque agiu",
+   "Passado combina com passado",
+   "Sentido fica igual"
+  ],
+  "labels": [
+   "Agindo vira quando",
+   "Mantém o motivo"
+  ],
+  "scene": "livro",
+  "speech": "Como abrir essa frase do agindo sem estragar?",
+  "title": "Desdobrar a frase sem mudar o sentido",
+  "trap": "A banca troca o motivo por oposição com embora ou erra o tempo do verbo. A troca certa mantém causa e passado."
+ },
+ "phb-pt-024": {
+  "analogy": "Quando dizemos que a cidade inteira comemorou, quem festejou foram os moradores. Trocamos o povo pelo lugar onde ele mora, porque os dois estão ligados. Essa troca por proximidade é a metonímia, ou seja, um nome pelo vizinho dele.",
+  "bullets": [
+   "Lugar pelos moradores",
+   "Troca por proximidade",
+   "Isso é metonímia"
+  ],
+  "labels": [
+   "Cidade pelo povo",
+   "Troca vizinha"
+  ],
+  "scene": "mapa",
+  "speech": "Cidade comemora ou quem comemora é o povo?",
+  "title": "A cidade inteira comemorou",
+  "trap": "A banca chama de metáfora, que compara por semelhança. Aqui a troca é por ligação real: lugar e moradores."
+ },
+ "phb-pt-025": {
+  "analogy": "Bate palma na sílaba forte: pa-ra-BÉNS, ca-FÉ, ci-PÓ. A força cai na última sílaba, e essas palavras terminam em sons que pedem acento. Palavra com força no final é oxítona, ou seja, acentuada no fim.",
+  "bullets": [
+   "Força na última sílaba",
+   "Termina em e, o ou em",
+   "Recebe acento"
+  ],
+  "labels": [
+   "Força no final",
+   "Café e cipó"
+  ],
+  "scene": "placa",
+  "speech": "Como sei que essas palavras são oxítonas?",
+  "title": "A força no final da palavra",
+  "trap": "A banca mistura palavras com força no meio ou no começo. Oxítona só vale quando a força está no final."
+ },
+ "phb-adm-009": {
+  "title": "O guarda com receita, o vizinho livre",
+  "speech": "Eu posso tudo que não é proibido... e a prefeitura, pode também?",
+  "scene": "livro",
+  "labels": [
+   "Só com lei",
+   "Pode tudo livre"
+  ],
+  "analogy": "Em casa, você pode pintar a parede de qualquer cor que a lei não proíba. Já a prefeitura é como um cozinheiro com receita fechada: só faz o prato que a lei mandou. Sem autorização na lei, ela não pode agir.",
+  "bullets": [
+   "Você: livre sem proibição",
+   "Prefeitura: só com lei",
+   "Legalidade estrita"
+  ],
+  "trap": "A banca inverte os lados, dizendo que a prefeitura pode tudo e você só o que a lei manda."
+ },
+ "phb-adm-010": {
+  "title": "O bem de todos acima do meu",
+  "speech": "Se o interesse de todos pesa mais, posso abrir mão dele?",
+  "scene": "balanca",
+  "labels": [
+   "Bem de todos",
+   "Não pode doar"
+  ],
+  "analogy": "No futebol do bairro, a quadra é de todos: um jogador não pode vender o campo para si. O interesse público fica acima do particular, mas também ninguém da prefeitura pode dar esse bem de presente. São as duas pedras que sustentam tudo.",
+  "bullets": [
+   "Público acima do privado",
+   "Público não se dispõe",
+   "Duas pedras de toque"
+  ],
+  "trap": "A banca troca por legalidade e eficiência, que são importantes, mas não são as duas pedras de toque."
+ },
+ "phb-adm-011": {
+  "title": "A filha criada por lei para servir",
+  "speech": "Autarquia nasce como empresa comum ou por lei?",
+  "scene": "placa",
+  "labels": [
+   "Criada por lei",
+   "Direito público"
+  ],
+  "analogy": "Pensa numa escola pública nova: ela não nasce de um contrato qualquer, nasce porque uma lei criou ela. A autarquia é assim, uma pessoa do governo para fazer tarefa típica do Estado. Empresa pública e sociedade mista são de direito privado, outro caminho.",
+  "bullets": [
+   "Autarquia: lei cria",
+   "Direito público",
+   "Tarefa típica do Estado"
+  ],
+  "trap": "A banca confunde criar com autorizar: autarquia é criada pela lei, empresa pública só é autorizada por ela."
+ },
+ "phb-adm-012": {
+  "title": "A mão do guarda é a mão da cidade",
+  "speech": "Quando o guarda age no serviço, quem responde é ele ou a cidade?",
+  "scene": "balcao",
+  "labels": [
+   "Ato do Município",
+   "Guarda no serviço"
+  ],
+  "analogy": "Quando o caixa do mercado te entrega o troco errado, você reclama com o mercado, não só com a pessoa. No serviço público é igual: o ato do guarda conta como ato do Município. O guarda só paga depois, se agiu com dolo ou culpa.",
+  "bullets": [
+   "Ato vai para o Município",
+   "Agente responde depois",
+   "Só com dolo ou culpa"
+  ],
+  "trap": "A banca diz que o guarda responde sozinho na hora, mas primeiro responde o Município."
+ },
+ "phb-adm-013": {
+  "title": "Fiscalizar a feira ou caçar o crime?",
+  "speech": "Quem fiscaliza a barraca e quem investiga o roubo?",
+  "scene": "cruzamento",
+  "labels": [
+   "Fiscaliza a feira",
+   "Investiga crimes"
+  ],
+  "analogy": "Na feira, o fiscal confere se a barraca está no lugar certo para evitar bagunça. Já quando há um roubo, a polícia judiciária investiga quem fez o crime. Um cuida de bens e atividades, o outro apura crime contra pessoas.",
+  "bullets": [
+   "Polícia adm.: atividades",
+   "Judiciária: crimes",
+   "Prevenir x investigar"
+  ],
+  "trap": "A banca troca os alvos: poder de polícia não investiga crime, ele fiscaliza bens e atividades."
+ },
+ "phb-adm-014": {
+  "title": "Entregar o ônibus só com disputa",
+  "speech": "A prefeitura pode entregar o ônibus a um amigo sem disputa?",
+  "scene": "fila",
+  "labels": [
+   "Sempre licitação",
+   "Serviço público"
+  ],
+  "analogy": "Se a escola vai escolher quem vende o lanche, ela abre disputa para todos tentarem. Com serviço público é igual: para outra empresa tocar o serviço, precisa de licitação, ou seja, uma disputa justa. A prefeitura continua dona do serviço.",
+  "bullets": [
+   "Concessão pede licitação",
+   "Permissão também",
+   "Titularidade fica pública"
+  ],
+  "trap": "A banca sugere entrega direta sem disputa, mas a Constituição manda licitação sempre."
+ },
+ "phb-adm-015": {
+  "title": "A luz pode cortar, mas com aviso",
+  "speech": "Serviço essencial pode parar se eu não pagar a conta?",
+  "scene": "placa",
+  "labels": [
+   "Corte com aviso",
+   "Falta de pagamento"
+  ],
+  "analogy": "A água da rua não pode sumir sem motivo, porque todos precisam dela. Mas se você não paga, ou há perigo na rede, a empresa pode cortar depois de avisar. Isso não é quebra da continuidade, é exceção prevista na lei.",
+  "bullets": [
+   "Regra: não interromper",
+   "Exceção: não pagou",
+   "Exceção: risco técnico"
+  ],
+  "trap": "A banca diz que nunca pode cortar, ou que pode cortar sem aviso. Precisa de aviso e motivo certo."
+ },
+ "phb-adm-016": {
+  "title": "Bateu os requisitos, carimbo certo",
+  "speech": "Se eu cumpro tudo que a lei pede, o servidor pode dizer não?",
+  "scene": "balcao",
+  "labels": [
+   "Sem escolha",
+   "Lei manda aprovar"
+  ],
+  "analogy": "No caixa do banco, se você traz todos os documentos certos, o atendente não pode inventar um não. No ato vinculado é igual: a lei já decidiu tudo. Cumprindo os requisitos, a administração tem que aprovar.",
+  "bullets": [
+   "Lei decide tudo",
+   "Sem margem de escolha",
+   "Cumpriu, tem que dar"
+  ],
+  "trap": "A banca mistura com ato discricionário, onde sobra escolha. No vinculado, escolha é zero."
+ },
+ "phb-adm-017": {
+  "title": "Dois carimbos, uma aposentadoria",
+  "speech": "Precisa de dois órgãos para nascer um ato só?",
+  "scene": "livro",
+  "labels": [
+   "Dois órgãos",
+   "Um ato só"
+  ],
+  "analogy": "Para fechar uma venda de casa, às vezes duas assinaturas juntas valem como um acordo só. No ato complexo, dois órgãos se juntam e formam um único ato, como aposentadoria com registro. Não é um ato ajudando o outro, é um ato só.",
+  "bullets": [
+   "Dois ou mais órgãos",
+   "Formam um ato único",
+   "Exemplo: aposentadoria"
+  ],
+  "trap": "A banca confunde com ato composto, onde um ato principal recebe só um visto do outro."
+ },
+ "phb-adm-018": {
+  "title": "CNH é direito, praça é favor",
+  "speech": "Tirar CNH e usar a praça para festa são a mesma coisa?",
+  "scene": "balcao",
+  "labels": [
+   "Licença: direito",
+   "Autorização: favor"
+  ],
+  "analogy": "Se você passa na prova da CNH, o Detran tem que te dar a carteira, é seu direito. Já usar a praça para uma festa é um favor que a prefeitura pode negar ou tirar depois. Licença é direito firme, autorização é permissão fraca.",
+  "bullets": [
+   "Licença: vinculada",
+   "Autorização: discricionária",
+   "Licença dura, outra não"
+  ],
+  "trap": "A banca inverte: chama licença de favor e autorização de direito. É o contrário."
+ },
+ "phb-adm-019": {
+  "title": "Cinco anos para desfazer o erro",
+  "speech": "A prefeitura pode anular meu benefício bom a qualquer tempo?",
+  "scene": "livro",
+  "labels": [
+   "Prazo: 5 anos",
+   "Boa-fé protegida"
+  ],
+  "analogy": "Imagina que a escola te deu uma bolsa por engano e você agiu de boa-fé. Depois de muito tempo, não é justo tirar tudo de repente. Por isso a administração tem 5 anos para anular ato favorável a quem agiu de boa-fé.",
+  "bullets": [
+   "Anular ato favorável",
+   "Prazo de 5 anos",
+   "Má-fé não protege"
+  ],
+  "trap": "A banca troca por 10 anos ou diz que não há prazo. Com boa-fé, o limite é 5 anos."
+ },
+ "phb-adm-020": {
+  "title": "Passou do limite ou mirou errado?",
+  "speech": "Agir fora do cargo e agir por vingança são iguais?",
+  "scene": "cruzamento",
+  "labels": [
+   "Excesso: limite",
+   "Desvio: vingança"
+  ],
+  "analogy": "Um guarda que multa fora da sua área passou do limite do cargo: é excesso de poder. Já o chefe que usa o cargo para perseguir um desafeto mirou no alvo errado: é desvio de finalidade. Um erra no limite, outro erra no motivo.",
+  "bullets": [
+   "Competência: excesso",
+   "Finalidade: desvio",
+   "Ambos são abuso"
+  ],
+  "trap": "A banca troca os nomes: excesso é passar da competência, desvio é usar para fim errado."
+ },
+ "phb-adm-021": {
+  "title": "A praça não está à venda",
+  "speech": "A prefeitura pode vender a praça e o prédio da escola?",
+  "scene": "mapa",
+  "labels": [
+   "Praça: não vende",
+   "Dominical: pode"
+  ],
+  "analogy": "A praça onde todos passeiam e a escola onde as crianças estudam têm uso definido, por isso não podem ser vendidos assim. Já um terreno parado, sem uso público, pode ser vendido seguindo a lei. Uso comum e especial ficam travados.",
+  "bullets": [
+   "Uso comum: inalienável",
+   "Uso especial: idem",
+   "Dominical: pode vender"
+  ],
+  "trap": "A banca diz que bem público nunca vende, mas o dominical pode, com as exigências da lei."
+ },
+ "phb-adm-022": {
+  "title": "Guarda cuida do que é da cidade",
+  "speech": "A guarda municipal protege o quê, no fim das contas?",
+  "scene": "mapa",
+  "labels": [
+   "Bens do Município",
+   "Ruas e prédios"
+  ],
+  "analogy": "Pensa no zelador de um prédio grande: ele cuida das áreas comuns, das salas e dos serviços. A guarda municipal faz isso pela cidade, protegendo bens, serviços, ruas e instalações do Município. Essa é sua competência geral.",
+  "bullets": [
+   "Bens municipais",
+   "Serviços e logradouros",
+   "Instalações do Município"
+  ],
+  "trap": "A banca corta os logradouros da lista ou joga a guarda para função de polícia estadual."
+ },
+ "phb-adm-023": {
+  "title": "Quem vigia o vigia da guarda?",
+  "speech": "Se um guarda erra, quem apura e quem ouve o povo?",
+  "scene": "balcao",
+  "labels": [
+   "Corregedoria apura",
+   "Ouvidoria ouve"
+  ],
+  "analogy": "Num time, o técnico corrige o jogador dentro de casa, e a torcida reclama por um canal de fora. Na guarda, a corregedoria apura faltas por dentro, e a ouvidoria ouve a população por fora, sem depender da chefia.",
+  "bullets": [
+   "Interno: corregedoria",
+   "Externo: ouvidoria",
+   "Ouvidoria independente"
+  ],
+  "trap": "A banca inverte dentro e fora: corregedoria é controle interno, ouvidoria é externo."
+ },
+ "phb-adm-024": {
+  "title": "Cela separada só antes do fim",
+  "speech": "Guarda preso fica separado dos outros para sempre?",
+  "scene": "livro",
+  "labels": [
+   "Antes do fim",
+   "Cela isolada"
+  ],
+  "analogy": "Enquanto o jogo ainda não acabou, o jogador fica num banco separado para não se machucar. Com o guarda preso antes da condenação final é igual: cela isolada para proteger sua vida. Depois da condenação definitiva, essa regra especial acaba.",
+  "bullets": [
+   "Prisão antes do fim",
+   "Cela isolada",
+   "Protege o guarda"
+  ],
+  "trap": "A banca estica a proteção para depois da condenação definitiva, mas ela vale só antes."
+ },
+ "phb-adm-025": {
+  "title": "Cidade média, três em mil",
+  "speech": "Parnaíba pode ter quantos guardas no máximo?",
+  "scene": "mapa",
+  "labels": [
+   "0,3% da população",
+   "Cidade média"
+  ],
+  "analogy": "Numa escola com mil alunos, três monitores seria a proporção dessa faixa. Para cidade entre 50 mil e 500 mil moradores, o teto da guarda é 0,3% da população. Cidade menor tem 0,4%, cidade maior tem 0,2%.",
+  "bullets": [
+   "50 mil a 500 mil",
+   "Teto de 0,3%",
+   "Parnaíba entra aqui"
+  ],
+  "trap": "A banca troca as faixas: 0,4% é cidade pequena e 0,2% é cidade grande."
+ },
+ "phb-adm-026": {
+  "title": "Buraco na rua: quem prova a falha?",
+  "speech": "Caí num buraco sem sinalização, a cidade paga automático?",
+  "scene": "cruzamento",
+  "labels": [
+   "Omissão genérica",
+   "Provar a falha"
+  ],
+  "analogy": "Se o ônibus da prefeitura bate em você, a cidade responde direto. Mas se o problema é um buraco que ninguém sinalizou, você precisa mostrar que o serviço falhou. Omissão genérica pede prova de culpa, não é automática.",
+  "bullets": [
+   "Ação: objetiva",
+   "Omissão geral: subjetiva",
+   "Provar falta do serviço"
+  ],
+  "trap": "A banca diz que toda omissão é objetiva, mas a genérica exige provar a falha do serviço."
+ },
+ "phb-adm-027": {
+  "title": "O papel que só conta a verdade",
+  "speech": "Uma certidão cria um direito novo ou só confirma?",
+  "scene": "balcao",
+  "labels": [
+   "Só declara",
+   "Certidão prova"
+  ],
+  "analogy": "A foto do seu aniversário não cria a festa, só prova que ela aconteceu. Certidão e atestado são assim: só declaram um fato que já existe. Eles não criam obrigação nova para ninguém.",
+  "bullets": [
+   "Apenas declara fato",
+   "Não cria obrigação",
+   "Certidão é exemplo"
+  ],
+  "trap": "A banca trata certidão como ordem, mas ato enunciativo só atesta, não manda."
+ },
+ "phb-adm-028": {
+  "title": "O bilhete do chefe na parede",
+  "speech": "Como o chefe designa a equipe e abre sindicância?",
+  "scene": "placa",
+  "labels": [
+   "Portaria interna",
+   "Ordem do chefe"
+  ],
+  "analogy": "No escritório, o gerente cola um aviso designando quem fica em cada tarefa. Na administração, esse papel interno é a portaria: serve para designar servidor e abrir sindicância. Decreto é outra coisa, vem do chefe do Executivo.",
+  "bullets": [
+   "Portaria: ordem interna",
+   "Designa servidores",
+   "Abre sindicância"
+  ],
+  "trap": "A banca troca portaria por decreto, mas decreto é normativo e do Executivo."
+ },
+ "phb-adm-029": {
+  "title": "Negou? Tem que explicar por quê",
+  "speech": "A prefeitura pode negar meu pedido sem dizer o motivo?",
+  "scene": "balcao",
+  "labels": [
+   "Motivo obrigatório",
+   "Fatos e lei"
+  ],
+  "analogy": "Se o professor tira ponto da sua prova, ele precisa mostrar onde você errou. Quando a administração nega um direito ou aplica uma punição, ela também tem que explicar os fatos e a lei. Sem motivo escrito, você não consegue se defender.",
+  "bullets": [
+   "Negou direito: motiva",
+   "Puniu: motiva",
+   "Recurso: motiva"
+  ],
+  "trap": "A banca diz que só ato discricionário precisa de motivo, mas negar direito sempre exige."
+ },
+ "phb-adm-030": {
+  "title": "Perdeu o benefício por quebrar a regra",
+  "speech": "Ganhei o alvará, quebrei as condições, perco como?",
+  "scene": "placa",
+  "labels": [
+   "Cassação",
+   "Quebrou a condição"
+  ],
+  "analogy": "Você ganhou a chave do salão do condomínio com a condição de deixar tudo limpo. Se você quebra a regra, o síndico toma a chave de volta. Na administração, isso é cassação: o ato era bom, mas você descumpriu as condições.",
+  "bullets": [
+   "Ato nasceu válido",
+   "Descumpriu condição",
+   "Perde por cassação"
+  ],
+  "trap": "A banca confunde com anulação, que é para ato ilegal desde o nascimento."
+ },
+ "phb-adm-031": {
+  "title": "Decreto sozinho, só em dois casos",
+  "speech": "O prefeito pode criar órgão por decreto sem lei?",
+  "scene": "livro",
+  "labels": [
+   "Sem nova despesa",
+   "Cargo vago extinto"
+  ],
+  "analogy": "Arrumar os móveis da sala você pode sozinho, mas comprar móveis novos precisa de orçamento. O decreto autônomo só organiza a administração sem gastar mais e sem criar órgão, ou extingue cargo vago. Fora disso, precisa de lei.",
+  "bullets": [
+   "Organiza sem gastar",
+   "Não cria órgão",
+   "Extingue cargo vago"
+  ],
+  "trap": "A banca libera criar órgão e aumentar despesa por decreto, mas isso exige lei."
+ },
+ "phb-adm-032": {
+  "title": "Fazer bem, rápido e sem desperdício",
+  "speech": "Atender bem e gastar pouco tem nome na Constituição?",
+  "scene": "balcao",
+  "labels": [
+   "Eficiência",
+   "Sem desperdício"
+  ],
+  "analogy": "Um bom cozinheiro entrega comida gostosa, na hora certa e sem jogar ingrediente fora. A administração deve fazer o mesmo com o dinheiro público: presteza, qualidade e economia. Isso é o princípio da eficiência.",
+  "bullets": [
+   "Presteza e qualidade",
+   "Menor custo possível",
+   "Melhor resultado"
+  ],
+  "trap": "A banca troca eficiência por legalidade, mas aqui o foco é resultado com economia."
+ },
+ "phb-adm-033": {
+  "title": "Cidadão chamado para ajudar",
+  "speech": "Mesário e jurado são servidores de carreira?",
+  "scene": "fila",
+  "labels": [
+   "Ajuda temporária",
+   "Agente honorífico"
+  ],
+  "analogy": "Na festa da escola, um pai ajuda a organizar a fila só naquele dia, sem virar funcionário. Mesário e jurado são assim: cidadãos chamados para ajudar o poder público por um tempo. São particulares em colaboração, agentes honoríficos.",
+  "bullets": [
+   "Não é servidor fixo",
+   "Ajuda temporária",
+   "Agente honorífico"
+  ],
+  "trap": "A banca chama mesário de servidor efetivo, mas ele só colabora por um tempo."
+ },
+ "phb-adm-034": {
+  "title": "Tudo às claras, sigilo é exceção",
+  "speech": "A prefeitura pode esconder seus atos do povo?",
+  "scene": "placa",
+  "labels": [
+   "Publicar é regra",
+   "Sigilo é exceção"
+  ],
+  "analogy": "O mural da escola mostra as notas para todos conferirem, e só esconde o que é íntimo de alguém. Com os atos públicos é igual: divulgar é a regra, sigilo só para segurança do Estado ou intimidade da pessoa.",
+  "bullets": [
+   "Divulgar é a regra",
+   "Sigilo: segurança",
+   "Sigilo: intimidade"
+  ],
+  "trap": "A banca inverte e faz do sigilo a regra, mas a Constituição manda publicar."
+ },
+ "phb-adm-035": {
+  "title": "Dolo no bolso público não prescreve",
+  "speech": "Roubou de propósito o erário, o tempo apaga a dívida?",
+  "scene": "cofre",
+  "labels": [
+   "Dolo não prescreve",
+   "Tema 897 STF"
+  ],
+  "analogy": "Se alguém quebra um copo sem querer, depois de um tempo a cobrança caduca. Mas quem tira dinheiro público de propósito, com dolo, não escapa pelo tempo. A ação para devolver esse dinheiro é imprescritível, ou seja, não tem prazo final.",
+  "bullets": [
+   "Só dolo de improbidade",
+   "Devolver ao erário",
+   "Sem prazo final"
+  ],
+  "trap": "A banca amplia para qualquer erro, mas só o ato doloso de improbidade é imprescritível."
+ },
+ "phb-adm-036": {
+  "title": "Novo cargo, mesmo salário de antes",
+  "speech": "Fiquei limitado para meu cargo, posso mudar de função?",
+  "scene": "balcao",
+  "labels": [
+   "Readaptação",
+   "Salário mantido"
+  ],
+  "analogy": "Um jogador que machuca o joelho pode virar técnico do time, se souber a função, sem perder o salário combinado. Na readaptação, o servidor vai para cargo compatível, com a escolaridade exigida, mantendo a remuneração de origem.",
+  "bullets": [
+   "Cargo compatível",
+   "Exige habilitação",
+   "Mantém remuneração"
+  ],
+  "trap": "A banca troca o salário pelo do cargo novo, mas a regra mantém o da origem."
+ },
+ "phb-adm-037": {
+  "title": "Cidades vizinhas dividindo a guarda",
+  "speech": "Duas cidades coladas podem compartilhar a guarda?",
+  "scene": "mapa",
+  "labels": [
+   "Cidades vizinhas",
+   "Consórcio público"
+  ],
+  "analogy": "Dois vizinhos de muro colado podem dividir o mesmo vigia da rua para economizar. Municípios limítrofes, ou seja, vizinhos de fronteira, podem fazer o mesmo com a guarda, usando consórcio público. Cidade distante não entra nessa regra.",
+  "bullets": [
+   "Só municípios vizinhos",
+   "Via consórcio público",
+   "Guarda compartilhada"
+  ],
+  "trap": "A banca libera qualquer cidade distante, mas a lei fala só em limítrofes."
+ },
+ "phb-adm-038": {
+  "title": "O pedido precisa caber na lei",
+  "speech": "Um ato pode mandar fazer algo impossível ou ilegal?",
+  "scene": "balanca",
+  "labels": [
+   "Lícito e possível",
+   "Certo e moral"
+  ],
+  "analogy": "Você não pode encomendar um bolo que viole a lei, seja impossível de fazer ou ninguém saiba qual é. O objeto do ato, ou seja, o que ele decide, precisa ser lícito, possível, certo e moral. Sem isso, o ato nasce inválido.",
+  "bullets": [
+   "Objeto lícito",
+   "Possível e certo",
+   "Também moral"
+  ],
+  "trap": "A banca esquece um dos requisitos, como a moralidade, mas todos são exigidos."
+ },
+ "phb-adm-039": {
+  "title": "Remédio na dose certa, sem exagero",
+  "speech": "Para resolver um problema pequeno, pode usar força máxima?",
+  "scene": "balanca",
+  "labels": [
+   "Meio adequado",
+   "Menor dano"
+  ],
+  "analogy": "Para dor de cabeça leve, você toma um remédio leve, não um tratamento pesado. No poder de polícia é igual: o meio precisa servir ao fim, ser o menos danoso e valer a pena. Adequação, necessidade e equilíbrio final.",
+  "bullets": [
+   "Adequação ao fim",
+   "Necessidade: menor dano",
+   "Equilíbrio final"
+  ],
+  "trap": "A banca troca necessidade por força máxima, mas a regra manda o meio menos gravoso."
+ },
+ "phb-adm-040": {
+  "title": "Guarda treinado do jeito certo",
+  "speech": "Qualquer treinamento serve para formar um guarda?",
+  "scene": "livro",
+  "labels": [
+   "Treino específico",
+   "Matriz própria"
+  ],
+  "analogy": "Um cozinheiro não aprende só vendo vídeo qualquer, ele segue um curso próprio da profissão. O guarda também precisa de capacitação específica, com matriz curricular do seu trabalho. O Município pode criar escola própria ou fazer convênio com o Estado.",
+  "bullets": [
+   "Capacitação específica",
+   "Matriz compatível",
+   "Convênio com Estado"
+  ],
+  "trap": "A banca libera treinamento militar genérico, mas a matriz tem que ser própria da guarda."
+ },
+ "phb-dh-009": {
+  "analogy": "É como o seu nome no RG: você não pode vender nem doar quem você é. Com os direitos humanos é igual. Eles nascem com a pessoa e ninguém pode tirar nem ela pode entregar. Por isso são inalienáveis e irrenunciáveis, ou seja, não se vendem e não se abandonam.",
+  "bullets": [
+   "Nasce com a pessoa",
+   "Não pode vender",
+   "Não pode renunciar"
+  ],
+  "labels": [
+   "Não se vende",
+   "Não se perde"
+  ],
+  "scene": "livro",
+  "speech": "Posso abrir mão dos meus direitos se eu quiser?",
+  "title": "O RG que ninguém pode vender",
+  "trap": "A banca tenta trocar por direitos que a pessoa pode negociar. Aqui a regra é o contrário: direito humano não vira mercadoria."
+ },
+ "phb-dh-010": {
+  "analogy": "Pensa num porteiro que só abre o portão e não escolhe quem entra. No começo, os direitos pediam isso do Estado: não barrar a liberdade de falar, votar e se reunir. Esses são os direitos civis e políticos, da primeira dimensão, ligada à liberdade.",
+  "bullets": [
+   "Direitos civis e políticos",
+   "Estado não atrapalha",
+   "Primeira dimensão"
+  ],
+  "labels": [
+   "Liberdade primeiro",
+   "Estado não barra"
+  ],
+  "scene": "fila",
+  "speech": "Liberdade de falar e votar... isso veio primeiro?",
+  "title": "O porteiro que não barra a visita",
+  "trap": "A banca mistura com escola e saúde, que pedem ação do Estado. Aqui o Estado só precisa não atrapalhar."
+ },
+ "phb-dh-011": {
+  "analogy": "É como um bolo de festa: tirar uma fatia estraga o bolo inteiro. Com os direitos é igual. Liberdade sem saúde, ou saúde sem liberdade, fica pela metade. Por isso eles formam um conjunto único, sem um mandar no outro.",
+  "bullets": [
+   "Direitos andam juntos",
+   "Um sustenta o outro",
+   "Sem hierarquia fixa"
+  ],
+  "labels": [
+   "Tudo junto",
+   "Sem ranking"
+  ],
+  "scene": "balanca",
+  "speech": "Um direito vale mais que o outro?",
+  "title": "O bolo que não se parte em fatias soltas",
+  "trap": "A banca tenta colocar um direito acima dos demais. A ideia de Viena é o contrário: nenhum fica sozinho no topo."
+ },
+ "phb-dh-012": {
+  "analogy": "Imagina uma fila de crachás: a Constituição é a chefe, depois vem o tratado de direitos humanos, e só depois a lei comum. Sem a votação especial, o tratado não vira chefe, mas passa na frente da lei comum. Isso é o status supralegal, ou seja, acima da lei e abaixo da Constituição.",
+  "bullets": [
+   "Sem voto especial",
+   "Acima da lei comum",
+   "Abaixo da Constituição"
+  ],
+  "labels": [
+   "Acima da lei",
+   "Abaixo da CF"
+  ],
+  "scene": "fila",
+  "speech": "Tratado de direitos vale mais que lei comum?",
+  "title": "O crachá dourado na fila das leis",
+  "trap": "A banca tenta igualar o tratado à Constituição. Só vira emenda com a votação especial de três quintos em dois turnos."
+ },
+ "phb-dh-013": {
+  "analogy": "Num jogo de futebol, o juiz não expulsa só porque a torcida gritou. Ele apura o lance e ouve os dois lados. Na justiça é igual: a pessoa é inocente até provarem o contrário, em julgamento aberto e com chance de se defender.",
+  "bullets": [
+   "Presume inocente",
+   "Precisa provar a culpa",
+   "Defesa garantida"
+  ],
+  "labels": [
+   "Inocente no início",
+   "Julgamento justo"
+  ],
+  "scene": "balanca",
+  "speech": "A pessoa já é culpada só porque foi acusada?",
+  "title": "O juiz do futebol que ouve os dois lados",
+  "trap": "A banca troca acusação por culpa provada. Acusar é só o começo; a culpa só existe depois da prova no julgamento."
+ },
+ "phb-dh-014": {
+  "analogy": "É como a chave da sua casa: ninguém entra e te põe para fora sem motivo sério. A regra proíbe prisão ou exílio por capricho. E cada pessoa pode andar e morar onde quiser dentro do seu país, com liberdade de ir e vir.",
+  "bullets": [
+   "Prisão só com motivo",
+   "Exílio à toa é proibido",
+   "Liberdade de ir e vir"
+  ],
+  "labels": [
+   "Sem prisão à toa",
+   "Ir e vir livre"
+  ],
+  "scene": "mapa",
+  "speech": "Podem me prender e me mandar embora do nada?",
+  "title": "A chave da casa que só abre com motivo",
+  "trap": "A banca tenta liberar a prisão sem motivo válido. A regra é justamente barrar o arbítrio, ou seja, a decisão por capricho."
+ },
+ "phb-dh-015": {
+  "analogy": "Pensa num abrigo para quem foge de perseguição injusta. Ele acolhe quem é perseguido por suas ideias, mas não quem fugiu porque cometeu um crime comum. Também não acolhe quem age contra os princípios das Nações Unidas.",
+  "bullets": [
+   "Asilo é proteção",
+   "Crime comum fica fora",
+   "Contra a ONU também"
+  ],
+  "labels": [
+   "Asilo protege",
+   "Crime comum não"
+  ],
+  "scene": "placa",
+  "speech": "Quem cometeu crime comum pode pedir asilo?",
+  "title": "O abrigo que fecha para quem fugiu do crime",
+  "trap": "A banca tenta abrir o asilo para todo fugitivo. A exceção fecha a porta para crime comum e atos contra a ONU."
+ },
+ "phb-dh-016": {
+  "analogy": "É como um recado no mural da escola que, com o tempo, todo mundo passa a respeitar como regra. A declaração de 1948 nasceu como recomendação, sem força de tratado. Depois, o uso de todos os países fez dela costume aceito no mundo inteiro.",
+  "bullets": [
+   "Nasceu recomendação",
+   "Sem assinatura de tratado",
+   "Força veio do costume"
+  ],
+  "labels": [
+   "Nasceu recado",
+   "Virou costume"
+  ],
+  "scene": "placa",
+  "speech": "A declaração de 1948 já nasceu como lei dura?",
+  "title": "O recado no mural que virou regra da casa",
+  "trap": "A banca tenta dizer que ela já nasceu como tratado duro. Na origem era recomendação; a força veio depois."
+ },
+ "phb-dh-017": {
+  "analogy": "Imagina uma caixa de ferramentas com três peças que se completam. A declaração de 1948 é a peça base. Os dois pactos de 1966 completam o kit, um para liberdades e outro para vida social. Juntos, formam a Carta Internacional dos Direitos Humanos.",
+  "bullets": [
+   "Declaração de 1948",
+   "Dois pactos de 1966",
+   "Formam a Carta"
+  ],
+  "labels": [
+   "Três peças juntas",
+   "Carta dos direitos"
+  ],
+  "scene": "livro",
+  "speech": "Declaração mais dois pactos formam o quê?",
+  "title": "O kit com três peças da mesma caixa",
+  "trap": "A banca tenta trocar o nome do conjunto ou tirar um pacto. O kit completo tem a declaração mais os dois pactos."
+ },
+ "phb-dh-018": {
+  "analogy": "São dois cadeados parecidos, mas com chaves diferentes. Racismo e tortura não têm fiança. Só o racismo nunca prescreve, ou seja, pode ser punido a qualquer tempo. Só a tortura não aceita graça nem anistia, ou seja, perdão do Estado.",
+  "bullets": [
+   "Os dois sem fiança",
+   "Racismo nunca prescreve",
+   "Tortura sem perdão"
+  ],
+  "labels": [
+   "Racismo sem prazo",
+   "Tortura sem perdão"
+  ],
+  "scene": "cofre",
+  "speech": "Racismo e tortura têm a mesma regra na Constituição?",
+  "title": "Dois cadeados diferentes na mesma porta",
+  "trap": "A banca troca os cadeados: põe o nunca prescreve na tortura. Esse traço é do racismo; o sem perdão é da tortura."
+ },
+ "phb-dh-019": {
+  "analogy": "É como a lista de castigos proibidos colada na parede da escola. A Constituição proíbe pena de morte, prisão para sempre, trabalho forçado, banimento e penas cruéis. A única brecha é a pena de morte em guerra declarada.",
+  "bullets": [
+   "Morte só em guerra",
+   "Nada de prisão eterna",
+   "Sem castigo cruel"
+  ],
+  "labels": [
+   "Cinco proibições",
+   "Guerra é exceção"
+  ],
+  "scene": "placa",
+  "speech": "Quais penas a Constituição proíbe de vez?",
+  "title": "A lista de castigos proibidos na escola",
+  "trap": "A banca tenta apagar a exceção da guerra ou somar uma pena permitida. São cinco proibidas, com essa única brecha."
+ },
+ "phb-dh-020": {
+  "analogy": "É como tirar o crachá de quem abusou do balcão de atendimento. Quem tortura e é condenado perde o cargo público e fica barrado pelo dobro do tempo da pena. E a lei brasileira alcança até crime lá fora, se a vítima for brasileira ou o agente estiver sob regra do Brasil.",
+  "bullets": [
+   "Perde o cargo público",
+   "Barrado pelo dobro",
+   "Vale até no exterior"
+  ],
+  "labels": [
+   "Perde o cargo",
+   "Dobro do tempo"
+  ],
+  "scene": "balcao",
+  "speech": "Agente que tortura perde o cargo? E lá fora?",
+  "title": "O crachá arrancado de quem torturou",
+  "trap": "A banca tenta diminuir o castigo para o tempo igual ao da pena. A lei manda o dobro, e ainda alcança crime no exterior."
+ },
+ "phb-dh-021": {
+  "analogy": "Pensa numa fila de emergência que pula a espera comum. Quem é preso não fica esquecido numa sala. A regra manda levar a pessoa sem demora ao juiz, para ele olhar se a prisão foi justa. É a audiência de custódia.",
+  "bullets": [
+   "Preso vai sem demora",
+   "Quem recebe é o juiz",
+   "Conferir se foi justo"
+  ],
+  "labels": [
+   "Sem demora",
+   "Direto ao juiz"
+  ],
+  "scene": "fila",
+  "speech": "Depois da prisão, a pessoa espera presa por dias?",
+  "title": "A fila rápida direto para o juiz",
+  "trap": "A banca troca o juiz por delegado ou chefe de polícia. Quem tem que ver a pessoa logo é o juiz."
+ },
+ "phb-dh-022": {
+  "analogy": "É como uma porta com uma única chave que ainda funciona. Dívida de cartão ou de compra não prende ninguém. Só prende quem deixa de pagar pensão alimentícia podendo pagar. A prisão do depositário infiel caiu por causa do tratado.",
+  "bullets": [
+   "Dívida comum não prende",
+   "Só pensão alimentícia",
+   "Precisa poder pagar"
+  ],
+  "labels": [
+   "Só pensão prende",
+   "Outra dívida não"
+  ],
+  "scene": "cofre",
+  "speech": "Dívida comum ainda leva para a prisão?",
+  "title": "A única dívida que ainda prende",
+  "trap": "A banca tenta manter a prisão do depositário infiel. Essa caiu; sobrou só a pensão de quem pode e não paga."
+ },
+ "phb-dh-023": {
+  "analogy": "É como demolir uma ponte velha e proibirem construir outra igual. País que aboliu a pena de morte não pode trazê-la de volta. Onde ela ainda existe, só vale para os crimes mais graves e nunca para menor de idade, idoso ou grávida.",
+  "bullets": [
+   "Aboliu, não volta",
+   "Só crimes mais graves",
+   "Menor e grávida não"
+  ],
+  "labels": [
+   "Não volta atrás",
+   "Só crime grave"
+  ],
+  "scene": "livro",
+  "speech": "País que aboliu a pena de morte pode voltar atrás?",
+  "title": "A porta que não se reabre depois de fechada",
+  "trap": "A banca tenta liberar o retorno da pena de morte. A regra trava o retrocesso: aboliu, acabou."
+ },
+ "phb-dh-024": {
+  "analogy": "É como assinar um papel com alguém apertando seu braço. Essa assinatura não vale de verdade. A confissão é igual: só vale se for livre, sem ameaça, sem violência e sem pressão de nenhum tipo.",
+  "bullets": [
+   "Confissão só livre",
+   "Pressão anula tudo",
+   "Defesa é direito"
+  ],
+  "labels": [
+   "Sem pressão",
+   "Confissão livre"
+  ],
+  "scene": "balcao",
+  "speech": "Confissão arrancada na pressão vale?",
+  "title": "A confissão feita com a faca no pescoço",
+  "trap": "A banca tenta validar confissão com um empurrãozinho. A regra é dura: coação de qualquer tipo tira o valor."
+ },
+ "phb-dh-025": {
+  "analogy": "Pensa em dois balcões vizinhos. No primeiro, a Comissão recebe a reclamação e tenta resolver. Se não der, o caso vai ao segundo balcão, a Corte, que julga e decide. São os dois órgãos do sistema americano de direitos humanos.",
+  "bullets": [
+   "Comissão recebe casos",
+   "Corte julga e decide",
+   "Dois órgãos oficiais"
+  ],
+  "labels": [
+   "Comissão recebe",
+   "Corte julga"
+  ],
+  "scene": "balcao",
+  "speech": "Quem cuida dos direitos humanos nas Américas?",
+  "title": "Os dois balcões de reclamação da América",
+  "trap": "A banca troca por órgãos da ONU ou da Europa. Aqui o sistema é o americano: Comissão e Corte."
+ },
+ "phb-dh-026": {
+  "analogy": "É como um prédio onde você não sobe direto ao andar do juiz. Primeiro passa pela portaria, que é a Comissão. Só a Comissão e os países podem levar o caso à Corte. A pessoa comum reclama na Comissão, não bate direto na Corte.",
+  "bullets": [
+   "Pessoa vai à Comissão",
+   "Comissão leva à Corte",
+   "País também pode"
+  ],
+  "labels": [
+   "Via Comissão",
+   "Corte é depois"
+  ],
+  "scene": "fila",
+  "speech": "Posso ir direto à Corte sozinho?",
+  "title": "O porteiro que decide quem sobe ao juiz",
+  "trap": "A banca tenta deixar a pessoa ir direto à Corte. O caminho é pela Comissão; a Corte só recebe dela ou do país."
+ },
+ "phb-dh-027": {
+  "analogy": "Numa emergência, a casa pode fechar janelas, mas o cofre continua trancado. Em guerra ou crise grave, alguns direitos podem pausar, mas vida, integridade e liberdade de religião não. Esse núcleo ninguém suspende.",
+  "bullets": [
+   "Crise pausa alguns",
+   "Vida não pausa",
+   "Integridade não pausa"
+  ],
+  "labels": [
+   "Núcleo intocável",
+   "Vida fica de fora"
+  ],
+  "scene": "cofre",
+  "speech": "Em guerra, podem suspender todos os direitos?",
+  "title": "O cofre que nem a emergência abre",
+  "trap": "A banca tenta liberar suspender tudo na emergência. O núcleo duro fica fora: vida e integridade não pausam."
+ },
+ "phb-dh-028": {
+  "analogy": "É como uma oficina que conserta o carro para voltar à rua, em vez de jogar no ferro-velho. A pena de prisão tem essa ideia: recuperar a pessoa para ela voltar à vida em sociedade. Castigar sem recuperar não é a finalidade principal.",
+  "bullets": [
+   "Pena recupera",
+   "Volta à sociedade",
+   "Não é só castigo"
+  ],
+  "labels": [
+   "Recuperar a pessoa",
+   "Voltar à sociedade"
+  ],
+  "scene": "balanca",
+  "speech": "Prisão serve só para castigar?",
+  "title": "A oficina que conserta em vez de sucatear",
+  "trap": "A banca troca recuperar por só punir ou vingar. A finalidade essencial é reforma e volta à sociedade."
+ },
+ "phb-dh-029": {
+  "analogy": "É como remédio: dose a mais faz mal, dose a menos não resolve. O uso da força segue quatro cuidados: estar na lei, ser necessário, ser razoável e ser proporcional, ou seja, do tamanho do problema. Nem mais, nem menos.",
+  "bullets": [
+   "Dentro da lei",
+   "Só se necessário",
+   "Do tamanho do risco"
+  ],
+  "labels": [
+   "Dose certa",
+   "Só o necessário"
+  ],
+  "scene": "balanca",
+  "speech": "Força pode ser usada de qualquer jeito?",
+  "title": "O remédio na dose certa",
+  "trap": "A banca troca um dos quatro cuidados por outro nome bonito. O quarteto é legalidade, necessidade, razoabilidade e proporcionalidade."
+ },
+ "phb-dh-030": {
+  "analogy": "Pensa num carro que furou o bloqueio e seguiu sem bater em ninguém. Atirar só porque desobedeceu não pode. O tiro só é legítimo se houver risco imediato de morte ou ferimento grave. Fugir desarmado, sozinho, não é esse risco.",
+  "bullets": [
+   "Fugir não autoriza tiro",
+   "Bloqueio furado também não",
+   "Só com risco imediato"
+  ],
+  "labels": [
+   "Fuga não é risco",
+   "Tiro só com risco"
+  ],
+  "scene": "cruzamento",
+  "speech": "Quem fugiu desarmado pode levar tiro?",
+  "title": "Não se atira em quem só está correndo",
+  "trap": "A banca tenta autorizar tiro para parar fuga ou bloqueio. A lei só libera com risco imediato de morte ou lesão."
+ },
+ "phb-dh-031": {
+  "analogy": "A algema fica na gaveta e só sai em caso raro. Ela só pode ser usada se a pessoa resistir, tentar fugir ou oferecer perigo. E quem algema precisa escrever o motivo. Sem esse motivo, algemar vira abuso.",
+  "bullets": [
+   "Algemar é exceção",
+   "Resistência ou fuga",
+   "Motivo por escrito"
+  ],
+  "labels": [
+   "Algemar é exceção",
+   "Motivo por escrito"
+  ],
+  "scene": "placa",
+  "speech": "Algemar é o normal em toda prisão?",
+  "title": "A algema guardada na gaveta",
+  "trap": "A banca trata algema como rotina de toda prisão. A regra é o contrário: exceção rara e justificada."
+ },
+ "phb-dh-032": {
+  "analogy": "Imagina uma mãe tendo bebê com a mão presa à cama. Isso é proibido. A algema não pode ser usada no parto, nem no caminho até o hospital, nem enquanto ela estiver internada depois do parto. A proteção vale nos três momentos.",
+  "bullets": [
+   "Sem algema no parto",
+   "Sem algema no trajeto",
+   "Sem algema internada"
+  ],
+  "labels": [
+   "Parto sem algema",
+   "Trajeto sem algema"
+  ],
+  "scene": "balcao",
+  "speech": "Mulher presa pode ficar algemada no parto?",
+  "title": "A mãe algemada na sala de parto",
+  "trap": "A banca libera algema no trajeto ou depois do parto. A proibição cobre caminho, parto e internação."
+ },
+ "phb-dh-033": {
+  "analogy": "É como um guarda de trânsito que primeiro aparece e conversa, sem encostar em ninguém. Se a pessoa só reclama ou resiste com palavras, a resposta é presença e conversa firme e respeitosa. Força física só entra se o risco crescer.",
+  "bullets": [
+   "Presença que impõe respeito",
+   "Conversa clara e firme",
+   "Sem força física ainda"
+  ],
+  "labels": [
+   "Presença primeiro",
+   "Conversa firme"
+  ],
+  "scene": "cruzamento",
+  "speech": "Quem só reclama com palavras já leva força física?",
+  "title": "A conversa firme antes da mão no braço",
+  "trap": "A banca pula direto para a força física. Com resistência só verbal, o degrau certo é presença e conversa."
+ },
+ "phb-dh-034": {
+  "analogy": "É como o patrão entregar a caixa de ferramentas e o capacete ao trabalhador. O poder público tem que dar ao agente os instrumentos menos letais e os equipamentos de proteção do serviço. Não é o agente que compra do bolso.",
+  "bullets": [
+   "Estado entrega o material",
+   "Instrumento menos letal",
+   "Proteção do agente"
+  ],
+  "labels": [
+   "Estado fornece",
+   "Proteção incluída"
+  ],
+  "scene": "balcao",
+  "speech": "Quem fornece o equipamento do agente?",
+  "title": "A caixa de ferramentas que o patrão entrega",
+  "trap": "A banca joga a compra para o agente ou troca a proteção por outra coisa. Quem fornece é o poder público."
+ },
+ "phb-dh-035": {
+  "analogy": "Tropeçar sem querer é diferente de dar rasteira de propósito. Abuso de autoridade só existe quando o agente age querendo prejudicar, se beneficiar ou por capricho. Se ele só interpretou a lei de um jeito razoável e errou, não é crime.",
+  "bullets": [
+   "Precisa intenção má",
+   "Prejudicar ou se beneficiar",
+   "Erro razoável não pune"
+  ],
+  "labels": [
+   "Precisa intenção",
+   "Erro não é abuso"
+  ],
+  "scene": "balanca",
+  "speech": "Erro de interpretação já é abuso de autoridade?",
+  "title": "O tropeço não é o mesmo que a rasteira",
+  "trap": "A banca tenta punir o simples erro ou a culpa. A lei exige intenção específica: prejudicar, beneficiar ou capricho."
+ },
+ "phb-dh-036": {
+  "analogy": "Preso não é produto em vitrine para a rua olhar. É crime obrigar o preso, com violência ou ameaça, a se exibir, passar vergonha ou produzir prova contra si. A dignidade da pessoa continua valendo mesmo presa.",
+  "bullets": [
+   "Não exibir o preso",
+   "Não humilhar ninguém",
+   "Não forçar prova"
+  ],
+  "labels": [
+   "Sem exposição",
+   "Sem vexame"
+  ],
+  "scene": "placa",
+  "speech": "Podem exibir o preso para todo mundo ver?",
+  "title": "O preso não é vitrine de loja",
+  "trap": "A banca tenta liberar a exposição como se fosse parte da pena. Exibir, humilhar e forçar prova são crime."
+ },
+ "phb-dh-037": {
+  "analogy": "É como levar um aluno trancado no bagageiro do ônibus: não pode. Adolescente apreendido não pode ser transportado em compartimento fechado de viatura. O transporte tem que respeitar a dignidade e não pôr a vida ou a saúde em risco.",
+  "bullets": [
+   "Nada de compartimento fechado",
+   "Transporte com dignidade",
+   "Sem risco à saúde"
+  ],
+  "labels": [
+   "Sem caixa fechada",
+   "Dignidade sempre"
+  ],
+  "scene": "cruzamento",
+  "speech": "Adolescente pode ir no compartimento fechado?",
+  "title": "O ônibus escolar não é camburão",
+  "trap": "A banca trata o compartimento fechado como transporte normal. Para adolescente, ele é proibido por lei."
+ },
+ "phb-dh-038": {
+  "analogy": "Numa fila de atendimento, quem tem 60 anos já tem senha preferencial. Quem tem 80 ou mais ganha uma senha ainda mais forte e passa na frente dos demais idosos. Só uma emergência médica passa na frente dele.",
+  "bullets": [
+   "Idoso tem prioridade",
+   "80 anos tem mais ainda",
+   "Emergência é exceção"
+  ],
+  "labels": [
+   "80 anos na frente",
+   "Emergência antes"
+  ],
+  "scene": "fila",
+  "speech": "Quem tem 80 anos passa na frente dos outros idosos?",
+  "title": "A senha dourada de quem tem 80 anos",
+  "trap": "A banca coloca a prioridade especial nos 70 ou 75 anos. O corte certo é 80 anos, salvo emergência."
+ },
+ "phb-dh-039": {
+  "analogy": "É como um namoro que acabou, mas a agressão continua valendo como doméstica. A lei protege mesmo sem morar junto e mesmo depois do fim da relação. Também vale seja qual for a orientação sexual da pessoa.",
+  "bullets": [
+   "Não precisa morar junto",
+   "Ex também entra",
+   "Qualquer orientação"
+  ],
+  "labels": [
+   "Morar junto não",
+   "Vale para ex"
+  ],
+  "scene": "livro",
+  "speech": "Sem morar junto, ainda é violência doméstica?",
+  "title": "A briga que não precisa morar junto",
+  "trap": "A banca exige morar junto ou casamento atual. A lei não exige: basta a relação de afeto, mesmo passada."
+ },
+ "phb-dh-040": {
+  "analogy": "Pensa em três pessoas tentando ver por cima de um muro: quem é mais baixo precisa de um degrau extra para enxergar igual. A ação afirmativa é esse degrau: corrige desigualdade antiga. E nenhuma abordagem pode tratar a pessoa pior por sua cor.",
+  "bullets": [
+   "Corrigir desigualdade antiga",
+   "Degrau para igualar",
+   "Cor não é motivo"
+  ],
+  "labels": [
+   "Igualdade real",
+   "Sem discriminação"
+  ],
+  "scene": "balanca",
+  "speech": "Tratar todo mundo igual já resolve a injustiça antiga?",
+  "title": "O degrau extra para quem ficou para trás",
+  "trap": "A banca confunde igualdade de verdade com tratar todos do mesmo jeito. Igualdade material pede o degrau extra."
+ },
+ "phb-penal-010": {
+  "analogy": "Pensa no futebol de rua: ninguém pode inventar falta depois do lance e expulsar o colega. No crime é igual: primeiro a lei escreve o que é proibido, depois ela pode punir. Sem regra anterior, não há crime nem pena.",
+  "bullets": [
+   "Primeiro vem a lei",
+   "Depois vem a punição",
+   "Sem lei, sem crime"
+  ],
+  "labels": [
+   "Regra escrita",
+   "Vale depois"
+  ],
+  "scene": "placa",
+  "speech": "Posso ser punido por algo que ainda não era proibido?",
+  "title": "Regra do jogo só vale depois de escrita",
+  "trap": "A banca mistura com costume ou medida provisória. Para criar crime, só lei escrita e anterior ao fato serve."
+ },
+ "phb-penal-011": {
+  "analogy": "É como levar a bandeira da sua casa na mochila em viagem. Navio e avião públicos do Brasil contam como pedaço do país onde estiverem. Os privados só contam em alto-mar ou no céu correspondente.",
+  "bullets": [
+   "Público: qualquer lugar",
+   "Privado: alto-mar",
+   "Privado: céu do país"
+  ],
+  "labels": [
+   "Navio brasileiro",
+   "Avião brasileiro"
+  ],
+  "scene": "mapa",
+  "speech": "Um navio brasileiro longe daqui... ainda vale nossa lei?",
+  "title": "O quintal que viaja de navio e avião",
+  "trap": "A banca coloca embaixada na lista. Embaixada tem proteção, mas não vira pedaço do Brasil."
+ },
+ "phb-penal-012": {
+  "analogy": "No futebol, chutar e a bola bater na trave não é gol, mas mostra que você tentou. Na tentativa, a pessoa começou e foi parada por algo de fora. Por isso pune, mas com pena menor que a do crime completo.",
+  "bullets": [
+   "Começou a fazer",
+   "Algo de fora parou",
+   "Reduz 1/3 a 2/3"
+  ],
+  "labels": [
+   "Quase consumou",
+   "Pena menor"
+  ],
+  "scene": "balanca",
+  "speech": "Quase consegui, mas algo me parou... e agora?",
+  "title": "O gol que bateu na trave",
+  "trap": "A banca troca a redução ou diz que é igual ao consumado. Tentativa sempre diminui de um a dois terços."
+ },
+ "phb-penal-013": {
+  "analogy": "É como abrir a geladeira à noite e, podendo pegar o bolo, fechar e voltar para a cama. Ele podia continuar, mas parou por vontade própria. Então não responde pela tentativa, só pelo que já fez.",
+  "bullets": [
+   "Podia continuar",
+   "Parou por vontade",
+   "Só atos já feitos"
+  ],
+  "labels": [
+   "Desistiu sozinho",
+   "Podia continuar"
+  ],
+  "scene": "balcao",
+  "speech": "Entrei na loja, mas desisti sozinho... respondo pelo furto?",
+  "title": "Voltar atrás no meio do caminho",
+  "trap": "A banca confunde com tentativa. Na tentativa algo de fora para a pessoa; aqui ela mesma decide parar."
+ },
+ "phb-penal-014": {
+  "analogy": "No mercado, quem percebe o troco a mais e devolve na hora mostra arrependimento. Se o crime foi sem violência e a pessoa repara o dano a tempo, a lei reduz a pena. É prêmio para quem conserta o erro cedo.",
+  "bullets": [
+   "Sem violência",
+   "Reparou o dano",
+   "Reduz 1/3 a 2/3"
+  ],
+  "labels": [
+   "Devolveu tudo",
+   "Antes da denúncia"
+  ],
+  "scene": "cofre",
+  "speech": "Peguei sem violência e devolvi... isso ajuda na pena?",
+  "title": "Devolver o troco errado a tempo",
+  "trap": "A banca esquece o prazo ou a violência. Só vale sem violência e até receberem a denúncia."
+ },
+ "phb-penal-015": {
+  "analogy": "Tentar pescar com linha sem anzol nunca vai trazer peixe. Se o meio é totalmente inútil ou o alvo não pode sofrer o crime, não há como consumar. Por isso a lei não pune essa tentativa impossível.",
+  "bullets": [
+   "Meio totalmente inútil",
+   "Ou alvo impossível",
+   "Não se pune"
+  ],
+  "labels": [
+   "Meio inútil",
+   "Alvo impossível"
+  ],
+  "scene": "livro",
+  "speech": "E se o meio usado nunca poderia funcionar?",
+  "title": "Tentar pescar sem anzol",
+  "trap": "A banca usa meio só difícil, não impossível. Difícil ainda é tentativa; impossível é quando nunca daria certo."
+ },
+ "phb-penal-016": {
+  "analogy": "Quem pega o carro sabendo que bebeu assume o risco da escolha. Raiva, paixão e bebida voluntária não apagam a responsabilidade. A pessoa continua podendo responder pelo que fez.",
+  "bullets": [
+   "Emoção não exclui",
+   "Bebida voluntária não",
+   "Continua responsável"
+  ],
+  "labels": [
+   "Bebeu por vontade",
+   "Emoção não livra"
+  ],
+  "scene": "cruzamento",
+  "speech": "Estava bêbado e nervoso... isso me livra da culpa?",
+  "title": "Bebeu porque quis, responde igual",
+  "trap": "A banca mistura com bebida sem querer. Só a embriaguez completa por acidente ou força maior pode isentar."
+ },
+ "phb-penal-017": {
+  "analogy": "Pensa num funcionário ameaçado de forma séria se não obedecer. Não dá para exigir que ele enfrente aquele medo sozinho. Quem responde é quem ameaçou ou deu a ordem, não quem executou sem saída.",
+  "bullets": [
+   "Ameaça sem saída",
+   "Ou ordem do chefe",
+   "Pune quem mandou"
+  ],
+  "labels": [
+   "Ordem do chefe",
+   "Ameaça sem saída"
+  ],
+  "scene": "fila",
+  "speech": "Fui obrigado a fazer... quem responde por isso?",
+  "title": "O chefe mandou, mas quem paga?",
+  "trap": "A banca pune os dois sempre. Se a ordem é claramente ilegal, aí sim os dois respondem."
+ },
+ "phb-penal-018": {
+  "analogy": "Numa dupla de trabalho, o crachá de um nem sempre serve para o outro. Características pessoais não passam automaticamente. Só passam quando fazem parte da definição do crime, como ser funcionário no peculato.",
+  "bullets": [
+   "Pessoal não passa",
+   "Exceto se elementar",
+   "Aí passa ao parceiro"
+  ],
+  "labels": [
+   "Caráter pessoal",
+   "Elementar do crime"
+  ],
+  "scene": "balcao",
+  "speech": "Meu parceiro é funcionário... isso passa para mim?",
+  "title": "O crachá que passa para o parceiro",
+  "trap": "A banca diz que tudo se comunica. Reincidência, por exemplo, é pessoal e não passa ao parceiro."
+ },
+ "phb-penal-019": {
+  "analogy": "É como separar falta grave de falta com atenuante no jogo. Matar por valor social ou moral, ou sob forte emoção após provocação injusta, diminui a pena. Isso é privilegiado, não qualificado.",
+  "bullets": [
+   "Valor social ou moral",
+   "Emoção após provocação",
+   "É privilegiado"
+  ],
+  "labels": [
+   "Valor moral",
+   "Emoção forte"
+  ],
+  "scene": "livro",
+  "speech": "Tudo aqui é qualificado... qual é a exceção?",
+  "title": "A exceção que diminui a pena",
+  "trap": "A questão pede EXCETO. A banca espera você marcar um qualificado e esquecer de achar o privilegiado."
+ },
+ "phb-penal-020": {
+  "analogy": "Quando alguém ataca o agente por causa do trabalho, a lei protege também a família próxima dele. Vale para cônjuge, companheiro e parentes até o terceiro grau. É proteção contra vingança pelo cargo.",
+  "bullets": [
+   "Crime por causa da função",
+   "Cônjuge e companheiro",
+   "Parente até 3º grau"
+  ],
+  "labels": [
+   "Agente público",
+   "Até 3º grau"
+  ],
+  "scene": "placa",
+  "speech": "Até que parente do agente a lei protege?",
+  "title": "A família do agente também conta",
+  "trap": "A banca troca o grau por segundo ou quarto. O limite certo é terceiro grau."
+ },
+ "phb-penal-021": {
+  "analogy": "Na rua, se alguém cai e você pode ajudar sem se arriscar, passar reto é errado. A lei pune quem deixa de socorrer ou de pedir ajuda. Se a pessoa piora ou morre, a pena aumenta bastante.",
+  "bullets": [
+   "Deixou de socorrer",
+   "Podia sem risco",
+   "Morte triplica"
+  ],
+  "labels": [
+   "Podia ajudar",
+   "Sem risco pessoal"
+  ],
+  "scene": "cruzamento",
+  "speech": "Vi alguém caído e não ajudei... isso é crime?",
+  "title": "Passar reto diante de quem caiu",
+  "trap": "A banca exige que você tenha causado o perigo. Na omissão de socorro, basta não ajudar podendo ajudar."
+ },
+ "phb-penal-022": {
+  "analogy": "É como reclamar no balcão: sem a vítima pedir, o atendimento não anda. Na ameaça, o processo só começa se a pessoa ameaçada representar. A vontade dela abre a porta do caso.",
+  "bullets": [
+   "Promessa de mal grave",
+   "Vítima precisa pedir",
+   "Sem pedido, não anda"
+  ],
+  "labels": [
+   "Ameaça grave",
+   "Vítima representa"
+  ],
+  "scene": "balcao",
+  "speech": "Fui ameaçado... o processo começa sozinho?",
+  "title": "A vítima precisa pedir para punir",
+  "trap": "A banca diz que começa de ofício. Ameaça depende da representação da vítima."
+ },
+ "phb-penal-023": {
+  "analogy": "Sua casa é seu castelo, mas se há crime acontecendo lá dentro, a ajuda não pode esperar na porta. De dia, com as formalidades, pode entrar para prender. Em crime em curso, pode entrar a qualquer hora.",
+  "bullets": [
+   "De dia: formalidade",
+   "Crime em curso: sempre",
+   "Não é violação"
+  ],
+  "labels": [
+   "Crime acontecendo",
+   "Prisão de dia"
+  ],
+  "scene": "placa",
+  "speech": "A polícia pode entrar sem permissão alguma vez?",
+  "title": "Entrar em casa para salvar alguém",
+  "trap": "A banca troca dia e noite. Prisão com formalidade é de dia; crime em curso libera qualquer hora."
+ },
+ "phb-penal-024": {
+  "analogy": "No pega-pega, tocou e pegou, já valeu, mesmo se soltarem depois. No roubo, basta a posse passar para o agente por um instante. Ser perseguido e perder o bem logo depois não desfaz a consumação.",
+  "bullets": [
+   "Posse mudou de dono",
+   "Mesmo por pouco tempo",
+   "Já é consumado"
+  ],
+  "labels": [
+   "Pegou o bem",
+   "Por instantes"
+  ],
+  "scene": "cruzamento",
+  "speech": "Ele pegou e foi preso logo depois... consumou?",
+  "title": "Pegou e correu, já consumou",
+  "trap": "A banca exige posse calma e tranquila. A lei não exige isso; basta inverter a posse."
+ },
+ "phb-penal-025": {
+  "analogy": "É como emprestar a panela para o vizinho e ele vender na feira como se fosse dele. Ele recebeu de forma certa, mas depois agiu como dono. Isso é apropriação indébita, não furto.",
+  "bullets": [
+   "Recebeu de forma lícita",
+   "Depois virou dono",
+   "Apropriação indébita"
+  ],
+  "labels": [
+   "Recebeu emprestado",
+   "Vendeu como dono"
+  ],
+  "scene": "cofre",
+  "speech": "Emprestei a bike e ele vendeu... que crime é?",
+  "title": "Emprestou e nunca mais voltou",
+  "trap": "A banca chama de furto. No furto a pegada já é ilícita; aqui a posse começou certa."
+ },
+ "phb-penal-026": {
+  "analogy": "No golpe do bilhete premiado, a vítima entrega o dinheiro achando que vai lucrar. A fraude faz a própria pessoa entregar a vantagem. Isso é estelionato: enganar para receber.",
+  "bullets": [
+   "Fraude para enganar",
+   "Vítima entrega",
+   "Vantagem ilícita"
+  ],
+  "labels": [
+   "Enganou a vítima",
+   "Ela entregou"
+  ],
+  "scene": "balcao",
+  "speech": "Ele me enganou e eu entreguei... que crime é?",
+  "title": "O conto que faz entregar o dinheiro",
+  "trap": "A banca mistura com furto mediante fraude. No estelionato a vítima entrega; no furto o agente subtrai."
+ },
+ "phb-penal-027": {
+  "analogy": "Na feira, comprar produto sabendo que é roubado ajuda o crime a valer a pena. Quem adquire coisa de crime sabendo disso comete receptação. Se for no comércio, a pena é ainda maior.",
+  "bullets": [
+   "Coisa de crime",
+   "Sabia da origem",
+   "Comércio agrava"
+  ],
+  "labels": [
+   "Sabia do furto",
+   "Para revender"
+  ],
+  "scene": "balcao",
+  "speech": "Comprei bike furtada para revender... e agora?",
+  "title": "Comprar sabendo que é roubado",
+  "trap": "A banca chama de furto ou roubo. Quem só compra sabendo é receptador, não furtador."
+ },
+ "phb-penal-028": {
+  "analogy": "Criticar é um direito, mas humilhar o funcionário no exercício da função passa do limite. Os tribunais mantiveram o desacato como crime. Ofender a dignidade funcional continua punível.",
+  "bullets": [
+   "Ofensa ao funcionário",
+   "Na função ou por ela",
+   "Segue sendo crime"
+  ],
+  "labels": [
+   "Ofensa ao agente",
+   "Em serviço"
+  ],
+  "scene": "placa",
+  "speech": "Desacato ainda é crime ou acabou?",
+  "title": "Xingar o agente em serviço",
+  "trap": "A banca diz que foi revogado ou caiu. O STF manteve o desacato válido na Constituição."
+ },
+ "phb-penal-029": {
+  "analogy": "É como apontar o dedo para um colega inocente e fazer a escola abrir sindicância. Acusar pessoa certa, sabendo que é inocente, e gerar investigação é denunciação caluniosa. O alvo definido faz diferença.",
+  "bullets": [
+   "Pessoa determinada",
+   "Sabia ser inocente",
+   "Gerou investigação"
+  ],
+  "labels": [
+   "Sabia inocente",
+   "Gerou investigação"
+  ],
+  "scene": "balcao",
+  "speech": "Inventei acusação contra o guarda... que crime é?",
+  "title": "Acusar quem você sabe ser inocente",
+  "trap": "A banca troca com comunicação falsa. Sem pessoa certa acusada, seria comunicação falsa de crime."
+ },
+ "phb-penal-030": {
+  "analogy": "Na escola, o coordenador que por dó não pune o aluno que ele supervisiona falha no dever. Se o chefe, por pena, deixa de responsabilizar o subordinado infrator, é condescendência criminosa.",
+  "bullets": [
+   "Chefe teve pena",
+   "Não puniu subordinado",
+   "Condescendência"
+  ],
+  "labels": [
+   "Por indulgência",
+   "Subordinado errou"
+  ],
+  "scene": "fila",
+  "speech": "Meu chefe teve pena e não puniu... que crime é?",
+  "title": "O chefe que fecha os olhos por dó",
+  "trap": "A banca troca com prevaricação. A palavra-chave aqui é indulgência com subordinado."
+ },
+ "phb-penal-031": {
+  "analogy": "Na fila do atendimento, passar alguém na frente porque um conhecido pediu é ceder à influência. Quando o funcionário quebra o dever cedendo a pedido de outro, é corrupção passiva privilegiada.",
+  "bullets": [
+   "Pedido de terceiro",
+   "Cedeu à influência",
+   "Quebrou o dever"
+  ],
+  "labels": [
+   "Pedido de outro",
+   "Cedeu à influência"
+  ],
+  "scene": "balcao",
+  "speech": "Um amigo pediu e eu facilitei... que crime é?",
+  "title": "Cedeu ao pedido do amigo influente",
+  "trap": "A banca chama de prevaricação. Na prevaricação a ideia nasce do servidor; aqui veio pedido de fora."
+ },
+ "phb-penal-032": {
+  "analogy": "Um juiz de futebol pode errar sem querer favorecer ninguém. No abuso de autoridade, precisa intenção de prejudicar, beneficiar alguém ou agir por capricho. Só discordar da lei não é abuso.",
+  "bullets": [
+   "Precisa intenção",
+   "Prejudicar ou beneficiar",
+   "Erro comum não é"
+  ],
+  "labels": [
+   "Intenção clara",
+   "Quis prejudicar"
+  ],
+  "scene": "balanca",
+  "speech": "Todo erro do agente é abuso de autoridade?",
+  "title": "Agir para prejudicar é o ponto",
+  "trap": "A banca pune qualquer divergência. A lei exige finalidade específica; divergência não configura abuso."
+ },
+ "phb-penal-033": {
+  "analogy": "Preso não é troféu para foto nem atração de rua. Forçar a pessoa detida a se exibir ou passar vergonha pública é crime de abuso de autoridade. A dignidade continua valendo mesmo preso.",
+  "bullets": [
+   "Constrangeu o preso",
+   "Exibição ou vergonha",
+   "Abuso de autoridade"
+  ],
+  "labels": [
+   "Preso exposto",
+   "Situação vexatória"
+  ],
+  "scene": "placa",
+  "speech": "Mostrar o preso para a câmera... pode?",
+  "title": "Expor o preso como troféu",
+  "trap": "A banca trata como mera irregularidade. A lei prevê crime com detenção de um a quatro anos."
+ },
+ "phb-penal-034": {
+  "analogy": "É como segurar o braço de alguém e obrigar a assinar um papel que a lei não manda. Forçar a não fazer o permitido ou a fazer o não mandado é constrangimento ilegal. Não precisa pedir dinheiro.",
+  "bullets": [
+   "Forçou com ameaça",
+   "Sem vantagem econômica",
+   "Constrangimento ilegal"
+  ],
+  "labels": [
+   "Ameaça ou força",
+   "Forçou a agir"
+  ],
+  "scene": "cruzamento",
+  "speech": "Ele me obrigou na ameaça... que crime é?",
+  "title": "Forçar alguém a fazer o que não quer",
+  "trap": "A banca troca com extorsão. Se houvesse vantagem econômica indevida, aí seria extorsão."
+ },
+ "phb-penal-035": {
+  "analogy": "À noite, com todos dormindo, a casa fica mais vulnerável e a vigilância cai. Por isso o furto no repouso noturno aumenta a pena em um terço. É causa de aumento, não qualificadora.",
+  "bullets": [
+   "Durante o sono",
+   "Casa mais vulnerável",
+   "Aumenta um terço"
+  ],
+  "labels": [
+   "Repouso noturno",
+   "Aumenta 1/3"
+  ],
+  "scene": "placa",
+  "speech": "Furto de madrugada muda a pena?",
+  "title": "Furto na hora do sono pesa mais",
+  "trap": "A banca chama de qualificadora. Repouso noturno só aumenta a pena em um terço."
+ },
+ "phb-penal-036": {
+  "analogy": "Pensa numa escada de perigo: faca pesa menos, arma de fogo pesa mais. No roubo com arma de fogo comum, a pena aumenta dois terços. Arma restrita ou proibida dobra a pena.",
+  "bullets": [
+   "Arma branca: 1/3 a 1/2",
+   "Fogo comum: 2/3",
+   "Restrita: dobra"
+  ],
+  "labels": [
+   "Arma de fogo",
+   "Aumenta 2/3"
+  ],
+  "scene": "balanca",
+  "speech": "Arma de fogo no roubo aumenta quanto?",
+  "title": "A escada das armas no roubo",
+  "trap": "A banca troca as frações da escada. Fogo comum é dois terços; restrita é o dobro."
+ },
+ "phb-penal-037": {
+  "analogy": "No caixa, inventar uma taxa que não existe e ainda humilhar o cliente é abuso na cobrança. Exigir tributo sabendo ser indevido, ou cobrar de forma vexatória, é excesso de exação.",
+  "bullets": [
+   "Tributo indevido",
+   "Ou cobrança vexatória",
+   "Excesso de exação"
+  ],
+  "labels": [
+   "Tributo indevido",
+   "Cobrança vexatória"
+  ],
+  "scene": "cofre",
+  "speech": "Cobraram tributo indevido de mim... que crime é?",
+  "title": "Cobrar imposto que não existe",
+  "trap": "A banca chama só de concussão. Tributo indevido ou vexatório é excesso de exação."
+ },
+ "phb-penal-038": {
+  "analogy": "É como o porteiro contar para todos o que só soube pelo trabalho e devia guardar. Revelar fato secreto conhecido em razão do cargo é violação de sigilo funcional. Facilitar a revelação também conta.",
+  "bullets": [
+   "Soube pelo cargo",
+   "Devia guardar segredo",
+   "Revelou o fato"
+  ],
+  "labels": [
+   "Segredo do cargo",
+   "Revelou segredo"
+  ],
+  "scene": "livro",
+  "speech": "Contei segredo do cargo... que crime é?",
+  "title": "Contar o segredo do escritório",
+  "trap": "A banca confunde com divulgar segredo comum. Aqui o segredo veio do cargo público."
+ },
+ "phb-penal-039": {
+  "analogy": "Colocar colete e apito na rua não faz ninguém fiscal de verdade. Praticar ato de função pública sem ter o cargo é usurpação de função pública. A roupa não cria autoridade.",
+  "bullets": [
+   "Particular comum",
+   "Sem ter o cargo",
+   "Praticou ato público"
+  ],
+  "labels": [
+   "Sem investidura",
+   "Ato de agente"
+  ],
+  "scene": "placa",
+  "speech": "Me passei por agente sem ser... que crime é?",
+  "title": "Vestir a farda sem ser agente",
+  "trap": "A banca troca com desacato ou abuso. Quem nem é agente e se passa por um usurpa a função."
+ },
+ "phb-penal-040": {
+  "analogy": "Pegar a mochila igual à sua achando ser sua é errar sobre o fato. Esse erro exclui o dolo, a intenção de furtar. Só pode punir por culpa se a lei prever crime culposo para aquele caso.",
+  "bullets": [
+   "Erro de tipo: sem dolo",
+   "Culpa só se prevista",
+   "Lei: erro diferente"
+  ],
+  "labels": [
+   "Erro sobre o fato",
+   "Exclui o dolo"
+  ],
+  "scene": "livro",
+  "speech": "Errei sobre o fato... isso muda o dolo?",
+  "title": "Confundir o fato não é confundir a lei",
+  "trap": "A banca mistura com erro sobre a lei. Erro de tipo mexe no dolo; erro de proibição mexe na culpa."
+ }
+}
