@@ -1597,7 +1597,7 @@
   async function loadQuestionAudio() {
     if (lousaQAudioManifest) return lousaQAudioManifest;
     try {
-      const res = await fetch('./data/lousa-q-audio.json', { cache: 'no-store' });
+      const res = await fetch('./data/lousa-q2-audio.json', { cache: 'no-store' });
       if (res.ok) lousaQAudioManifest = await res.json();
     } catch {}
     return lousaQAudioManifest || {};
@@ -1672,30 +1672,39 @@
     };
   }
 
-  // Explicação montada da própria questão: dúvida curta (sem repetir o
-  // enunciado), ponto da cena, fluxo do atalho e gabarito. Uma parte só,
-  // com clipe gravado na mesma voz dos packs (scripts/generate-question-audio.py).
+  // Explicação montada da própria questão, no mesmo modelo dos packs:
+  // título-frase (o caminho do atalho), dúvida do Caio, explicação
+  // declarativa com o fluxo e o segredo da questão com o gabarito —
+  // 3 partes com "Toque na tela" e um clipe gravado em 3 segmentos
+  // (scripts/generate-question-audio-v2.py), na mesma voz dos packs.
   function questionLousaExplanation(q) {
     const cs = getQuestionChalkScene(q);
     const letter = String.fromCharCode(65 + (q.answer ?? 0));
     const rightOpt = String(q.options?.[q.answer] || '').trim().replace(/\.$/, '');
     const flow = (q.shortcut?.flow || []).filter(Boolean);
     const topicShort = String(q.topic || 'Questão').split('(')[0].trim();
-    const doubt = flow.length ? `${flow[0]}: qual é o ponto aqui?` : `${topicShort}: qual é o ponto aqui?`;
-    const step0 = cs.steps?.[0]?.text || q.explanation || rightOpt;
-    const step1 = cs.steps?.[1]?.text || q.trap || q.shortcut?.why || 'Confira o ponto-chave antes de marcar.';
+    const title = flow.length ? flow.join(' → ') : topicShort;
+    const speech = `${flow[0] || topicShort}... onde está o segredo aqui?`;
+    const explanation = q.explanation || cs.steps?.[0]?.text || rightOpt;
+    const secret = q.trap || cs.steps?.[1]?.text || q.shortcut?.why || 'Confira o ponto-chave antes de marcar.';
     return {
-      title: `Nesta questão · gabarito ${letter}`,
+      title,
       isQuestionExpl: true,
       qid: q.id,
-      audioText: `Nesta questão. ${doubt} ${step0} ${flow.join('. ')} ${step1} Gabarito: ${rightOpt}.`,
+      audioSegs: [
+        `${title}. ${speech}`,
+        `${explanation} ${flow.join('. ')}`,
+        `${secret} Gabarito: ${rightOpt}.`
+      ],
       parts: [
+        { scene: 'caio_bubble', speaker: 'Caio', speech },
         {
-          scene: 'caio_bubble', speaker: 'Caio', speech: doubt,
-          text: step0,
-          ...(flow.length ? { bullets: flow.map((f, i) => `<span class='cv-schema-badge'>${i + 1}</span> ${escapeSvgTxt(f)}`) } : {}),
+          text: explanation,
+          ...(flow.length ? { bullets: flow.map((f, i) => `<span class='cv-schema-badge'>${i + 1}</span> ${escapeSvgTxt(f)}`) } : {})
+        },
+        {
           calloutTag: 'NA PROVA',
-          calloutText: `${step1} Gabarito ${letter}: <mark class='cv-hl is-green'>${escapeSvgTxt(rightOpt)}</mark>.`
+          calloutText: `${secret} Gabarito ${letter}: <mark class='cv-hl is-green'>${escapeSvgTxt(rightOpt)}</mark>.`
         }
       ]
     };
@@ -2364,6 +2373,12 @@
       function playVoiceOnly(t, info) {
         if (info?.src) {
           audio = new Audio(info.src);
+          if (info.segStart > 0) {
+            audio.addEventListener('loadedmetadata', () => { try { audio.currentTime = info.segStart; } catch {} });
+          }
+          if (info.segEnd > info.segStart) {
+            audio.addEventListener('timeupdate', () => { if (audio.currentTime >= info.segEnd) audio.pause(); });
+          }
           audio.play().catch(() => speakFallback(t));
         } else {
           speakFallback(t);
@@ -2396,8 +2411,17 @@
       if (cadernoVoiceOn && audioInfo?.src) {
         audio = new Audio(audioInfo.src);
         audio.preload = 'auto';
-        if (audioInfo.dur) estDur = audioInfo.dur;
-        audio.addEventListener('loadedmetadata', () => { if (audio.duration && isFinite(audio.duration)) estDur = audio.duration; });
+        // Clipe em segmentos (explicação da questão): toca só o trecho
+        // desta parte e para no fim dele, esperando o toque na tela.
+        const segStart = audioInfo.segStart || 0;
+        const segEnd = audioInfo.segEnd || 0;
+        if (audioInfo.dur) estDur = segEnd > segStart ? segEnd - segStart : audioInfo.dur;
+        audio.addEventListener('loadedmetadata', () => {
+          if (audio.duration && isFinite(audio.duration)) {
+            estDur = segEnd > segStart ? segEnd - segStart : audio.duration;
+            if (segStart > 0) { try { audio.currentTime = segStart; } catch {} }
+          }
+        });
         audio.addEventListener('ended', () => setProgress(1));
         audio.addEventListener('error', () => { audio = null; speakFallback(plain); });
         let lastAudioTime = -1;
@@ -2406,8 +2430,15 @@
           if (finished || !audio) return;
           const now = performance.now();
           if (audio.currentTime !== lastAudioTime) { lastAudioTime = audio.currentTime; lastAdvanceAt = now; }
+          if (segEnd > segStart && audio.currentTime >= segEnd - 0.05) {
+            audio.pause();
+            setProgress(1);
+            return;
+          }
           if (audio.duration && isFinite(audio.duration) && now - lastAdvanceAt < 1600) {
-            setProgress(audio.currentTime / audio.duration);
+            setProgress(segEnd > segStart
+              ? (audio.currentTime - segStart) / (segEnd - segStart)
+              : audio.currentTime / audio.duration);
           } else {
             // Áudio travado ou sem duração: o temporizador assume a escrita.
             setProgress((now - startedAt) / (estDur * 1000));
@@ -2504,13 +2535,19 @@
           const tapBtn = body.querySelector('#cvTapNextBtn');
           if (tapBtn) { tapBtn.classList.add('is-writing'); tapBtn.innerHTML = '<span class="cv-tap-dot"></span> Escrevendo na lousa'; }
           if (curExpl.isQuestionExpl) {
-            // Clipe gravado da própria questão, na mesma voz dos packs. O
-            // título falado ("Nesta questão.") é o único trecho sem texto
-            // escrito na parte; a dúvida do balão é escrita e lida junto.
+            // Clipe gravado da própria questão em 3 segmentos, um por
+            // parte, na mesma voz dos packs. Na parte 1, o título-frase
+            // é falado antes da dúvida (que é escrita no balão).
             const qAudio = await loadQuestionAudio();
-            writeWithVoice(newPartEl, curExpl.audioText, qAudio[curExpl.qid] || null, () => {
+            const clip = qAudio[curExpl.qid];
+            let segInfo = null;
+            if (clip?.seg && clip.dur) {
+              const bounds = [0, clip.seg[0], clip.seg[1], 1];
+              segInfo = { src: clip.src, dur: clip.dur, segStart: bounds[partIdx] * clip.dur, segEnd: bounds[partIdx + 1] * clip.dur };
+            }
+            writeWithVoice(newPartEl, curExpl.audioSegs[partIdx], segInfo, () => {
               if (tapBtn) { tapBtn.classList.remove('is-writing'); tapBtn.innerHTML = '<span class="cv-tap-dot"></span> Toque na tela'; }
-            }, 'Nesta questão. ');
+            }, partIdx === 0 ? `${curExpl.title}. ` : '');
             return;
           }
           const spokenPrefix = `${partIdx === 0 ? curExpl.title + '. ' : ''}${curP.speech || ''} `;
@@ -4485,6 +4522,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa3g').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa3h').then(r => r.update()).catch(() => {});
   }
 })();
