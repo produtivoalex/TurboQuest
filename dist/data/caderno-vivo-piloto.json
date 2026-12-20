@@ -1,0 +1,283 @@
+[
+  {
+    "id": "crase-geral",
+    "topicTitle": "Crase: regra geral e proibições",
+    "subject": "Língua Portuguesa",
+    "matchKeywords": ["crase", "acento grave", "regência"],
+    "explanations": [
+      {
+        "title": "As placas da avenida",
+        "parts": [
+          {
+            "scene": "crase_placas",
+            "text": "Duas placas na mesma rua: uma está <mark class='cv-hl is-green'>certa</mark> e a outra <mark class='cv-hl'>errada</mark>."
+          },
+          {
+            "scene": "caio_bubble",
+            "speaker": "Caio",
+            "speech": "Crase é o acentinho, né? Mas por que uma placa está errada e a outra está certa?",
+            "calloutTag": "CURIOSIDADE",
+            "calloutText": "CRASE vem do grego <mark class='cv-hl'>krâsis</mark>: 'mistura'. Não é o nome do acento: é a <mark class='cv-hl'>MISTURA</mark> de dois 'a' que viram um só."
+          },
+          {
+            "calloutTag": "PERGUNTAS NO AR",
+            "calloutText": "Que dois 'a' são esses? Por que antes de '40' não houve mistura? Na próxima explicação você domina a conta!"
+          }
+        ]
+      },
+      {
+        "title": "Um 'a', vários papéis",
+        "parts": [
+          {
+            "text": "A palavrinha 'a' muda de papel conforme a frase:",
+            "bullets": [
+              "<span class='cv-schema-badge'>1</span> <b>ARTIGO:</b> a placa, as ruas (acompanha nome feminino)",
+              "<span class='cv-schema-badge'>2</span> <b>PREPOSIÇÃO:</b> reduzida a 40 km/h (liga uma palavra a outra)",
+              "<span class='cv-schema-badge'>3</span> <b>PRONOME:</b> a placa? Eu a vi. (substitui um nome)"
+            ]
+          },
+          {
+            "text": "CRASE é a <mark class='cv-hl is-green'>FUSÃO</mark> de dois 'a': a <mark class='cv-hl is-blue'>PREPOSIÇÃO</mark> a + o <mark class='cv-hl'>ARTIGO</mark> a. O acento grave (`) só AVISA que houve a fusão."
+          },
+          {
+            "calloutTag": "NA PRÁTICA",
+            "calloutText": "Em 'a 40 km/h', quilômetros é masculino: não há artigo 'a'. Só sobra a preposição, e ela fica SEM acento. Em 'atenção à faixa': atenção pede 'a' + a faixa = <mark class='cv-hl is-green'>À</mark>."
+          }
+        ]
+      },
+      {
+        "title": "A conta da crase",
+        "parts": [
+          {
+            "scene": "crase_conta"
+          },
+          {
+            "text": "Plural: a + as = <mark class='cv-hl is-green'>às</mark>. Ex.: Obedeça a + as placas = <mark class='cv-hl is-green'>às placas</mark>. No masculino: obedeça aos sinais."
+          },
+          {
+            "calloutTag": "NÃO CONFUNDA",
+            "calloutText": "Crase NÃO é acento: é a fusão. Faltou um dos dois 'a'? Não há o que fundir: o 'a' fica SEM acento."
+          }
+        ]
+      }
+    ],
+    "schema": {
+      "title": "À crase sem medo",
+      "subtitle": "Crase = a (preposição) + a (artigo). Faltou um dos dois, não há crase.",
+      "items": [
+        { "num": 1, "head": "A REGRA NUMA CONTA SÓ", "body": "Preposição (quem PEDE) + Artigo (quem ACEITA) = à. Teste rápido: troque o feminino por masculino — se virar 'ao', tem crase!" },
+        { "num": 2, "head": "OS PAPÉIS DO 'A'", "body": "Artigo: 'a placa' · Preposição: 'vou a pé / a 40 km/h' · Pronome: 'eu a vi'." },
+        { "num": 3, "head": "PROIBIDO CRASEAR", "body": "Antes de verbo ('a partir'), palavra masculina ('a prazo'), pronome de tratamento e entre palavras repetidas ('cara a cara')." }
+      ]
+    }
+  },
+  {
+    "id": "concordancia-coesao",
+    "topicTitle": "Concordância verbal e coesão",
+    "subject": "Língua Portuguesa",
+    "matchKeywords": ["concordância", "coesão", "sujeito", "verbo", "pronome", "ortografia", "pontuação", "compreensão"],
+    "explanations": [
+      {
+        "title": "O aviso da síndica",
+        "parts": [
+          {
+            "scene": "report_box",
+            "boxTitle": "AVISO DO PRÉDIO",
+            "boxLines": [
+              "'Chegou as novas lixeiras.'",
+              "Haviam três vagas na garagem.",
+              "O conserto dos portões terminaram.",
+              "Faltam dois dias para a assembleia."
+            ]
+          },
+          {
+            "scene": "caio_bubble",
+            "speaker": "Caio",
+            "speech": "Três frases têm erro; só uma está certa. Plural ou singular? Quem decide o número do verbo?"
+          },
+          {
+            "calloutTag": "PERGUNTAS NO AR",
+            "calloutText": "O verbo concorda com o <mark class='cv-hl'>SUJEITO</mark> — e nunca com o termo preposicionado ('dos portões'). 'Haver' no sentido de existir fica SEMPRE no <mark class='cv-hl is-green'>singular</mark>!"
+          }
+        ]
+      },
+      {
+        "title": "O relatório do setor",
+        "parts": [
+          {
+            "scene": "report_box",
+            "boxTitle": "RELATÓRIO DO SETOR",
+            "boxLines": [
+              "O agente lavrou o auto e entregou-o ao condutor."
+            ]
+          },
+          {
+            "bullets": [
+              "✔️ <mark class='cv-hl is-green'>entregou-o</mark> retoma 'o auto' (masculino singular, objeto direto)",
+              "❌ <mark class='cv-hl'>entregou-lhe</mark> seria 'para alguém' (objeto indireto)"
+            ]
+          },
+          {
+            "calloutTag": "MACETE DA BANCA",
+            "calloutText": "Pronomes <mark class='cv-hl is-blue'>o / a / os / as</mark> substituem quem não tem preposição. <mark class='cv-hl'>lhe / lhes</mark> substituem 'a ele / para ele'."
+          }
+        ]
+      }
+    ],
+    "schema": {
+      "title": "Verbo e pronome no alvo",
+      "subtitle": "Ache o núcleo do sujeito antes de olhar o verbo.",
+      "items": [
+        { "num": 1, "head": "NÚCLEO SEM PREPOSIÇÃO", "body": "'O conserto [dos portões] terminou.' Quem terminou? O conserto (singular!)." },
+        { "num": 2, "head": "HAVER = EXISTIR", "body": "Não tem sujeito! Fica sempre no singular: 'Havia três vagas'." },
+        { "num": 3, "head": "O/A vs LHE", "body": "'O/A' = objeto direto (sem preposição). 'Lhe' = objeto indireto ('a/para ele')." }
+      ]
+    }
+  },
+  {
+    "id": "transito-cnh",
+    "topicTitle": "Pontuação CNH, infrações e velocidade",
+    "subject": "Legislação de Trânsito",
+    "matchKeywords": ["trânsito", "ctb", "cnh", "infração", "penalidade", "velocidade", "circulação", "via", "placa"],
+    "explanations": [
+      {
+        "title": "A história do Beto",
+        "parts": [
+          {
+            "scene": "beto_radar"
+          },
+          {
+            "text": "Beto passa a <mark class='cv-hl'>85 km/h</mark> onde o limite é <mark class='cv-hl is-blue'>60 km/h</mark>. Ele passou 25 km/h acima (entre 20% e 50% acima): natureza <mark class='cv-hl'>GRAVE</mark> (+5 pontos na CNH)."
+          },
+          {
+            "calloutTag": "REGRA DE OURO",
+            "calloutText": "Até 20% acima = Média (4 pts). De 20% a 50% = Grave (5 pts). Acima de 50% = <mark class='cv-hl'>Gravíssima × 3 + Suspensão</mark>!"
+          }
+        ]
+      },
+      {
+        "title": "Regra 3·4·5·7 na CNH",
+        "parts": [
+          {
+            "bullets": [
+              "<span class='cv-schema-badge'>3</span> Leve = <b>3 pontos</b>",
+              "<span class='cv-schema-badge'>4</span> Média = <b>4 pontos</b>",
+              "<span class='cv-schema-badge'>5</span> Grave = <b>5 pontos</b>",
+              "<span class='cv-schema-badge'>7</span> Gravíssima = <b>7 pontos</b> (pula o 6!)"
+            ]
+          },
+          {
+            "calloutTag": "NÃO CONFUNDA",
+            "calloutText": "Limite de pontos em 12 meses: <mark class='cv-hl is-green'>40 pts</mark> (sem gravíssima), <mark class='cv-hl'>30 pts</mark> (com 1 gravíssima) e <mark class='cv-hl'>20 pts</mark> (com 2 ou mais gravíssimas)."
+          }
+        ]
+      }
+    ],
+    "schema": {
+      "title": "3·4·5·7 na CNH",
+      "subtitle": "A natureza da infração decide a multa e os pontos.",
+      "items": [
+        { "num": 1, "head": "PONTOS (ART. 259)", "body": "Leve: 3 pts · Média: 4 pts · Grave: 5 pts · Gravíssima: 7 pts (pula o 6!)." },
+        { "num": 2, "head": "SUSPENSÃO EM 12 MESES", "body": "40 pts (0 gravíssima) · 30 pts (1 gravíssima) · 20 pts (2+ gravíssimas)." },
+        { "num": 3, "head": "FATOR MULTIPLICADOR", "body": "Algumas gravíssimas multiplicam o valor: ×2, ×3 (excesso >50%), ×5 ou ×10." }
+      ]
+    }
+  },
+  {
+    "id": "direito-policia-penal",
+    "topicTitle": "Poder de Polícia, Direito Penal e Princípios",
+    "subject": "Direito Administrativo e Penal",
+    "matchKeywords": ["poder de polícia", "direito", "penal", "constitucional", "administrativo", "guarda", "estatuto", "legítima defesa", "peculato", "furto"],
+    "explanations": [
+      {
+        "title": "A cozinha da Dona Rosa",
+        "parts": [
+          {
+            "scene": "dona_rosa"
+          },
+          {
+            "text": "Dona Rosa pede alvará na prefeitura para abrir o restaurante. Um mês depois, o fiscal acha carne vencida: vai pro lixo e o local é <mark class='cv-hl'>INTERDITADO na hora</mark>!"
+          },
+          {
+            "calloutTag": "ATRIBUTOS DO PODER DE POLÍCIA",
+            "calloutText": "<mark class='cv-hl is-blue'>Autoexecutoriedade</mark>: o fiscal interdita na hora sem esperar ordem do juiz! Mais <mark class='cv-hl'>Discricionariedade</mark> e <mark class='cv-hl is-green'>Coercibilidade</mark>."
+          }
+        ]
+      },
+      {
+        "title": "Uma noite na blitz",
+        "parts": [
+          {
+            "text": "A lei dá poder ao agente para <mark class='cv-hl is-green'>fiscalizar, multar e reter</mark> — sempre para a segurança coletiva."
+          },
+          {
+            "bullets": [
+              "✔️ Caminhão acima do peso ➔ <mark class='cv-hl is-green'>Pode reter</mark> (interesse público)",
+              "❌ Carro de um desafeto por vingança ➔ <mark class='cv-hl'>Desvio de finalidade</mark> (Abuso de poder!)"
+            ]
+          },
+          {
+            "calloutTag": "NÃO CONFUNDA",
+            "calloutText": "Agir fora da competência = <mark class='cv-hl'>Excesso de poder</mark>. Agir na competência, mas por vingança/interesse pessoal = <mark class='cv-hl'>Desvio de finalidade</mark>."
+          }
+        ]
+      }
+    ],
+    "schema": {
+      "title": "Poder de Polícia & Abuso",
+      "subtitle": "Limitar direitos individuais em favor do interesse público.",
+      "items": [
+        { "num": 1, "head": "DAC (ATRIBUTOS)", "body": "Discricionariedade (regra), Autoexecutoriedade (age sem juiz) e Coercibilidade (força se precisar)." },
+        { "num": 2, "head": "EXCESSO vs DESVIO", "body": "Excesso = fora da competência (vício na competência). Desvio = dentro da competência, mas com fim pessoal (vício na finalidade)." },
+        { "num": 3, "head": "PRESUNÇÃO DE INOCÊNCIA", "body": "Ninguém é culpado antes do trânsito em julgado; na dúvida, favorece o réu (in dubio pro reo)." }
+      ]
+    }
+  },
+  {
+    "id": "bancarios-selic-mat",
+    "topicTitle": "Selic, Copom e Matemática Financeira",
+    "subject": "Conhecimentos Bancários e Matemática",
+    "matchKeywords": ["selic", "copom", "bacen", "cmn", "juros", "taxa", "inflação", "pix", "bancár", "porcent", "função", "equação"],
+    "explanations": [
+      {
+        "title": "O táxi da rodoviária",
+        "parts": [
+          {
+            "scene": "taxi_funcao"
+          },
+          {
+            "text": "Bandeirada fixa de <mark class='cv-hl is-blue'>R$ 5</mark> + <mark class='cv-hl'>R$ 3 por km</mark>. Em 5 km: 5 + (3 × 5) = R$ 20. Em 10 km: 5 + (3 × 10) = <mark class='cv-hl is-green'>R$ 35</mark>!"
+          },
+          {
+            "calloutTag": "NÃO CONFUNDA",
+            "calloutText": "Em 10 km NÃO dobra para R$ 40 porque a bandeirada de R$ 5 é fixa! Isso é função afim: <mark class='cv-hl'>P = 3x + 5</mark>."
+          }
+        ]
+      },
+      {
+        "title": "A torneira da Selic no Bacen",
+        "parts": [
+          {
+            "scene": "bank_selic"
+          },
+          {
+            "text": "O <mark class='cv-hl is-blue'>COPOM</mark> (do Banco Central) define a <mark class='cv-hl'>Taxa Selic</mark> a cada 45 dias. O <mark class='cv-hl'>CMN</mark> fixa a meta da inflação."
+          },
+          {
+            "calloutTag": "EFEITO DOMINÓ",
+            "calloutText": "Selic SOBE ➔ crédito fica mais caro ➔ consumo cai ➔ <mark class='cv-hl is-green'>inflação desacelera</mark>. Selic CAI ➔ economia aquece!"
+          }
+        ]
+      }
+    ],
+    "schema": {
+      "title": "CMN, Bacen, Copom e Juros",
+      "subtitle": "Quem manda, quem executa e como a taxa mexe no dinheiro.",
+      "items": [
+        { "num": 1, "head": "CMN (NORMATIVO)", "body": "Órgão máximo: define regras e a meta de inflação (não opera no balcão!)." },
+        { "num": 2, "head": "BACEN & COPOM (EXECUTOR)", "body": "Banco Central fiscaliza bancos, emite moeda e o Copom define a Selic." },
+        { "num": 3, "head": "JUROS SIMPLES vs COMPOSTOS", "body": "Simples: juros sempre sobre o capital inicial. Compostos: juros sobre juros (exponencial!)." }
+      ]
+    }
+  }
+]

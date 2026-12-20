@@ -1468,7 +1468,7 @@
     bar.innerHTML = `
       <span class="post-status">${ok ? '✓ Boa! Resposta certa' : `✕ Resposta certa: ${String.fromCharCode(65 + q.answer)}`}</span>
       <div class="post-actions">
-        <button class="post-chalk-btn${ok ? '' : ' is-pulse'}" id="openChalkBtn" type="button">🎨 Ver na Lousa</button>
+        <button class="post-chalk-btn${ok ? '' : ' is-pulse'}" id="openChalkBtn" type="button">🎨 Ver no Caderno</button>
         <button class="post-next-btn" id="fastNextBtn" type="button">Próxima →</button>
       </div>
     `;
@@ -1479,10 +1479,302 @@
       window.speechSynthesis?.cancel?.();
       next();
     });
-    bar.querySelector('#openChalkBtn').addEventListener('click', () => {
+    bar.querySelector('#openChalkBtn').addEventListener('click', async () => {
       sfx()?.click();
-      openSuperChalkboard(q, ok);
+      await loadCadernoPiloto();
+      const pack = findCadernoPack(q);
+      openCadernoVivo(pack, 0, () => next());
     });
+  }
+
+  let cadernoPilotoCache = null;
+  let cadernoVoiceOn = true;
+  let revFilterMode = 'all';
+
+  async function loadCadernoPiloto() {
+    if (cadernoPilotoCache) return cadernoPilotoCache;
+    try {
+      const res = await fetch('./data/caderno-vivo-piloto.json', { cache: 'no-store' });
+      if (res.ok) cadernoPilotoCache = await res.json();
+    } catch {}
+    return cadernoPilotoCache || [];
+  }
+
+  function findCadernoPack(qOrTopic) {
+    const list = cadernoPilotoCache || [];
+    const txt = typeof qOrTopic === 'string'
+      ? qOrTopic.toLowerCase()
+      : `${qOrTopic.subject || ''} ${qOrTopic.topic || ''} ${qOrTopic.statement || ''}`.toLowerCase();
+    const hit = list.find(p => (p.matchKeywords || []).some(k => txt.includes(k)));
+    if (hit) return hit;
+
+    // Dynamic fallback pack from question / chalkScene so every topic works in Caderno Vivo!
+    const q = typeof qOrTopic === 'string' ? { topic: qOrTopic, subject: 'Revisão', options: ['Conceito principal'], answer: 0 } : qOrTopic;
+    const cs = getQuestionChalkScene(q);
+    const letter = String.fromCharCode(65 + (q.answer ?? 0));
+    const rightOpt = String(q.options?.[q.answer] || '').trim();
+    return {
+      id: `dyn-${q.id || 'topic'}`,
+      topicTitle: q.topic || q.subject || 'Explicação',
+      subject: q.subject || 'Estudo',
+      isDynamic: true,
+      explanations: [
+        {
+          title: cs.steps?.[0]?.title || 'Entenda o ponto',
+          parts: [
+            { scene: 'caio_bubble', speaker: 'Caio', speech: q.topic || 'Como resolver isso sem erro?' },
+            { text: cs.steps?.[0]?.text || q.explanation || rightOpt },
+            { calloutTag: 'NA PROVA', calloutText: `${cs.steps?.[1]?.text || ''} · Gabarito ${letter}: <mark class='cv-hl is-green'>${escapeSvgTxt(rightOpt)}</mark>` }
+          ]
+        }
+      ],
+      schema: {
+        title: q.topic || 'Resumo rápido',
+        subtitle: q.subject || '',
+        items: [
+          { num: 1, head: 'PONTO-CHAVE', body: cs.steps?.[0]?.text || rightOpt },
+          { num: 2, head: 'ATENÇÃO NA BANCA', body: cs.steps?.[1]?.text || q.trap || rightOpt },
+          { num: 3, head: `GABARITO (${letter})`, body: rightOpt }
+        ]
+      }
+    };
+  }
+
+  function drawCadernoSceneSvg(sceneKey, part) {
+    const W = '#cbd5e1';
+    if (sceneKey === 'crase_placas') {
+      return `<svg class="cv-svg" viewBox="0 0 340 120" aria-hidden="true">
+        <rect class="c-draw" x="10" y="10" width="150" height="72" rx="4" fill="none" stroke="${W}" stroke-width="1.8"/>
+        <text x="85" y="28" fill="#fb923c" font-size="11" text-anchor="middle" font-weight="700">OBRAS</text>
+        <text x="85" y="45" fill="#f8fafc" font-size="11" text-anchor="middle">VELOCIDADE REDUZIDA</text>
+        <circle class="c-draw" cx="44" cy="64" r="10" fill="none" stroke="#f87171" stroke-width="1.8"/>
+        <text x="44" y="68" fill="#f87171" font-size="11" text-anchor="middle">À</text>
+        <text x="95" y="68" fill="#f8fafc" font-size="12" text-anchor="middle">40 km/h</text>
+        <text x="85" y="102" fill="#f87171" font-size="12" text-anchor="middle">✕ erro!</text>
+        <rect class="c-draw" x="180" y="10" width="150" height="72" rx="4" fill="none" stroke="${W}" stroke-width="1.8"/>
+        <text x="255" y="28" fill="#fb923c" font-size="11" text-anchor="middle" font-weight="700">ATENÇÃO</text>
+        <circle class="c-draw" cx="206" cy="50" r="10" fill="none" stroke="#4ade80" stroke-width="1.8"/>
+        <text x="206" y="54" fill="#4ade80" font-size="11" text-anchor="middle">À</text>
+        <text x="266" y="50" fill="#f8fafc" font-size="11" text-anchor="middle">FAIXA DE</text>
+        <text x="266" y="65" fill="#f8fafc" font-size="11" text-anchor="middle">PEDESTRES</text>
+        <text x="255" y="102" fill="#4ade80" font-size="12" text-anchor="middle">✓ certo</text>
+      </svg>`;
+    }
+    if (sceneKey === 'caio_bubble') {
+      return `<div style="display:flex;align-items:center;gap:10px">
+        <svg style="width:52px;height:66px;flex:none" viewBox="0 0 60 80" aria-hidden="true">
+          <circle class="c-draw" cx="30" cy="18" r="10" fill="none" stroke="#60a5fa" stroke-width="2.4"/>
+          <line class="c-draw" x1="30" y1="28" x2="30" y2="54" stroke="#60a5fa" stroke-width="2.4"/>
+          <line class="c-draw" x1="14" y1="38" x2="46" y2="38" stroke="#60a5fa" stroke-width="2.4"/>
+          <line class="c-draw" x1="30" y1="54" x2="18" y2="74" stroke="#60a5fa" stroke-width="2.4"/>
+          <line class="c-draw" x1="30" y1="54" x2="42" y2="74" stroke="#60a5fa" stroke-width="2.4"/>
+        </svg>
+        <div style="flex:1;border:1.8px solid #60a5fa;border-radius:12px;padding:8px 11px;font-size:16.5px;color:#f8fafc;background:rgba(59,130,246,0.08)">"${escapeSvgTxt(part.speech || '')}"</div>
+      </div>`;
+    }
+    if (sceneKey === 'crase_conta') {
+      return `<svg class="cv-svg" viewBox="0 0 340 100" aria-hidden="true">
+        <text x="58" y="54" fill="#60a5fa" font-size="42" font-weight="800" text-anchor="middle">a</text>
+        <text x="114" y="48" fill="#cbd5e1" font-size="24" text-anchor="middle">+</text>
+        <text x="170" y="54" fill="#f59e0b" font-size="42" font-weight="800" text-anchor="middle">a</text>
+        <text x="226" y="48" fill="#cbd5e1" font-size="24" text-anchor="middle">=</text>
+        <circle class="c-draw" cx="282" cy="40" r="28" fill="none" stroke="#34d399" stroke-width="2.6"/>
+        <text x="282" y="54" fill="#34d399" font-size="42" font-weight="800" text-anchor="middle">à</text>
+        <text x="58" y="80" fill="#93c5fd" font-size="11" text-anchor="middle">preposição</text>
+        <text x="170" y="80" fill="#fbbf24" font-size="11" text-anchor="middle">artigo</text>
+        <text x="282" y="80" fill="#6ee7b7" font-size="11" text-anchor="middle">crase</text>
+      </svg>`;
+    }
+    if (sceneKey === 'report_box') {
+      return `<div style="border:1.5px solid #64748b;border-radius:8px;padding:10px;background:rgba(255,255,255,0.03)">
+        <div style="font-family:'Plus Jakarta Sans',sans-serif;font-size:10.5px;font-weight:800;color:#94a3b8;margin-bottom:4px">${escapeSvgTxt(part.boxTitle || 'TEXTO')}</div>
+        ${(part.boxLines || []).map(l => `<div style="font-size:16.5px;color:#f8fafc;line-height:1.3">${escapeSvgTxt(l)}</div>`).join('')}
+      </div>`;
+    }
+    if (sceneKey === 'beto_radar') {
+      return `<svg class="cv-svg" viewBox="0 0 340 105" aria-hidden="true">
+        <line class="c-draw" x1="12" y1="84" x2="328" y2="84" stroke="#64748b" stroke-width="2" stroke-dasharray="8 6"/>
+        <path class="c-draw" d="M40 72 L56 48 H114 L132 66 H142 V80 H38 Z" fill="none" stroke="#60a5fa" stroke-width="2.4"/>
+        <circle class="c-draw" cx="62" cy="82" r="7" fill="#181b23" stroke="#f8fafc" stroke-width="2"/>
+        <circle class="c-draw" cx="118" cy="82" r="7" fill="#181b23" stroke="#f8fafc" stroke-width="2"/>
+        <circle class="c-draw" cx="210" cy="46" r="18" fill="none" stroke="#f87171" stroke-width="2.4"/>
+        <text x="210" y="51" fill="#f8fafc" font-size="13" text-anchor="middle" font-weight="800">60</text>
+        <text x="285" y="42" fill="#fde047" font-size="13" text-anchor="middle" font-weight="800">⚡ FLASH!</text>
+        <text x="285" y="62" fill="#fda4af" font-size="14" text-anchor="middle">85 km/h</text>
+      </svg>`;
+    }
+    if (sceneKey === 'dona_rosa') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        <circle class="c-draw" cx="38" cy="30" r="9" fill="none" stroke="#f8fafc" stroke-width="2"/>
+        <line class="c-draw" x1="38" y1="39" x2="38" y2="66" stroke="#f8fafc" stroke-width="2"/>
+        <line class="c-draw" x1="26" y1="48" x2="50" y2="48" stroke="#f8fafc" stroke-width="2"/>
+        <text x="38" y="92" fill="#94a3b8" font-size="11" text-anchor="middle">Dona Rosa</text>
+        <path class="c-draw" d="M62 46 H132 M124 40 L132 46 L124 52" fill="none" stroke="#60a5fa" stroke-width="2"/>
+        <text x="97" y="38" fill="#93c5fd" font-size="10" text-anchor="middle">pede alvará</text>
+        <polygon class="c-draw" points="150,42 184,22 218,42" fill="none" stroke="#f8fafc" stroke-width="2"/>
+        <rect class="c-draw" x="156" y="42" width="56" height="32" fill="none" stroke="#f8fafc" stroke-width="2"/>
+        <text x="184" y="92" fill="#94a3b8" font-size="11" text-anchor="middle">Prefeitura</text>
+        <rect class="c-draw" x="242" y="34" width="84" height="40" rx="4" fill="rgba(239,68,68,0.14)" stroke="#f87171" stroke-width="2"/>
+        <text x="284" y="58" fill="#f87171" font-size="12" font-weight="800" text-anchor="middle">INTERDITADO</text>
+      </svg>`;
+    }
+    if (sceneKey === 'taxi_funcao') {
+      return `<svg class="cv-svg" viewBox="0 0 340 105" aria-hidden="true">
+        <line class="c-draw" x1="28" y1="88" x2="180" y2="88" stroke="#94a3b8" stroke-width="2"/>
+        <line class="c-draw" x1="28" y1="16" x2="28" y2="88" stroke="#94a3b8" stroke-width="2"/>
+        <line class="c-draw" x1="28" y1="74" x2="168" y2="22" stroke="#60a5fa" stroke-width="2.6"/>
+        <circle cx="28" cy="74" r="4" fill="#34d399"/>
+        <text x="104" y="24" fill="#93c5fd" font-size="13" font-weight="800">P = 3x + 5</text>
+        <rect class="c-draw" x="200" y="20" width="128" height="66" rx="8" fill="rgba(255,255,255,0.04)" stroke="#64748b" stroke-width="1.6"/>
+        <text x="264" y="42" fill="#fde047" font-size="13" text-anchor="middle">5 km ➔ R$ 20</text>
+        <text x="264" y="68" fill="#4ade80" font-size="14" text-anchor="middle">10 km ➔ R$ 35</text>
+      </svg>`;
+    }
+    // bank_selic
+    return `<svg class="cv-svg" viewBox="0 0 340 100" aria-hidden="true">
+      <circle class="c-draw" cx="54" cy="50" r="24" fill="none" stroke="#60a5fa" stroke-width="2.2"/>
+      <text x="54" y="54" fill="#93c5fd" font-size="12" text-anchor="middle">CMN</text>
+      <path class="c-draw" d="M84 50 H126 M118 44 L126 50 L118 56" fill="none" stroke="#fde047" stroke-width="2.2"/>
+      <polygon class="c-draw" points="136,36 172,16 208,36" fill="none" stroke="#fde047" stroke-width="2.2"/>
+      <rect class="c-draw" x="142" y="36" width="60" height="36" fill="none" stroke="#fde047" stroke-width="2.2"/>
+      <text x="172" y="58" fill="#fde047" font-size="12" text-anchor="middle">BACEN</text>
+      <path class="c-draw" d="M214 50 H256 M248 44 L256 50 L248 56" fill="none" stroke="#4ade80" stroke-width="2.2"/>
+      <circle class="c-draw" cx="288" cy="50" r="24" fill="none" stroke="#4ade80" stroke-width="2.2"/>
+      <text x="288" y="54" fill="#86efac" font-size="12" text-anchor="middle">SELIC</text>
+    </svg>`;
+  }
+
+  function openCadernoVivo(pack, startExplIdx = 0, onNextQuestion = null) {
+    const modal = $('#cadernoModal');
+    const body = $('#cadernoModalBody');
+    if (!modal || !body || !pack) return;
+    let explIdx = Math.min(startExplIdx, (pack.explanations?.length || 1) - 1);
+    let mode = 'pencil'; // 'pencil' | 'schema'
+    let partIdx = 0;
+
+    function speakText(str) {
+      if (!cadernoVoiceOn || !('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      const plain = String(str || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+      if (!plain) return;
+      const u = new SpeechSynthesisUtterance(plain);
+      u.lang = 'pt-BR';
+      u.rate = 1.05;
+      window.speechSynthesis.speak(u);
+    }
+
+    function renderModal() {
+      const expls = pack.explanations || [];
+      const curExpl = expls[explIdx] || expls[0];
+      const parts = curExpl?.parts || [];
+      const totalParts = parts.length;
+      const isLastPart = partIdx >= totalParts - 1;
+      const pct = mode === 'schema' ? 100 : Math.round(((partIdx + 1) / Math.max(1, totalParts)) * 100);
+
+      let sheetHtml = '';
+      if (mode === 'schema') {
+        const sc = pack.schema || { title: pack.topicTitle, subtitle: '', items: [] };
+        sheetHtml = `
+          <div class="cv-sheet">
+            <div class="cv-h">${escapeSvgTxt(sc.title)}</div>
+            ${sc.subtitle ? `<div class="cv-text" style="color:#94a3b8">${escapeSvgTxt(sc.subtitle)}</div>` : ''}
+            ${(sc.items || []).map(it => `
+              <div class="cv-callout" style="background:rgba(255,255,255,0.04);border-color:rgba(255,255,255,0.14)">
+                <div><span class="cv-schema-badge">${it.num}</span><b style="color:#fde047;font-size:15px">${escapeSvgTxt(it.head)}</b></div>
+                <div class="cv-text">${escapeSvgTxt(it.body)}</div>
+              </div>`).join('')}
+          </div>`;
+      } else {
+        const visibleParts = parts.slice(0, partIdx + 1).map((pt, idx) => {
+          const isNew = idx === partIdx;
+          return `<div class="cv-part${isNew ? ' is-new' : ''}">
+            ${pt.scene ? drawCadernoSceneSvg(pt.scene, pt) : ''}
+            ${pt.text ? `<div class="cv-text">${pt.text}</div>` : ''}
+            ${pt.bullets?.length ? `<div class="cv-bullets">${pt.bullets.map(b => `<div>${b}</div>`).join('')}</div>` : ''}
+            ${pt.calloutText ? `<div class="cv-callout"><span class="cv-callout-tag">${escapeSvgTxt(pt.calloutTag || 'DICA')}</span><div class="cv-text">${pt.calloutText}</div></div>` : ''}
+          </div>`;
+        }).join('');
+
+        sheetHtml = `
+          <div class="cv-sheet">
+            <div class="cv-h">${escapeSvgTxt(curExpl.title)}</div>
+            ${visibleParts}
+            ${!isLastPart ? `<button class="cv-tap-btn" id="cvTapNextBtn" type="button"><span class="cv-tap-dot"></span> Toque na tela</button>` : ''}
+          </div>`;
+      }
+
+      body.innerHTML = `
+        <div class="cv-topbar">
+          <div class="cv-topbar-info">
+            <b>${escapeSvgTxt(pack.topicTitle)}</b>
+            <small>${mode === 'schema' ? 'Resumo esquematizado' : `Explicação ${explIdx + 1} de ${expls.length}`}</small>
+          </div>
+          <div style="display:flex;gap:6px;align-items:center">
+            <button class="cv-voice-btn${cadernoVoiceOn ? ' is-on' : ''}" id="cvVoiceBtn" type="button">${cadernoVoiceOn ? '🔊 Voz ligada' : '🔇 Voz'}</button>
+            <button class="chalk-tool" id="cvCloseBtn" type="button">✕</button>
+          </div>
+        </div>
+        <div class="cv-mode-tabs">
+          <button class="cv-mode-tab${mode === 'pencil' ? ' is-active' : ''}" id="cvTabPencil" type="button">✏️ Desenhado (${expls.length})</button>
+          <button class="cv-mode-tab${mode === 'schema' ? ' is-active' : ''}" id="cvTabSchema" type="button">🗂️ Resumo</button>
+        </div>
+        <div class="cv-prog-line"><i style="width:${pct}%"></i></div>
+        ${sheetHtml}
+        <div class="cv-footer">
+          <div class="cv-dots">
+            ${mode === 'pencil' ? parts.map((_, i) => `<span class="cv-dot${i <= partIdx ? ' is-on' : ''}"></span>`).join('') : ''}
+            <span style="font-size:11.5px;color:#94a3b8;margin-left:4px">${mode === 'schema' ? 'tela completa' : `parte ${partIdx + 1} de ${totalParts}`}</span>
+          </div>
+          <div style="display:flex;gap:6px">
+            ${mode === 'pencil' && expls.length > 1 ? `<button class="outline" id="cvNextExplBtn" type="button" style="padding:7px 11px;font-size:12px">Outra explicação (${((explIdx + 1) % expls.length) + 1}/${expls.length})</button>` : ''}
+            <button class="blue" id="cvDoneBtn" type="button" style="padding:8px 14px;font-size:12.5px">${onNextQuestion ? 'Próxima questão →' : 'Entendi ✓'}</button>
+          </div>
+        </div>
+      `;
+
+      const curP = parts[partIdx];
+      if (mode === 'pencil' && curP) {
+        speakText(`${partIdx === 0 ? curExpl.title + '. ' : ''}${curP.speech || ''} ${curP.text || ''} ${(curP.bullets || []).join('. ')} ${curP.calloutText || ''}`);
+      } else if (mode === 'schema') {
+        speakText(`${pack.schema?.title || ''}. ${(pack.schema?.items || []).map(i => `${i.head}. ${i.body}`).join(' ')}`);
+      }
+
+      body.querySelector('#cvCloseBtn').onclick = () => { window.speechSynthesis?.cancel?.(); modal.hidden = true; };
+      body.querySelector('#cvVoiceBtn').onclick = () => {
+        cadernoVoiceOn = !cadernoVoiceOn;
+        if (!cadernoVoiceOn) window.speechSynthesis?.cancel?.();
+        renderModal();
+      };
+      body.querySelector('#cvTabPencil').onclick = () => { mode = 'pencil'; partIdx = 0; renderModal(); };
+      body.querySelector('#cvTabSchema').onclick = () => { mode = 'schema'; renderModal(); };
+      body.querySelector('#cvTapNextBtn')?.addEventListener('click', () => {
+        sfx()?.click();
+        partIdx++;
+        renderModal();
+      });
+      body.querySelector('#cvNextExplBtn')?.addEventListener('click', () => {
+        sfx()?.click();
+        explIdx = (explIdx + 1) % expls.length;
+        partIdx = 0;
+        renderModal();
+      });
+      body.querySelector('#cvDoneBtn').onclick = () => {
+        window.speechSynthesis?.cancel?.();
+        modal.hidden = true;
+        const ps = pState();
+        ps.cadernoReviews ||= {};
+        const prev = ps.cadernoReviews[pack.id] || { count: 0 };
+        const intervals = [1, 7, 15, 30];
+        const days = intervals[Math.min(prev.count, intervals.length - 1)];
+        ps.cadernoReviews[pack.id] = { count: prev.count + 1, lastAt: Date.now(), nextAt: Date.now() + days * 86400000 };
+        save();
+        if (onNextQuestion) onNextQuestion();
+        else if (document.querySelector('#profile.active')) renderProfile();
+      };
+    }
+
+    modal.hidden = false;
+    renderModal();
   }
 
   function openSuperChalkboard(q, ok) {
@@ -2412,6 +2704,103 @@
   }
 
   async function renderProfile() {
+    await loadCadernoPiloto();
+    const ps = pState();
+    const now = Date.now();
+    const revMap = ps.cadernoReviews || {};
+    const pilotList = cadernoPilotoCache || [];
+
+    // Build unified topic list from bank + pilot packs
+    const topicMap = new Map();
+    for (const p of pilotList) {
+      topicMap.set(p.topicTitle, { key: p.id, title: p.topicTitle, subject: p.subject, isPilot: true, pack: p, count: 0 });
+    }
+    for (const q of bank) {
+      if (!q.topic) continue;
+      if (!topicMap.has(q.topic)) {
+        const matched = findCadernoPack(q);
+        topicMap.set(q.topic, { key: matched.id, title: q.topic, subject: q.subject, isPilot: !matched.isDynamic, pack: matched, count: 0 });
+      }
+      topicMap.get(q.topic).count++;
+    }
+
+    let dueCount = 0, todayCount = 0, okCount = 0;
+    const allTopics = [...topicMap.values()].map(t => {
+      const rv = revMap[t.key];
+      const nextAt = rv?.nextAt || 0;
+      let status = 'new';
+      if (rv) {
+        if (nextAt < now - 86400000) { status = 'due'; dueCount++; }
+        else if (nextAt <= now + 86400000) { status = 'today'; todayCount++; }
+        else { status = 'ok'; okCount++; }
+      }
+      return { ...t, status, rv };
+    });
+
+    if ($('#revDueCount')) $('#revDueCount').textContent = dueCount;
+    if ($('#revTodayCount')) $('#revTodayCount').textContent = todayCount;
+    if ($('#revOkCount')) $('#revOkCount').textContent = okCount;
+    const health = (dueCount + todayCount + okCount) === 0 ? 88 : Math.round(((okCount + todayCount * 0.5) / Math.max(1, dueCount + todayCount + okCount)) * 100);
+    if ($('#revThermoPin')) {
+      $('#revThermoPin').style.left = `${Math.max(8, Math.min(94, health))}%`;
+      $('#revThermoPin').textContent = health >= 70 ? '😊' : health >= 40 ? '😐' : '🥵';
+    }
+    if ($('#revStatusLabel')) {
+      $('#revStatusLabel').textContent = dueCount > 0 ? `${dueCount} vencida(s)` : 'Em dia';
+      $('#revStatusLabel').style.color = dueCount > 0 ? '#fda4af' : '#86efac';
+    }
+    if ($('#revMemPct')) $('#revMemPct').textContent = `${Math.max(65, health)}%`;
+
+    const nextTopic = allTopics.find(t => t.status === 'due') || allTopics.find(t => t.status === 'today') || allTopics.find(t => t.isPilot) || allTopics[0];
+    if ($('#revNowBtn')) {
+      $('#revNowBtn').textContent = nextTopic ? `🔁 Revisar Agora · ${nextTopic.title.slice(0, 26)}` : '🔁 Revisar Agora';
+      $('#revNowBtn').onclick = () => { if (nextTopic) openCadernoVivo(nextTopic.pack, 0); };
+    }
+
+    const filters = [
+      { id: 'all', label: 'Todos' },
+      { id: 'pilot', label: '✨ Caderno Vivo (Piloto)' },
+      { id: 'due', label: `🔥 Para Revisar (${dueCount + todayCount})` }
+    ];
+    if ($('#revFilterBar')) {
+      $('#revFilterBar').replaceChildren(...filters.map(f => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = `pill-tab${revFilterMode === f.id ? ' is-active' : ''}`;
+        b.textContent = f.label;
+        b.onclick = () => { sfx()?.click(); revFilterMode = f.id; renderProfile(); };
+        return b;
+      }));
+    }
+
+    const filtered = allTopics.filter(t => {
+      if (revFilterMode === 'pilot') return t.isPilot;
+      if (revFilterMode === 'due') return t.status === 'due' || t.status === 'today';
+      return true;
+    }).slice(0, 18);
+
+    if ($('#revTopicsList')) {
+      $('#revTopicsList').replaceChildren(...filtered.map(t => {
+        const card = document.createElement('div');
+        card.className = 'rev-topic-card';
+        const badgeCls = t.status === 'due' ? 'is-due' : t.status === 'ok' ? 'is-ok' : 'is-pilot';
+        const badgeTxt = t.status === 'due' ? 'Atrasada' : t.status === 'ok' ? 'Em dia ✓' : t.isPilot ? `${t.pack.explanations.length} explicações` : 'Novo';
+        card.innerHTML = `
+          <div class="rev-topic-top">
+            <div><b>${escapeSvgTxt(t.title)}</b><div class="quiet" style="font-size:11.5px">${escapeSvgTxt(t.subject)}</div></div>
+            <span class="rev-badge ${badgeCls}">${badgeTxt}</span>
+          </div>
+          <div class="rev-topic-actions">
+            <button class="blue" type="button" style="flex:1;padding:8px 10px;font-size:12px">📖 Caderno Vivo</button>
+          </div>
+        `;
+        card.querySelector('button').onclick = () => { sfx()?.click(); openCadernoVivo(t.pack, 0); };
+        return card;
+      }));
+    }
+  }
+
+  async function renderProgressAndLeagueInProfile() {
     await syncLeaderboard(true);
     if (E.computeLeagueLeaderboard && $('#leagueTitle')) {
       const lb = E.computeLeagueLeaderboard(state, Date.now(), realLeaderboardPlayers, getLeaderboardSelfId());
@@ -2440,16 +2829,16 @@
       }
     }
     const ps = pState();
-    $('#profileDone').textContent = ps.done;
-    $('#profileCorrect').textContent = ps.correct;
-    $('#profileWrong').textContent = Math.max(0, ps.done - ps.correct);
+    if ($('#profileDone')) $('#profileDone').textContent = ps.done;
+    if ($('#profileCorrect')) $('#profileCorrect').textContent = ps.correct;
+    if ($('#profileWrong')) $('#profileWrong').textContent = Math.max(0, ps.done - ps.correct);
     const accVal = ps.done ? Math.round((ps.correct / ps.done) * 100) : 0;
     if ($('#profileAccuracy')) $('#profileAccuracy').textContent = ps.done ? `${accVal}%` : '—';
     if ($('#profileAccRing')) {
       const circ = 263.9;
       $('#profileAccRing').style.strokeDashoffset = String(circ * (1 - (ps.done ? accVal / 100 : 0)));
     }
-    $('#profileTime').textContent = E.formatDuration(ps.totalStudyMs || 0);
+    if ($('#profileTime')) $('#profileTime').textContent = E.formatDuration(ps.totalStudyMs || 0);
     const uniqueSolved = bank.filter(q => ps.records?.[q.id]?.attempts > 0).length;
     if ($('#profileRemainingTotal')) $('#profileRemainingTotal').textContent = `${Math.max(0, bank.length - uniqueSolved)} de ${bank.length}`;
 
@@ -2464,7 +2853,7 @@
           btn.className = `pill-tab${entry.id === progressTabId ? ' is-active' : ''}`;
           const ico = entry.id.includes('bancarias') ? '🏦' : '🚨';
           btn.textContent = `${ico} ${entry.id.includes('bancarias') ? 'Bancárias' : 'GCM Parnaíba'}`;
-          btn.addEventListener('click', () => { sfx()?.click(); progressTabId = entry.id; renderProfile(); });
+          btn.addEventListener('click', () => { sfx()?.click(); progressTabId = entry.id; renderProgressAndLeagueInProfile(); });
           return btn;
         }));
       }
@@ -2499,64 +2888,6 @@
       }
       $('#progressRemaining').replaceChildren(...remCards);
     }
-
-    if ($('#profileSubjects')) {
-      const rows = E.subjectReport(ps, bank);
-      $('#profileSubjects').replaceChildren(...(rows.length ? rows.map(row => {
-        const el = document.createElement('div');
-        el.className = 'subject-row';
-        const pct = Math.round((row.correct / Math.max(1, row.done)) * 100);
-        el.innerHTML = `<strong>${row.subject}</strong><small>${row.done} questões · ${row.correct} acertos · ${row.wrong} erros · ${pct}%</small><div class="meter"><i style="width:${pct}%"></i></div>`;
-        return el;
-      }) : [Object.assign(document.createElement('p'), { className: 'quiet', textContent: 'Responda questões nesta trilha para ver o desempenho por disciplina.' })]));
-    }
-
-    if ($('#errorCauseGrid')) {
-      const c = ps.errorCauses || {};
-      $('#errorCauseGrid').innerHTML = `
-        <div class="metric"><b>${c.base || 0}</b><small>Falta de base</small></div>
-        <div class="metric"><b>${c.trap || 0}</b><small>Pegadinha banca</small></div>
-        <div class="metric"><b>${c.attention || 0}</b><small>Desatenção</small></div>
-        <div class="metric"><b>${c.time || 0}</b><small>Falta de tempo</small></div>`;
-    }
-
-    if ($('#mockHistoryList')) {
-      const history = [...(ps.mockHistory || [])].reverse();
-      const minCut = Number(manifest?.exam?.minimumTotalPoints) || 60;
-      const defaultMax = Number(manifest?.exam?.totalPoints) || 100;
-      const cutPct = Math.min(100, Math.round((minCut / Math.max(1, defaultMax)) * 100));
-      $('#mockHistoryList').replaceChildren(...(history.length ? history.map(m => {
-        const row = document.createElement('div');
-        row.className = 'subject-row';
-        const maxPts = Number(m.maxPoints) || defaultMax;
-        const pct = Math.min(100, Math.round((m.totalPoints / Math.max(1, maxPts)) * 100));
-        const dt = new Date(m.finishedAt).toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' });
-        const pill = m.passed ? '<span class="mock-status-pill ok">✓ No corte</span>' : '<span class="mock-status-pill blank">↗ Abaixo do corte</span>';
-        row.innerHTML = `<div class="mock-review-head"><strong>${m.totalPoints} / ${maxPts} pontos (${m.correctCount}/${m.totalQuestions} acertos)</strong>${pill}</div><small>${dt} · linha de corte: ${minCut} pts</small><div class="cutoff-bar"><i class="cutoff-fill${m.passed ? ' passed' : ''}" style="width:${pct}%"></i><span class="cutoff-marker" style="left:${cutPct}%" title="Corte mínimo: ${minCut} pts"></span></div>`;
-        return row;
-      }) : [Object.assign(document.createElement('p'), { className: 'quiet', textContent: 'Conclua seu primeiro Simulado Oficial para acompanhar sua curva de pontuação até o corte.' })]));
-    }
-
-    if ($('#studyPath')) {
-      const topics = E.topicReport(ps, bank, ps.role, state.canonical).slice(0, 8);
-      const labelMap = { not_started: 'Não iniciado', building: 'Em construção', consolidated: 'Consolidado', blindado: 'Blindado' };
-      $('#studyPath').replaceChildren(...(topics.length ? topics.map(t => {
-        const row = document.createElement('div');
-        row.className = 'subject-row';
-        const pct = t.accuracy === null ? 0 : Math.round(t.accuracy * 100);
-        row.innerHTML = `<strong>${t.topic}<span class="mastery-pill m-${t.masteryStatus}">${labelMap[t.masteryStatus]}</span></strong><small>${t.subject} · ${t.attempts} tentativa(s) · ${t.attempts ? `${pct}% acerto` : 'sem tentativas'}</small><div class="meter"><i style="width:${pct}%"></i></div>`;
-        return row;
-      }) : [Object.assign(document.createElement('p'), { className: 'quiet', textContent: 'Selecione uma trilha para acompanhar seus tópicos.' })]));
-    }
-
-    if ($('#profileInsight')) {
-      const rows = E.subjectReport(ps, bank);
-      const weakest = rows.filter(r => r.done >= 2).sort((a, b) => a.correct / a.done - b.correct / b.done)[0];
-      $('#profileInsight').textContent = weakest
-        ? `Maior oportunidade de ganho nesta trilha: ${weakest.subject} (${Math.round((weakest.correct / weakest.done) * 100)}% em ${weakest.done} questões).`
-        : 'Responda pelo menos 2 questões por disciplina para gerar seu diagnóstico.';
-    }
-    renderAchievementsView();
   }
 
   function normAchCat(cat) {
@@ -2567,6 +2898,7 @@
   }
 
   function renderAchievementsView() {
+    renderProgressAndLeagueInProfile();
     const awards = state.achievements || {};
     const ctx = E.achievementContext(state);
     const hud = computePlayerHud();
@@ -2889,7 +3221,7 @@
   if ($('#studyBackBtn')) $('#studyBackBtn').addEventListener('click', () => { sfx()?.click(); show('home'); });
   $('#openProfile').addEventListener('click', () => { sfx()?.click(); if (session) pause(); renderProfile(); show('profile'); });
   if ($('#profileBack')) $('#profileBack').addEventListener('click', () => show(activeProductId ? 'study' : 'home'));
-  if ($('#leagueExpandBtn')) $('#leagueExpandBtn').addEventListener('click', () => { leagueExpanded = !leagueExpanded; renderProfile(); });
+  if ($('#leagueExpandBtn')) $('#leagueExpandBtn').addEventListener('click', () => { leagueExpanded = !leagueExpanded; renderProgressAndLeagueInProfile(); });
   if ($('#openAchievements')) $('#openAchievements').addEventListener('click', () => { sfx()?.click(); if (session) pause(); renderAchievementsView(); show('achievementsView'); });
   if ($('#achievementsBack')) $('#achievementsBack').addEventListener('click', () => show(activeProductId ? 'study' : 'home'));
   if ($('#syncPinBtn')) $('#syncPinBtn').addEventListener('click', () => syncWithFourDigitPin($('#syncPinInput')?.value));
@@ -3284,6 +3616,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-19-lousa-sem-corte').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-20-caderno-vivo-etapa1').then(r => r.update()).catch(() => {});
   }
 })();

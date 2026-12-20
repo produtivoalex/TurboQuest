@@ -329,6 +329,56 @@
     .chalk-tool{padding:4px 8px;border-radius:8px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.16);color:#e2e8f0;font-family:"Plus Jakarta Sans",sans-serif;font-size:12px;font-weight:700;cursor:pointer}
     .chalk-tool.is-on{background:rgba(59,130,246,0.32);border-color:#60a5fa;color:#fff}
     .chalk-step-tag{font-size:13px;color:#9ca3af;margin-right:4px}
+    /* Revisão & Caderno Vivo Escuro */
+    .rev-thermo-card{background:linear-gradient(155deg,rgba(15,23,42,0.94),rgba(11,16,30,0.96));border:1px solid rgba(59,130,246,0.28);border-radius:18px;padding:14px;margin-bottom:12px;display:grid;gap:10px}
+    .rev-thermo-head{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;font-weight:800;color:#cbd5e1}
+    .rev-thermo-bar{position:relative;height:10px;border-radius:999px;background:linear-gradient(90deg,#ef4444 0%,#f59e0b 50%,#22c55e 100%);margin:4px 0}
+    .rev-thermo-pin{position:absolute;top:50%;transform:translate(-50%,-50%);width:20px;height:20px;border-radius:50%;background:#0f172a;border:2.5px solid #fff;display:grid;place-items:center;font-size:11px;box-shadow:0 2px 8px #000}
+    .rev-counts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}
+    .rev-cnt{background:rgba(255,255,255,0.04);border-radius:12px;padding:8px 6px}
+    .rev-cnt b{display:block;font-size:18px;font-weight:900}
+    .rev-cnt small{font-size:11px;color:#94a3b8}
+    .rev-curve-card{background:rgba(15,23,42,0.78);border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:12px;margin-bottom:12px}
+    .rev-topic-card{background:rgba(15,23,42,0.88);border:1px solid rgba(255,255,255,0.1);border-radius:15px;padding:12px;display:grid;gap:8px}
+    .rev-topic-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+    .rev-topic-top b{font-size:14px;color:#f8fafc;line-height:1.25}
+    .rev-badge{font-size:10.5px;font-weight:800;padding:3px 8px;border-radius:999px;white-space:nowrap}
+    .rev-badge.is-due{background:rgba(239,68,68,0.2);color:#fda4af;border:1px solid rgba(239,68,68,0.4)}
+    .rev-badge.is-ok{background:rgba(34,197,94,0.18);color:#86efac;border:1px solid rgba(34,197,94,0.35)}
+    .rev-badge.is-pilot{background:rgba(245,158,11,0.2);color:#fde047;border:1px solid rgba(245,158,11,0.4)}
+    .rev-topic-actions{display:flex;gap:8px}
+    .cv-modal{max-width:460px;width:100%;background:#11141c;border:1px solid rgba(255,255,255,0.14);border-radius:22px;padding:14px;box-shadow:0 26px 65px #000d;font-family:"Patrick Hand","Plus Jakarta Sans",sans-serif;color:#f3f4ef;max-height:90vh;overflow-y:auto;display:grid;gap:10px;position:relative}
+    .cv-topbar{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;font-family:"Plus Jakarta Sans",sans-serif}
+    .cv-topbar-info b{display:block;font-size:13.5px;color:#fff}
+    .cv-topbar-info small{font-size:11px;color:#93c5fd}
+    .cv-voice-btn{padding:5px 10px;border-radius:999px;font-size:11.5px;font-weight:800;border:1px solid rgba(255,255,255,0.2);background:rgba(255,255,255,0.08);color:#e2e8f0;cursor:pointer}
+    .cv-voice-btn.is-on{background:#15803d;border-color:#4ade80;color:#fff}
+    .cv-mode-tabs{display:flex;gap:6px;font-family:"Plus Jakarta Sans",sans-serif}
+    .cv-mode-tab{flex:1;padding:6px 8px;border-radius:10px;font-size:12px;font-weight:800;border:1px solid rgba(255,255,255,0.12);background:rgba(255,255,255,0.04);color:#94a3b8;cursor:pointer}
+    .cv-mode-tab.is-active{background:rgba(59,130,246,0.24);border-color:#60a5fa;color:#fff}
+    .cv-prog-line{height:3px;background:rgba(255,255,255,0.1);border-radius:999px;overflow:hidden}
+    .cv-prog-line i{display:block;height:100%;background:#f8fafc;transition:width .35s ease}
+    .cv-sheet{background:#181b23;border-radius:16px;padding:14px 13px;display:grid;gap:11px;border:1px solid rgba(255,255,255,0.08)}
+    .cv-h{font-size:21px;font-weight:700;color:#f8fafc;padding-bottom:4px;border-bottom:2.5px solid #f59e0b;width:fit-content}
+    .cv-part{display:grid;gap:9px;animation:chalkWrite .34s ease forwards;position:relative}
+    .cv-part.is-new::after{content:"✏️";position:absolute;right:4px;bottom:-4px;font-size:20px;animation:pencilWrite .8s ease-in-out;pointer-events:none}
+    @keyframes pencilWrite{0%{transform:translate(-18px,-6px) rotate(-14deg);opacity:0}40%{opacity:1}100%{transform:translate(0,0) rotate(0deg);opacity:0}}
+    .cv-svg{width:100%;height:auto;display:block}
+    .cv-svg .c-draw{stroke-dasharray:420;stroke-dashoffset:420;animation:chalkDraw .75s ease forwards}
+    .cv-text{font-size:17.5px;line-height:1.32;color:#e5e7eb}
+    .cv-hl{background:rgba(245,158,11,0.3);color:#fde68a;padding:0 5px;border-radius:4px;font-weight:700}
+    .cv-hl.is-blue{background:rgba(59,130,246,0.3);color:#bfdbfe}
+    .cv-hl.is-green{background:rgba(34,197,94,0.28);color:#bbf7d0}
+    .cv-bullets{display:grid;gap:5px;font-size:17px}
+    .cv-callout{background:rgba(245,158,11,0.12);border:1px solid rgba(245,158,11,0.32);border-radius:12px;padding:10px 11px;display:grid;gap:4px}
+    .cv-callout-tag{font-family:"Plus Jakarta Sans",sans-serif;font-size:11px;font-weight:900;color:#fb923c;letter-spacing:.04em}
+    .cv-schema-badge{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;border:1.5px solid #f59e0b;color:#fbbf24;font-size:13px;font-weight:800;margin-right:6px}
+    .cv-tap-btn{margin:4px auto 0;display:inline-flex;align-items:center;gap:10px;padding:9px 18px;border-radius:999px;background:#0f172a;border:1.5px solid rgba(255,255,255,0.2);color:#fff;font-family:"Plus Jakarta Sans",sans-serif;font-size:14px;font-weight:800;cursor:pointer;box-shadow:0 8px 20px #0008}
+    .cv-tap-dot{width:20px;height:20px;border-radius:50%;background:#9a3412;border:2px solid #f97316;animation:urgentPulse 1.5s infinite}
+    .cv-footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font-family:"Plus Jakarta Sans",sans-serif;flex-wrap:wrap}
+    .cv-dots{display:flex;gap:5px;align-items:center}
+    .cv-dot{width:14px;height:5px;border-radius:999px;background:#334155}
+    .cv-dot.is-on{background:#ea580c;width:22px}
     .chalk-canvas-wrap{position:relative;width:100%;border-radius:12px;background:rgba(0,0,0,0.28);padding:10px;overflow:visible}
     .chalk-feed{display:grid;gap:12px}
     .chalk-step-row{display:flex;align-items:flex-start;gap:12px;padding-bottom:10px;border-bottom:1px dashed rgba(255,255,255,0.14);animation:chalkWrite .34s ease forwards}
@@ -672,33 +722,38 @@
   </section>
 
   <section id="profile" class="view dashboard">
-    <div class="progress-hero-card">
-      <div class="acc-ring-wrap">
-        <svg class="acc-ring-svg" viewBox="0 0 100 100" aria-hidden="true">
-          <circle class="acc-ring-bg" cx="50" cy="50" r="42"/>
-          <circle class="acc-ring-fill" id="profileAccRing" cx="50" cy="50" r="42" stroke-dasharray="263.9" stroke-dashoffset="263.9"/>
-        </svg>
-        <div class="acc-ring-label"><b id="profileAccuracy">—</b><small>Precisão</small></div>
+    <div class="rev-thermo-card">
+      <div class="rev-thermo-head">
+        <span>🌡️ TERMÔMETRO DE REVISÕES</span>
+        <span id="revStatusLabel" style="color:#86efac">Em dia</span>
       </div>
-      <div class="mini-stats-grid">
-        <div class="mini-stat"><span>✅ Feitas</span><b id="profileDone">0</b></div>
-        <div class="mini-stat"><span>🎯 Acertos</span><b id="profileCorrect">0</b></div>
-        <div class="mini-stat"><span>❌ Erros</span><b id="profileWrong">0</b></div>
-        <div class="mini-stat"><span>⏱️ Tempo</span><b id="profileTime">0m</b></div>
-        <div class="mini-stat is-span2"><span>📦 Restam</span><b id="profileRemainingTotal">—</b></div>
+      <div class="rev-thermo-bar"><span class="rev-thermo-pin" id="revThermoPin" style="left:88%">😊</span></div>
+      <div class="rev-counts">
+        <div class="rev-cnt"><b id="revDueCount" style="color:#fda4af">0</b><small>Vencidas</small></div>
+        <div class="rev-cnt"><b id="revTodayCount" style="color:#fde047">0</b><small>Hoje</small></div>
+        <div class="rev-cnt"><b id="revOkCount" style="color:#86efac">0</b><small>Em dia</small></div>
       </div>
+      <button class="blue" id="revNowBtn" type="button" style="width:100%;padding:11px">🔁 Revisar Agora</button>
     </div>
-    <div class="league-card" id="leagueCard" style="margin-bottom:12px">
-      <div class="league-head">
-        <span id="leagueTitle">🥉 Liga Bronze</span>
-        <span id="leagueMeta">0 XP/sem · 🛡️ <span id="shieldCount">0</span></span>
+
+    <div class="rev-curve-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+        <b style="font-size:13px;color:#e2e8f0">🧠 Curva de Memória (24h · 7d · 15d · 30d)</b>
+        <span id="revMemPct" style="font-size:13px;font-weight:900;color:#86efac">92%</span>
       </div>
-      <div class="meter" style="margin-top:8px"><i id="leagueBar"></i></div>
-      <div class="league-board" id="leagueBoard"></div>
-      <button class="textbtn" id="leagueExpandBtn" type="button" style="margin-top:6px;font-size:11.5px;width:100%;text-align:center">Ver ranking completo ▾</button>
+      <svg viewBox="0 0 320 74" style="width:100%;height:auto;display:block" aria-hidden="true">
+        <path d="M10 14 Q45 52 72 14 Q108 42 140 14 Q180 34 218 14 Q260 28 308 16" fill="none" stroke="#4ade80" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M10 14 Q120 62 308 66" fill="none" stroke="#f87171" stroke-width="1.5" stroke-dasharray="4 4" opacity=".6"/>
+        <text x="8" y="70" fill="#94a3b8" font-size="9">Hoje</text>
+        <text x="66" y="70" fill="#94a3b8" font-size="9">24h</text>
+        <text x="134" y="70" fill="#94a3b8" font-size="9">7d</text>
+        <text x="208" y="70" fill="#94a3b8" font-size="9">15d</text>
+        <text x="288" y="70" fill="#94a3b8" font-size="9">30d</text>
+      </svg>
     </div>
-    <div class="pill-tabs" id="progressTabBar"></div>
-    <div class="subject-list" id="progressRemaining"></div>
+
+    <div class="pill-tabs" id="revFilterBar"></div>
+    <div class="subject-list" id="revTopicsList"></div>
   </section>
 
   <section id="achievementsView" class="view dashboard">
@@ -720,6 +775,41 @@
         </div>
       </div>
       <div class="avatar-picker" id="avatarPickerGrid"></div>
+    </div>
+
+    <div class="progress-hero-card">
+      <div class="acc-ring-wrap">
+        <svg class="acc-ring-svg" viewBox="0 0 100 100" aria-hidden="true">
+          <circle class="acc-ring-bg" cx="50" cy="50" r="42"/>
+          <circle class="acc-ring-fill" id="profileAccRing" cx="50" cy="50" r="42" stroke-dasharray="263.9" stroke-dashoffset="263.9"/>
+        </svg>
+        <div class="acc-ring-label"><b id="profileAccuracy">—</b><small>Precisão</small></div>
+      </div>
+      <div class="mini-stats-grid">
+        <div class="mini-stat"><span>✅ Feitas</span><b id="profileDone">0</b></div>
+        <div class="mini-stat"><span>🎯 Acertos</span><b id="profileCorrect">0</b></div>
+        <div class="mini-stat"><span>❌ Erros</span><b id="profileWrong">0</b></div>
+        <div class="mini-stat"><span>⏱️ Tempo</span><b id="profileTime">0m</b></div>
+        <div class="mini-stat is-span2"><span>📦 Restam</span><b id="profileRemainingTotal">—</b></div>
+      </div>
+    </div>
+
+    <details class="subject-row progress-expand" style="margin-bottom:10px">
+      <summary><div class="layer-head"><strong>📚 Matérias por Concurso</strong><span class="tag">Expandir</span></div></summary>
+      <div style="margin-top:8px">
+        <div class="pill-tabs" id="progressTabBar"></div>
+        <div class="subject-list" id="progressRemaining"></div>
+      </div>
+    </details>
+
+    <div class="league-card" id="leagueCard" style="margin-bottom:12px">
+      <div class="league-head">
+        <span id="leagueTitle">🥉 Liga Bronze</span>
+        <span id="leagueMeta">0 XP/sem · 🛡️ <span id="shieldCount">0</span></span>
+      </div>
+      <div class="meter" style="margin-top:8px"><i id="leagueBar"></i></div>
+      <div class="league-board" id="leagueBoard"></div>
+      <button class="textbtn" id="leagueExpandBtn" type="button" style="margin-top:6px;font-size:11.5px;width:100%;text-align:center">Ver ranking completo ▾</button>
     </div>
 
     <div class="trophy-banner" style="padding:12px 14px;margin-bottom:10px">
@@ -754,9 +844,12 @@
 </main>
 <nav class="bottom-nav" id="bottomNav" aria-label="Navegação principal">
   <button class="bnav-btn is-active" id="navHome" type="button"><span class="bnav-ico">🏠</span><span>Missões</span></button>
-  <button class="bnav-btn" id="openProfile" type="button"><span class="bnav-ico">📊</span><span>Progresso</span></button>
+  <button class="bnav-btn" id="openProfile" type="button"><span class="bnav-ico">🔁</span><span>Revisão</span></button>
   <button class="bnav-btn" id="openAchievements" type="button"><span class="bnav-ico">👤</span><span>Perfil</span></button>
 </nav>
+<div class="modal-backdrop" id="cadernoModal" hidden>
+  <div class="cv-modal" id="cadernoModalBody"></div>
+</div>
 <div class="modal-backdrop" id="victoryModal" hidden>
   <div class="game-modal">
     <span id="victoryIcon" style="font-size:46px;display:block">🏆</span>
