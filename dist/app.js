@@ -1751,7 +1751,7 @@
         <circle class="c-draw" cx="202" cy="52" r="38" fill="rgba(253,224,71,0.14)" stroke="#fde047" stroke-width="2.4"/>
         <text x="112" y="56" fill="#bfdbfe" font-size="15" text-anchor="middle" font-weight="800">A</text>
         <text x="228" y="56" fill="#fde047" font-size="15" text-anchor="middle" font-weight="800">B</text>
-        <text x="170" y="50" fill="#4ade80" font-size="11" text-anchor="middle" font-weight="800">A∩B</text>
+        <text x="170" y="50" fill="#4ade80" font-size="11" text-anchor="middle" font-weight="800" stroke="#181b23" stroke-width="3" paint-order="stroke">A∩B</text>
         ${cap}
       </svg>`;
     }
@@ -2053,7 +2053,7 @@
         pencil.remove();
         cancelAnimationFrame(raf);
         if (writing && writing.token === token) writing = null;
-        rootEl.scrollIntoView?.({ block: 'end', behavior: 'smooth' });
+        (body.querySelector('.cv-footer') || rootEl).scrollIntoView?.({ block: 'end', behavior: 'smooth' });
         onDone?.();
       }
 
@@ -4133,6 +4133,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa2c').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa2d').then(r => r.update()).catch(() => {});
   }
 })();
