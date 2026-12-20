@@ -1,35 +1,28 @@
 #!/usr/bin/env python3
-"""Gera os áudios neurais pt-BR da Explicação na Lousa (Edge TTS gratuito).
+"""Gera os áudios pt-BR da Explicação na Lousa com a voz escolhida pelo Alex.
 
-Lê dist/data/lousa-gcm.json, sintetiza um MP3 por parte de explicação e um
-por item do resumo esquematizado, e grava o manifesto dist/data/lousa-audio.json
-com caminho e duração de cada clipe (usado pela sincronização lápis/voz).
+Voz: avocado_v2:MAI_01 (Meta AI Warm — a mesma dos briefings de notícias),
+via /opt/hatch/bin/tts, velocidade 125 (1.25x). Lê dist/data/lousa-gcm.json,
+sintetiza um MP3 por parte de explicação e um por item do resumo
+esquematizado, e grava o manifesto dist/data/lousa-audio.json com caminho
+e duração de cada clipe (usado pela sincronização lápis/voz).
 
 Uso: python3 scripts/generate-lousa-audio.py
-Requer: pip install edge-tts websockets
 Clipes já existentes são reaproveitados (execução retomável).
 """
 import asyncio
-import datetime
 import json
 import os
 import re
-import ssl
 import subprocess
 import sys
-import uuid
-
-import websockets
-from edge_tts.drm import DRM
-from edge_tts.constants import SEC_MS_GEC_VERSION, TRUSTED_CLIENT_TOKEN
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "dist", "data", "lousa-gcm.json")
 AUDIO_DIR = os.path.join(ROOT, "dist", "audio", "lousa")
 MANIFEST = os.path.join(ROOT, "dist", "data", "lousa-audio.json")
-VOICE = "pt-BR-FranciscaNeural"
-RATE = "-4%"
-FORMAT = "audio-24khz-48kbitrate-mono-mp3"
+VOICE = "avocado_v2:MAI_01"
+SPEED = "125"  # 1.25x
 CONCURRENCY = 4
 
 
@@ -43,11 +36,6 @@ def plain(html: str) -> str:
     text = text.replace("nº", "número").replace("Nº", "Número")
     text = re.sub(r"\s+", " ", text).strip()
     return text
-
-
-def xml_escape(text: str) -> str:
-    return (text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
-            .replace('"', "&quot;").replace("'", "&apos;"))
 
 
 def duration_of(path: str, fallback_text: str) -> float:
@@ -67,57 +55,30 @@ async def synth(text: str, dest: str, sem: asyncio.Semaphore) -> bool:
     async with sem:
         for attempt in range(3):
             try:
-                ca = os.environ.get("SSL_CERT_FILE")
-                ctx = ssl.create_default_context(cafile=ca) if ca and os.path.exists(ca) else ssl.create_default_context()
-                cid = uuid.uuid4().hex
-                url = (f"wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1"
-                       f"?TrustedClientToken={TRUSTED_CLIENT_TOKEN}&ConnectionId={cid}"
-                       f"&Sec-MS-GEC={DRM.generate_sec_ms_gec()}&Sec-MS-GEC-Version={SEC_MS_GEC_VERSION}")
-                headers = DRM.headers_with_muid({
-                    "Origin": "chrome-extension://jdiccldimpdaibmpdkjnbmckianbfold",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0",
-                })
-                audio = bytearray()
-                async with websockets.connect(url, ssl=ctx, proxy=os.environ.get("https_proxy"),
-                                              additional_headers=headers, max_size=None) as ws:
-                    ts = datetime.datetime.now(datetime.timezone.utc).strftime(
-                        "%a %b %d %Y %H:%M:%S GMT+0000 (Coordinated Universal Time)")
-                    await ws.send(
-                        f"X-Timestamp:{ts}\r\nContent-Type:application/json; charset=utf-8\r\nPath:speech.config\r\n\r\n"
-                        + json.dumps({"context": {"synthesis": {"audio": {
-                            "metadataoptions": {"sentenceBoundaryEnabled": "false", "wordBoundaryEnabled": "true"},
-                            "outputFormat": FORMAT}}}}))
-                    ssml = (f"<speak version='1.0' xmlns='http://www.w3.org/2001/10/synthesis' xml:lang='pt-BR'>"
-                            f"<voice name='{VOICE}'><prosody pitch='+0Hz' rate='{RATE}' volume='+0%'>"
-                            f"{xml_escape(text)}</prosody></voice></speak>")
-                    await ws.send(f"X-RequestId:{cid}\r\nContent-Type:application/ssml+xml\r\nX-Timestamp:{ts}Z\r\nPath:ssml\r\n\r\n{ssml}")
-                    while True:
-                        msg = await asyncio.wait_for(ws.recv(), timeout=60)
-                        if isinstance(msg, bytes):
-                            hlen = int.from_bytes(msg[:2], "big")
-                            if b"Path:audio" in msg[2:2 + hlen]:
-                                audio += msg[2 + hlen:]
-                        elif "Path:turn.end" in msg:
-                            break
-                if len(audio) < 2000:
-                    raise RuntimeError(f"áudio curto demais: {len(audio)} bytes")
                 os.makedirs(os.path.dirname(dest), exist_ok=True)
-                with open(dest, "wb") as fh:
-                    fh.write(audio)
+                raw = dest + ".raw.mp3"
+                proc = await asyncio.create_subprocess_exec(
+                    "/opt/hatch/bin/tts", "speak",
+                    "--voice", VOICE, "--language", "pt_BR", "--speed", SPEED,
+                    "--output", raw, "--text-stdin",
+                    stdin=asyncio.subprocess.PIPE,
+                    stdout=asyncio.subprocess.PIPE,
+                    stderr=asyncio.subprocess.PIPE)
+                out, err = await asyncio.wait_for(proc.communicate(text.encode("utf-8")), timeout=180)
+                if proc.returncode != 0 or not os.path.exists(raw) or os.path.getsize(raw) < 2000:
+                    raise RuntimeError(f"tts falhou: {err.decode('utf-8', 'replace')[:160]} {out.decode('utf-8', 'replace')[:160]}")
                 # Compacta para 32 kbps mono (voz continua nítida, repo leve).
-                tmp = dest + ".tmp.mp3"
                 conv = subprocess.run(
-                    ["ffmpeg", "-y", "-v", "error", "-i", dest, "-codec:a", "libmp3lame",
-                     "-b:a", "32k", "-ac", "1", "-ar", "22050", tmp],
+                    ["ffmpeg", "-y", "-v", "error", "-i", raw, "-codec:a", "libmp3lame",
+                     "-b:a", "32k", "-ac", "1", "-ar", "22050", dest],
                     capture_output=True, timeout=60)
-                if conv.returncode == 0 and os.path.exists(tmp) and os.path.getsize(tmp) > 2000:
-                    os.replace(tmp, dest)
-                elif os.path.exists(tmp):
-                    os.remove(tmp)
+                os.remove(raw)
+                if conv.returncode != 0 or not os.path.exists(dest) or os.path.getsize(dest) < 2000:
+                    raise RuntimeError("ffmpeg falhou na compactação")
                 return True
             except Exception as err:  # noqa: BLE001
                 print(f"  tentativa {attempt + 1} falhou ({os.path.basename(dest)}): {err}", flush=True)
-                await asyncio.sleep(2 * (attempt + 1))
+                await asyncio.sleep(3 * (attempt + 1))
         return False
 
 

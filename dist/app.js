@@ -2101,7 +2101,7 @@
         const voice = pickLousaVoice();
         if (voice) u.voice = voice;
         u.lang = 'pt-BR';
-        u.rate = 0.98;
+        u.rate = 1.22;
         u.pitch = 1.0;
         let boundarySeen = false;
         u.onboundary = e => {
@@ -2306,7 +2306,7 @@
       const voice = pickLousaVoice();
       if (voice) utter.voice = voice;
       utter.lang = 'pt-BR';
-      utter.rate = 0.98;
+      utter.rate = 1.22;
       utter.pitch = 1.0;
       window.speechSynthesis.speak(utter);
     }
@@ -4135,6 +4135,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa2f').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa2g').then(r => r.update()).catch(() => {});
   }
 })();
