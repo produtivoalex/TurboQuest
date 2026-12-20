@@ -3270,7 +3270,9 @@
 
     const nextTopic = allTopics.find(t => t.status === 'due') || allTopics.find(t => t.status === 'today') || allTopics.find(t => t.isPilot) || allTopics[0];
     if ($('#revNowBtn')) {
-      $('#revNowBtn').textContent = nextTopic ? `🔁 Revisar Agora · ${nextTopic.title.slice(0, 26)}` : '🔁 Revisar Agora';
+      $('#revNowBtn').innerHTML = nextTopic
+        ? `<span class="rev-now-main">🔁 Revisar Agora</span><span class="rev-now-topic">${escapeSvgTxt(nextTopic.title)}</span>`
+        : '<span class="rev-now-main">🔁 Revisar Agora</span>';
       $('#revNowBtn').onclick = () => { if (nextTopic) openCadernoVivo(nextTopic.pack, 0); };
     }
 
@@ -4133,6 +4135,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa2d').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa2e').then(r => r.update()).catch(() => {});
   }
 })();
