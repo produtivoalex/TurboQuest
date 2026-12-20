@@ -1493,7 +1493,11 @@
       sfx()?.click();
       await loadCadernoPiloto();
       const pack = findCadernoPack(q);
-      openCadernoVivo(pack, 0, () => next());
+      // A lousa abre com a explicação DESTA questão (montada da cena e do
+      // gabarito dela) e depois as do tópico, da mais próxima para a menos.
+      // Assim duas questões seguidas do mesmo tópico não mostram a mesma
+      // explicação.
+      openCadernoVivo(packForQuestion(pack, q), 0, () => next());
     });
   }
 
@@ -1610,6 +1614,54 @@
           { num: 3, head: `GABARITO (${letter})`, body: rightOpt }
         ]
       }
+    };
+  }
+
+  // Explicação montada da própria questão: cena dela, atalho dela e
+  // gabarito dela. É sempre diferente de uma questão para outra.
+  function questionLousaExplanation(q) {
+    const cs = getQuestionChalkScene(q);
+    const letter = String.fromCharCode(65 + (q.answer ?? 0));
+    const rightOpt = String(q.options?.[q.answer] || '').trim();
+    const stmt = lousaPlain(q.statement || '');
+    const hook = stmt.length > 150 ? `${stmt.slice(0, 147).trim()}…` : stmt;
+    const flow = (q.shortcut?.flow || []).filter(Boolean);
+    const parts = [
+      { scene: 'caio_bubble', speaker: 'Caio', speech: hook || 'Como resolver isso sem erro?' },
+      {
+        text: cs.steps?.[0]?.text || q.explanation || rightOpt,
+        ...(flow.length ? { bullets: flow.map((f, i) => `<span class='cv-schema-badge'>${i + 1}</span> ${escapeSvgTxt(f)}`) } : {})
+      },
+      {
+        calloutTag: 'NA PROVA',
+        calloutText: `${cs.steps?.[1]?.text || q.trap || q.shortcut?.why || 'Confira o ponto-chave antes de marcar.'} Gabarito ${letter}: <mark class='cv-hl is-green'>${escapeSvgTxt(rightOpt)}</mark>.`
+      }
+    ];
+    return { title: `Nesta questão · gabarito ${letter}`, parts, isQuestionExpl: true };
+  }
+
+  function lousaTokens(s) {
+    const stop = new Set('de da do das dos e a o as os um uma em no na nos nas por pelo pela para com sem que se ao aos e sao foi ser sua seu suas seus como mais muito ja nao sim ou mas tambem quando onde qual quais quem esse essa este esta isso ele ela eles elas entre sobre apos ate desde contra durante'.split(' '));
+    return new Set(lousaPlain(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').split(/[^a-z0-9]+/).filter(t => t.length > 2 && !stop.has(t)));
+  }
+
+  // Pack pronto para abrir a partir de uma questão: explicação da questão
+  // primeiro, depois as do tópico ordenadas pela proximidade com ela.
+  function packForQuestion(pack, q) {
+    if (!pack || pack.isDynamic || !q) return pack;
+    const qt = lousaTokens(`${q.statement || ''} ${q.options?.[q.answer] || ''} ${q.explanation || ''}`);
+    const scored = pack.explanations.map((e, i) => {
+      const et = lousaTokens(`${e.title} ${e.parts.map(p => `${p.speech || ''} ${p.text || ''} ${(p.bullets || []).join(' ')} ${p.calloutText || ''}`).join(' ')}`);
+      const tt = lousaTokens(e.title);
+      let score = 0;
+      for (const t of qt) { if (et.has(t)) score++; if (tt.has(t)) score += 2; }
+      return { e, i, score };
+    }).sort((a, b) => b.score - a.score || a.i - b.i);
+    return {
+      ...pack,
+      _qOffset: 1,
+      _audioOrder: scored.map(s => s.i),
+      explanations: [questionLousaExplanation(q), ...scored.map(s => s.e)]
     };
   }
 
@@ -2392,7 +2444,13 @@
           if (tapBtn) { tapBtn.classList.add('is-writing'); tapBtn.innerHTML = '<span class="cv-tap-dot"></span> Escrevendo na lousa'; }
           const spokenPrefix = `${partIdx === 0 ? curExpl.title + '. ' : ''}${curP.speech || ''} `;
           const text = `${spokenPrefix}${curP.text || ''} ${(curP.bullets || []).join('. ')} ${curP.calloutText || ''}`;
-          writeWithVoice(newPartEl, text, packAudio.parts?.[`${explIdx}-${partIdx}`], () => {
+          // A explicação da questão (primeira, quando aberta de uma questão)
+          // não tem clipe gravado: a voz do navegador lê o texto dela. As do
+          // tópico usam o clipe da explicação original, na ordem reordenada.
+          const audioExplIdx = pack._qOffset
+            ? (explIdx === 0 ? -1 : pack._audioOrder[explIdx - pack._qOffset])
+            : explIdx;
+          writeWithVoice(newPartEl, text, audioExplIdx >= 0 ? packAudio.parts?.[`${audioExplIdx}-${partIdx}`] : null, () => {
             if (tapBtn) { tapBtn.classList.remove('is-writing'); tapBtn.innerHTML = '<span class="cv-tap-dot"></span> Toque na tela'; }
           }, spokenPrefix);
         } else {
@@ -4338,6 +4396,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa3c').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa3d').then(r => r.update()).catch(() => {});
   }
 })();
