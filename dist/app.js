@@ -1940,6 +1940,14 @@
   }
 
   function tokenizeLousaWords(root) {
+    // Já tokenizado (ex.: itens do Resumo preparados de uma vez): reaproveita.
+    const existing = [...root.querySelectorAll('.cv-w')];
+    if (existing.length) {
+      const words = existing.map(el => ({ el, weight: (el.textContent || '').length + 1, end: 0 }));
+      let acc0 = 0;
+      for (const w of words) { acc0 += w.weight; w.end = acc0; }
+      return { words, total: acc0 };
+    }
     const words = [];
     const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
       acceptNode(node) {
@@ -2002,6 +2010,7 @@
       let finished = false;
       let shown = 0;
 
+      let lastScrollAt = 0;
       function setProgress(p) {
         const target = Math.min(1, Math.max(0, p)) * total;
         while (shown < words.length && words[shown].end <= target) {
@@ -2014,6 +2023,12 @@
           pencil.style.left = `${wr.right - sr.left - 5}px`;
           pencil.style.top = `${wr.bottom - sr.top - 30}px`;
           pencil.classList.add('is-on');
+          // Mantém a linha sendo escrita visível dentro do modal.
+          const now = performance.now();
+          if (wr.bottom > window.innerHeight - 150 && now - lastScrollAt > 450) {
+            lastScrollAt = now;
+            words[shown - 1].el.scrollIntoView?.({ block: 'end', behavior: 'smooth' });
+          }
         }
         if (p >= 1) finish();
       }
@@ -2022,9 +2037,10 @@
         if (finished) return;
         finished = true;
         for (const w of words) w.el.classList.add('is-on');
-        pencil.classList.remove('is-on');
+        pencil.remove();
         cancelAnimationFrame(raf);
         if (writing && writing.token === token) writing = null;
+        rootEl.scrollIntoView?.({ block: 'end', behavior: 'smooth' });
         onDone?.();
       }
 
@@ -2205,6 +2221,8 @@
         } else {
           const items = [...body.querySelectorAll('.cv-sheet .cv-callout')];
           const scItems = pack.schema?.items || [];
+          // Esconde todas as palavras de uma vez; a escrita revela item a item.
+          items.forEach(el => tokenizeLousaWords(el));
           let chain = Promise.resolve();
           items.forEach((el, i) => {
             chain = chain.then(() => new Promise(resolve => {
@@ -4101,6 +4119,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa2').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa2b').then(r => r.update()).catch(() => {});
   }
 })();
