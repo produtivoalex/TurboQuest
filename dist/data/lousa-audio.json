@@ -1920,5 +1920,2485 @@
     "dur": 11.02
    }
   ]
+ },
+ "prf-pt-interpretacao": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-pt-interpretacao/e0-p0.mp3",
+    "dur": 6.41
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-pt-interpretacao/e0-p1.mp3",
+    "dur": 32.39
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-pt-interpretacao/e0-p2.mp3",
+    "dur": 9.74
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-pt-interpretacao/e1-p0.mp3",
+    "dur": 5.77
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-pt-interpretacao/e1-p1.mp3",
+    "dur": 37.48
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-pt-interpretacao/e1-p2.mp3",
+    "dur": 8.78
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-pt-interpretacao/e2-p0.mp3",
+    "dur": 5.58
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-pt-interpretacao/e2-p1.mp3",
+    "dur": 34.66
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-pt-interpretacao/e2-p2.mp3",
+    "dur": 9.77
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-pt-interpretacao/s0.mp3",
+    "dur": 10.98
+   },
+   {
+    "src": "audio/lousa/prf-pt-interpretacao/s1.mp3",
+    "dur": 7.98
+   },
+   {
+    "src": "audio/lousa/prf-pt-interpretacao/s2.mp3",
+    "dur": 9.06
+   },
+   {
+    "src": "audio/lousa/prf-pt-interpretacao/s3.mp3",
+    "dur": 7.98
+   },
+   {
+    "src": "audio/lousa/prf-pt-interpretacao/s4.mp3",
+    "dur": 9.1
+   }
+  ]
+ },
+ "prf-pt-generos": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-pt-generos/e0-p0.mp3",
+    "dur": 6.02
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-pt-generos/e0-p1.mp3",
+    "dur": 35.75
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-pt-generos/e0-p2.mp3",
+    "dur": 9.77
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-pt-generos/e1-p0.mp3",
+    "dur": 5.54
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-pt-generos/e1-p1.mp3",
+    "dur": 35.69
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-pt-generos/e1-p2.mp3",
+    "dur": 9.77
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-pt-generos/e2-p0.mp3",
+    "dur": 5.96
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-pt-generos/e2-p1.mp3",
+    "dur": 32.87
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-pt-generos/e2-p2.mp3",
+    "dur": 8.87
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-pt-generos/s0.mp3",
+    "dur": 11.62
+   },
+   {
+    "src": "audio/lousa/prf-pt-generos/s1.mp3",
+    "dur": 8.07
+   },
+   {
+    "src": "audio/lousa/prf-pt-generos/s2.mp3",
+    "dur": 9.86
+   },
+   {
+    "src": "audio/lousa/prf-pt-generos/s3.mp3",
+    "dur": 7.78
+   },
+   {
+    "src": "audio/lousa/prf-pt-generos/s4.mp3",
+    "dur": 7.78
+   }
+  ]
+ },
+ "prf-pt-ortografia": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-pt-ortografia/e0-p0.mp3",
+    "dur": 5.64
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-pt-ortografia/e0-p1.mp3",
+    "dur": 35.34
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-pt-ortografia/e0-p2.mp3",
+    "dur": 7.75
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-pt-ortografia/e1-p0.mp3",
+    "dur": 6.28
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-pt-ortografia/e1-p1.mp3",
+    "dur": 39.14
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-pt-ortografia/e1-p2.mp3",
+    "dur": 10.31
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-pt-ortografia/e2-p0.mp3",
+    "dur": 6.31
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-pt-ortografia/e2-p1.mp3",
+    "dur": 39.18
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-pt-ortografia/e2-p2.mp3",
+    "dur": 9.51
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-pt-ortografia/s0.mp3",
+    "dur": 9.67
+   },
+   {
+    "src": "audio/lousa/prf-pt-ortografia/s1.mp3",
+    "dur": 7.05
+   },
+   {
+    "src": "audio/lousa/prf-pt-ortografia/s2.mp3",
+    "dur": 9.0
+   },
+   {
+    "src": "audio/lousa/prf-pt-ortografia/s3.mp3",
+    "dur": 8.01
+   },
+   {
+    "src": "audio/lousa/prf-pt-ortografia/s4.mp3",
+    "dur": 9.06
+   }
+  ]
+ },
+ "prf-pt-coesao": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-pt-coesao/e0-p0.mp3",
+    "dur": 5.86
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-pt-coesao/e0-p1.mp3",
+    "dur": 33.19
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-pt-coesao/e0-p2.mp3",
+    "dur": 9.22
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-pt-coesao/e1-p0.mp3",
+    "dur": 5.03
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-pt-coesao/e1-p1.mp3",
+    "dur": 32.14
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-pt-coesao/e1-p2.mp3",
+    "dur": 8.62
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-pt-coesao/e2-p0.mp3",
+    "dur": 5.86
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-pt-coesao/e2-p1.mp3",
+    "dur": 33.9
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-pt-coesao/e2-p2.mp3",
+    "dur": 8.94
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-pt-coesao/s0.mp3",
+    "dur": 8.55
+   },
+   {
+    "src": "audio/lousa/prf-pt-coesao/s1.mp3",
+    "dur": 6.66
+   },
+   {
+    "src": "audio/lousa/prf-pt-coesao/s2.mp3",
+    "dur": 6.34
+   },
+   {
+    "src": "audio/lousa/prf-pt-coesao/s3.mp3",
+    "dur": 6.82
+   },
+   {
+    "src": "audio/lousa/prf-pt-coesao/s4.mp3",
+    "dur": 8.42
+   }
+  ]
+ },
+ "prf-pt-morfologia": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-pt-morfologia/e0-p0.mp3",
+    "dur": 4.97
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-pt-morfologia/e0-p1.mp3",
+    "dur": 40.07
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-pt-morfologia/e0-p2.mp3",
+    "dur": 6.7
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-pt-morfologia/e1-p0.mp3",
+    "dur": 4.36
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-pt-morfologia/e1-p1.mp3",
+    "dur": 37.03
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-pt-morfologia/e1-p2.mp3",
+    "dur": 7.02
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-pt-morfologia/e2-p0.mp3",
+    "dur": 5.26
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-pt-morfologia/e2-p1.mp3",
+    "dur": 35.43
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-pt-morfologia/e2-p2.mp3",
+    "dur": 7.98
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-pt-morfologia/s0.mp3",
+    "dur": 10.38
+   },
+   {
+    "src": "audio/lousa/prf-pt-morfologia/s1.mp3",
+    "dur": 7.37
+   },
+   {
+    "src": "audio/lousa/prf-pt-morfologia/s2.mp3",
+    "dur": 8.14
+   },
+   {
+    "src": "audio/lousa/prf-pt-morfologia/s3.mp3",
+    "dur": 8.01
+   },
+   {
+    "src": "audio/lousa/prf-pt-morfologia/s4.mp3",
+    "dur": 7.94
+   }
+  ]
+ },
+ "prf-pt-sintaxe": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-pt-sintaxe/e0-p0.mp3",
+    "dur": 3.85
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-pt-sintaxe/e0-p1.mp3",
+    "dur": 39.88
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-pt-sintaxe/e0-p2.mp3",
+    "dur": 8.84
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-pt-sintaxe/e1-p0.mp3",
+    "dur": 4.87
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-pt-sintaxe/e1-p1.mp3",
+    "dur": 37.7
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-pt-sintaxe/e1-p2.mp3",
+    "dur": 10.86
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-pt-sintaxe/e2-p0.mp3",
+    "dur": 5.58
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-pt-sintaxe/e2-p1.mp3",
+    "dur": 35.08
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-pt-sintaxe/e2-p2.mp3",
+    "dur": 8.9
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-pt-sintaxe/s0.mp3",
+    "dur": 8.52
+   },
+   {
+    "src": "audio/lousa/prf-pt-sintaxe/s1.mp3",
+    "dur": 7.05
+   },
+   {
+    "src": "audio/lousa/prf-pt-sintaxe/s2.mp3",
+    "dur": 6.76
+   },
+   {
+    "src": "audio/lousa/prf-pt-sintaxe/s3.mp3",
+    "dur": 8.1
+   },
+   {
+    "src": "audio/lousa/prf-pt-sintaxe/s4.mp3",
+    "dur": 7.66
+   }
+  ]
+ },
+ "prf-rlm-proposicoes": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-rlm-proposicoes/e0-p0.mp3",
+    "dur": 5.61
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-rlm-proposicoes/e0-p1.mp3",
+    "dur": 37.29
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-rlm-proposicoes/e0-p2.mp3",
+    "dur": 8.94
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-rlm-proposicoes/e1-p0.mp3",
+    "dur": 7.69
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-rlm-proposicoes/e1-p1.mp3",
+    "dur": 34.5
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-rlm-proposicoes/e1-p2.mp3",
+    "dur": 9.96
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-rlm-proposicoes/e2-p0.mp3",
+    "dur": 5.83
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-rlm-proposicoes/e2-p1.mp3",
+    "dur": 38.02
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-rlm-proposicoes/e2-p2.mp3",
+    "dur": 7.56
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-rlm-proposicoes/s0.mp3",
+    "dur": 9.22
+   },
+   {
+    "src": "audio/lousa/prf-rlm-proposicoes/s1.mp3",
+    "dur": 5.67
+   },
+   {
+    "src": "audio/lousa/prf-rlm-proposicoes/s2.mp3",
+    "dur": 7.34
+   },
+   {
+    "src": "audio/lousa/prf-rlm-proposicoes/s3.mp3",
+    "dur": 5.64
+   },
+   {
+    "src": "audio/lousa/prf-rlm-proposicoes/s4.mp3",
+    "dur": 5.67
+   }
+  ]
+ },
+ "prf-rlm-argumentacao": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-rlm-argumentacao/e0-p0.mp3",
+    "dur": 5.86
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-rlm-argumentacao/e0-p1.mp3",
+    "dur": 33.26
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-rlm-argumentacao/e0-p2.mp3",
+    "dur": 7.69
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-rlm-argumentacao/e1-p0.mp3",
+    "dur": 6.02
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-rlm-argumentacao/e1-p1.mp3",
+    "dur": 38.15
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-rlm-argumentacao/e1-p2.mp3",
+    "dur": 8.81
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-rlm-argumentacao/e2-p0.mp3",
+    "dur": 7.72
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-rlm-argumentacao/e2-p1.mp3",
+    "dur": 31.27
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-rlm-argumentacao/e2-p2.mp3",
+    "dur": 9.0
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-rlm-argumentacao/s0.mp3",
+    "dur": 7.94
+   },
+   {
+    "src": "audio/lousa/prf-rlm-argumentacao/s1.mp3",
+    "dur": 7.78
+   },
+   {
+    "src": "audio/lousa/prf-rlm-argumentacao/s2.mp3",
+    "dur": 5.96
+   },
+   {
+    "src": "audio/lousa/prf-rlm-argumentacao/s3.mp3",
+    "dur": 7.08
+   },
+   {
+    "src": "audio/lousa/prf-rlm-argumentacao/s4.mp3",
+    "dur": 6.76
+   }
+  ]
+ },
+ "prf-rlm-conectivos": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-rlm-conectivos/e0-p0.mp3",
+    "dur": 7.69
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-rlm-conectivos/e0-p1.mp3",
+    "dur": 34.6
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-rlm-conectivos/e0-p2.mp3",
+    "dur": 5.86
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-rlm-conectivos/e1-p0.mp3",
+    "dur": 8.55
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-rlm-conectivos/e1-p1.mp3",
+    "dur": 33.9
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-rlm-conectivos/e1-p2.mp3",
+    "dur": 8.07
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-rlm-conectivos/e2-p0.mp3",
+    "dur": 6.44
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-rlm-conectivos/e2-p1.mp3",
+    "dur": 39.18
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-rlm-conectivos/e2-p2.mp3",
+    "dur": 9.0
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-rlm-conectivos/s0.mp3",
+    "dur": 7.75
+   },
+   {
+    "src": "audio/lousa/prf-rlm-conectivos/s1.mp3",
+    "dur": 5.77
+   },
+   {
+    "src": "audio/lousa/prf-rlm-conectivos/s2.mp3",
+    "dur": 6.57
+   },
+   {
+    "src": "audio/lousa/prf-rlm-conectivos/s3.mp3",
+    "dur": 7.75
+   },
+   {
+    "src": "audio/lousa/prf-rlm-conectivos/s4.mp3",
+    "dur": 5.99
+   }
+  ]
+ },
+ "prf-rlm-combinatoria": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-rlm-combinatoria/e0-p0.mp3",
+    "dur": 7.72
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-rlm-combinatoria/e0-p1.mp3",
+    "dur": 35.3
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-rlm-combinatoria/e0-p2.mp3",
+    "dur": 6.89
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-rlm-combinatoria/e1-p0.mp3",
+    "dur": 7.72
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-rlm-combinatoria/e1-p1.mp3",
+    "dur": 37.26
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-rlm-combinatoria/e1-p2.mp3",
+    "dur": 6.92
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-rlm-combinatoria/e2-p0.mp3",
+    "dur": 7.62
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-rlm-combinatoria/e2-p1.mp3",
+    "dur": 35.21
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-rlm-combinatoria/e2-p2.mp3",
+    "dur": 9.03
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-rlm-combinatoria/s0.mp3",
+    "dur": 7.43
+   },
+   {
+    "src": "audio/lousa/prf-rlm-combinatoria/s1.mp3",
+    "dur": 6.06
+   },
+   {
+    "src": "audio/lousa/prf-rlm-combinatoria/s2.mp3",
+    "dur": 5.51
+   },
+   {
+    "src": "audio/lousa/prf-rlm-combinatoria/s3.mp3",
+    "dur": 5.48
+   },
+   {
+    "src": "audio/lousa/prf-rlm-combinatoria/s4.mp3",
+    "dur": 5.96
+   }
+  ]
+ },
+ "prf-rlm-probabilidade": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-rlm-probabilidade/e0-p0.mp3",
+    "dur": 6.6
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-rlm-probabilidade/e0-p1.mp3",
+    "dur": 32.3
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-rlm-probabilidade/e0-p2.mp3",
+    "dur": 7.46
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-rlm-probabilidade/e1-p0.mp3",
+    "dur": 6.79
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-rlm-probabilidade/e1-p1.mp3",
+    "dur": 37.29
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-rlm-probabilidade/e1-p2.mp3",
+    "dur": 8.71
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-rlm-probabilidade/e2-p0.mp3",
+    "dur": 5.7
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-rlm-probabilidade/e2-p1.mp3",
+    "dur": 33.9
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-rlm-probabilidade/e2-p2.mp3",
+    "dur": 6.76
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-rlm-probabilidade/s0.mp3",
+    "dur": 6.82
+   },
+   {
+    "src": "audio/lousa/prf-rlm-probabilidade/s1.mp3",
+    "dur": 5.9
+   },
+   {
+    "src": "audio/lousa/prf-rlm-probabilidade/s2.mp3",
+    "dur": 4.78
+   },
+   {
+    "src": "audio/lousa/prf-rlm-probabilidade/s3.mp3",
+    "dur": 5.9
+   },
+   {
+    "src": "audio/lousa/prf-rlm-probabilidade/s4.mp3",
+    "dur": 5.7
+   }
+  ]
+ },
+ "prf-rlm-aritmetica": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-rlm-aritmetica/e0-p0.mp3",
+    "dur": 6.63
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-rlm-aritmetica/e0-p1.mp3",
+    "dur": 39.46
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-rlm-aritmetica/e0-p2.mp3",
+    "dur": 7.5
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-rlm-aritmetica/e1-p0.mp3",
+    "dur": 7.43
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-rlm-aritmetica/e1-p1.mp3",
+    "dur": 30.95
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-rlm-aritmetica/e1-p2.mp3",
+    "dur": 6.98
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-rlm-aritmetica/e2-p0.mp3",
+    "dur": 7.53
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-rlm-aritmetica/e2-p1.mp3",
+    "dur": 35.21
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-rlm-aritmetica/e2-p2.mp3",
+    "dur": 8.87
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-rlm-aritmetica/s0.mp3",
+    "dur": 6.86
+   },
+   {
+    "src": "audio/lousa/prf-rlm-aritmetica/s1.mp3",
+    "dur": 6.41
+   },
+   {
+    "src": "audio/lousa/prf-rlm-aritmetica/s2.mp3",
+    "dur": 5.38
+   },
+   {
+    "src": "audio/lousa/prf-rlm-aritmetica/s3.mp3",
+    "dur": 4.87
+   },
+   {
+    "src": "audio/lousa/prf-rlm-aritmetica/s4.mp3",
+    "dur": 6.38
+   }
+  ]
+ },
+ "prf-arq-conceitos": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-arq-conceitos/e0-p0.mp3",
+    "dur": 5.22
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-arq-conceitos/e0-p1.mp3",
+    "dur": 42.22
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-arq-conceitos/e0-p2.mp3",
+    "dur": 13.35
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-arq-conceitos/e1-p0.mp3",
+    "dur": 5.35
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-arq-conceitos/e1-p1.mp3",
+    "dur": 40.39
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-arq-conceitos/e1-p2.mp3",
+    "dur": 10.34
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-arq-conceitos/e2-p0.mp3",
+    "dur": 5.0
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-arq-conceitos/e2-p1.mp3",
+    "dur": 31.18
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-arq-conceitos/e2-p2.mp3",
+    "dur": 9.9
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-arq-conceitos/s0.mp3",
+    "dur": 6.86
+   },
+   {
+    "src": "audio/lousa/prf-arq-conceitos/s1.mp3",
+    "dur": 8.3
+   },
+   {
+    "src": "audio/lousa/prf-arq-conceitos/s2.mp3",
+    "dur": 7.11
+   },
+   {
+    "src": "audio/lousa/prf-arq-conceitos/s3.mp3",
+    "dur": 5.54
+   },
+   {
+    "src": "audio/lousa/prf-arq-conceitos/s4.mp3",
+    "dur": 6.02
+   }
+  ]
+ },
+ "prf-arq-gestao": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-arq-gestao/e0-p0.mp3",
+    "dur": 4.97
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-arq-gestao/e0-p1.mp3",
+    "dur": 35.4
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-arq-gestao/e0-p2.mp3",
+    "dur": 15.18
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-arq-gestao/e1-p0.mp3",
+    "dur": 4.87
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-arq-gestao/e1-p1.mp3",
+    "dur": 36.49
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-arq-gestao/e1-p2.mp3",
+    "dur": 9.77
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-arq-gestao/e2-p0.mp3",
+    "dur": 4.68
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-arq-gestao/e2-p1.mp3",
+    "dur": 39.34
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-arq-gestao/e2-p2.mp3",
+    "dur": 9.86
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-arq-gestao/s0.mp3",
+    "dur": 7.85
+   },
+   {
+    "src": "audio/lousa/prf-arq-gestao/s1.mp3",
+    "dur": 5.58
+   },
+   {
+    "src": "audio/lousa/prf-arq-gestao/s2.mp3",
+    "dur": 5.16
+   },
+   {
+    "src": "audio/lousa/prf-arq-gestao/s3.mp3",
+    "dur": 5.99
+   },
+   {
+    "src": "audio/lousa/prf-arq-gestao/s4.mp3",
+    "dur": 5.74
+   }
+  ]
+ },
+ "prf-arq-armazenamento": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-arq-armazenamento/e0-p0.mp3",
+    "dur": 5.06
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-arq-armazenamento/e0-p1.mp3",
+    "dur": 34.73
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-arq-armazenamento/e0-p2.mp3",
+    "dur": 12.17
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-arq-armazenamento/e1-p0.mp3",
+    "dur": 4.9
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-arq-armazenamento/e1-p1.mp3",
+    "dur": 46.5
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-arq-armazenamento/e1-p2.mp3",
+    "dur": 11.91
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-arq-armazenamento/e2-p0.mp3",
+    "dur": 5.51
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-arq-armazenamento/e2-p1.mp3",
+    "dur": 36.23
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-arq-armazenamento/e2-p2.mp3",
+    "dur": 8.9
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-arq-armazenamento/s0.mp3",
+    "dur": 7.08
+   },
+   {
+    "src": "audio/lousa/prf-arq-armazenamento/s1.mp3",
+    "dur": 5.03
+   },
+   {
+    "src": "audio/lousa/prf-arq-armazenamento/s2.mp3",
+    "dur": 5.38
+   },
+   {
+    "src": "audio/lousa/prf-arq-armazenamento/s3.mp3",
+    "dur": 5.58
+   },
+   {
+    "src": "audio/lousa/prf-arq-armazenamento/s4.mp3",
+    "dur": 6.18
+   }
+  ]
+ },
+ "prf-const-poder-constituinte": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-const-poder-constituinte/e0-p0.mp3",
+    "dur": 5.86
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-const-poder-constituinte/e0-p1.mp3",
+    "dur": 37.32
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-const-poder-constituinte/e0-p2.mp3",
+    "dur": 12.49
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-const-poder-constituinte/e1-p0.mp3",
+    "dur": 6.95
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-const-poder-constituinte/e1-p1.mp3",
+    "dur": 37.74
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-const-poder-constituinte/e1-p2.mp3",
+    "dur": 9.67
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-const-poder-constituinte/e2-p0.mp3",
+    "dur": 5.67
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-const-poder-constituinte/e2-p1.mp3",
+    "dur": 42.76
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-const-poder-constituinte/e2-p2.mp3",
+    "dur": 11.21
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-const-poder-constituinte/s0.mp3",
+    "dur": 8.33
+   },
+   {
+    "src": "audio/lousa/prf-const-poder-constituinte/s1.mp3",
+    "dur": 6.57
+   },
+   {
+    "src": "audio/lousa/prf-const-poder-constituinte/s2.mp3",
+    "dur": 7.56
+   },
+   {
+    "src": "audio/lousa/prf-const-poder-constituinte/s3.mp3",
+    "dur": 8.46
+   },
+   {
+    "src": "audio/lousa/prf-const-poder-constituinte/s4.mp3",
+    "dur": 9.35
+   }
+  ]
+ },
+ "prf-const-direitos-fundamentais": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-const-direitos-fundamentais/e0-p0.mp3",
+    "dur": 5.93
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-const-direitos-fundamentais/e0-p1.mp3",
+    "dur": 34.6
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-const-direitos-fundamentais/e0-p2.mp3",
+    "dur": 11.56
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-const-direitos-fundamentais/e1-p0.mp3",
+    "dur": 5.38
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-const-direitos-fundamentais/e1-p1.mp3",
+    "dur": 30.73
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-const-direitos-fundamentais/e1-p2.mp3",
+    "dur": 9.1
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-const-direitos-fundamentais/e2-p0.mp3",
+    "dur": 6.92
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-const-direitos-fundamentais/e2-p1.mp3",
+    "dur": 46.02
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-const-direitos-fundamentais/e2-p2.mp3",
+    "dur": 10.6
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-const-direitos-fundamentais/s0.mp3",
+    "dur": 6.86
+   },
+   {
+    "src": "audio/lousa/prf-const-direitos-fundamentais/s1.mp3",
+    "dur": 5.83
+   },
+   {
+    "src": "audio/lousa/prf-const-direitos-fundamentais/s2.mp3",
+    "dur": 7.3
+   },
+   {
+    "src": "audio/lousa/prf-const-direitos-fundamentais/s3.mp3",
+    "dur": 8.58
+   },
+   {
+    "src": "audio/lousa/prf-const-direitos-fundamentais/s4.mp3",
+    "dur": 12.1
+   }
+  ]
+ },
+ "prf-const-poder-executivo": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-const-poder-executivo/e0-p0.mp3",
+    "dur": 6.44
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-const-poder-executivo/e0-p1.mp3",
+    "dur": 31.11
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-const-poder-executivo/e0-p2.mp3",
+    "dur": 10.82
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-const-poder-executivo/e1-p0.mp3",
+    "dur": 6.12
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-const-poder-executivo/e1-p1.mp3",
+    "dur": 41.16
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-const-poder-executivo/e1-p2.mp3",
+    "dur": 11.59
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-const-poder-executivo/e2-p0.mp3",
+    "dur": 5.96
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-const-poder-executivo/e2-p1.mp3",
+    "dur": 34.18
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-const-poder-executivo/e2-p2.mp3",
+    "dur": 9.61
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-const-poder-executivo/s0.mp3",
+    "dur": 9.51
+   },
+   {
+    "src": "audio/lousa/prf-const-poder-executivo/s1.mp3",
+    "dur": 9.67
+   },
+   {
+    "src": "audio/lousa/prf-const-poder-executivo/s2.mp3",
+    "dur": 6.47
+   },
+   {
+    "src": "audio/lousa/prf-const-poder-executivo/s3.mp3",
+    "dur": 10.15
+   },
+   {
+    "src": "audio/lousa/prf-const-poder-executivo/s4.mp3",
+    "dur": 7.82
+   }
+  ]
+ },
+ "prf-const-ordem-social": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-const-ordem-social/e0-p0.mp3",
+    "dur": 5.83
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-const-ordem-social/e0-p1.mp3",
+    "dur": 33.13
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-const-ordem-social/e0-p2.mp3",
+    "dur": 11.3
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-const-ordem-social/e1-p0.mp3",
+    "dur": 6.76
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-const-ordem-social/e1-p1.mp3",
+    "dur": 33.58
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-const-ordem-social/e1-p2.mp3",
+    "dur": 10.02
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-const-ordem-social/e2-p0.mp3",
+    "dur": 7.14
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-const-ordem-social/e2-p1.mp3",
+    "dur": 37.64
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-const-ordem-social/e2-p2.mp3",
+    "dur": 12.3
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-const-ordem-social/s0.mp3",
+    "dur": 9.86
+   },
+   {
+    "src": "audio/lousa/prf-const-ordem-social/s1.mp3",
+    "dur": 8.1
+   },
+   {
+    "src": "audio/lousa/prf-const-ordem-social/s2.mp3",
+    "dur": 8.58
+   },
+   {
+    "src": "audio/lousa/prf-const-ordem-social/s3.mp3",
+    "dur": 9.13
+   },
+   {
+    "src": "audio/lousa/prf-const-ordem-social/s4.mp3",
+    "dur": 10.54
+   }
+  ]
+ },
+ "prf-etica-conceitos": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-etica-conceitos/e0-p0.mp3",
+    "dur": 5.99
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-etica-conceitos/e0-p1.mp3",
+    "dur": 38.66
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-etica-conceitos/e0-p2.mp3",
+    "dur": 10.02
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-etica-conceitos/e1-p0.mp3",
+    "dur": 5.42
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-etica-conceitos/e1-p1.mp3",
+    "dur": 40.23
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-etica-conceitos/e1-p2.mp3",
+    "dur": 13.1
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-etica-conceitos/e2-p0.mp3",
+    "dur": 5.45
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-etica-conceitos/e2-p1.mp3",
+    "dur": 38.31
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-etica-conceitos/e2-p2.mp3",
+    "dur": 12.01
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-etica-conceitos/s0.mp3",
+    "dur": 5.99
+   },
+   {
+    "src": "audio/lousa/prf-etica-conceitos/s1.mp3",
+    "dur": 4.74
+   },
+   {
+    "src": "audio/lousa/prf-etica-conceitos/s2.mp3",
+    "dur": 6.98
+   },
+   {
+    "src": "audio/lousa/prf-etica-conceitos/s3.mp3",
+    "dur": 5.03
+   },
+   {
+    "src": "audio/lousa/prf-etica-conceitos/s4.mp3",
+    "dur": 5.32
+   }
+  ]
+ },
+ "prf-etica-funcao-publica": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-etica-funcao-publica/e0-p0.mp3",
+    "dur": 4.81
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-etica-funcao-publica/e0-p1.mp3",
+    "dur": 35.27
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-etica-funcao-publica/e0-p2.mp3",
+    "dur": 13.03
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-etica-funcao-publica/e1-p0.mp3",
+    "dur": 5.61
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-etica-funcao-publica/e1-p1.mp3",
+    "dur": 40.71
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-etica-funcao-publica/e1-p2.mp3",
+    "dur": 11.72
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-etica-funcao-publica/e2-p0.mp3",
+    "dur": 4.68
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-etica-funcao-publica/e2-p1.mp3",
+    "dur": 40.14
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-etica-funcao-publica/e2-p2.mp3",
+    "dur": 10.92
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-etica-funcao-publica/s0.mp3",
+    "dur": 7.43
+   },
+   {
+    "src": "audio/lousa/prf-etica-funcao-publica/s1.mp3",
+    "dur": 6.25
+   },
+   {
+    "src": "audio/lousa/prf-etica-funcao-publica/s2.mp3",
+    "dur": 5.0
+   },
+   {
+    "src": "audio/lousa/prf-etica-funcao-publica/s3.mp3",
+    "dur": 4.9
+   },
+   {
+    "src": "audio/lousa/prf-etica-funcao-publica/s4.mp3",
+    "dur": 5.0
+   }
+  ]
+ },
+ "prf-etica-transparencia": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-etica-transparencia/e0-p0.mp3",
+    "dur": 4.84
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-etica-transparencia/e0-p1.mp3",
+    "dur": 38.66
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-etica-transparencia/e0-p2.mp3",
+    "dur": 10.86
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-etica-transparencia/e1-p0.mp3",
+    "dur": 5.32
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-etica-transparencia/e1-p1.mp3",
+    "dur": 34.57
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-etica-transparencia/e1-p2.mp3",
+    "dur": 11.5
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-etica-transparencia/e2-p0.mp3",
+    "dur": 4.94
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-etica-transparencia/e2-p1.mp3",
+    "dur": 48.01
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-etica-transparencia/e2-p2.mp3",
+    "dur": 11.5
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-etica-transparencia/s0.mp3",
+    "dur": 7.91
+   },
+   {
+    "src": "audio/lousa/prf-etica-transparencia/s1.mp3",
+    "dur": 5.86
+   },
+   {
+    "src": "audio/lousa/prf-etica-transparencia/s2.mp3",
+    "dur": 5.64
+   },
+   {
+    "src": "audio/lousa/prf-etica-transparencia/s3.mp3",
+    "dur": 7.53
+   },
+   {
+    "src": "audio/lousa/prf-etica-transparencia/s4.mp3",
+    "dur": 7.14
+   }
+  ]
+ },
+ "prf-tic-internet": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-tic-internet/e0-p0.mp3",
+    "dur": 5.99
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-tic-internet/e0-p1.mp3",
+    "dur": 34.82
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-tic-internet/e0-p2.mp3",
+    "dur": 8.71
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-tic-internet/e1-p0.mp3",
+    "dur": 5.7
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-tic-internet/e1-p1.mp3",
+    "dur": 33.77
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-tic-internet/e1-p2.mp3",
+    "dur": 7.94
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-tic-internet/e2-p0.mp3",
+    "dur": 6.41
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-tic-internet/e2-p1.mp3",
+    "dur": 35.59
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-tic-internet/e2-p2.mp3",
+    "dur": 9.51
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-tic-internet/s0.mp3",
+    "dur": 8.81
+   },
+   {
+    "src": "audio/lousa/prf-tic-internet/s1.mp3",
+    "dur": 5.74
+   },
+   {
+    "src": "audio/lousa/prf-tic-internet/s2.mp3",
+    "dur": 5.86
+   },
+   {
+    "src": "audio/lousa/prf-tic-internet/s3.mp3",
+    "dur": 7.18
+   },
+   {
+    "src": "audio/lousa/prf-tic-internet/s4.mp3",
+    "dur": 5.58
+   }
+  ]
+ },
+ "prf-tic-sistema-operacional": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-tic-sistema-operacional/e0-p0.mp3",
+    "dur": 3.91
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-tic-sistema-operacional/e0-p1.mp3",
+    "dur": 34.22
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-tic-sistema-operacional/e0-p2.mp3",
+    "dur": 7.18
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-tic-sistema-operacional/e1-p0.mp3",
+    "dur": 6.57
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-tic-sistema-operacional/e1-p1.mp3",
+    "dur": 38.28
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-tic-sistema-operacional/e1-p2.mp3",
+    "dur": 8.55
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-tic-sistema-operacional/e2-p0.mp3",
+    "dur": 5.06
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-tic-sistema-operacional/e2-p1.mp3",
+    "dur": 35.24
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-tic-sistema-operacional/e2-p2.mp3",
+    "dur": 8.17
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-tic-sistema-operacional/s0.mp3",
+    "dur": 8.42
+   },
+   {
+    "src": "audio/lousa/prf-tic-sistema-operacional/s1.mp3",
+    "dur": 7.21
+   },
+   {
+    "src": "audio/lousa/prf-tic-sistema-operacional/s2.mp3",
+    "dur": 4.33
+   },
+   {
+    "src": "audio/lousa/prf-tic-sistema-operacional/s3.mp3",
+    "dur": 6.47
+   },
+   {
+    "src": "audio/lousa/prf-tic-sistema-operacional/s4.mp3",
+    "dur": 5.64
+   }
+  ]
+ },
+ "prf-tic-redes": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-tic-redes/e0-p0.mp3",
+    "dur": 5.9
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-tic-redes/e0-p1.mp3",
+    "dur": 30.18
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-tic-redes/e0-p2.mp3",
+    "dur": 6.73
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-tic-redes/e1-p0.mp3",
+    "dur": 4.46
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-tic-redes/e1-p1.mp3",
+    "dur": 28.87
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-tic-redes/e1-p2.mp3",
+    "dur": 8.55
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-tic-redes/e2-p0.mp3",
+    "dur": 6.18
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-tic-redes/e2-p1.mp3",
+    "dur": 33.35
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-tic-redes/e2-p2.mp3",
+    "dur": 7.62
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-tic-redes/s0.mp3",
+    "dur": 8.46
+   },
+   {
+    "src": "audio/lousa/prf-tic-redes/s1.mp3",
+    "dur": 5.22
+   },
+   {
+    "src": "audio/lousa/prf-tic-redes/s2.mp3",
+    "dur": 4.2
+   },
+   {
+    "src": "audio/lousa/prf-tic-redes/s3.mp3",
+    "dur": 6.44
+   },
+   {
+    "src": "audio/lousa/prf-tic-redes/s4.mp3",
+    "dur": 5.32
+   }
+  ]
+ },
+ "prf-tic-hardware-software": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-tic-hardware-software/e0-p0.mp3",
+    "dur": 4.71
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-tic-hardware-software/e0-p1.mp3",
+    "dur": 29.54
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-tic-hardware-software/e0-p2.mp3",
+    "dur": 5.51
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-tic-hardware-software/e1-p0.mp3",
+    "dur": 6.02
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-tic-hardware-software/e1-p1.mp3",
+    "dur": 36.33
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-tic-hardware-software/e1-p2.mp3",
+    "dur": 9.45
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-tic-hardware-software/e2-p0.mp3",
+    "dur": 6.09
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-tic-hardware-software/e2-p1.mp3",
+    "dur": 32.58
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-tic-hardware-software/e2-p2.mp3",
+    "dur": 7.56
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-tic-hardware-software/s0.mp3",
+    "dur": 6.95
+   },
+   {
+    "src": "audio/lousa/prf-tic-hardware-software/s1.mp3",
+    "dur": 4.2
+   },
+   {
+    "src": "audio/lousa/prf-tic-hardware-software/s2.mp3",
+    "dur": 5.54
+   },
+   {
+    "src": "audio/lousa/prf-tic-hardware-software/s3.mp3",
+    "dur": 6.18
+   },
+   {
+    "src": "audio/lousa/prf-tic-hardware-software/s4.mp3",
+    "dur": 7.46
+   }
+  ]
+ },
+ "prf-tic-transformacao-digital": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-tic-transformacao-digital/e0-p0.mp3",
+    "dur": 5.1
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-tic-transformacao-digital/e0-p1.mp3",
+    "dur": 37.48
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-tic-transformacao-digital/e0-p2.mp3",
+    "dur": 7.46
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-tic-transformacao-digital/e1-p0.mp3",
+    "dur": 5.51
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-tic-transformacao-digital/e1-p1.mp3",
+    "dur": 32.49
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-tic-transformacao-digital/e1-p2.mp3",
+    "dur": 9.45
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-tic-transformacao-digital/e2-p0.mp3",
+    "dur": 4.2
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-tic-transformacao-digital/e2-p1.mp3",
+    "dur": 33.58
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-tic-transformacao-digital/e2-p2.mp3",
+    "dur": 6.79
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-tic-transformacao-digital/s0.mp3",
+    "dur": 7.69
+   },
+   {
+    "src": "audio/lousa/prf-tic-transformacao-digital/s1.mp3",
+    "dur": 6.66
+   },
+   {
+    "src": "audio/lousa/prf-tic-transformacao-digital/s2.mp3",
+    "dur": 6.15
+   },
+   {
+    "src": "audio/lousa/prf-tic-transformacao-digital/s3.mp3",
+    "dur": 5.1
+   },
+   {
+    "src": "audio/lousa/prf-tic-transformacao-digital/s4.mp3",
+    "dur": 5.38
+   }
+  ]
+ },
+ "prf-tic-seguranca-cloud": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-tic-seguranca-cloud/e0-p0.mp3",
+    "dur": 5.74
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-tic-seguranca-cloud/e0-p1.mp3",
+    "dur": 35.14
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-tic-seguranca-cloud/e0-p2.mp3",
+    "dur": 9.61
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-tic-seguranca-cloud/e1-p0.mp3",
+    "dur": 5.96
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-tic-seguranca-cloud/e1-p1.mp3",
+    "dur": 38.12
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-tic-seguranca-cloud/e1-p2.mp3",
+    "dur": 7.85
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-tic-seguranca-cloud/e2-p0.mp3",
+    "dur": 6.02
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-tic-seguranca-cloud/e2-p1.mp3",
+    "dur": 37.93
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-tic-seguranca-cloud/e2-p2.mp3",
+    "dur": 7.85
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-tic-seguranca-cloud/s0.mp3",
+    "dur": 6.86
+   },
+   {
+    "src": "audio/lousa/prf-tic-seguranca-cloud/s1.mp3",
+    "dur": 5.54
+   },
+   {
+    "src": "audio/lousa/prf-tic-seguranca-cloud/s2.mp3",
+    "dur": 6.44
+   },
+   {
+    "src": "audio/lousa/prf-tic-seguranca-cloud/s3.mp3",
+    "dur": 6.02
+   },
+   {
+    "src": "audio/lousa/prf-tic-seguranca-cloud/s4.mp3",
+    "dur": 7.14
+   }
+  ]
+ },
+ "prf-adm-evolucao": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-adm-evolucao/e0-p0.mp3",
+    "dur": 6.02
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-adm-evolucao/e0-p1.mp3",
+    "dur": 35.46
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-adm-evolucao/e0-p2.mp3",
+    "dur": 10.47
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-adm-evolucao/e1-p0.mp3",
+    "dur": 5.13
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-adm-evolucao/e1-p1.mp3",
+    "dur": 39.02
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-adm-evolucao/e1-p2.mp3",
+    "dur": 11.78
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-adm-evolucao/e2-p0.mp3",
+    "dur": 5.19
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-adm-evolucao/e2-p1.mp3",
+    "dur": 43.62
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-adm-evolucao/e2-p2.mp3",
+    "dur": 9.61
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-adm-evolucao/s0.mp3",
+    "dur": 8.97
+   },
+   {
+    "src": "audio/lousa/prf-adm-evolucao/s1.mp3",
+    "dur": 6.5
+   },
+   {
+    "src": "audio/lousa/prf-adm-evolucao/s2.mp3",
+    "dur": 6.57
+   },
+   {
+    "src": "audio/lousa/prf-adm-evolucao/s3.mp3",
+    "dur": 5.45
+   },
+   {
+    "src": "audio/lousa/prf-adm-evolucao/s4.mp3",
+    "dur": 6.86
+   }
+  ]
+ },
+ "prf-adm-gestao-pessoas": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-adm-gestao-pessoas/e0-p0.mp3",
+    "dur": 5.86
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-adm-gestao-pessoas/e0-p1.mp3",
+    "dur": 37.93
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-adm-gestao-pessoas/e0-p2.mp3",
+    "dur": 10.98
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-adm-gestao-pessoas/e1-p0.mp3",
+    "dur": 5.77
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-adm-gestao-pessoas/e1-p1.mp3",
+    "dur": 33.48
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-adm-gestao-pessoas/e1-p2.mp3",
+    "dur": 10.73
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-adm-gestao-pessoas/e2-p0.mp3",
+    "dur": 4.71
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-adm-gestao-pessoas/e2-p1.mp3",
+    "dur": 36.68
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-adm-gestao-pessoas/e2-p2.mp3",
+    "dur": 10.98
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-adm-gestao-pessoas/s0.mp3",
+    "dur": 7.66
+   },
+   {
+    "src": "audio/lousa/prf-adm-gestao-pessoas/s1.mp3",
+    "dur": 5.83
+   },
+   {
+    "src": "audio/lousa/prf-adm-gestao-pessoas/s2.mp3",
+    "dur": 6.09
+   },
+   {
+    "src": "audio/lousa/prf-adm-gestao-pessoas/s3.mp3",
+    "dur": 6.09
+   },
+   {
+    "src": "audio/lousa/prf-adm-gestao-pessoas/s4.mp3",
+    "dur": 6.06
+   }
+  ]
+ },
+ "prf-adm-etd": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-adm-etd/e0-p0.mp3",
+    "dur": 5.06
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-adm-etd/e0-p1.mp3",
+    "dur": 36.1
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-adm-etd/e0-p2.mp3",
+    "dur": 8.74
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-adm-etd/e1-p0.mp3",
+    "dur": 4.87
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-adm-etd/e1-p1.mp3",
+    "dur": 33.42
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-adm-etd/e1-p2.mp3",
+    "dur": 10.73
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-adm-etd/e2-p0.mp3",
+    "dur": 5.0
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-adm-etd/e2-p1.mp3",
+    "dur": 38.31
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-adm-etd/e2-p2.mp3",
+    "dur": 12.04
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-adm-etd/s0.mp3",
+    "dur": 5.7
+   },
+   {
+    "src": "audio/lousa/prf-adm-etd/s1.mp3",
+    "dur": 4.68
+   },
+   {
+    "src": "audio/lousa/prf-adm-etd/s2.mp3",
+    "dur": 5.51
+   },
+   {
+    "src": "audio/lousa/prf-adm-etd/s3.mp3",
+    "dur": 5.8
+   },
+   {
+    "src": "audio/lousa/prf-adm-etd/s4.mp3",
+    "dur": 5.99
+   }
+  ]
+ },
+ "prf-leg-art144": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-leg-art144/e0-p0.mp3",
+    "dur": 4.23
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-leg-art144/e0-p1.mp3",
+    "dur": 42.18
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-leg-art144/e0-p2.mp3",
+    "dur": 12.71
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-leg-art144/e1-p0.mp3",
+    "dur": 5.06
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-leg-art144/e1-p1.mp3",
+    "dur": 42.31
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-leg-art144/e1-p2.mp3",
+    "dur": 11.82
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-leg-art144/e2-p0.mp3",
+    "dur": 4.78
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-leg-art144/e2-p1.mp3",
+    "dur": 43.18
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-leg-art144/e2-p2.mp3",
+    "dur": 11.56
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-leg-art144/s0.mp3",
+    "dur": 7.88
+   },
+   {
+    "src": "audio/lousa/prf-leg-art144/s1.mp3",
+    "dur": 7.75
+   },
+   {
+    "src": "audio/lousa/prf-leg-art144/s2.mp3",
+    "dur": 6.18
+   },
+   {
+    "src": "audio/lousa/prf-leg-art144/s3.mp3",
+    "dur": 5.8
+   },
+   {
+    "src": "audio/lousa/prf-leg-art144/s4.mp3",
+    "dur": 5.29
+   }
+  ]
+ },
+ "prf-leg-ctb-art20": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-leg-ctb-art20/e0-p0.mp3",
+    "dur": 5.58
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-leg-ctb-art20/e0-p1.mp3",
+    "dur": 38.82
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-leg-ctb-art20/e0-p2.mp3",
+    "dur": 13.48
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-leg-ctb-art20/e1-p0.mp3",
+    "dur": 4.81
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-leg-ctb-art20/e1-p1.mp3",
+    "dur": 37.22
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-leg-ctb-art20/e1-p2.mp3",
+    "dur": 11.05
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-leg-ctb-art20/e2-p0.mp3",
+    "dur": 6.02
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-leg-ctb-art20/e2-p1.mp3",
+    "dur": 40.23
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-leg-ctb-art20/e2-p2.mp3",
+    "dur": 10.09
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-leg-ctb-art20/s0.mp3",
+    "dur": 6.89
+   },
+   {
+    "src": "audio/lousa/prf-leg-ctb-art20/s1.mp3",
+    "dur": 5.86
+   },
+   {
+    "src": "audio/lousa/prf-leg-ctb-art20/s2.mp3",
+    "dur": 5.74
+   },
+   {
+    "src": "audio/lousa/prf-leg-ctb-art20/s3.mp3",
+    "dur": 5.42
+   },
+   {
+    "src": "audio/lousa/prf-leg-ctb-art20/s4.mp3",
+    "dur": 5.77
+   }
+  ]
+ },
+ "prf-leg-organizacao": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-leg-organizacao/e0-p0.mp3",
+    "dur": 5.13
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-leg-organizacao/e0-p1.mp3",
+    "dur": 39.75
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-leg-organizacao/e0-p2.mp3",
+    "dur": 11.66
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-leg-organizacao/e1-p0.mp3",
+    "dur": 5.86
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-leg-organizacao/e1-p1.mp3",
+    "dur": 45.58
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-leg-organizacao/e1-p2.mp3",
+    "dur": 14.12
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-leg-organizacao/e2-p0.mp3",
+    "dur": 4.71
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-leg-organizacao/e2-p1.mp3",
+    "dur": 42.92
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-leg-organizacao/e2-p2.mp3",
+    "dur": 11.34
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-leg-organizacao/s0.mp3",
+    "dur": 7.37
+   },
+   {
+    "src": "audio/lousa/prf-leg-organizacao/s1.mp3",
+    "dur": 7.5
+   },
+   {
+    "src": "audio/lousa/prf-leg-organizacao/s2.mp3",
+    "dur": 5.38
+   },
+   {
+    "src": "audio/lousa/prf-leg-organizacao/s3.mp3",
+    "dur": 5.61
+   },
+   {
+    "src": "audio/lousa/prf-leg-organizacao/s4.mp3",
+    "dur": 6.73
+   }
+  ]
+ },
+ "prf-dadm-organizacao": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-dadm-organizacao/e0-p0.mp3",
+    "dur": 7.05
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-dadm-organizacao/e0-p1.mp3",
+    "dur": 35.69
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-dadm-organizacao/e0-p2.mp3",
+    "dur": 11.08
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-dadm-organizacao/e1-p0.mp3",
+    "dur": 6.98
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-dadm-organizacao/e1-p1.mp3",
+    "dur": 35.4
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-dadm-organizacao/e1-p2.mp3",
+    "dur": 12.87
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-dadm-organizacao/e2-p0.mp3",
+    "dur": 7.46
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-dadm-organizacao/e2-p1.mp3",
+    "dur": 33.54
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-dadm-organizacao/e2-p2.mp3",
+    "dur": 11.08
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-dadm-organizacao/s0.mp3",
+    "dur": 6.44
+   },
+   {
+    "src": "audio/lousa/prf-dadm-organizacao/s1.mp3",
+    "dur": 5.96
+   },
+   {
+    "src": "audio/lousa/prf-dadm-organizacao/s2.mp3",
+    "dur": 6.7
+   },
+   {
+    "src": "audio/lousa/prf-dadm-organizacao/s3.mp3",
+    "dur": 7.27
+   },
+   {
+    "src": "audio/lousa/prf-dadm-organizacao/s4.mp3",
+    "dur": 9.48
+   }
+  ]
+ },
+ "prf-dadm-atos": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-dadm-atos/e0-p0.mp3",
+    "dur": 6.25
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-dadm-atos/e0-p1.mp3",
+    "dur": 31.69
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-dadm-atos/e0-p2.mp3",
+    "dur": 11.91
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-dadm-atos/e1-p0.mp3",
+    "dur": 5.83
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-dadm-atos/e1-p1.mp3",
+    "dur": 33.86
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-dadm-atos/e1-p2.mp3",
+    "dur": 13.48
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-dadm-atos/e2-p0.mp3",
+    "dur": 6.25
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-dadm-atos/e2-p1.mp3",
+    "dur": 32.71
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-dadm-atos/e2-p2.mp3",
+    "dur": 10.06
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-dadm-atos/s0.mp3",
+    "dur": 8.65
+   },
+   {
+    "src": "audio/lousa/prf-dadm-atos/s1.mp3",
+    "dur": 7.05
+   },
+   {
+    "src": "audio/lousa/prf-dadm-atos/s2.mp3",
+    "dur": 7.85
+   },
+   {
+    "src": "audio/lousa/prf-dadm-atos/s3.mp3",
+    "dur": 7.4
+   },
+   {
+    "src": "audio/lousa/prf-dadm-atos/s4.mp3",
+    "dur": 7.94
+   }
+  ]
+ },
+ "prf-dadm-agentes": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-dadm-agentes/e0-p0.mp3",
+    "dur": 6.63
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-dadm-agentes/e0-p1.mp3",
+    "dur": 36.1
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-dadm-agentes/e0-p2.mp3",
+    "dur": 11.27
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-dadm-agentes/e1-p0.mp3",
+    "dur": 6.92
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-dadm-agentes/e1-p1.mp3",
+    "dur": 39.43
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-dadm-agentes/e1-p2.mp3",
+    "dur": 13.03
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-dadm-agentes/e2-p0.mp3",
+    "dur": 5.86
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-dadm-agentes/e2-p1.mp3",
+    "dur": 40.68
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-dadm-agentes/e2-p2.mp3",
+    "dur": 12.84
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-dadm-agentes/s0.mp3",
+    "dur": 8.9
+   },
+   {
+    "src": "audio/lousa/prf-dadm-agentes/s1.mp3",
+    "dur": 8.07
+   },
+   {
+    "src": "audio/lousa/prf-dadm-agentes/s2.mp3",
+    "dur": 7.43
+   },
+   {
+    "src": "audio/lousa/prf-dadm-agentes/s3.mp3",
+    "dur": 6.82
+   },
+   {
+    "src": "audio/lousa/prf-dadm-agentes/s4.mp3",
+    "dur": 10.12
+   }
+  ]
+ },
+ "prf-dadm-poderes": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-dadm-poderes/e0-p0.mp3",
+    "dur": 6.22
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-dadm-poderes/e0-p1.mp3",
+    "dur": 33.67
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-dadm-poderes/e0-p2.mp3",
+    "dur": 11.85
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-dadm-poderes/e1-p0.mp3",
+    "dur": 6.7
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-dadm-poderes/e1-p1.mp3",
+    "dur": 35.5
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-dadm-poderes/e1-p2.mp3",
+    "dur": 9.38
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-dadm-poderes/e2-p0.mp3",
+    "dur": 6.5
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-dadm-poderes/e2-p1.mp3",
+    "dur": 35.02
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-dadm-poderes/e2-p2.mp3",
+    "dur": 10.47
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-dadm-poderes/s0.mp3",
+    "dur": 10.92
+   },
+   {
+    "src": "audio/lousa/prf-dadm-poderes/s1.mp3",
+    "dur": 7.85
+   },
+   {
+    "src": "audio/lousa/prf-dadm-poderes/s2.mp3",
+    "dur": 6.95
+   },
+   {
+    "src": "audio/lousa/prf-dadm-poderes/s3.mp3",
+    "dur": 5.51
+   },
+   {
+    "src": "audio/lousa/prf-dadm-poderes/s4.mp3",
+    "dur": 7.69
+   }
+  ]
+ },
+ "prf-dadm-licitacao": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-dadm-licitacao/e0-p0.mp3",
+    "dur": 6.92
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-dadm-licitacao/e0-p1.mp3",
+    "dur": 35.56
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-dadm-licitacao/e0-p2.mp3",
+    "dur": 15.72
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-dadm-licitacao/e1-p0.mp3",
+    "dur": 5.96
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-dadm-licitacao/e1-p1.mp3",
+    "dur": 35.56
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-dadm-licitacao/e1-p2.mp3",
+    "dur": 11.02
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-dadm-licitacao/e2-p0.mp3",
+    "dur": 6.63
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-dadm-licitacao/e2-p1.mp3",
+    "dur": 38.18
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-dadm-licitacao/e2-p2.mp3",
+    "dur": 11.75
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-dadm-licitacao/s0.mp3",
+    "dur": 9.45
+   },
+   {
+    "src": "audio/lousa/prf-dadm-licitacao/s1.mp3",
+    "dur": 6.89
+   },
+   {
+    "src": "audio/lousa/prf-dadm-licitacao/s2.mp3",
+    "dur": 6.82
+   },
+   {
+    "src": "audio/lousa/prf-dadm-licitacao/s3.mp3",
+    "dur": 6.54
+   },
+   {
+    "src": "audio/lousa/prf-dadm-licitacao/s4.mp3",
+    "dur": 7.94
+   }
+  ]
+ },
+ "prf-dadm-controle": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/prf-dadm-controle/e0-p0.mp3",
+    "dur": 5.96
+   },
+   "0-1": {
+    "src": "audio/lousa/prf-dadm-controle/e0-p1.mp3",
+    "dur": 35.82
+   },
+   "0-2": {
+    "src": "audio/lousa/prf-dadm-controle/e0-p2.mp3",
+    "dur": 12.17
+   },
+   "1-0": {
+    "src": "audio/lousa/prf-dadm-controle/e1-p0.mp3",
+    "dur": 6.7
+   },
+   "1-1": {
+    "src": "audio/lousa/prf-dadm-controle/e1-p1.mp3",
+    "dur": 36.9
+   },
+   "1-2": {
+    "src": "audio/lousa/prf-dadm-controle/e1-p2.mp3",
+    "dur": 11.08
+   },
+   "2-0": {
+    "src": "audio/lousa/prf-dadm-controle/e2-p0.mp3",
+    "dur": 7.72
+   },
+   "2-1": {
+    "src": "audio/lousa/prf-dadm-controle/e2-p1.mp3",
+    "dur": 41.19
+   },
+   "2-2": {
+    "src": "audio/lousa/prf-dadm-controle/e2-p2.mp3",
+    "dur": 13.19
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/prf-dadm-controle/s0.mp3",
+    "dur": 9.38
+   },
+   {
+    "src": "audio/lousa/prf-dadm-controle/s1.mp3",
+    "dur": 6.28
+   },
+   {
+    "src": "audio/lousa/prf-dadm-controle/s2.mp3",
+    "dur": 7.18
+   },
+   {
+    "src": "audio/lousa/prf-dadm-controle/s3.mp3",
+    "dur": 7.66
+   },
+   {
+    "src": "audio/lousa/prf-dadm-controle/s4.mp3",
+    "dur": 10.89
+   }
+  ]
  }
 }
