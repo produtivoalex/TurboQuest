@@ -570,7 +570,7 @@
       if (!firstCard) return;
       const step = firstCard.getBoundingClientRect().width + 14;
       const atEnd = track.scrollLeft + track.clientWidth >= track.scrollWidth - 16;
-      track.scrollTo({ left: atEnd ? 0 : track.scrollLeft + step, behavior: 'smooth' });
+      track.scrollTo?.({ left: atEnd ? 0 : track.scrollLeft + step, behavior: 'smooth' });
     }, 5200);
   }
 
@@ -4338,6 +4338,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa3b').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa3c').then(r => r.update()).catch(() => {});
   }
 })();
