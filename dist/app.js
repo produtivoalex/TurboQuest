@@ -1015,8 +1015,10 @@
         btn.dataset.globalIdx = String(m.globalIdx);
         btn.className = `duo-node is-${m.status}${m.isBoss ? ' is-boss' : ''}`;
         btn.disabled = m.status === 'locked';
+        const savedMission = pState().activeSession?.campaignMission;
+        const isPausedHere = savedMission && savedMission.globalIdx === m.globalIdx;
         btn.innerHTML = `
-          ${m.status === 'active' ? '<span class="duo-bubble">COMEÇAR!</span>' : ''}
+          ${m.status === 'active' ? `<span class="duo-bubble">${isPausedHere ? 'CONTINUAR!' : 'COMEÇAR!'}</span>` : ''}
           <span>${m.status === 'done' ? '✓' : m.status === 'locked' ? '🔒' : m.icon}</span>
         `;
         if (m.status !== 'locked') {
@@ -1096,6 +1098,14 @@
 
   function startTrailNode(mission, isBonus = false) {
     if (!bank.length) return toast('Banco ainda carregando.');
+    // Clicar na missão pausada continua de onde parou, igual ao botão
+    // "Continuar missão" — sem reiniciar do zero.
+    const saved = pState().activeSession;
+    if (saved?.campaignMission && saved.campaignMission.globalIdx === mission.globalIdx && Boolean(saved.isBonus) === Boolean(isBonus)) {
+      resume();
+      return;
+    }
+    if (saved && !confirm('Há uma missão pausada. Iniciar outra encerrará a anterior. Continuar?')) return;
     const qs = isBonus ? mission.bonusQuestions : mission.questions;
     if (!qs?.length) return toast('Sem questões suficientes para esta missão.');
     queue = qs;
@@ -2082,13 +2092,23 @@
       .trim();
   }
 
+  // Peso de leitura de uma palavra: letras + pausa da pontuação + números
+  // (que a voz lê por extenso). É o que mantém a escrita colada na voz.
+  function lousaWordWeight(piece) {
+    let w = piece.length + 1;
+    if (/[.!?…]$/.test(piece)) w += 7;
+    else if (/[,;:]$/.test(piece)) w += 3;
+    if (/\d/.test(piece)) w += 4;
+    return w;
+  }
+
   function tokenizeLousaWords(root) {
     // Já tokenizado (ex.: itens do Resumo preparados de uma vez): reaproveita.
     const existing = [...root.querySelectorAll('.cv-w')];
     if (existing.length) {
-      const words = existing.map(el => ({ el, weight: (el.textContent || '').length + 1, end: 0 }));
+      const words = existing.map(el => ({ el, weight: lousaWordWeight(el.textContent || ''), start: 0, end: 0 }));
       let acc0 = 0;
-      for (const w of words) { acc0 += w.weight; w.end = acc0; }
+      for (const w of words) { w.start = acc0; acc0 += w.weight; w.end = acc0; }
       return { words, total: acc0 };
     }
     const words = [];
@@ -2111,12 +2131,12 @@
         s.className = 'cv-w';
         s.textContent = piece;
         frag.appendChild(s);
-        words.push({ el: s, weight: piece.length + 1, end: 0 });
+        words.push({ el: s, weight: lousaWordWeight(piece), start: 0, end: 0 });
       }
       node.parentNode.replaceChild(frag, node);
     }
     let acc = 0;
-    for (const w of words) { acc += w.weight; w.end = acc; }
+    for (const w of words) { w.start = acc; acc += w.weight; w.end = acc; }
     return { words, total: acc };
   }
 
@@ -2139,7 +2159,7 @@
     // Escreve as palavras progressivamente com o lápis acompanhando o ponto
     // exato da escrita, sincronizado com o áudio neural ou com a voz do
     // navegador. onDone roda quando a escrita termina.
-    function writeWithVoice(rootEl, text, audioInfo, onDone) {
+    function writeWithVoice(rootEl, text, audioInfo, onDone, spokenPrefix = '') {
       stopWriting();
       const sheet = body.querySelector('.cv-sheet');
       const { words, total } = tokenizeLousaWords(rootEl);
@@ -2153,10 +2173,23 @@
       let finished = false;
       let shown = 0;
 
+      // A voz lê também o que não está escrito na parte (título da
+      // explicação + fala do personagem). Sem descontar esse trecho, a
+      // escrita anda na frente no começo e atrasa no fim — a palavra
+      // aparecia depois de falada. prefixRatio desconta o trecho inicial
+      // e cada palavra surge quando a voz chega nela.
+      const plainFullLen = Math.max(1, lousaPlain(text).length);
+      const prefixRatio = spokenPrefix
+        ? Math.min(0.6, lousaPlain(spokenPrefix).length / plainFullLen)
+        : 0;
+
       let lastScrollAt = 0;
-      function setProgress(p) {
-        const target = Math.min(1, Math.max(0, p)) * total;
-        while (shown < words.length && words[shown].end <= target) {
+      function setProgress(p, mapped = true) {
+        const adj = mapped && prefixRatio > 0
+          ? (p - prefixRatio) / (1 - prefixRatio)
+          : p;
+        const target = Math.min(1, Math.max(0, adj)) * total;
+        while (shown < words.length && target >= words[shown].start + words[shown].weight * 0.35) {
           words[shown].el.classList.add('is-on');
           shown++;
         }
@@ -2209,10 +2242,10 @@
       const startedAt = performance.now();
       let estDur = Math.min(14, Math.max(1.2, plain.length / 14.5));
 
-      function timerLoop() {
+      function timerLoop(mapped = true) {
         const p = (performance.now() - startedAt) / (estDur * 1000);
-        setProgress(p);
-        if (!finished && p < 1) raf = requestAnimationFrame(timerLoop);
+        setProgress(p, mapped);
+        if (!finished && p < 1) raf = requestAnimationFrame(() => timerLoop(mapped));
       }
 
       function playVoiceOnly(t, info) {
@@ -2273,7 +2306,7 @@
         speakFallback(plain);
       } else {
         estDur = Math.min(8, Math.max(0.9, plain.length / 24));
-        timerLoop();
+        timerLoop(false);
       }
     }
 
@@ -2357,10 +2390,11 @@
           if (!curP || !newPartEl) return;
           const tapBtn = body.querySelector('#cvTapNextBtn');
           if (tapBtn) { tapBtn.classList.add('is-writing'); tapBtn.innerHTML = '<span class="cv-tap-dot"></span> Escrevendo na lousa'; }
-          const text = `${partIdx === 0 ? curExpl.title + '. ' : ''}${curP.speech || ''} ${curP.text || ''} ${(curP.bullets || []).join('. ')} ${curP.calloutText || ''}`;
+          const spokenPrefix = `${partIdx === 0 ? curExpl.title + '. ' : ''}${curP.speech || ''} `;
+          const text = `${spokenPrefix}${curP.text || ''} ${(curP.bullets || []).join('. ')} ${curP.calloutText || ''}`;
           writeWithVoice(newPartEl, text, packAudio.parts?.[`${explIdx}-${partIdx}`], () => {
             if (tapBtn) { tapBtn.classList.remove('is-writing'); tapBtn.innerHTML = '<span class="cv-tap-dot"></span> Toque na tela'; }
-          });
+          }, spokenPrefix);
         } else {
           const items = [...body.querySelectorAll('.cv-sheet .cv-callout')];
           const scItems = pack.schema?.items || [];
@@ -2372,7 +2406,7 @@
               if (modal.hidden) return resolve();
               const it = scItems[i] || {};
               const prefix = i === 0 ? `${pack.schema?.title || ''}. ` : '';
-              writeWithVoice(el, `${prefix}${it.head || ''}. ${it.body || ''}`, packAudio.schema?.[i], resolve);
+              writeWithVoice(el, `${prefix}${it.head || ''}. ${it.body || ''}`, packAudio.schema?.[i], resolve, prefix);
             }));
           });
         }
@@ -4304,6 +4338,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa3').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa3b').then(r => r.update()).catch(() => {});
   }
 })();
