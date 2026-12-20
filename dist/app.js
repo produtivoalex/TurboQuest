@@ -1362,6 +1362,18 @@
 
   function getQuestionChalkScene(q) {
     if (q.chalkScene && Array.isArray(q.chalkScene.steps) && q.chalkScene.steps.length) {
+      // O passo 1 de algumas questões da GCM repete o texto de abertura de
+      // outras do mesmo tópico. Quando ele não traz linhas de cálculo, o
+      // fluxo do atalho da própria questão entra no quadro, para a lousa
+      // já abrir com a cara desta questão.
+      const flow = (q.shortcut?.flow || []).filter(Boolean);
+      const first = q.chalkScene.steps[0];
+      if (flow.length && !(first.calcLines || []).length) {
+        return {
+          ...q.chalkScene,
+          steps: q.chalkScene.steps.map((s, i) => i === 0 ? { ...s, calcLines: flow } : s)
+        };
+      }
       return q.chalkScene;
     }
     const letter = String.fromCharCode(65 + (q.answer ?? 0));
@@ -4396,6 +4408,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa3d').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa3e').then(r => r.update()).catch(() => {});
   }
 })();
