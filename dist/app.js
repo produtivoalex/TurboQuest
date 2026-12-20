@@ -1560,6 +1560,16 @@
     return lousaAudioManifest || {};
   }
 
+  let lousaQAudioManifest = null;
+  async function loadQuestionAudio() {
+    if (lousaQAudioManifest) return lousaQAudioManifest;
+    try {
+      const res = await fetch('./data/lousa-q-audio.json', { cache: 'no-store' });
+      if (res.ok) lousaQAudioManifest = await res.json();
+    } catch {}
+    return lousaQAudioManifest || {};
+  }
+
   function lousaRevFor(pack) {
     const map = pState().cadernoReviews || {};
     if (map[pack.id]) return map[pack.id];
@@ -1629,27 +1639,33 @@
     };
   }
 
-  // Explicação montada da própria questão: cena dela, atalho dela e
-  // gabarito dela. É sempre diferente de uma questão para outra.
+  // Explicação montada da própria questão: dúvida curta (sem repetir o
+  // enunciado), ponto da cena, fluxo do atalho e gabarito. Uma parte só,
+  // com clipe gravado na mesma voz dos packs (scripts/generate-question-audio.py).
   function questionLousaExplanation(q) {
     const cs = getQuestionChalkScene(q);
     const letter = String.fromCharCode(65 + (q.answer ?? 0));
-    const rightOpt = String(q.options?.[q.answer] || '').trim();
-    const stmt = lousaPlain(q.statement || '');
-    const hook = stmt.length > 150 ? `${stmt.slice(0, 147).trim()}…` : stmt;
+    const rightOpt = String(q.options?.[q.answer] || '').trim().replace(/\.$/, '');
     const flow = (q.shortcut?.flow || []).filter(Boolean);
-    const parts = [
-      { scene: 'caio_bubble', speaker: 'Caio', speech: hook || 'Como resolver isso sem erro?' },
-      {
-        text: cs.steps?.[0]?.text || q.explanation || rightOpt,
-        ...(flow.length ? { bullets: flow.map((f, i) => `<span class='cv-schema-badge'>${i + 1}</span> ${escapeSvgTxt(f)}`) } : {})
-      },
-      {
-        calloutTag: 'NA PROVA',
-        calloutText: `${cs.steps?.[1]?.text || q.trap || q.shortcut?.why || 'Confira o ponto-chave antes de marcar.'} Gabarito ${letter}: <mark class='cv-hl is-green'>${escapeSvgTxt(rightOpt)}</mark>.`
-      }
-    ];
-    return { title: `Nesta questão · gabarito ${letter}`, parts, isQuestionExpl: true };
+    const topicShort = String(q.topic || 'Questão').split('(')[0].trim();
+    const doubt = flow.length ? `${flow[0]}: qual é o ponto aqui?` : `${topicShort}: qual é o ponto aqui?`;
+    const step0 = cs.steps?.[0]?.text || q.explanation || rightOpt;
+    const step1 = cs.steps?.[1]?.text || q.trap || q.shortcut?.why || 'Confira o ponto-chave antes de marcar.';
+    return {
+      title: `Nesta questão · gabarito ${letter}`,
+      isQuestionExpl: true,
+      qid: q.id,
+      audioText: `Nesta questão. ${doubt} ${step0} ${flow.join('. ')} ${step1} Gabarito: ${rightOpt}.`,
+      parts: [
+        {
+          scene: 'caio_bubble', speaker: 'Caio', speech: doubt,
+          text: step0,
+          ...(flow.length ? { bullets: flow.map((f, i) => `<span class='cv-schema-badge'>${i + 1}</span> ${escapeSvgTxt(f)}`) } : {}),
+          calloutTag: 'NA PROVA',
+          calloutText: `${step1} Gabarito ${letter}: <mark class='cv-hl is-green'>${escapeSvgTxt(rightOpt)}</mark>.`
+        }
+      ]
+    };
   }
 
   function lousaTokens(s) {
@@ -2454,15 +2470,24 @@
           if (!curP || !newPartEl) return;
           const tapBtn = body.querySelector('#cvTapNextBtn');
           if (tapBtn) { tapBtn.classList.add('is-writing'); tapBtn.innerHTML = '<span class="cv-tap-dot"></span> Escrevendo na lousa'; }
+          if (curExpl.isQuestionExpl) {
+            // Clipe gravado da própria questão, na mesma voz dos packs. O
+            // título falado ("Nesta questão.") é o único trecho sem texto
+            // escrito na parte; a dúvida do balão é escrita e lida junto.
+            const qAudio = await loadQuestionAudio();
+            writeWithVoice(newPartEl, curExpl.audioText, qAudio[curExpl.qid] || null, () => {
+              if (tapBtn) { tapBtn.classList.remove('is-writing'); tapBtn.innerHTML = '<span class="cv-tap-dot"></span> Toque na tela'; }
+            }, 'Nesta questão. ');
+            return;
+          }
           const spokenPrefix = `${partIdx === 0 ? curExpl.title + '. ' : ''}${curP.speech || ''} `;
           const text = `${spokenPrefix}${curP.text || ''} ${(curP.bullets || []).join('. ')} ${curP.calloutText || ''}`;
-          // A explicação da questão (primeira, quando aberta de uma questão)
-          // não tem clipe gravado: a voz do navegador lê o texto dela. As do
-          // tópico usam o clipe da explicação original, na ordem reordenada.
+          // As explicações do tópico usam o clipe da explicação original,
+          // na ordem reordenada pela proximidade com a questão.
           const audioExplIdx = pack._qOffset
-            ? (explIdx === 0 ? -1 : pack._audioOrder[explIdx - pack._qOffset])
+            ? pack._audioOrder[explIdx - pack._qOffset]
             : explIdx;
-          writeWithVoice(newPartEl, text, audioExplIdx >= 0 ? packAudio.parts?.[`${audioExplIdx}-${partIdx}`] : null, () => {
+          writeWithVoice(newPartEl, text, packAudio.parts?.[`${audioExplIdx}-${partIdx}`], () => {
             if (tapBtn) { tapBtn.classList.remove('is-writing'); tapBtn.innerHTML = '<span class="cv-tap-dot"></span> Toque na tela'; }
           }, spokenPrefix);
         } else {
@@ -4408,6 +4433,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa3e').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa3f').then(r => r.update()).catch(() => {});
   }
 })();

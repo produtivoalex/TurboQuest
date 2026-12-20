@@ -1,0 +1,3230 @@
+{
+ "bank-at-001": {
+  "src": "audio/lousa-q/bank-at-001.mp3",
+  "dur": 30.31
+ },
+ "bank-at-002": {
+  "src": "audio/lousa-q/bank-at-002.mp3",
+  "dur": 26.98
+ },
+ "bank-at-003": {
+  "src": "audio/lousa-q/bank-at-003.mp3",
+  "dur": 29.93
+ },
+ "bank-at-004": {
+  "src": "audio/lousa-q/bank-at-004.mp3",
+  "dur": 25.35
+ },
+ "bank-at-005": {
+  "src": "audio/lousa-q/bank-at-005.mp3",
+  "dur": 28.14
+ },
+ "bank-at-006": {
+  "src": "audio/lousa-q/bank-at-006.mp3",
+  "dur": 27.37
+ },
+ "bank-cb-001": {
+  "src": "audio/lousa-q/bank-cb-001.mp3",
+  "dur": 18.31
+ },
+ "bank-cb-002": {
+  "src": "audio/lousa-q/bank-cb-002.mp3",
+  "dur": 21.42
+ },
+ "bank-cb-003": {
+  "src": "audio/lousa-q/bank-cb-003.mp3",
+  "dur": 22.95
+ },
+ "bank-cb-004": {
+  "src": "audio/lousa-q/bank-cb-004.mp3",
+  "dur": 17.93
+ },
+ "bank-cb-005": {
+  "src": "audio/lousa-q/bank-cb-005.mp3",
+  "dur": 23.3
+ },
+ "bank-cb-006": {
+  "src": "audio/lousa-q/bank-cb-006.mp3",
+  "dur": 23.02
+ },
+ "bank-cb-007": {
+  "src": "audio/lousa-q/bank-cb-007.mp3",
+  "dur": 21.74
+ },
+ "bank-cb-008": {
+  "src": "audio/lousa-q/bank-cb-008.mp3",
+  "dur": 29.61
+ },
+ "bank-cb-009": {
+  "src": "audio/lousa-q/bank-cb-009.mp3",
+  "dur": 28.17
+ },
+ "bank-cb-010": {
+  "src": "audio/lousa-q/bank-cb-010.mp3",
+  "dur": 19.91
+ },
+ "bank-cb-011": {
+  "src": "audio/lousa-q/bank-cb-011.mp3",
+  "dur": 29.86
+ },
+ "bank-cb-012": {
+  "src": "audio/lousa-q/bank-cb-012.mp3",
+  "dur": 20.52
+ },
+ "bank-cb-013": {
+  "src": "audio/lousa-q/bank-cb-013.mp3",
+  "dur": 19.53
+ },
+ "bank-cb-014": {
+  "src": "audio/lousa-q/bank-cb-014.mp3",
+  "dur": 28.36
+ },
+ "bank-cb-015": {
+  "src": "audio/lousa-q/bank-cb-015.mp3",
+  "dur": 18.18
+ },
+ "bank-cb-016": {
+  "src": "audio/lousa-q/bank-cb-016.mp3",
+  "dur": 13.0
+ },
+ "bank-cb-017": {
+  "src": "audio/lousa-q/bank-cb-017.mp3",
+  "dur": 25.38
+ },
+ "bank-cb-018": {
+  "src": "audio/lousa-q/bank-cb-018.mp3",
+  "dur": 31.82
+ },
+ "bank-cb-019": {
+  "src": "audio/lousa-q/bank-cb-019.mp3",
+  "dur": 19.08
+ },
+ "bank-cb-020": {
+  "src": "audio/lousa-q/bank-cb-020.mp3",
+  "dur": 22.15
+ },
+ "bank-cb-021": {
+  "src": "audio/lousa-q/bank-cb-021.mp3",
+  "dur": 25.54
+ },
+ "bank-cb-022": {
+  "src": "audio/lousa-q/bank-cb-022.mp3",
+  "dur": 31.43
+ },
+ "bank-cb-023": {
+  "src": "audio/lousa-q/bank-cb-023.mp3",
+  "dur": 24.46
+ },
+ "bank-cb-024": {
+  "src": "audio/lousa-q/bank-cb-024.mp3",
+  "dur": 31.98
+ },
+ "bank-cb-025": {
+  "src": "audio/lousa-q/bank-cb-025.mp3",
+  "dur": 21.42
+ },
+ "bank-cb-026": {
+  "src": "audio/lousa-q/bank-cb-026.mp3",
+  "dur": 22.89
+ },
+ "bank-cb-027": {
+  "src": "audio/lousa-q/bank-cb-027.mp3",
+  "dur": 29.51
+ },
+ "bank-cb-028": {
+  "src": "audio/lousa-q/bank-cb-028.mp3",
+  "dur": 23.78
+ },
+ "bank-cb-029": {
+  "src": "audio/lousa-q/bank-cb-029.mp3",
+  "dur": 24.42
+ },
+ "bank-cb-030": {
+  "src": "audio/lousa-q/bank-cb-030.mp3",
+  "dur": 27.14
+ },
+ "bank-cb-031": {
+  "src": "audio/lousa-q/bank-cb-031.mp3",
+  "dur": 18.76
+ },
+ "bank-cb-032": {
+  "src": "audio/lousa-q/bank-cb-032.mp3",
+  "dur": 26.79
+ },
+ "bank-cb-033": {
+  "src": "audio/lousa-q/bank-cb-033.mp3",
+  "dur": 32.49
+ },
+ "bank-cb-034": {
+  "src": "audio/lousa-q/bank-cb-034.mp3",
+  "dur": 19.5
+ },
+ "bank-cb-035": {
+  "src": "audio/lousa-q/bank-cb-035.mp3",
+  "dur": 28.36
+ },
+ "bank-cb-036": {
+  "src": "audio/lousa-q/bank-cb-036.mp3",
+  "dur": 23.82
+ },
+ "bank-cb-037": {
+  "src": "audio/lousa-q/bank-cb-037.mp3",
+  "dur": 28.55
+ },
+ "bank-cb-038": {
+  "src": "audio/lousa-q/bank-cb-038.mp3",
+  "dur": 19.21
+ },
+ "bank-cb-039": {
+  "src": "audio/lousa-q/bank-cb-039.mp3",
+  "dur": 15.34
+ },
+ "bank-cb-040": {
+  "src": "audio/lousa-q/bank-cb-040.mp3",
+  "dur": 36.39
+ },
+ "bank-cb-041": {
+  "src": "audio/lousa-q/bank-cb-041.mp3",
+  "dur": 24.46
+ },
+ "bank-cb-042": {
+  "src": "audio/lousa-q/bank-cb-042.mp3",
+  "dur": 22.89
+ },
+ "bank-cb-043": {
+  "src": "audio/lousa-q/bank-cb-043.mp3",
+  "dur": 23.62
+ },
+ "bank-cb-044": {
+  "src": "audio/lousa-q/bank-cb-044.mp3",
+  "dur": 27.82
+ },
+ "bank-exp-001": {
+  "src": "audio/lousa-q/bank-exp-001.mp3",
+  "dur": 19.98
+ },
+ "bank-exp-002": {
+  "src": "audio/lousa-q/bank-exp-002.mp3",
+  "dur": 16.71
+ },
+ "bank-exp-003": {
+  "src": "audio/lousa-q/bank-exp-003.mp3",
+  "dur": 20.04
+ },
+ "bank-exp-004": {
+  "src": "audio/lousa-q/bank-exp-004.mp3",
+  "dur": 24.01
+ },
+ "bank-exp-005": {
+  "src": "audio/lousa-q/bank-exp-005.mp3",
+  "dur": 22.09
+ },
+ "bank-exp-006": {
+  "src": "audio/lousa-q/bank-exp-006.mp3",
+  "dur": 17.26
+ },
+ "bank-exp-007": {
+  "src": "audio/lousa-q/bank-exp-007.mp3",
+  "dur": 25.22
+ },
+ "bank-exp-008": {
+  "src": "audio/lousa-q/bank-exp-008.mp3",
+  "dur": 20.17
+ },
+ "bank-exp-009": {
+  "src": "audio/lousa-q/bank-exp-009.mp3",
+  "dur": 26.28
+ },
+ "bank-exp-010": {
+  "src": "audio/lousa-q/bank-exp-010.mp3",
+  "dur": 21.06
+ },
+ "bank-exp-011": {
+  "src": "audio/lousa-q/bank-exp-011.mp3",
+  "dur": 24.2
+ },
+ "bank-exp-012": {
+  "src": "audio/lousa-q/bank-exp-012.mp3",
+  "dur": 17.51
+ },
+ "bank-exp-013": {
+  "src": "audio/lousa-q/bank-exp-013.mp3",
+  "dur": 22.28
+ },
+ "bank-exp-014": {
+  "src": "audio/lousa-q/bank-exp-014.mp3",
+  "dur": 23.4
+ },
+ "bank-exp-015": {
+  "src": "audio/lousa-q/bank-exp-015.mp3",
+  "dur": 25.83
+ },
+ "bank-exp-016": {
+  "src": "audio/lousa-q/bank-exp-016.mp3",
+  "dur": 21.19
+ },
+ "bank-exp-017": {
+  "src": "audio/lousa-q/bank-exp-017.mp3",
+  "dur": 17.9
+ },
+ "bank-exp-018": {
+  "src": "audio/lousa-q/bank-exp-018.mp3",
+  "dur": 18.25
+ },
+ "bank-exp-019": {
+  "src": "audio/lousa-q/bank-exp-019.mp3",
+  "dur": 21.1
+ },
+ "bank-exp-020": {
+  "src": "audio/lousa-q/bank-exp-020.mp3",
+  "dur": 24.23
+ },
+ "bank-exp-021": {
+  "src": "audio/lousa-q/bank-exp-021.mp3",
+  "dur": 16.52
+ },
+ "bank-exp-022": {
+  "src": "audio/lousa-q/bank-exp-022.mp3",
+  "dur": 19.43
+ },
+ "bank-exp-023": {
+  "src": "audio/lousa-q/bank-exp-023.mp3",
+  "dur": 19.88
+ },
+ "bank-exp-024": {
+  "src": "audio/lousa-q/bank-exp-024.mp3",
+  "dur": 18.92
+ },
+ "bank-exp-025": {
+  "src": "audio/lousa-q/bank-exp-025.mp3",
+  "dur": 26.06
+ },
+ "bank-exp-026": {
+  "src": "audio/lousa-q/bank-exp-026.mp3",
+  "dur": 26.06
+ },
+ "bank-exp-027": {
+  "src": "audio/lousa-q/bank-exp-027.mp3",
+  "dur": 24.87
+ },
+ "bank-exp-028": {
+  "src": "audio/lousa-q/bank-exp-028.mp3",
+  "dur": 25.61
+ },
+ "bank-exp-029": {
+  "src": "audio/lousa-q/bank-exp-029.mp3",
+  "dur": 22.82
+ },
+ "bank-exp-030": {
+  "src": "audio/lousa-q/bank-exp-030.mp3",
+  "dur": 19.53
+ },
+ "bank-exp-031": {
+  "src": "audio/lousa-q/bank-exp-031.mp3",
+  "dur": 24.68
+ },
+ "bank-exp-032": {
+  "src": "audio/lousa-q/bank-exp-032.mp3",
+  "dur": 19.59
+ },
+ "bank-exp-033": {
+  "src": "audio/lousa-q/bank-exp-033.mp3",
+  "dur": 27.75
+ },
+ "bank-exp-034": {
+  "src": "audio/lousa-q/bank-exp-034.mp3",
+  "dur": 22.25
+ },
+ "bank-exp-035": {
+  "src": "audio/lousa-q/bank-exp-035.mp3",
+  "dur": 24.49
+ },
+ "bank-exp-036": {
+  "src": "audio/lousa-q/bank-exp-036.mp3",
+  "dur": 23.24
+ },
+ "bank-exp-037": {
+  "src": "audio/lousa-q/bank-exp-037.mp3",
+  "dur": 17.03
+ },
+ "bank-exp-038": {
+  "src": "audio/lousa-q/bank-exp-038.mp3",
+  "dur": 23.91
+ },
+ "bank-exp-039": {
+  "src": "audio/lousa-q/bank-exp-039.mp3",
+  "dur": 18.92
+ },
+ "bank-exp-040": {
+  "src": "audio/lousa-q/bank-exp-040.mp3",
+  "dur": 15.72
+ },
+ "bank-exp-041": {
+  "src": "audio/lousa-q/bank-exp-041.mp3",
+  "dur": 27.46
+ },
+ "bank-exp-042": {
+  "src": "audio/lousa-q/bank-exp-042.mp3",
+  "dur": 21.32
+ },
+ "bank-exp-043": {
+  "src": "audio/lousa-q/bank-exp-043.mp3",
+  "dur": 17.74
+ },
+ "bank-exp-044": {
+  "src": "audio/lousa-q/bank-exp-044.mp3",
+  "dur": 23.85
+ },
+ "bank-exp-045": {
+  "src": "audio/lousa-q/bank-exp-045.mp3",
+  "dur": 18.89
+ },
+ "bank-exp-046": {
+  "src": "audio/lousa-q/bank-exp-046.mp3",
+  "dur": 14.44
+ },
+ "bank-exp-047": {
+  "src": "audio/lousa-q/bank-exp-047.mp3",
+  "dur": 20.68
+ },
+ "bank-exp-048": {
+  "src": "audio/lousa-q/bank-exp-048.mp3",
+  "dur": 16.55
+ },
+ "bank-exp2-001": {
+  "src": "audio/lousa-q/bank-exp2-001.mp3",
+  "dur": 25.8
+ },
+ "bank-exp2-002": {
+  "src": "audio/lousa-q/bank-exp2-002.mp3",
+  "dur": 22.95
+ },
+ "bank-exp2-003": {
+  "src": "audio/lousa-q/bank-exp2-003.mp3",
+  "dur": 14.7
+ },
+ "bank-exp2-004": {
+  "src": "audio/lousa-q/bank-exp2-004.mp3",
+  "dur": 19.69
+ },
+ "bank-exp2-005": {
+  "src": "audio/lousa-q/bank-exp2-005.mp3",
+  "dur": 30.82
+ },
+ "bank-exp2-006": {
+  "src": "audio/lousa-q/bank-exp2-006.mp3",
+  "dur": 24.81
+ },
+ "bank-exp2-007": {
+  "src": "audio/lousa-q/bank-exp2-007.mp3",
+  "dur": 22.82
+ },
+ "bank-exp2-008": {
+  "src": "audio/lousa-q/bank-exp2-008.mp3",
+  "dur": 25.06
+ },
+ "bank-exp2-009": {
+  "src": "audio/lousa-q/bank-exp2-009.mp3",
+  "dur": 19.24
+ },
+ "bank-exp2-010": {
+  "src": "audio/lousa-q/bank-exp2-010.mp3",
+  "dur": 26.86
+ },
+ "bank-exp2-011": {
+  "src": "audio/lousa-q/bank-exp2-011.mp3",
+  "dur": 24.42
+ },
+ "bank-exp2-012": {
+  "src": "audio/lousa-q/bank-exp2-012.mp3",
+  "dur": 23.85
+ },
+ "bank-exp2-013": {
+  "src": "audio/lousa-q/bank-exp2-013.mp3",
+  "dur": 21.9
+ },
+ "bank-exp2-014": {
+  "src": "audio/lousa-q/bank-exp2-014.mp3",
+  "dur": 21.32
+ },
+ "bank-exp2-015": {
+  "src": "audio/lousa-q/bank-exp2-015.mp3",
+  "dur": 16.97
+ },
+ "bank-exp2-016": {
+  "src": "audio/lousa-q/bank-exp2-016.mp3",
+  "dur": 31.37
+ },
+ "bank-exp2-017": {
+  "src": "audio/lousa-q/bank-exp2-017.mp3",
+  "dur": 23.4
+ },
+ "bank-exp2-018": {
+  "src": "audio/lousa-q/bank-exp2-018.mp3",
+  "dur": 23.34
+ },
+ "bank-exp2-019": {
+  "src": "audio/lousa-q/bank-exp2-019.mp3",
+  "dur": 21.67
+ },
+ "bank-exp2-020": {
+  "src": "audio/lousa-q/bank-exp2-020.mp3",
+  "dur": 27.18
+ },
+ "bank-exp2-021": {
+  "src": "audio/lousa-q/bank-exp2-021.mp3",
+  "dur": 25.26
+ },
+ "bank-exp2-022": {
+  "src": "audio/lousa-q/bank-exp2-022.mp3",
+  "dur": 29.61
+ },
+ "bank-exp2-023": {
+  "src": "audio/lousa-q/bank-exp2-023.mp3",
+  "dur": 15.14
+ },
+ "bank-exp2-024": {
+  "src": "audio/lousa-q/bank-exp2-024.mp3",
+  "dur": 26.47
+ },
+ "bank-exp2-025": {
+  "src": "audio/lousa-q/bank-exp2-025.mp3",
+  "dur": 22.34
+ },
+ "bank-exp2-026": {
+  "src": "audio/lousa-q/bank-exp2-026.mp3",
+  "dur": 29.67
+ },
+ "bank-exp2-027": {
+  "src": "audio/lousa-q/bank-exp2-027.mp3",
+  "dur": 23.08
+ },
+ "bank-exp2-028": {
+  "src": "audio/lousa-q/bank-exp2-028.mp3",
+  "dur": 16.81
+ },
+ "bank-exp2-029": {
+  "src": "audio/lousa-q/bank-exp2-029.mp3",
+  "dur": 29.03
+ },
+ "bank-exp2-030": {
+  "src": "audio/lousa-q/bank-exp2-030.mp3",
+  "dur": 27.94
+ },
+ "bank-exp2-031": {
+  "src": "audio/lousa-q/bank-exp2-031.mp3",
+  "dur": 19.59
+ },
+ "bank-exp2-032": {
+  "src": "audio/lousa-q/bank-exp2-032.mp3",
+  "dur": 18.63
+ },
+ "bank-exp2-033": {
+  "src": "audio/lousa-q/bank-exp2-033.mp3",
+  "dur": 27.59
+ },
+ "bank-exp2-034": {
+  "src": "audio/lousa-q/bank-exp2-034.mp3",
+  "dur": 28.17
+ },
+ "bank-exp2-035": {
+  "src": "audio/lousa-q/bank-exp2-035.mp3",
+  "dur": 25.42
+ },
+ "bank-exp2-036": {
+  "src": "audio/lousa-q/bank-exp2-036.mp3",
+  "dur": 22.34
+ },
+ "bank-exp2-037": {
+  "src": "audio/lousa-q/bank-exp2-037.mp3",
+  "dur": 25.83
+ },
+ "bank-exp2-038": {
+  "src": "audio/lousa-q/bank-exp2-038.mp3",
+  "dur": 20.1
+ },
+ "bank-exp2-039": {
+  "src": "audio/lousa-q/bank-exp2-039.mp3",
+  "dur": 23.98
+ },
+ "bank-exp2-040": {
+  "src": "audio/lousa-q/bank-exp2-040.mp3",
+  "dur": 23.43
+ },
+ "bank-exp2-041": {
+  "src": "audio/lousa-q/bank-exp2-041.mp3",
+  "dur": 19.91
+ },
+ "bank-exp2-042": {
+  "src": "audio/lousa-q/bank-exp2-042.mp3",
+  "dur": 19.56
+ },
+ "bank-exp2-043": {
+  "src": "audio/lousa-q/bank-exp2-043.mp3",
+  "dur": 21.0
+ },
+ "bank-exp2-044": {
+  "src": "audio/lousa-q/bank-exp2-044.mp3",
+  "dur": 25.61
+ },
+ "bank-exp2-045": {
+  "src": "audio/lousa-q/bank-exp2-045.mp3",
+  "dur": 24.74
+ },
+ "bank-exp2-046": {
+  "src": "audio/lousa-q/bank-exp2-046.mp3",
+  "dur": 21.29
+ },
+ "bank-exp2-047": {
+  "src": "audio/lousa-q/bank-exp2-047.mp3",
+  "dur": 26.89
+ },
+ "bank-in-001": {
+  "src": "audio/lousa-q/bank-in-001.mp3",
+  "dur": 14.76
+ },
+ "bank-in-002": {
+  "src": "audio/lousa-q/bank-in-002.mp3",
+  "dur": 19.24
+ },
+ "bank-in-003": {
+  "src": "audio/lousa-q/bank-in-003.mp3",
+  "dur": 19.85
+ },
+ "bank-in-004": {
+  "src": "audio/lousa-q/bank-in-004.mp3",
+  "dur": 19.18
+ },
+ "bank-in-005": {
+  "src": "audio/lousa-q/bank-in-005.mp3",
+  "dur": 16.9
+ },
+ "bank-in-006": {
+  "src": "audio/lousa-q/bank-in-006.mp3",
+  "dur": 20.3
+ },
+ "bank-mf-001": {
+  "src": "audio/lousa-q/bank-mf-001.mp3",
+  "dur": 20.46
+ },
+ "bank-mf-002": {
+  "src": "audio/lousa-q/bank-mf-002.mp3",
+  "dur": 31.46
+ },
+ "bank-mf-003": {
+  "src": "audio/lousa-q/bank-mf-003.mp3",
+  "dur": 27.59
+ },
+ "bank-mf-004": {
+  "src": "audio/lousa-q/bank-mf-004.mp3",
+  "dur": 41.42
+ },
+ "bank-mf-005": {
+  "src": "audio/lousa-q/bank-mf-005.mp3",
+  "dur": 26.09
+ },
+ "bank-mf-006": {
+  "src": "audio/lousa-q/bank-mf-006.mp3",
+  "dur": 24.84
+ },
+ "bank-mf-007": {
+  "src": "audio/lousa-q/bank-mf-007.mp3",
+  "dur": 23.02
+ },
+ "bank-mf-008": {
+  "src": "audio/lousa-q/bank-mf-008.mp3",
+  "dur": 15.62
+ },
+ "bank-mf-009": {
+  "src": "audio/lousa-q/bank-mf-009.mp3",
+  "dur": 19.08
+ },
+ "bank-mf-010": {
+  "src": "audio/lousa-q/bank-mf-010.mp3",
+  "dur": 18.31
+ },
+ "bank-mf-011": {
+  "src": "audio/lousa-q/bank-mf-011.mp3",
+  "dur": 26.79
+ },
+ "bank-mf-012": {
+  "src": "audio/lousa-q/bank-mf-012.mp3",
+  "dur": 19.91
+ },
+ "bank-pt-001": {
+  "src": "audio/lousa-q/bank-pt-001.mp3",
+  "dur": 15.53
+ },
+ "bank-pt-002": {
+  "src": "audio/lousa-q/bank-pt-002.mp3",
+  "dur": 23.24
+ },
+ "bank-pt-003": {
+  "src": "audio/lousa-q/bank-pt-003.mp3",
+  "dur": 22.31
+ },
+ "bank-pt-004": {
+  "src": "audio/lousa-q/bank-pt-004.mp3",
+  "dur": 22.63
+ },
+ "bank-pt-005": {
+  "src": "audio/lousa-q/bank-pt-005.mp3",
+  "dur": 21.22
+ },
+ "bank-pt-006": {
+  "src": "audio/lousa-q/bank-pt-006.mp3",
+  "dur": 22.02
+ },
+ "bank-pt-007": {
+  "src": "audio/lousa-q/bank-pt-007.mp3",
+  "dur": 13.58
+ },
+ "bank-pt-008": {
+  "src": "audio/lousa-q/bank-pt-008.mp3",
+  "dur": 22.22
+ },
+ "bank-pt-009": {
+  "src": "audio/lousa-q/bank-pt-009.mp3",
+  "dur": 16.14
+ },
+ "bank-pt-010": {
+  "src": "audio/lousa-q/bank-pt-010.mp3",
+  "dur": 23.18
+ },
+ "bank-pt-011": {
+  "src": "audio/lousa-q/bank-pt-011.mp3",
+  "dur": 23.85
+ },
+ "bank-pt-012": {
+  "src": "audio/lousa-q/bank-pt-012.mp3",
+  "dur": 23.62
+ },
+ "bank-ti-001": {
+  "src": "audio/lousa-q/bank-ti-001.mp3",
+  "dur": 18.79
+ },
+ "bank-ti-002": {
+  "src": "audio/lousa-q/bank-ti-002.mp3",
+  "dur": 17.1
+ },
+ "bank-ti-003": {
+  "src": "audio/lousa-q/bank-ti-003.mp3",
+  "dur": 19.72
+ },
+ "bank-ti-004": {
+  "src": "audio/lousa-q/bank-ti-004.mp3",
+  "dur": 24.3
+ },
+ "bank-ti-005": {
+  "src": "audio/lousa-q/bank-ti-005.mp3",
+  "dur": 19.94
+ },
+ "bank-ti-006": {
+  "src": "audio/lousa-q/bank-ti-006.mp3",
+  "dur": 21.96
+ },
+ "bank-ti-007": {
+  "src": "audio/lousa-q/bank-ti-007.mp3",
+  "dur": 23.34
+ },
+ "bank-ti-008": {
+  "src": "audio/lousa-q/bank-ti-008.mp3",
+  "dur": 25.22
+ },
+ "bank-ti-009": {
+  "src": "audio/lousa-q/bank-ti-009.mp3",
+  "dur": 23.56
+ },
+ "bank-ti-010": {
+  "src": "audio/lousa-q/bank-ti-010.mp3",
+  "dur": 20.17
+ },
+ "bank-ti-011": {
+  "src": "audio/lousa-q/bank-ti-011.mp3",
+  "dur": 29.22
+ },
+ "bank-ti-012": {
+  "src": "audio/lousa-q/bank-ti-012.mp3",
+  "dur": 18.86
+ },
+ "bank-ti-013": {
+  "src": "audio/lousa-q/bank-ti-013.mp3",
+  "dur": 23.46
+ },
+ "bank-ti-014": {
+  "src": "audio/lousa-q/bank-ti-014.mp3",
+  "dur": 21.1
+ },
+ "bank-ti-015": {
+  "src": "audio/lousa-q/bank-ti-015.mp3",
+  "dur": 17.22
+ },
+ "bank-ti-016": {
+  "src": "audio/lousa-q/bank-ti-016.mp3",
+  "dur": 25.35
+ },
+ "bank-vd-001": {
+  "src": "audio/lousa-q/bank-vd-001.mp3",
+  "dur": 28.1
+ },
+ "bank-vd-002": {
+  "src": "audio/lousa-q/bank-vd-002.mp3",
+  "dur": 19.05
+ },
+ "bank-vd-003": {
+  "src": "audio/lousa-q/bank-vd-003.mp3",
+  "dur": 29.13
+ },
+ "bank-vd-004": {
+  "src": "audio/lousa-q/bank-vd-004.mp3",
+  "dur": 21.03
+ },
+ "bank-vd-005": {
+  "src": "audio/lousa-q/bank-vd-005.mp3",
+  "dur": 28.46
+ },
+ "bank-vd-006": {
+  "src": "audio/lousa-q/bank-vd-006.mp3",
+  "dur": 29.38
+ },
+ "bank-vd-007": {
+  "src": "audio/lousa-q/bank-vd-007.mp3",
+  "dur": 26.6
+ },
+ "bank-vd-008": {
+  "src": "audio/lousa-q/bank-vd-008.mp3",
+  "dur": 27.11
+ },
+ "bank-vd-009": {
+  "src": "audio/lousa-q/bank-vd-009.mp3",
+  "dur": 27.78
+ },
+ "bank-vd-010": {
+  "src": "audio/lousa-q/bank-vd-010.mp3",
+  "dur": 21.8
+ },
+ "bank-vd-011": {
+  "src": "audio/lousa-q/bank-vd-011.mp3",
+  "dur": 29.16
+ },
+ "bank-vd-012": {
+  "src": "audio/lousa-q/bank-vd-012.mp3",
+  "dur": 28.07
+ },
+ "bank-vd-013": {
+  "src": "audio/lousa-q/bank-vd-013.mp3",
+  "dur": 25.86
+ },
+ "bank-vd-014": {
+  "src": "audio/lousa-q/bank-vd-014.mp3",
+  "dur": 27.18
+ },
+ "bank-vd-015": {
+  "src": "audio/lousa-q/bank-vd-015.mp3",
+  "dur": 27.46
+ },
+ "bank-vd-016": {
+  "src": "audio/lousa-q/bank-vd-016.mp3",
+  "dur": 21.8
+ },
+ "phb-600-001": {
+  "src": "audio/lousa-q/phb-600-001.mp3",
+  "dur": 32.01
+ },
+ "phb-600-002": {
+  "src": "audio/lousa-q/phb-600-002.mp3",
+  "dur": 16.58
+ },
+ "phb-600-003": {
+  "src": "audio/lousa-q/phb-600-003.mp3",
+  "dur": 29.26
+ },
+ "phb-600-004": {
+  "src": "audio/lousa-q/phb-600-004.mp3",
+  "dur": 26.09
+ },
+ "phb-600-005": {
+  "src": "audio/lousa-q/phb-600-005.mp3",
+  "dur": 31.91
+ },
+ "phb-600-006": {
+  "src": "audio/lousa-q/phb-600-006.mp3",
+  "dur": 24.68
+ },
+ "phb-600-007": {
+  "src": "audio/lousa-q/phb-600-007.mp3",
+  "dur": 33.99
+ },
+ "phb-600-008": {
+  "src": "audio/lousa-q/phb-600-008.mp3",
+  "dur": 25.48
+ },
+ "phb-600-009": {
+  "src": "audio/lousa-q/phb-600-009.mp3",
+  "dur": 30.31
+ },
+ "phb-600-010": {
+  "src": "audio/lousa-q/phb-600-010.mp3",
+  "dur": 31.21
+ },
+ "phb-600-011": {
+  "src": "audio/lousa-q/phb-600-011.mp3",
+  "dur": 24.17
+ },
+ "phb-600-012": {
+  "src": "audio/lousa-q/phb-600-012.mp3",
+  "dur": 31.46
+ },
+ "phb-600-013": {
+  "src": "audio/lousa-q/phb-600-013.mp3",
+  "dur": 30.5
+ },
+ "phb-600-014": {
+  "src": "audio/lousa-q/phb-600-014.mp3",
+  "dur": 20.3
+ },
+ "phb-600-015": {
+  "src": "audio/lousa-q/phb-600-015.mp3",
+  "dur": 21.9
+ },
+ "phb-600-016": {
+  "src": "audio/lousa-q/phb-600-016.mp3",
+  "dur": 31.53
+ },
+ "phb-600-017": {
+  "src": "audio/lousa-q/phb-600-017.mp3",
+  "dur": 35.69
+ },
+ "phb-600-018": {
+  "src": "audio/lousa-q/phb-600-018.mp3",
+  "dur": 28.62
+ },
+ "phb-600-019": {
+  "src": "audio/lousa-q/phb-600-019.mp3",
+  "dur": 23.14
+ },
+ "phb-600-020": {
+  "src": "audio/lousa-q/phb-600-020.mp3",
+  "dur": 32.07
+ },
+ "phb-600-021": {
+  "src": "audio/lousa-q/phb-600-021.mp3",
+  "dur": 28.23
+ },
+ "phb-600-022": {
+  "src": "audio/lousa-q/phb-600-022.mp3",
+  "dur": 19.82
+ },
+ "phb-600-023": {
+  "src": "audio/lousa-q/phb-600-023.mp3",
+  "dur": 26.18
+ },
+ "phb-600-024": {
+  "src": "audio/lousa-q/phb-600-024.mp3",
+  "dur": 26.79
+ },
+ "phb-600-025": {
+  "src": "audio/lousa-q/phb-600-025.mp3",
+  "dur": 26.44
+ },
+ "phb-600-026": {
+  "src": "audio/lousa-q/phb-600-026.mp3",
+  "dur": 28.52
+ },
+ "phb-600-027": {
+  "src": "audio/lousa-q/phb-600-027.mp3",
+  "dur": 29.32
+ },
+ "phb-600-028": {
+  "src": "audio/lousa-q/phb-600-028.mp3",
+  "dur": 27.05
+ },
+ "phb-600-029": {
+  "src": "audio/lousa-q/phb-600-029.mp3",
+  "dur": 31.18
+ },
+ "phb-600-030": {
+  "src": "audio/lousa-q/phb-600-030.mp3",
+  "dur": 31.72
+ },
+ "phb-600-031": {
+  "src": "audio/lousa-q/phb-600-031.mp3",
+  "dur": 21.03
+ },
+ "phb-600-032": {
+  "src": "audio/lousa-q/phb-600-032.mp3",
+  "dur": 24.17
+ },
+ "phb-600-033": {
+  "src": "audio/lousa-q/phb-600-033.mp3",
+  "dur": 24.04
+ },
+ "phb-600-034": {
+  "src": "audio/lousa-q/phb-600-034.mp3",
+  "dur": 29.13
+ },
+ "phb-600-035": {
+  "src": "audio/lousa-q/phb-600-035.mp3",
+  "dur": 23.05
+ },
+ "phb-600-036": {
+  "src": "audio/lousa-q/phb-600-036.mp3",
+  "dur": 30.38
+ },
+ "phb-600-037": {
+  "src": "audio/lousa-q/phb-600-037.mp3",
+  "dur": 28.01
+ },
+ "phb-600-038": {
+  "src": "audio/lousa-q/phb-600-038.mp3",
+  "dur": 19.08
+ },
+ "phb-600-039": {
+  "src": "audio/lousa-q/phb-600-039.mp3",
+  "dur": 32.17
+ },
+ "phb-600-040": {
+  "src": "audio/lousa-q/phb-600-040.mp3",
+  "dur": 18.82
+ },
+ "phb-600-041": {
+  "src": "audio/lousa-q/phb-600-041.mp3",
+  "dur": 23.85
+ },
+ "phb-600-042": {
+  "src": "audio/lousa-q/phb-600-042.mp3",
+  "dur": 24.3
+ },
+ "phb-600-043": {
+  "src": "audio/lousa-q/phb-600-043.mp3",
+  "dur": 25.32
+ },
+ "phb-600-044": {
+  "src": "audio/lousa-q/phb-600-044.mp3",
+  "dur": 25.8
+ },
+ "phb-600-045": {
+  "src": "audio/lousa-q/phb-600-045.mp3",
+  "dur": 29.16
+ },
+ "phb-600-046": {
+  "src": "audio/lousa-q/phb-600-046.mp3",
+  "dur": 25.74
+ },
+ "phb-600-047": {
+  "src": "audio/lousa-q/phb-600-047.mp3",
+  "dur": 22.41
+ },
+ "phb-600-048": {
+  "src": "audio/lousa-q/phb-600-048.mp3",
+  "dur": 31.02
+ },
+ "phb-600-049": {
+  "src": "audio/lousa-q/phb-600-049.mp3",
+  "dur": 23.18
+ },
+ "phb-600-050": {
+  "src": "audio/lousa-q/phb-600-050.mp3",
+  "dur": 17.51
+ },
+ "phb-600-051": {
+  "src": "audio/lousa-q/phb-600-051.mp3",
+  "dur": 34.34
+ },
+ "phb-600-052": {
+  "src": "audio/lousa-q/phb-600-052.mp3",
+  "dur": 27.69
+ },
+ "phb-600-053": {
+  "src": "audio/lousa-q/phb-600-053.mp3",
+  "dur": 28.84
+ },
+ "phb-600-054": {
+  "src": "audio/lousa-q/phb-600-054.mp3",
+  "dur": 25.26
+ },
+ "phb-600-055": {
+  "src": "audio/lousa-q/phb-600-055.mp3",
+  "dur": 19.91
+ },
+ "phb-600-056": {
+  "src": "audio/lousa-q/phb-600-056.mp3",
+  "dur": 20.14
+ },
+ "phb-600-057": {
+  "src": "audio/lousa-q/phb-600-057.mp3",
+  "dur": 24.58
+ },
+ "phb-600-058": {
+  "src": "audio/lousa-q/phb-600-058.mp3",
+  "dur": 22.28
+ },
+ "phb-600-059": {
+  "src": "audio/lousa-q/phb-600-059.mp3",
+  "dur": 38.5
+ },
+ "phb-600-060": {
+  "src": "audio/lousa-q/phb-600-060.mp3",
+  "dur": 26.6
+ },
+ "phb-600-061": {
+  "src": "audio/lousa-q/phb-600-061.mp3",
+  "dur": 23.4
+ },
+ "phb-600-062": {
+  "src": "audio/lousa-q/phb-600-062.mp3",
+  "dur": 32.39
+ },
+ "phb-600-063": {
+  "src": "audio/lousa-q/phb-600-063.mp3",
+  "dur": 33.19
+ },
+ "phb-600-064": {
+  "src": "audio/lousa-q/phb-600-064.mp3",
+  "dur": 29.51
+ },
+ "phb-600-065": {
+  "src": "audio/lousa-q/phb-600-065.mp3",
+  "dur": 20.39
+ },
+ "phb-600-066": {
+  "src": "audio/lousa-q/phb-600-066.mp3",
+  "dur": 32.33
+ },
+ "phb-600-067": {
+  "src": "audio/lousa-q/phb-600-067.mp3",
+  "dur": 26.44
+ },
+ "phb-600-068": {
+  "src": "audio/lousa-q/phb-600-068.mp3",
+  "dur": 28.3
+ },
+ "phb-600-069": {
+  "src": "audio/lousa-q/phb-600-069.mp3",
+  "dur": 24.49
+ },
+ "phb-600-070": {
+  "src": "audio/lousa-q/phb-600-070.mp3",
+  "dur": 23.75
+ },
+ "phb-600-071": {
+  "src": "audio/lousa-q/phb-600-071.mp3",
+  "dur": 31.91
+ },
+ "phb-600-072": {
+  "src": "audio/lousa-q/phb-600-072.mp3",
+  "dur": 23.4
+ },
+ "phb-600-073": {
+  "src": "audio/lousa-q/phb-600-073.mp3",
+  "dur": 32.68
+ },
+ "phb-600-074": {
+  "src": "audio/lousa-q/phb-600-074.mp3",
+  "dur": 25.22
+ },
+ "phb-600-075": {
+  "src": "audio/lousa-q/phb-600-075.mp3",
+  "dur": 23.27
+ },
+ "phb-600-076": {
+  "src": "audio/lousa-q/phb-600-076.mp3",
+  "dur": 33.35
+ },
+ "phb-600-077": {
+  "src": "audio/lousa-q/phb-600-077.mp3",
+  "dur": 31.69
+ },
+ "phb-600-078": {
+  "src": "audio/lousa-q/phb-600-078.mp3",
+  "dur": 24.3
+ },
+ "phb-600-079": {
+  "src": "audio/lousa-q/phb-600-079.mp3",
+  "dur": 31.21
+ },
+ "phb-600-080": {
+  "src": "audio/lousa-q/phb-600-080.mp3",
+  "dur": 20.2
+ },
+ "phb-600-081": {
+  "src": "audio/lousa-q/phb-600-081.mp3",
+  "dur": 22.44
+ },
+ "phb-600-082": {
+  "src": "audio/lousa-q/phb-600-082.mp3",
+  "dur": 28.3
+ },
+ "phb-600-083": {
+  "src": "audio/lousa-q/phb-600-083.mp3",
+  "dur": 24.78
+ },
+ "phb-600-084": {
+  "src": "audio/lousa-q/phb-600-084.mp3",
+  "dur": 23.78
+ },
+ "phb-600-085": {
+  "src": "audio/lousa-q/phb-600-085.mp3",
+  "dur": 22.06
+ },
+ "phb-600-086": {
+  "src": "audio/lousa-q/phb-600-086.mp3",
+  "dur": 22.82
+ },
+ "phb-600-087": {
+  "src": "audio/lousa-q/phb-600-087.mp3",
+  "dur": 21.13
+ },
+ "phb-600-088": {
+  "src": "audio/lousa-q/phb-600-088.mp3",
+  "dur": 24.94
+ },
+ "phb-600-089": {
+  "src": "audio/lousa-q/phb-600-089.mp3",
+  "dur": 24.71
+ },
+ "phb-600-090": {
+  "src": "audio/lousa-q/phb-600-090.mp3",
+  "dur": 21.38
+ },
+ "phb-600-091": {
+  "src": "audio/lousa-q/phb-600-091.mp3",
+  "dur": 25.1
+ },
+ "phb-600-092": {
+  "src": "audio/lousa-q/phb-600-092.mp3",
+  "dur": 18.7
+ },
+ "phb-600-093": {
+  "src": "audio/lousa-q/phb-600-093.mp3",
+  "dur": 18.34
+ },
+ "phb-600-094": {
+  "src": "audio/lousa-q/phb-600-094.mp3",
+  "dur": 31.59
+ },
+ "phb-600-095": {
+  "src": "audio/lousa-q/phb-600-095.mp3",
+  "dur": 20.17
+ },
+ "phb-600-096": {
+  "src": "audio/lousa-q/phb-600-096.mp3",
+  "dur": 28.68
+ },
+ "phb-600-097": {
+  "src": "audio/lousa-q/phb-600-097.mp3",
+  "dur": 20.74
+ },
+ "phb-600-098": {
+  "src": "audio/lousa-q/phb-600-098.mp3",
+  "dur": 21.48
+ },
+ "phb-600-099": {
+  "src": "audio/lousa-q/phb-600-099.mp3",
+  "dur": 30.98
+ },
+ "phb-600-100": {
+  "src": "audio/lousa-q/phb-600-100.mp3",
+  "dur": 34.63
+ },
+ "phb-adm-001": {
+  "src": "audio/lousa-q/phb-adm-001.mp3",
+  "dur": 24.07
+ },
+ "phb-adm-002": {
+  "src": "audio/lousa-q/phb-adm-002.mp3",
+  "dur": 23.21
+ },
+ "phb-adm-003": {
+  "src": "audio/lousa-q/phb-adm-003.mp3",
+  "dur": 23.37
+ },
+ "phb-adm-004": {
+  "src": "audio/lousa-q/phb-adm-004.mp3",
+  "dur": 26.66
+ },
+ "phb-adm-005": {
+  "src": "audio/lousa-q/phb-adm-005.mp3",
+  "dur": 22.89
+ },
+ "phb-adm-006": {
+  "src": "audio/lousa-q/phb-adm-006.mp3",
+  "dur": 38.7
+ },
+ "phb-adm-007": {
+  "src": "audio/lousa-q/phb-adm-007.mp3",
+  "dur": 30.54
+ },
+ "phb-adm-008": {
+  "src": "audio/lousa-q/phb-adm-008.mp3",
+  "dur": 39.98
+ },
+ "phb-adm-009": {
+  "src": "audio/lousa-q/phb-adm-009.mp3",
+  "dur": 26.28
+ },
+ "phb-adm-010": {
+  "src": "audio/lousa-q/phb-adm-010.mp3",
+  "dur": 21.77
+ },
+ "phb-adm-011": {
+  "src": "audio/lousa-q/phb-adm-011.mp3",
+  "dur": 28.9
+ },
+ "phb-adm-012": {
+  "src": "audio/lousa-q/phb-adm-012.mp3",
+  "dur": 42.09
+ },
+ "phb-adm-013": {
+  "src": "audio/lousa-q/phb-adm-013.mp3",
+  "dur": 35.5
+ },
+ "phb-adm-014": {
+  "src": "audio/lousa-q/phb-adm-014.mp3",
+  "dur": 16.46
+ },
+ "phb-adm-015": {
+  "src": "audio/lousa-q/phb-adm-015.mp3",
+  "dur": 25.99
+ },
+ "phb-adm-016": {
+  "src": "audio/lousa-q/phb-adm-016.mp3",
+  "dur": 20.2
+ },
+ "phb-adm-017": {
+  "src": "audio/lousa-q/phb-adm-017.mp3",
+  "dur": 18.7
+ },
+ "phb-adm-018": {
+  "src": "audio/lousa-q/phb-adm-018.mp3",
+  "dur": 30.86
+ },
+ "phb-adm-019": {
+  "src": "audio/lousa-q/phb-adm-019.mp3",
+  "dur": 20.58
+ },
+ "phb-adm-020": {
+  "src": "audio/lousa-q/phb-adm-020.mp3",
+  "dur": 18.28
+ },
+ "phb-adm-021": {
+  "src": "audio/lousa-q/phb-adm-021.mp3",
+  "dur": 38.86
+ },
+ "phb-adm-022": {
+  "src": "audio/lousa-q/phb-adm-022.mp3",
+  "dur": 22.86
+ },
+ "phb-adm-023": {
+  "src": "audio/lousa-q/phb-adm-023.mp3",
+  "dur": 28.94
+ },
+ "phb-adm-024": {
+  "src": "audio/lousa-q/phb-adm-024.mp3",
+  "dur": 19.4
+ },
+ "phb-adm-025": {
+  "src": "audio/lousa-q/phb-adm-025.mp3",
+  "dur": 18.95
+ },
+ "phb-adm-026": {
+  "src": "audio/lousa-q/phb-adm-026.mp3",
+  "dur": 27.27
+ },
+ "phb-adm-027": {
+  "src": "audio/lousa-q/phb-adm-027.mp3",
+  "dur": 32.97
+ },
+ "phb-adm-028": {
+  "src": "audio/lousa-q/phb-adm-028.mp3",
+  "dur": 34.38
+ },
+ "phb-adm-029": {
+  "src": "audio/lousa-q/phb-adm-029.mp3",
+  "dur": 29.67
+ },
+ "phb-adm-030": {
+  "src": "audio/lousa-q/phb-adm-030.mp3",
+  "dur": 19.88
+ },
+ "phb-adm-031": {
+  "src": "audio/lousa-q/phb-adm-031.mp3",
+  "dur": 27.72
+ },
+ "phb-adm-032": {
+  "src": "audio/lousa-q/phb-adm-032.mp3",
+  "dur": 25.26
+ },
+ "phb-adm-033": {
+  "src": "audio/lousa-q/phb-adm-033.mp3",
+  "dur": 23.27
+ },
+ "phb-adm-034": {
+  "src": "audio/lousa-q/phb-adm-034.mp3",
+  "dur": 25.35
+ },
+ "phb-adm-035": {
+  "src": "audio/lousa-q/phb-adm-035.mp3",
+  "dur": 28.07
+ },
+ "phb-adm-036": {
+  "src": "audio/lousa-q/phb-adm-036.mp3",
+  "dur": 28.1
+ },
+ "phb-adm-037": {
+  "src": "audio/lousa-q/phb-adm-037.mp3",
+  "dur": 24.1
+ },
+ "phb-adm-038": {
+  "src": "audio/lousa-q/phb-adm-038.mp3",
+  "dur": 26.86
+ },
+ "phb-adm-039": {
+  "src": "audio/lousa-q/phb-adm-039.mp3",
+  "dur": 43.85
+ },
+ "phb-adm-040": {
+  "src": "audio/lousa-q/phb-adm-040.mp3",
+  "dur": 31.88
+ },
+ "phb-const-001": {
+  "src": "audio/lousa-q/phb-const-001.mp3",
+  "dur": 24.52
+ },
+ "phb-const-002": {
+  "src": "audio/lousa-q/phb-const-002.mp3",
+  "dur": 30.02
+ },
+ "phb-const-003": {
+  "src": "audio/lousa-q/phb-const-003.mp3",
+  "dur": 29.19
+ },
+ "phb-const-004": {
+  "src": "audio/lousa-q/phb-const-004.mp3",
+  "dur": 29.13
+ },
+ "phb-const-005": {
+  "src": "audio/lousa-q/phb-const-005.mp3",
+  "dur": 27.85
+ },
+ "phb-const-006": {
+  "src": "audio/lousa-q/phb-const-006.mp3",
+  "dur": 40.39
+ },
+ "phb-const-007": {
+  "src": "audio/lousa-q/phb-const-007.mp3",
+  "dur": 24.14
+ },
+ "phb-const-008": {
+  "src": "audio/lousa-q/phb-const-008.mp3",
+  "dur": 27.37
+ },
+ "phb-const-009": {
+  "src": "audio/lousa-q/phb-const-009.mp3",
+  "dur": 34.09
+ },
+ "phb-const-010": {
+  "src": "audio/lousa-q/phb-const-010.mp3",
+  "dur": 21.93
+ },
+ "phb-const-011": {
+  "src": "audio/lousa-q/phb-const-011.mp3",
+  "dur": 23.05
+ },
+ "phb-const-012": {
+  "src": "audio/lousa-q/phb-const-012.mp3",
+  "dur": 17.16
+ },
+ "phb-const-013": {
+  "src": "audio/lousa-q/phb-const-013.mp3",
+  "dur": 27.91
+ },
+ "phb-const-014": {
+  "src": "audio/lousa-q/phb-const-014.mp3",
+  "dur": 25.03
+ },
+ "phb-const-015": {
+  "src": "audio/lousa-q/phb-const-015.mp3",
+  "dur": 24.14
+ },
+ "phb-const-016": {
+  "src": "audio/lousa-q/phb-const-016.mp3",
+  "dur": 20.9
+ },
+ "phb-const-017": {
+  "src": "audio/lousa-q/phb-const-017.mp3",
+  "dur": 18.18
+ },
+ "phb-const-018": {
+  "src": "audio/lousa-q/phb-const-018.mp3",
+  "dur": 30.34
+ },
+ "phb-const-019": {
+  "src": "audio/lousa-q/phb-const-019.mp3",
+  "dur": 32.9
+ },
+ "phb-const-020": {
+  "src": "audio/lousa-q/phb-const-020.mp3",
+  "dur": 19.24
+ },
+ "phb-const-021": {
+  "src": "audio/lousa-q/phb-const-021.mp3",
+  "dur": 43.37
+ },
+ "phb-const-022": {
+  "src": "audio/lousa-q/phb-const-022.mp3",
+  "dur": 22.86
+ },
+ "phb-const-023": {
+  "src": "audio/lousa-q/phb-const-023.mp3",
+  "dur": 22.06
+ },
+ "phb-const-024": {
+  "src": "audio/lousa-q/phb-const-024.mp3",
+  "dur": 30.57
+ },
+ "phb-const-025": {
+  "src": "audio/lousa-q/phb-const-025.mp3",
+  "dur": 28.87
+ },
+ "phb-const-026": {
+  "src": "audio/lousa-q/phb-const-026.mp3",
+  "dur": 22.41
+ },
+ "phb-const-027": {
+  "src": "audio/lousa-q/phb-const-027.mp3",
+  "dur": 28.33
+ },
+ "phb-const-028": {
+  "src": "audio/lousa-q/phb-const-028.mp3",
+  "dur": 29.54
+ },
+ "phb-const-029": {
+  "src": "audio/lousa-q/phb-const-029.mp3",
+  "dur": 19.82
+ },
+ "phb-const-030": {
+  "src": "audio/lousa-q/phb-const-030.mp3",
+  "dur": 29.03
+ },
+ "phb-const-031": {
+  "src": "audio/lousa-q/phb-const-031.mp3",
+  "dur": 27.5
+ },
+ "phb-const-032": {
+  "src": "audio/lousa-q/phb-const-032.mp3",
+  "dur": 23.53
+ },
+ "phb-const-033": {
+  "src": "audio/lousa-q/phb-const-033.mp3",
+  "dur": 22.41
+ },
+ "phb-const-034": {
+  "src": "audio/lousa-q/phb-const-034.mp3",
+  "dur": 21.77
+ },
+ "phb-const-035": {
+  "src": "audio/lousa-q/phb-const-035.mp3",
+  "dur": 26.09
+ },
+ "phb-const-036": {
+  "src": "audio/lousa-q/phb-const-036.mp3",
+  "dur": 25.35
+ },
+ "phb-const-037": {
+  "src": "audio/lousa-q/phb-const-037.mp3",
+  "dur": 18.31
+ },
+ "phb-const-038": {
+  "src": "audio/lousa-q/phb-const-038.mp3",
+  "dur": 25.45
+ },
+ "phb-const-039": {
+  "src": "audio/lousa-q/phb-const-039.mp3",
+  "dur": 30.25
+ },
+ "phb-const-040": {
+  "src": "audio/lousa-q/phb-const-040.mp3",
+  "dur": 30.25
+ },
+ "phb-ctb-001": {
+  "src": "audio/lousa-q/phb-ctb-001.mp3",
+  "dur": 27.94
+ },
+ "phb-ctb-002": {
+  "src": "audio/lousa-q/phb-ctb-002.mp3",
+  "dur": 21.22
+ },
+ "phb-ctb-003": {
+  "src": "audio/lousa-q/phb-ctb-003.mp3",
+  "dur": 38.76
+ },
+ "phb-ctb-004": {
+  "src": "audio/lousa-q/phb-ctb-004.mp3",
+  "dur": 23.66
+ },
+ "phb-ctb-005": {
+  "src": "audio/lousa-q/phb-ctb-005.mp3",
+  "dur": 24.55
+ },
+ "phb-ctb-006": {
+  "src": "audio/lousa-q/phb-ctb-006.mp3",
+  "dur": 27.37
+ },
+ "phb-ctb-007": {
+  "src": "audio/lousa-q/phb-ctb-007.mp3",
+  "dur": 29.38
+ },
+ "phb-ctb-008": {
+  "src": "audio/lousa-q/phb-ctb-008.mp3",
+  "dur": 34.98
+ },
+ "phb-ctb-009": {
+  "src": "audio/lousa-q/phb-ctb-009.mp3",
+  "dur": 29.42
+ },
+ "phb-ctb-010": {
+  "src": "audio/lousa-q/phb-ctb-010.mp3",
+  "dur": 28.07
+ },
+ "phb-ctb-011": {
+  "src": "audio/lousa-q/phb-ctb-011.mp3",
+  "dur": 29.16
+ },
+ "phb-ctb-012": {
+  "src": "audio/lousa-q/phb-ctb-012.mp3",
+  "dur": 20.46
+ },
+ "phb-ctb-013": {
+  "src": "audio/lousa-q/phb-ctb-013.mp3",
+  "dur": 25.8
+ },
+ "phb-ctb-014": {
+  "src": "audio/lousa-q/phb-ctb-014.mp3",
+  "dur": 36.14
+ },
+ "phb-ctb-015": {
+  "src": "audio/lousa-q/phb-ctb-015.mp3",
+  "dur": 26.25
+ },
+ "phb-ctb-016": {
+  "src": "audio/lousa-q/phb-ctb-016.mp3",
+  "dur": 23.08
+ },
+ "phb-ctb-017": {
+  "src": "audio/lousa-q/phb-ctb-017.mp3",
+  "dur": 24.2
+ },
+ "phb-ctb-018": {
+  "src": "audio/lousa-q/phb-ctb-018.mp3",
+  "dur": 32.52
+ },
+ "phb-ctb-019": {
+  "src": "audio/lousa-q/phb-ctb-019.mp3",
+  "dur": 20.2
+ },
+ "phb-ctb-020": {
+  "src": "audio/lousa-q/phb-ctb-020.mp3",
+  "dur": 37.19
+ },
+ "phb-ctb-021": {
+  "src": "audio/lousa-q/phb-ctb-021.mp3",
+  "dur": 21.03
+ },
+ "phb-ctb-022": {
+  "src": "audio/lousa-q/phb-ctb-022.mp3",
+  "dur": 26.25
+ },
+ "phb-ctb-023": {
+  "src": "audio/lousa-q/phb-ctb-023.mp3",
+  "dur": 17.0
+ },
+ "phb-ctb-024": {
+  "src": "audio/lousa-q/phb-ctb-024.mp3",
+  "dur": 22.47
+ },
+ "phb-ctb-025": {
+  "src": "audio/lousa-q/phb-ctb-025.mp3",
+  "dur": 21.1
+ },
+ "phb-ctb-026": {
+  "src": "audio/lousa-q/phb-ctb-026.mp3",
+  "dur": 14.89
+ },
+ "phb-ctb-027": {
+  "src": "audio/lousa-q/phb-ctb-027.mp3",
+  "dur": 22.09
+ },
+ "phb-ctb-028": {
+  "src": "audio/lousa-q/phb-ctb-028.mp3",
+  "dur": 24.14
+ },
+ "phb-ctb-029": {
+  "src": "audio/lousa-q/phb-ctb-029.mp3",
+  "dur": 19.91
+ },
+ "phb-ctb-030": {
+  "src": "audio/lousa-q/phb-ctb-030.mp3",
+  "dur": 26.66
+ },
+ "phb-ctb-031": {
+  "src": "audio/lousa-q/phb-ctb-031.mp3",
+  "dur": 19.88
+ },
+ "phb-ctb-032": {
+  "src": "audio/lousa-q/phb-ctb-032.mp3",
+  "dur": 21.0
+ },
+ "phb-ctb-033": {
+  "src": "audio/lousa-q/phb-ctb-033.mp3",
+  "dur": 36.71
+ },
+ "phb-ctb-034": {
+  "src": "audio/lousa-q/phb-ctb-034.mp3",
+  "dur": 17.1
+ },
+ "phb-ctb-035": {
+  "src": "audio/lousa-q/phb-ctb-035.mp3",
+  "dur": 21.93
+ },
+ "phb-ctb-036": {
+  "src": "audio/lousa-q/phb-ctb-036.mp3",
+  "dur": 18.57
+ },
+ "phb-ctb-037": {
+  "src": "audio/lousa-q/phb-ctb-037.mp3",
+  "dur": 30.44
+ },
+ "phb-ctb-038": {
+  "src": "audio/lousa-q/phb-ctb-038.mp3",
+  "dur": 33.1
+ },
+ "phb-ctb-039": {
+  "src": "audio/lousa-q/phb-ctb-039.mp3",
+  "dur": 16.14
+ },
+ "phb-ctb-040": {
+  "src": "audio/lousa-q/phb-ctb-040.mp3",
+  "dur": 26.92
+ },
+ "phb-ctb-041": {
+  "src": "audio/lousa-q/phb-ctb-041.mp3",
+  "dur": 13.54
+ },
+ "phb-ctb-042": {
+  "src": "audio/lousa-q/phb-ctb-042.mp3",
+  "dur": 31.66
+ },
+ "phb-ctb-043": {
+  "src": "audio/lousa-q/phb-ctb-043.mp3",
+  "dur": 19.85
+ },
+ "phb-ctb-044": {
+  "src": "audio/lousa-q/phb-ctb-044.mp3",
+  "dur": 33.74
+ },
+ "phb-ctb-045": {
+  "src": "audio/lousa-q/phb-ctb-045.mp3",
+  "dur": 40.39
+ },
+ "phb-ctb-046": {
+  "src": "audio/lousa-q/phb-ctb-046.mp3",
+  "dur": 29.83
+ },
+ "phb-ctb-047": {
+  "src": "audio/lousa-q/phb-ctb-047.mp3",
+  "dur": 27.08
+ },
+ "phb-ctb-048": {
+  "src": "audio/lousa-q/phb-ctb-048.mp3",
+  "dur": 25.26
+ },
+ "phb-ctb-049": {
+  "src": "audio/lousa-q/phb-ctb-049.mp3",
+  "dur": 23.21
+ },
+ "phb-ctb-050": {
+  "src": "audio/lousa-q/phb-ctb-050.mp3",
+  "dur": 16.36
+ },
+ "phb-ctb-051": {
+  "src": "audio/lousa-q/phb-ctb-051.mp3",
+  "dur": 27.4
+ },
+ "phb-ctb-052": {
+  "src": "audio/lousa-q/phb-ctb-052.mp3",
+  "dur": 24.17
+ },
+ "phb-ctb-053": {
+  "src": "audio/lousa-q/phb-ctb-053.mp3",
+  "dur": 26.31
+ },
+ "phb-ctb-054": {
+  "src": "audio/lousa-q/phb-ctb-054.mp3",
+  "dur": 21.77
+ },
+ "phb-ctb-055": {
+  "src": "audio/lousa-q/phb-ctb-055.mp3",
+  "dur": 22.54
+ },
+ "phb-ctb-056": {
+  "src": "audio/lousa-q/phb-ctb-056.mp3",
+  "dur": 22.18
+ },
+ "phb-ctb-057": {
+  "src": "audio/lousa-q/phb-ctb-057.mp3",
+  "dur": 27.88
+ },
+ "phb-ctb-058": {
+  "src": "audio/lousa-q/phb-ctb-058.mp3",
+  "dur": 16.94
+ },
+ "phb-ctb-059": {
+  "src": "audio/lousa-q/phb-ctb-059.mp3",
+  "dur": 26.31
+ },
+ "phb-ctb-060": {
+  "src": "audio/lousa-q/phb-ctb-060.mp3",
+  "dur": 27.69
+ },
+ "phb-ctb-061": {
+  "src": "audio/lousa-q/phb-ctb-061.mp3",
+  "dur": 20.26
+ },
+ "phb-ctb-062": {
+  "src": "audio/lousa-q/phb-ctb-062.mp3",
+  "dur": 16.9
+ },
+ "phb-ctb-063": {
+  "src": "audio/lousa-q/phb-ctb-063.mp3",
+  "dur": 25.45
+ },
+ "phb-ctb-064": {
+  "src": "audio/lousa-q/phb-ctb-064.mp3",
+  "dur": 22.95
+ },
+ "phb-ctb-065": {
+  "src": "audio/lousa-q/phb-ctb-065.mp3",
+  "dur": 33.54
+ },
+ "phb-ctb-066": {
+  "src": "audio/lousa-q/phb-ctb-066.mp3",
+  "dur": 12.68
+ },
+ "phb-ctb-067": {
+  "src": "audio/lousa-q/phb-ctb-067.mp3",
+  "dur": 36.74
+ },
+ "phb-ctb-068": {
+  "src": "audio/lousa-q/phb-ctb-068.mp3",
+  "dur": 25.26
+ },
+ "phb-ctb-069": {
+  "src": "audio/lousa-q/phb-ctb-069.mp3",
+  "dur": 29.0
+ },
+ "phb-ctb-070": {
+  "src": "audio/lousa-q/phb-ctb-070.mp3",
+  "dur": 27.91
+ },
+ "phb-ctb-071": {
+  "src": "audio/lousa-q/phb-ctb-071.mp3",
+  "dur": 22.92
+ },
+ "phb-ctb-072": {
+  "src": "audio/lousa-q/phb-ctb-072.mp3",
+  "dur": 17.35
+ },
+ "phb-ctb-073": {
+  "src": "audio/lousa-q/phb-ctb-073.mp3",
+  "dur": 15.98
+ },
+ "phb-ctb-074": {
+  "src": "audio/lousa-q/phb-ctb-074.mp3",
+  "dur": 19.59
+ },
+ "phb-ctb-075": {
+  "src": "audio/lousa-q/phb-ctb-075.mp3",
+  "dur": 18.06
+ },
+ "phb-ctb-076": {
+  "src": "audio/lousa-q/phb-ctb-076.mp3",
+  "dur": 22.47
+ },
+ "phb-ctb-077": {
+  "src": "audio/lousa-q/phb-ctb-077.mp3",
+  "dur": 28.07
+ },
+ "phb-ctb-078": {
+  "src": "audio/lousa-q/phb-ctb-078.mp3",
+  "dur": 18.06
+ },
+ "phb-ctb-079": {
+  "src": "audio/lousa-q/phb-ctb-079.mp3",
+  "dur": 36.46
+ },
+ "phb-ctb-080": {
+  "src": "audio/lousa-q/phb-ctb-080.mp3",
+  "dur": 27.3
+ },
+ "phb-dh-001": {
+  "src": "audio/lousa-q/phb-dh-001.mp3",
+  "dur": 29.16
+ },
+ "phb-dh-002": {
+  "src": "audio/lousa-q/phb-dh-002.mp3",
+  "dur": 22.06
+ },
+ "phb-dh-003": {
+  "src": "audio/lousa-q/phb-dh-003.mp3",
+  "dur": 34.63
+ },
+ "phb-dh-004": {
+  "src": "audio/lousa-q/phb-dh-004.mp3",
+  "dur": 28.62
+ },
+ "phb-dh-005": {
+  "src": "audio/lousa-q/phb-dh-005.mp3",
+  "dur": 26.98
+ },
+ "phb-dh-006": {
+  "src": "audio/lousa-q/phb-dh-006.mp3",
+  "dur": 38.76
+ },
+ "phb-dh-007": {
+  "src": "audio/lousa-q/phb-dh-007.mp3",
+  "dur": 38.73
+ },
+ "phb-dh-008": {
+  "src": "audio/lousa-q/phb-dh-008.mp3",
+  "dur": 23.02
+ },
+ "phb-dh-009": {
+  "src": "audio/lousa-q/phb-dh-009.mp3",
+  "dur": 19.78
+ },
+ "phb-dh-010": {
+  "src": "audio/lousa-q/phb-dh-010.mp3",
+  "dur": 19.91
+ },
+ "phb-dh-011": {
+  "src": "audio/lousa-q/phb-dh-011.mp3",
+  "dur": 21.99
+ },
+ "phb-dh-012": {
+  "src": "audio/lousa-q/phb-dh-012.mp3",
+  "dur": 28.52
+ },
+ "phb-dh-013": {
+  "src": "audio/lousa-q/phb-dh-013.mp3",
+  "dur": 24.01
+ },
+ "phb-dh-014": {
+  "src": "audio/lousa-q/phb-dh-014.mp3",
+  "dur": 28.78
+ },
+ "phb-dh-015": {
+  "src": "audio/lousa-q/phb-dh-015.mp3",
+  "dur": 27.02
+ },
+ "phb-dh-016": {
+  "src": "audio/lousa-q/phb-dh-016.mp3",
+  "dur": 27.56
+ },
+ "phb-dh-017": {
+  "src": "audio/lousa-q/phb-dh-017.mp3",
+  "dur": 28.17
+ },
+ "phb-dh-018": {
+  "src": "audio/lousa-q/phb-dh-018.mp3",
+  "dur": 31.53
+ },
+ "phb-dh-019": {
+  "src": "audio/lousa-q/phb-dh-019.mp3",
+  "dur": 23.91
+ },
+ "phb-dh-020": {
+  "src": "audio/lousa-q/phb-dh-020.mp3",
+  "dur": 33.77
+ },
+ "phb-dh-021": {
+  "src": "audio/lousa-q/phb-dh-021.mp3",
+  "dur": 22.44
+ },
+ "phb-dh-022": {
+  "src": "audio/lousa-q/phb-dh-022.mp3",
+  "dur": 25.45
+ },
+ "phb-dh-023": {
+  "src": "audio/lousa-q/phb-dh-023.mp3",
+  "dur": 22.25
+ },
+ "phb-dh-024": {
+  "src": "audio/lousa-q/phb-dh-024.mp3",
+  "dur": 23.46
+ },
+ "phb-dh-025": {
+  "src": "audio/lousa-q/phb-dh-025.mp3",
+  "dur": 22.06
+ },
+ "phb-dh-026": {
+  "src": "audio/lousa-q/phb-dh-026.mp3",
+  "dur": 27.46
+ },
+ "phb-dh-027": {
+  "src": "audio/lousa-q/phb-dh-027.mp3",
+  "dur": 25.99
+ },
+ "phb-dh-028": {
+  "src": "audio/lousa-q/phb-dh-028.mp3",
+  "dur": 19.98
+ },
+ "phb-dh-029": {
+  "src": "audio/lousa-q/phb-dh-029.mp3",
+  "dur": 22.25
+ },
+ "phb-dh-030": {
+  "src": "audio/lousa-q/phb-dh-030.mp3",
+  "dur": 33.61
+ },
+ "phb-dh-031": {
+  "src": "audio/lousa-q/phb-dh-031.mp3",
+  "dur": 28.42
+ },
+ "phb-dh-032": {
+  "src": "audio/lousa-q/phb-dh-032.mp3",
+  "dur": 28.2
+ },
+ "phb-dh-033": {
+  "src": "audio/lousa-q/phb-dh-033.mp3",
+  "dur": 23.98
+ },
+ "phb-dh-034": {
+  "src": "audio/lousa-q/phb-dh-034.mp3",
+  "dur": 19.88
+ },
+ "phb-dh-035": {
+  "src": "audio/lousa-q/phb-dh-035.mp3",
+  "dur": 26.06
+ },
+ "phb-dh-036": {
+  "src": "audio/lousa-q/phb-dh-036.mp3",
+  "dur": 26.57
+ },
+ "phb-dh-037": {
+  "src": "audio/lousa-q/phb-dh-037.mp3",
+  "dur": 28.14
+ },
+ "phb-dh-038": {
+  "src": "audio/lousa-q/phb-dh-038.mp3",
+  "dur": 27.11
+ },
+ "phb-dh-039": {
+  "src": "audio/lousa-q/phb-dh-039.mp3",
+  "dur": 31.21
+ },
+ "phb-dh-040": {
+  "src": "audio/lousa-q/phb-dh-040.mp3",
+  "dur": 25.38
+ },
+ "phb-exp-001": {
+  "src": "audio/lousa-q/phb-exp-001.mp3",
+  "dur": 32.49
+ },
+ "phb-exp-002": {
+  "src": "audio/lousa-q/phb-exp-002.mp3",
+  "dur": 23.24
+ },
+ "phb-exp-003": {
+  "src": "audio/lousa-q/phb-exp-003.mp3",
+  "dur": 31.3
+ },
+ "phb-exp-004": {
+  "src": "audio/lousa-q/phb-exp-004.mp3",
+  "dur": 25.19
+ },
+ "phb-exp-005": {
+  "src": "audio/lousa-q/phb-exp-005.mp3",
+  "dur": 25.35
+ },
+ "phb-exp-006": {
+  "src": "audio/lousa-q/phb-exp-006.mp3",
+  "dur": 16.97
+ },
+ "phb-exp-007": {
+  "src": "audio/lousa-q/phb-exp-007.mp3",
+  "dur": 24.84
+ },
+ "phb-exp-008": {
+  "src": "audio/lousa-q/phb-exp-008.mp3",
+  "dur": 24.81
+ },
+ "phb-exp-009": {
+  "src": "audio/lousa-q/phb-exp-009.mp3",
+  "dur": 28.42
+ },
+ "phb-exp-010": {
+  "src": "audio/lousa-q/phb-exp-010.mp3",
+  "dur": 18.98
+ },
+ "phb-exp-011": {
+  "src": "audio/lousa-q/phb-exp-011.mp3",
+  "dur": 34.06
+ },
+ "phb-exp-012": {
+  "src": "audio/lousa-q/phb-exp-012.mp3",
+  "dur": 24.9
+ },
+ "phb-exp-013": {
+  "src": "audio/lousa-q/phb-exp-013.mp3",
+  "dur": 23.14
+ },
+ "phb-exp-014": {
+  "src": "audio/lousa-q/phb-exp-014.mp3",
+  "dur": 29.03
+ },
+ "phb-exp-015": {
+  "src": "audio/lousa-q/phb-exp-015.mp3",
+  "dur": 26.28
+ },
+ "phb-exp-016": {
+  "src": "audio/lousa-q/phb-exp-016.mp3",
+  "dur": 17.13
+ },
+ "phb-exp-017": {
+  "src": "audio/lousa-q/phb-exp-017.mp3",
+  "dur": 30.18
+ },
+ "phb-exp-018": {
+  "src": "audio/lousa-q/phb-exp-018.mp3",
+  "dur": 24.42
+ },
+ "phb-exp-019": {
+  "src": "audio/lousa-q/phb-exp-019.mp3",
+  "dur": 22.38
+ },
+ "phb-exp-020": {
+  "src": "audio/lousa-q/phb-exp-020.mp3",
+  "dur": 21.83
+ },
+ "phb-legmun-001": {
+  "src": "audio/lousa-q/phb-legmun-001.mp3",
+  "dur": 31.37
+ },
+ "phb-legmun-002": {
+  "src": "audio/lousa-q/phb-legmun-002.mp3",
+  "dur": 29.48
+ },
+ "phb-legmun-003": {
+  "src": "audio/lousa-q/phb-legmun-003.mp3",
+  "dur": 29.54
+ },
+ "phb-legmun-004": {
+  "src": "audio/lousa-q/phb-legmun-004.mp3",
+  "dur": 25.06
+ },
+ "phb-legmun-005": {
+  "src": "audio/lousa-q/phb-legmun-005.mp3",
+  "dur": 25.86
+ },
+ "phb-legmun-006": {
+  "src": "audio/lousa-q/phb-legmun-006.mp3",
+  "dur": 29.54
+ },
+ "phb-legmun-007": {
+  "src": "audio/lousa-q/phb-legmun-007.mp3",
+  "dur": 27.4
+ },
+ "phb-legmun-008": {
+  "src": "audio/lousa-q/phb-legmun-008.mp3",
+  "dur": 24.84
+ },
+ "phb-legmun-009": {
+  "src": "audio/lousa-q/phb-legmun-009.mp3",
+  "dur": 32.1
+ },
+ "phb-legmun-010": {
+  "src": "audio/lousa-q/phb-legmun-010.mp3",
+  "dur": 27.18
+ },
+ "phb-legmun-011": {
+  "src": "audio/lousa-q/phb-legmun-011.mp3",
+  "dur": 26.28
+ },
+ "phb-legmun-012": {
+  "src": "audio/lousa-q/phb-legmun-012.mp3",
+  "dur": 29.51
+ },
+ "phb-legmun-013": {
+  "src": "audio/lousa-q/phb-legmun-013.mp3",
+  "dur": 26.98
+ },
+ "phb-legmun-014": {
+  "src": "audio/lousa-q/phb-legmun-014.mp3",
+  "dur": 27.3
+ },
+ "phb-legmun-015": {
+  "src": "audio/lousa-q/phb-legmun-015.mp3",
+  "dur": 27.46
+ },
+ "phb-legmun-016": {
+  "src": "audio/lousa-q/phb-legmun-016.mp3",
+  "dur": 33.99
+ },
+ "phb-legmun-017": {
+  "src": "audio/lousa-q/phb-legmun-017.mp3",
+  "dur": 20.07
+ },
+ "phb-legmun-018": {
+  "src": "audio/lousa-q/phb-legmun-018.mp3",
+  "dur": 27.43
+ },
+ "phb-legmun-019": {
+  "src": "audio/lousa-q/phb-legmun-019.mp3",
+  "dur": 26.15
+ },
+ "phb-legmun-020": {
+  "src": "audio/lousa-q/phb-legmun-020.mp3",
+  "dur": 23.4
+ },
+ "phb-legmun-021": {
+  "src": "audio/lousa-q/phb-legmun-021.mp3",
+  "dur": 32.23
+ },
+ "phb-legmun-022": {
+  "src": "audio/lousa-q/phb-legmun-022.mp3",
+  "dur": 21.26
+ },
+ "phb-legmun-023": {
+  "src": "audio/lousa-q/phb-legmun-023.mp3",
+  "dur": 22.5
+ },
+ "phb-legmun-024": {
+  "src": "audio/lousa-q/phb-legmun-024.mp3",
+  "dur": 18.82
+ },
+ "phb-legmun-025": {
+  "src": "audio/lousa-q/phb-legmun-025.mp3",
+  "dur": 29.16
+ },
+ "phb-legmun-026": {
+  "src": "audio/lousa-q/phb-legmun-026.mp3",
+  "dur": 30.31
+ },
+ "phb-legmun-027": {
+  "src": "audio/lousa-q/phb-legmun-027.mp3",
+  "dur": 18.6
+ },
+ "phb-legmun-028": {
+  "src": "audio/lousa-q/phb-legmun-028.mp3",
+  "dur": 33.96
+ },
+ "phb-legmun-029": {
+  "src": "audio/lousa-q/phb-legmun-029.mp3",
+  "dur": 29.06
+ },
+ "phb-legmun-030": {
+  "src": "audio/lousa-q/phb-legmun-030.mp3",
+  "dur": 27.37
+ },
+ "phb-legmun-031": {
+  "src": "audio/lousa-q/phb-legmun-031.mp3",
+  "dur": 22.86
+ },
+ "phb-legmun-032": {
+  "src": "audio/lousa-q/phb-legmun-032.mp3",
+  "dur": 32.33
+ },
+ "phb-legmun-033": {
+  "src": "audio/lousa-q/phb-legmun-033.mp3",
+  "dur": 37.16
+ },
+ "phb-legmun-034": {
+  "src": "audio/lousa-q/phb-legmun-034.mp3",
+  "dur": 30.22
+ },
+ "phb-legmun-035": {
+  "src": "audio/lousa-q/phb-legmun-035.mp3",
+  "dur": 25.29
+ },
+ "phb-legmun-036": {
+  "src": "audio/lousa-q/phb-legmun-036.mp3",
+  "dur": 32.26
+ },
+ "phb-legmun-037": {
+  "src": "audio/lousa-q/phb-legmun-037.mp3",
+  "dur": 23.3
+ },
+ "phb-legmun-038": {
+  "src": "audio/lousa-q/phb-legmun-038.mp3",
+  "dur": 36.65
+ },
+ "phb-legmun-039": {
+  "src": "audio/lousa-q/phb-legmun-039.mp3",
+  "dur": 29.0
+ },
+ "phb-legmun-040": {
+  "src": "audio/lousa-q/phb-legmun-040.mp3",
+  "dur": 29.26
+ },
+ "phb-penal-001": {
+  "src": "audio/lousa-q/phb-penal-001.mp3",
+  "dur": 24.74
+ },
+ "phb-penal-002": {
+  "src": "audio/lousa-q/phb-penal-002.mp3",
+  "dur": 25.13
+ },
+ "phb-penal-003": {
+  "src": "audio/lousa-q/phb-penal-003.mp3",
+  "dur": 31.94
+ },
+ "phb-penal-004": {
+  "src": "audio/lousa-q/phb-penal-004.mp3",
+  "dur": 39.88
+ },
+ "phb-penal-005": {
+  "src": "audio/lousa-q/phb-penal-005.mp3",
+  "dur": 27.08
+ },
+ "phb-penal-006": {
+  "src": "audio/lousa-q/phb-penal-006.mp3",
+  "dur": 35.69
+ },
+ "phb-penal-007": {
+  "src": "audio/lousa-q/phb-penal-007.mp3",
+  "dur": 23.02
+ },
+ "phb-penal-008": {
+  "src": "audio/lousa-q/phb-penal-008.mp3",
+  "dur": 25.22
+ },
+ "phb-penal-009": {
+  "src": "audio/lousa-q/phb-penal-009.mp3",
+  "dur": 23.05
+ },
+ "phb-penal-010": {
+  "src": "audio/lousa-q/phb-penal-010.mp3",
+  "dur": 15.85
+ },
+ "phb-penal-011": {
+  "src": "audio/lousa-q/phb-penal-011.mp3",
+  "dur": 35.94
+ },
+ "phb-penal-012": {
+  "src": "audio/lousa-q/phb-penal-012.mp3",
+  "dur": 24.36
+ },
+ "phb-penal-013": {
+  "src": "audio/lousa-q/phb-penal-013.mp3",
+  "dur": 20.42
+ },
+ "phb-penal-014": {
+  "src": "audio/lousa-q/phb-penal-014.mp3",
+  "dur": 20.3
+ },
+ "phb-penal-015": {
+  "src": "audio/lousa-q/phb-penal-015.mp3",
+  "dur": 29.38
+ },
+ "phb-penal-016": {
+  "src": "audio/lousa-q/phb-penal-016.mp3",
+  "dur": 26.18
+ },
+ "phb-penal-017": {
+  "src": "audio/lousa-q/phb-penal-017.mp3",
+  "dur": 23.46
+ },
+ "phb-penal-018": {
+  "src": "audio/lousa-q/phb-penal-018.mp3",
+  "dur": 21.26
+ },
+ "phb-penal-019": {
+  "src": "audio/lousa-q/phb-penal-019.mp3",
+  "dur": 34.5
+ },
+ "phb-penal-020": {
+  "src": "audio/lousa-q/phb-penal-020.mp3",
+  "dur": 17.03
+ },
+ "phb-penal-021": {
+  "src": "audio/lousa-q/phb-penal-021.mp3",
+  "dur": 32.01
+ },
+ "phb-penal-022": {
+  "src": "audio/lousa-q/phb-penal-022.mp3",
+  "dur": 19.98
+ },
+ "phb-penal-023": {
+  "src": "audio/lousa-q/phb-penal-023.mp3",
+  "dur": 27.3
+ },
+ "phb-penal-024": {
+  "src": "audio/lousa-q/phb-penal-024.mp3",
+  "dur": 48.55
+ },
+ "phb-penal-025": {
+  "src": "audio/lousa-q/phb-penal-025.mp3",
+  "dur": 20.17
+ },
+ "phb-penal-026": {
+  "src": "audio/lousa-q/phb-penal-026.mp3",
+  "dur": 23.5
+ },
+ "phb-penal-027": {
+  "src": "audio/lousa-q/phb-penal-027.mp3",
+  "dur": 31.3
+ },
+ "phb-penal-028": {
+  "src": "audio/lousa-q/phb-penal-028.mp3",
+  "dur": 31.4
+ },
+ "phb-penal-029": {
+  "src": "audio/lousa-q/phb-penal-029.mp3",
+  "dur": 29.93
+ },
+ "phb-penal-030": {
+  "src": "audio/lousa-q/phb-penal-030.mp3",
+  "dur": 17.8
+ },
+ "phb-penal-031": {
+  "src": "audio/lousa-q/phb-penal-031.mp3",
+  "dur": 25.45
+ },
+ "phb-penal-032": {
+  "src": "audio/lousa-q/phb-penal-032.mp3",
+  "dur": 34.47
+ },
+ "phb-penal-033": {
+  "src": "audio/lousa-q/phb-penal-033.mp3",
+  "dur": 22.41
+ },
+ "phb-penal-034": {
+  "src": "audio/lousa-q/phb-penal-034.mp3",
+  "dur": 18.18
+ },
+ "phb-penal-035": {
+  "src": "audio/lousa-q/phb-penal-035.mp3",
+  "dur": 23.02
+ },
+ "phb-penal-036": {
+  "src": "audio/lousa-q/phb-penal-036.mp3",
+  "dur": 20.78
+ },
+ "phb-penal-037": {
+  "src": "audio/lousa-q/phb-penal-037.mp3",
+  "dur": 17.67
+ },
+ "phb-penal-038": {
+  "src": "audio/lousa-q/phb-penal-038.mp3",
+  "dur": 18.79
+ },
+ "phb-penal-039": {
+  "src": "audio/lousa-q/phb-penal-039.mp3",
+  "dur": 17.1
+ },
+ "phb-penal-040": {
+  "src": "audio/lousa-q/phb-penal-040.mp3",
+  "dur": 29.74
+ },
+ "phb-pt-001": {
+  "src": "audio/lousa-q/phb-pt-001.mp3",
+  "dur": 29.16
+ },
+ "phb-pt-002": {
+  "src": "audio/lousa-q/phb-pt-002.mp3",
+  "dur": 28.87
+ },
+ "phb-pt-003": {
+  "src": "audio/lousa-q/phb-pt-003.mp3",
+  "dur": 22.98
+ },
+ "phb-pt-004": {
+  "src": "audio/lousa-q/phb-pt-004.mp3",
+  "dur": 25.83
+ },
+ "phb-pt-005": {
+  "src": "audio/lousa-q/phb-pt-005.mp3",
+  "dur": 21.61
+ },
+ "phb-pt-006": {
+  "src": "audio/lousa-q/phb-pt-006.mp3",
+  "dur": 29.13
+ },
+ "phb-pt-007": {
+  "src": "audio/lousa-q/phb-pt-007.mp3",
+  "dur": 34.5
+ },
+ "phb-pt-008": {
+  "src": "audio/lousa-q/phb-pt-008.mp3",
+  "dur": 22.12
+ },
+ "phb-pt-009": {
+  "src": "audio/lousa-q/phb-pt-009.mp3",
+  "dur": 25.96
+ },
+ "phb-pt-010": {
+  "src": "audio/lousa-q/phb-pt-010.mp3",
+  "dur": 24.9
+ },
+ "phb-pt-011": {
+  "src": "audio/lousa-q/phb-pt-011.mp3",
+  "dur": 26.09
+ },
+ "phb-pt-012": {
+  "src": "audio/lousa-q/phb-pt-012.mp3",
+  "dur": 21.9
+ },
+ "phb-pt-013": {
+  "src": "audio/lousa-q/phb-pt-013.mp3",
+  "dur": 21.13
+ },
+ "phb-pt-014": {
+  "src": "audio/lousa-q/phb-pt-014.mp3",
+  "dur": 21.61
+ },
+ "phb-pt-015": {
+  "src": "audio/lousa-q/phb-pt-015.mp3",
+  "dur": 24.01
+ },
+ "phb-pt-016": {
+  "src": "audio/lousa-q/phb-pt-016.mp3",
+  "dur": 28.2
+ },
+ "phb-pt-017": {
+  "src": "audio/lousa-q/phb-pt-017.mp3",
+  "dur": 17.67
+ },
+ "phb-pt-018": {
+  "src": "audio/lousa-q/phb-pt-018.mp3",
+  "dur": 14.12
+ },
+ "phb-pt-019": {
+  "src": "audio/lousa-q/phb-pt-019.mp3",
+  "dur": 27.08
+ },
+ "phb-pt-020": {
+  "src": "audio/lousa-q/phb-pt-020.mp3",
+  "dur": 25.32
+ },
+ "phb-pt-021": {
+  "src": "audio/lousa-q/phb-pt-021.mp3",
+  "dur": 24.2
+ },
+ "phb-pt-022": {
+  "src": "audio/lousa-q/phb-pt-022.mp3",
+  "dur": 26.09
+ },
+ "phb-pt-023": {
+  "src": "audio/lousa-q/phb-pt-023.mp3",
+  "dur": 32.04
+ },
+ "phb-pt-024": {
+  "src": "audio/lousa-q/phb-pt-024.mp3",
+  "dur": 30.76
+ },
+ "phb-pt-025": {
+  "src": "audio/lousa-q/phb-pt-025.mp3",
+  "dur": 29.38
+ },
+ "phb-pt-026": {
+  "src": "audio/lousa-q/phb-pt-026.mp3",
+  "dur": 14.7
+ },
+ "phb-pt-027": {
+  "src": "audio/lousa-q/phb-pt-027.mp3",
+  "dur": 21.06
+ },
+ "phb-pt-028": {
+  "src": "audio/lousa-q/phb-pt-028.mp3",
+  "dur": 17.77
+ },
+ "phb-pt-029": {
+  "src": "audio/lousa-q/phb-pt-029.mp3",
+  "dur": 18.7
+ },
+ "phb-pt-030": {
+  "src": "audio/lousa-q/phb-pt-030.mp3",
+  "dur": 30.79
+ },
+ "phb-pt-031": {
+  "src": "audio/lousa-q/phb-pt-031.mp3",
+  "dur": 28.01
+ },
+ "phb-pt-032": {
+  "src": "audio/lousa-q/phb-pt-032.mp3",
+  "dur": 19.08
+ },
+ "phb-pt-033": {
+  "src": "audio/lousa-q/phb-pt-033.mp3",
+  "dur": 29.1
+ },
+ "phb-pt-034": {
+  "src": "audio/lousa-q/phb-pt-034.mp3",
+  "dur": 27.18
+ },
+ "phb-pt-035": {
+  "src": "audio/lousa-q/phb-pt-035.mp3",
+  "dur": 27.82
+ },
+ "phb-pt-036": {
+  "src": "audio/lousa-q/phb-pt-036.mp3",
+  "dur": 20.78
+ },
+ "phb-pt-037": {
+  "src": "audio/lousa-q/phb-pt-037.mp3",
+  "dur": 26.06
+ },
+ "phb-pt-038": {
+  "src": "audio/lousa-q/phb-pt-038.mp3",
+  "dur": 25.9
+ },
+ "phb-pt-039": {
+  "src": "audio/lousa-q/phb-pt-039.mp3",
+  "dur": 15.14
+ },
+ "phb-pt-040": {
+  "src": "audio/lousa-q/phb-pt-040.mp3",
+  "dur": 19.21
+ },
+ "phb-pt-041": {
+  "src": "audio/lousa-q/phb-pt-041.mp3",
+  "dur": 22.18
+ },
+ "phb-pt-042": {
+  "src": "audio/lousa-q/phb-pt-042.mp3",
+  "dur": 15.98
+ },
+ "phb-pt-043": {
+  "src": "audio/lousa-q/phb-pt-043.mp3",
+  "dur": 20.01
+ },
+ "phb-pt-044": {
+  "src": "audio/lousa-q/phb-pt-044.mp3",
+  "dur": 21.58
+ },
+ "phb-pt-045": {
+  "src": "audio/lousa-q/phb-pt-045.mp3",
+  "dur": 20.52
+ },
+ "phb-pt-046": {
+  "src": "audio/lousa-q/phb-pt-046.mp3",
+  "dur": 14.12
+ },
+ "phb-pt-047": {
+  "src": "audio/lousa-q/phb-pt-047.mp3",
+  "dur": 21.51
+ },
+ "phb-pt-048": {
+  "src": "audio/lousa-q/phb-pt-048.mp3",
+  "dur": 18.02
+ },
+ "phb-pt-049": {
+  "src": "audio/lousa-q/phb-pt-049.mp3",
+  "dur": 25.29
+ },
+ "phb-pt-050": {
+  "src": "audio/lousa-q/phb-pt-050.mp3",
+  "dur": 24.42
+ },
+ "phb-pt-051": {
+  "src": "audio/lousa-q/phb-pt-051.mp3",
+  "dur": 19.37
+ },
+ "phb-pt-052": {
+  "src": "audio/lousa-q/phb-pt-052.mp3",
+  "dur": 28.33
+ },
+ "phb-pt-053": {
+  "src": "audio/lousa-q/phb-pt-053.mp3",
+  "dur": 17.13
+ },
+ "phb-pt-054": {
+  "src": "audio/lousa-q/phb-pt-054.mp3",
+  "dur": 23.27
+ },
+ "phb-pt-055": {
+  "src": "audio/lousa-q/phb-pt-055.mp3",
+  "dur": 36.58
+ },
+ "phb-pt-056": {
+  "src": "audio/lousa-q/phb-pt-056.mp3",
+  "dur": 17.29
+ },
+ "phb-pt-057": {
+  "src": "audio/lousa-q/phb-pt-057.mp3",
+  "dur": 18.34
+ },
+ "phb-pt-058": {
+  "src": "audio/lousa-q/phb-pt-058.mp3",
+  "dur": 28.17
+ },
+ "phb-pt-059": {
+  "src": "audio/lousa-q/phb-pt-059.mp3",
+  "dur": 24.42
+ },
+ "phb-pt-060": {
+  "src": "audio/lousa-q/phb-pt-060.mp3",
+  "dur": 23.78
+ },
+ "phb-pt-061": {
+  "src": "audio/lousa-q/phb-pt-061.mp3",
+  "dur": 30.18
+ },
+ "phb-pt-062": {
+  "src": "audio/lousa-q/phb-pt-062.mp3",
+  "dur": 19.08
+ },
+ "phb-pt-063": {
+  "src": "audio/lousa-q/phb-pt-063.mp3",
+  "dur": 19.53
+ },
+ "phb-pt-064": {
+  "src": "audio/lousa-q/phb-pt-064.mp3",
+  "dur": 25.03
+ },
+ "phb-pt-065": {
+  "src": "audio/lousa-q/phb-pt-065.mp3",
+  "dur": 31.43
+ },
+ "phb-pt-066": {
+  "src": "audio/lousa-q/phb-pt-066.mp3",
+  "dur": 18.02
+ },
+ "phb-pt-067": {
+  "src": "audio/lousa-q/phb-pt-067.mp3",
+  "dur": 46.47
+ },
+ "phb-pt-068": {
+  "src": "audio/lousa-q/phb-pt-068.mp3",
+  "dur": 22.25
+ },
+ "phb-pt-069": {
+  "src": "audio/lousa-q/phb-pt-069.mp3",
+  "dur": 25.1
+ },
+ "phb-pt-070": {
+  "src": "audio/lousa-q/phb-pt-070.mp3",
+  "dur": 27.78
+ },
+ "phb-pt-071": {
+  "src": "audio/lousa-q/phb-pt-071.mp3",
+  "dur": 21.61
+ },
+ "phb-pt-072": {
+  "src": "audio/lousa-q/phb-pt-072.mp3",
+  "dur": 19.53
+ },
+ "phb-pt-073": {
+  "src": "audio/lousa-q/phb-pt-073.mp3",
+  "dur": 17.13
+ },
+ "phb-pt-074": {
+  "src": "audio/lousa-q/phb-pt-074.mp3",
+  "dur": 26.95
+ },
+ "phb-pt-075": {
+  "src": "audio/lousa-q/phb-pt-075.mp3",
+  "dur": 24.2
+ },
+ "phb-pt-076": {
+  "src": "audio/lousa-q/phb-pt-076.mp3",
+  "dur": 16.58
+ },
+ "phb-pt-077": {
+  "src": "audio/lousa-q/phb-pt-077.mp3",
+  "dur": 24.33
+ },
+ "phb-pt-078": {
+  "src": "audio/lousa-q/phb-pt-078.mp3",
+  "dur": 15.98
+ },
+ "phb-pt-079": {
+  "src": "audio/lousa-q/phb-pt-079.mp3",
+  "dur": 21.13
+ },
+ "phb-pt-080": {
+  "src": "audio/lousa-q/phb-pt-080.mp3",
+  "dur": 24.97
+ },
+ "phb-reg-001": {
+  "src": "audio/lousa-q/phb-reg-001.mp3",
+  "dur": 24.2
+ },
+ "phb-reg-002": {
+  "src": "audio/lousa-q/phb-reg-002.mp3",
+  "dur": 27.66
+ },
+ "phb-reg-003": {
+  "src": "audio/lousa-q/phb-reg-003.mp3",
+  "dur": 25.0
+ },
+ "phb-reg-004": {
+  "src": "audio/lousa-q/phb-reg-004.mp3",
+  "dur": 27.82
+ },
+ "phb-reg-005": {
+  "src": "audio/lousa-q/phb-reg-005.mp3",
+  "dur": 30.34
+ },
+ "phb-reg-006": {
+  "src": "audio/lousa-q/phb-reg-006.mp3",
+  "dur": 29.38
+ },
+ "phb-reg-007": {
+  "src": "audio/lousa-q/phb-reg-007.mp3",
+  "dur": 35.56
+ },
+ "phb-reg-008": {
+  "src": "audio/lousa-q/phb-reg-008.mp3",
+  "dur": 24.17
+ },
+ "phb-reg-009": {
+  "src": "audio/lousa-q/phb-reg-009.mp3",
+  "dur": 17.26
+ },
+ "phb-reg-010": {
+  "src": "audio/lousa-q/phb-reg-010.mp3",
+  "dur": 20.9
+ },
+ "phb-reg-011": {
+  "src": "audio/lousa-q/phb-reg-011.mp3",
+  "dur": 20.9
+ },
+ "phb-reg-012": {
+  "src": "audio/lousa-q/phb-reg-012.mp3",
+  "dur": 20.78
+ },
+ "phb-reg-013": {
+  "src": "audio/lousa-q/phb-reg-013.mp3",
+  "dur": 18.92
+ },
+ "phb-reg-014": {
+  "src": "audio/lousa-q/phb-reg-014.mp3",
+  "dur": 21.19
+ },
+ "phb-reg-015": {
+  "src": "audio/lousa-q/phb-reg-015.mp3",
+  "dur": 15.85
+ },
+ "phb-reg-016": {
+  "src": "audio/lousa-q/phb-reg-016.mp3",
+  "dur": 17.03
+ },
+ "phb-reg-017": {
+  "src": "audio/lousa-q/phb-reg-017.mp3",
+  "dur": 20.9
+ },
+ "phb-reg-018": {
+  "src": "audio/lousa-q/phb-reg-018.mp3",
+  "dur": 22.18
+ },
+ "phb-reg-019": {
+  "src": "audio/lousa-q/phb-reg-019.mp3",
+  "dur": 18.5
+ },
+ "phb-reg-020": {
+  "src": "audio/lousa-q/phb-reg-020.mp3",
+  "dur": 20.14
+ },
+ "phb-reg-021": {
+  "src": "audio/lousa-q/phb-reg-021.mp3",
+  "dur": 14.89
+ },
+ "phb-reg-022": {
+  "src": "audio/lousa-q/phb-reg-022.mp3",
+  "dur": 18.63
+ },
+ "phb-reg-023": {
+  "src": "audio/lousa-q/phb-reg-023.mp3",
+  "dur": 19.37
+ },
+ "phb-reg-024": {
+  "src": "audio/lousa-q/phb-reg-024.mp3",
+  "dur": 26.98
+ },
+ "phb-reg-025": {
+  "src": "audio/lousa-q/phb-reg-025.mp3",
+  "dur": 24.74
+ },
+ "phb-reg-026": {
+  "src": "audio/lousa-q/phb-reg-026.mp3",
+  "dur": 20.07
+ },
+ "phb-reg-027": {
+  "src": "audio/lousa-q/phb-reg-027.mp3",
+  "dur": 15.75
+ },
+ "phb-reg-028": {
+  "src": "audio/lousa-q/phb-reg-028.mp3",
+  "dur": 24.36
+ },
+ "phb-reg-029": {
+  "src": "audio/lousa-q/phb-reg-029.mp3",
+  "dur": 28.94
+ },
+ "phb-reg-030": {
+  "src": "audio/lousa-q/phb-reg-030.mp3",
+  "dur": 17.7
+ },
+ "phb-reg-031": {
+  "src": "audio/lousa-q/phb-reg-031.mp3",
+  "dur": 16.9
+ },
+ "phb-reg-032": {
+  "src": "audio/lousa-q/phb-reg-032.mp3",
+  "dur": 18.95
+ },
+ "phb-reg-033": {
+  "src": "audio/lousa-q/phb-reg-033.mp3",
+  "dur": 33.99
+ },
+ "phb-reg-034": {
+  "src": "audio/lousa-q/phb-reg-034.mp3",
+  "dur": 16.1
+ },
+ "phb-reg-035": {
+  "src": "audio/lousa-q/phb-reg-035.mp3",
+  "dur": 19.88
+ },
+ "phb-reg-036": {
+  "src": "audio/lousa-q/phb-reg-036.mp3",
+  "dur": 18.34
+ },
+ "phb-reg-037": {
+  "src": "audio/lousa-q/phb-reg-037.mp3",
+  "dur": 19.3
+ },
+ "phb-reg-038": {
+  "src": "audio/lousa-q/phb-reg-038.mp3",
+  "dur": 14.02
+ },
+ "phb-reg-039": {
+  "src": "audio/lousa-q/phb-reg-039.mp3",
+  "dur": 16.81
+ },
+ "phb-reg-040": {
+  "src": "audio/lousa-q/phb-reg-040.mp3",
+  "dur": 20.17
+ },
+ "phb-rlm-001": {
+  "src": "audio/lousa-q/phb-rlm-001.mp3",
+  "dur": 28.39
+ },
+ "phb-rlm-002": {
+  "src": "audio/lousa-q/phb-rlm-002.mp3",
+  "dur": 28.49
+ },
+ "phb-rlm-003": {
+  "src": "audio/lousa-q/phb-rlm-003.mp3",
+  "dur": 25.61
+ },
+ "phb-rlm-004": {
+  "src": "audio/lousa-q/phb-rlm-004.mp3",
+  "dur": 24.71
+ },
+ "phb-rlm-005": {
+  "src": "audio/lousa-q/phb-rlm-005.mp3",
+  "dur": 23.82
+ },
+ "phb-rlm-006": {
+  "src": "audio/lousa-q/phb-rlm-006.mp3",
+  "dur": 18.22
+ },
+ "phb-rlm-007": {
+  "src": "audio/lousa-q/phb-rlm-007.mp3",
+  "dur": 20.62
+ },
+ "phb-rlm-008": {
+  "src": "audio/lousa-q/phb-rlm-008.mp3",
+  "dur": 22.82
+ },
+ "phb-rlm-009": {
+  "src": "audio/lousa-q/phb-rlm-009.mp3",
+  "dur": 19.46
+ },
+ "phb-rlm-010": {
+  "src": "audio/lousa-q/phb-rlm-010.mp3",
+  "dur": 19.85
+ },
+ "phb-rlm-011": {
+  "src": "audio/lousa-q/phb-rlm-011.mp3",
+  "dur": 25.35
+ },
+ "phb-rlm-012": {
+  "src": "audio/lousa-q/phb-rlm-012.mp3",
+  "dur": 19.5
+ },
+ "phb-rlm-013": {
+  "src": "audio/lousa-q/phb-rlm-013.mp3",
+  "dur": 13.77
+ },
+ "phb-rlm-014": {
+  "src": "audio/lousa-q/phb-rlm-014.mp3",
+  "dur": 23.85
+ },
+ "phb-rlm-015": {
+  "src": "audio/lousa-q/phb-rlm-015.mp3",
+  "dur": 23.21
+ },
+ "phb-rlm-016": {
+  "src": "audio/lousa-q/phb-rlm-016.mp3",
+  "dur": 20.94
+ },
+ "phb-rlm-017": {
+  "src": "audio/lousa-q/phb-rlm-017.mp3",
+  "dur": 20.26
+ },
+ "phb-rlm-018": {
+  "src": "audio/lousa-q/phb-rlm-018.mp3",
+  "dur": 19.66
+ },
+ "phb-rlm-019": {
+  "src": "audio/lousa-q/phb-rlm-019.mp3",
+  "dur": 24.33
+ },
+ "phb-rlm-020": {
+  "src": "audio/lousa-q/phb-rlm-020.mp3",
+  "dur": 23.21
+ },
+ "phb-rlm-021": {
+  "src": "audio/lousa-q/phb-rlm-021.mp3",
+  "dur": 20.14
+ },
+ "phb-rlm-022": {
+  "src": "audio/lousa-q/phb-rlm-022.mp3",
+  "dur": 28.9
+ },
+ "phb-rlm-023": {
+  "src": "audio/lousa-q/phb-rlm-023.mp3",
+  "dur": 23.75
+ },
+ "phb-rlm-024": {
+  "src": "audio/lousa-q/phb-rlm-024.mp3",
+  "dur": 20.68
+ },
+ "phb-rlm-025": {
+  "src": "audio/lousa-q/phb-rlm-025.mp3",
+  "dur": 25.77
+ },
+ "phb-rlm-026": {
+  "src": "audio/lousa-q/phb-rlm-026.mp3",
+  "dur": 20.26
+ },
+ "phb-rlm-027": {
+  "src": "audio/lousa-q/phb-rlm-027.mp3",
+  "dur": 22.73
+ },
+ "phb-rlm-028": {
+  "src": "audio/lousa-q/phb-rlm-028.mp3",
+  "dur": 24.1
+ },
+ "phb-rlm-029": {
+  "src": "audio/lousa-q/phb-rlm-029.mp3",
+  "dur": 20.65
+ },
+ "phb-rlm-030": {
+  "src": "audio/lousa-q/phb-rlm-030.mp3",
+  "dur": 19.85
+ },
+ "phb-rlm-031": {
+  "src": "audio/lousa-q/phb-rlm-031.mp3",
+  "dur": 28.68
+ },
+ "phb-rlm-032": {
+  "src": "audio/lousa-q/phb-rlm-032.mp3",
+  "dur": 22.18
+ },
+ "phb-rlm-033": {
+  "src": "audio/lousa-q/phb-rlm-033.mp3",
+  "dur": 24.46
+ },
+ "phb-rlm-034": {
+  "src": "audio/lousa-q/phb-rlm-034.mp3",
+  "dur": 17.19
+ },
+ "phb-rlm-035": {
+  "src": "audio/lousa-q/phb-rlm-035.mp3",
+  "dur": 17.22
+ },
+ "phb-rlm-036": {
+  "src": "audio/lousa-q/phb-rlm-036.mp3",
+  "dur": 18.73
+ },
+ "phb-rlm-037": {
+  "src": "audio/lousa-q/phb-rlm-037.mp3",
+  "dur": 19.18
+ },
+ "phb-rlm-038": {
+  "src": "audio/lousa-q/phb-rlm-038.mp3",
+  "dur": 14.34
+ },
+ "phb-rlm-039": {
+  "src": "audio/lousa-q/phb-rlm-039.mp3",
+  "dur": 22.38
+ },
+ "phb-rlm-040": {
+  "src": "audio/lousa-q/phb-rlm-040.mp3",
+  "dur": 20.78
+ },
+ "phb-tic-001": {
+  "src": "audio/lousa-q/phb-tic-001.mp3",
+  "dur": 21.19
+ },
+ "phb-tic-002": {
+  "src": "audio/lousa-q/phb-tic-002.mp3",
+  "dur": 23.4
+ },
+ "phb-tic-003": {
+  "src": "audio/lousa-q/phb-tic-003.mp3",
+  "dur": 26.41
+ },
+ "phb-tic-004": {
+  "src": "audio/lousa-q/phb-tic-004.mp3",
+  "dur": 22.47
+ },
+ "phb-tic-005": {
+  "src": "audio/lousa-q/phb-tic-005.mp3",
+  "dur": 26.82
+ },
+ "phb-tic-006": {
+  "src": "audio/lousa-q/phb-tic-006.mp3",
+  "dur": 22.15
+ },
+ "phb-tic-007": {
+  "src": "audio/lousa-q/phb-tic-007.mp3",
+  "dur": 30.89
+ },
+ "phb-tic-008": {
+  "src": "audio/lousa-q/phb-tic-008.mp3",
+  "dur": 18.25
+ },
+ "phb-tic-009": {
+  "src": "audio/lousa-q/phb-tic-009.mp3",
+  "dur": 24.49
+ },
+ "phb-tic-010": {
+  "src": "audio/lousa-q/phb-tic-010.mp3",
+  "dur": 25.1
+ },
+ "phb-tic-011": {
+  "src": "audio/lousa-q/phb-tic-011.mp3",
+  "dur": 20.1
+ },
+ "phb-tic-012": {
+  "src": "audio/lousa-q/phb-tic-012.mp3",
+  "dur": 24.74
+ },
+ "phb-tic-013": {
+  "src": "audio/lousa-q/phb-tic-013.mp3",
+  "dur": 30.92
+ },
+ "phb-tic-014": {
+  "src": "audio/lousa-q/phb-tic-014.mp3",
+  "dur": 20.68
+ },
+ "phb-tic-015": {
+  "src": "audio/lousa-q/phb-tic-015.mp3",
+  "dur": 16.46
+ },
+ "phb-tic-016": {
+  "src": "audio/lousa-q/phb-tic-016.mp3",
+  "dur": 19.24
+ },
+ "phb-tic-017": {
+  "src": "audio/lousa-q/phb-tic-017.mp3",
+  "dur": 28.62
+ },
+ "phb-tic-018": {
+  "src": "audio/lousa-q/phb-tic-018.mp3",
+  "dur": 23.27
+ },
+ "phb-tic-019": {
+  "src": "audio/lousa-q/phb-tic-019.mp3",
+  "dur": 20.42
+ },
+ "phb-tic-020": {
+  "src": "audio/lousa-q/phb-tic-020.mp3",
+  "dur": 17.16
+ },
+ "phb-tic-021": {
+  "src": "audio/lousa-q/phb-tic-021.mp3",
+  "dur": 16.14
+ },
+ "phb-tic-022": {
+  "src": "audio/lousa-q/phb-tic-022.mp3",
+  "dur": 27.5
+ },
+ "phb-tic-023": {
+  "src": "audio/lousa-q/phb-tic-023.mp3",
+  "dur": 21.16
+ },
+ "phb-tic-024": {
+  "src": "audio/lousa-q/phb-tic-024.mp3",
+  "dur": 29.06
+ },
+ "phb-tic-025": {
+  "src": "audio/lousa-q/phb-tic-025.mp3",
+  "dur": 16.52
+ },
+ "phb-tic-026": {
+  "src": "audio/lousa-q/phb-tic-026.mp3",
+  "dur": 20.62
+ },
+ "phb-tic-027": {
+  "src": "audio/lousa-q/phb-tic-027.mp3",
+  "dur": 34.6
+ },
+ "phb-tic-028": {
+  "src": "audio/lousa-q/phb-tic-028.mp3",
+  "dur": 30.98
+ },
+ "phb-tic-029": {
+  "src": "audio/lousa-q/phb-tic-029.mp3",
+  "dur": 20.14
+ },
+ "phb-tic-030": {
+  "src": "audio/lousa-q/phb-tic-030.mp3",
+  "dur": 25.45
+ },
+ "phb-tic-031": {
+  "src": "audio/lousa-q/phb-tic-031.mp3",
+  "dur": 17.29
+ },
+ "phb-tic-032": {
+  "src": "audio/lousa-q/phb-tic-032.mp3",
+  "dur": 24.97
+ },
+ "phb-tic-033": {
+  "src": "audio/lousa-q/phb-tic-033.mp3",
+  "dur": 17.51
+ },
+ "phb-tic-034": {
+  "src": "audio/lousa-q/phb-tic-034.mp3",
+  "dur": 30.7
+ },
+ "phb-tic-035": {
+  "src": "audio/lousa-q/phb-tic-035.mp3",
+  "dur": 25.29
+ },
+ "phb-tic-036": {
+  "src": "audio/lousa-q/phb-tic-036.mp3",
+  "dur": 20.14
+ },
+ "phb-tic-037": {
+  "src": "audio/lousa-q/phb-tic-037.mp3",
+  "dur": 18.28
+ },
+ "phb-tic-038": {
+  "src": "audio/lousa-q/phb-tic-038.mp3",
+  "dur": 16.68
+ },
+ "phb-tic-039": {
+  "src": "audio/lousa-q/phb-tic-039.mp3",
+  "dur": 19.85
+ },
+ "phb-tic-040": {
+  "src": "audio/lousa-q/phb-tic-040.mp3",
+  "dur": 16.94
+ }
+}
