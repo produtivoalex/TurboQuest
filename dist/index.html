@@ -329,7 +329,7 @@
     .chalk-tool{padding:4px 8px;border-radius:8px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.16);color:#e2e8f0;font-family:"Plus Jakarta Sans",sans-serif;font-size:12px;font-weight:700;cursor:pointer}
     .chalk-tool.is-on{background:rgba(59,130,246,0.32);border-color:#60a5fa;color:#fff}
     .chalk-step-tag{font-size:13px;color:#9ca3af;margin-right:4px}
-    /* Revisão & Caderno Vivo Escuro */
+    /* Revisão & Explicação na Lousa */
     .rev-thermo-card{background:linear-gradient(155deg,rgba(15,23,42,0.94),rgba(11,16,30,0.96));border:1px solid rgba(59,130,246,0.28);border-radius:18px;padding:14px;margin-bottom:12px;display:grid;gap:10px}
     .rev-thermo-head{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;font-weight:800;color:#cbd5e1}
     .rev-thermo-bar{position:relative;height:10px;border-radius:999px;background:linear-gradient(90deg,#ef4444 0%,#f59e0b 50%,#22c55e 100%);margin:4px 0}
@@ -361,7 +361,14 @@
     .cv-sheet{background:#181b23;border-radius:16px;padding:14px 13px;display:grid;gap:11px;border:1px solid rgba(255,255,255,0.08)}
     .cv-h{font-size:21px;font-weight:700;color:#f8fafc;padding-bottom:4px;border-bottom:2.5px solid #f59e0b;width:fit-content}
     .cv-part{display:grid;gap:9px;animation:chalkWrite .34s ease forwards;position:relative}
-    .cv-part.is-new::after{content:"✏️";position:absolute;right:4px;bottom:-4px;font-size:20px;animation:pencilWrite .8s ease-in-out;pointer-events:none}
+    .cv-sheet{position:relative}
+    .cv-w{opacity:0}
+    .cv-w.is-on{opacity:1;transition:opacity .1s linear}
+    .cv-pencil{position:absolute;width:34px;height:34px;pointer-events:none;z-index:3;transition:left .09s linear,top .09s linear;opacity:0;filter:drop-shadow(0 3px 4px rgba(0,0,0,.5))}
+    .cv-pencil.is-on{opacity:1;animation:pencilBob .28s ease-in-out infinite alternate}
+    @keyframes pencilBob{from{transform:rotate(-6deg) translateY(0)}to{transform:rotate(-13deg) translateY(-2px)}}
+    .cv-tap-btn.is-writing{opacity:.78}
+    @media (prefers-reduced-motion: reduce){.cv-w{opacity:1}.cv-pencil{display:none}}
     @keyframes pencilWrite{0%{transform:translate(-18px,-6px) rotate(-14deg);opacity:0}40%{opacity:1}100%{transform:translate(0,0) rotate(0deg);opacity:0}}
     .cv-svg{width:100%;height:auto;display:block}
     .cv-svg .c-draw{stroke-dasharray:420;stroke-dashoffset:420;animation:chalkDraw .75s ease forwards}
@@ -904,8 +911,8 @@
 </div>
 <div class="fx-overlay" id="fxOverlay" aria-hidden="true"></div>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
-<script src="/sfx.js" defer></script>
-<script src="/engine.js" defer></script>
-<script src="/app.js" defer></script>
+<script src="/sfx.js?v=20261220e2" defer></script>
+<script src="/engine.js?v=20261220e2" defer></script>
+<script src="/app.js?v=20261220e2" defer></script>
 </body>
 </html>

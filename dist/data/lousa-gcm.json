@@ -1,0 +1,2206 @@
+[
+ {
+  "explanations": [
+   {
+    "parts": [
+     {
+      "boxLines": [
+       "O patrulhamento preventivo reduziu os furtos no centro comercial.",
+       "Portanto, a prefeitura ampliará o horário da ronda integrada."
+      ],
+      "boxTitle": "TRECHO DA QUESTÃO",
+      "scene": "report_box",
+      "sceneText": "Trecho para interpretar"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>IDEIA CENTRAL:</b> A ideia central apresenta o assunto principal do texto sem acrescentar nenhuma informação nova.",
+       "<span class='cv-schema-badge'>2</span> <b>INFERÊNCIA AUTORIZADA:</b> A inferência autorizada conclui apenas aquilo que as pistas do texto permitem concluir com segurança.",
+       "<span class='cv-schema-badge'>3</span> <b>EXTRAPOLAÇÃO:</b> A extrapolação afirma algo plausível na vida real, mas ausente das linhas do texto apresentado."
+      ],
+      "text": "A <mark class='cv-hl is-blue'>ideia central</mark> resume somente o que o texto afirma. A <mark class='cv-hl is-green'>inferência autorizada</mark> nasce de uma pista escrita no próprio texto, enquanto a <mark class='cv-hl'>extrapolação</mark> importa um fato de fora e quebra a fidelidade à leitura."
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "A banca adora a alternativa <mark class='cv-hl'>verdadeira no mundo real</mark>, mas sem apoio no texto. Se você não consegue apontar a linha que sustenta a alternativa, ela está <mark class='cv-hl'>errada</mark> para a questão."
+     }
+    ],
+    "title": "O que o texto realmente diz"
+   },
+   {
+    "parts": [
+     {
+      "scene": "texto_lupa",
+      "sceneText": "Escudo da convivência",
+      "speaker": "Caio",
+      "speech": "Li que a Guarda é o escudo da convivência comunitária. A Guarda virou um escudo de verdade?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>METÁFORA:</b> A metáfora compara de forma implícita e dispensa palavras como 'como' e 'tal qual'.",
+       "<span class='cv-schema-badge'>2</span> <b>COMPARAÇÃO:</b> A comparação explicita a semelhança com uma palavra comparativa, como em 'forte como um escudo'.",
+       "<span class='cv-schema-badge'>3</span> <b>OUTRAS FIGURAS:</b> O exagero intencional forma a hipérbole, a imitação de som forma a onomatopeia e a suavização de uma expressão dura forma o eufemismo."
+      ],
+      "text": "Não virou escudo de verdade, porque a expressão trabalha no <mark class='cv-hl is-blue'>sentido figurado</mark>. A <mark class='cv-hl is-green'>metáfora</mark> transfere a ideia de proteção do escudo para a Guarda por meio de uma comparação implícita, sem a palavra comparativa."
+     },
+     {
+      "calloutTag": "MACETE",
+      "calloutText": "Viu a palavra <mark class='cv-hl is-blue'>como</mark> ligando dois seres diferentes? A figura é comparação. Não viu palavra comparativa e o sentido é figurado? A figura é <mark class='cv-hl is-green'>metáfora</mark>."
+     }
+    ],
+    "title": "A Guarda virou um escudo"
+   },
+   {
+    "parts": [
+     {
+      "scene": "caio_bubble",
+      "sceneText": "Este, aquele e portanto",
+      "speaker": "Caio",
+      "speech": "Quando o texto cita o Código de Trânsito e o Estatuto das Guardas, como eu sei quem é este e quem é aquele?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>ESTE:</b> O pronome este retoma o termo citado por último, que é o mais próximo na frase.",
+       "<span class='cv-schema-badge'>2</span> <b>AQUELE:</b> O pronome aquele retoma o termo citado primeiro, que é o mais distante na frase.",
+       "<span class='cv-schema-badge'>3</span> <b>PORTANTO:</b> O conectivo portanto apresenta uma conclusão, enquanto porque apresenta explicação e mas apresenta oposição."
+      ],
+      "text": "A <mark class='cv-hl is-blue'>coesão</mark> costura as frases e evita repetições confusas. Os pronomes demonstrativos retomam os termos já citados, e os conectivos mostram a relação lógica entre os fatos apresentados."
+     },
+     {
+      "calloutTag": "NA PROVA",
+      "calloutText": "Na prova, sublinhe os dois termos citados na ordem em que aparecem. O <mark class='cv-hl is-green'>primeiro</mark> vira aquele, o <mark class='cv-hl is-green'>último</mark> vira este, e a conclusão vem depois de portanto, logo ou por conseguinte."
+     }
+    ],
+    "title": "A costura do texto"
+   }
+  ],
+  "id": "phb-pt-interpretacao",
+  "matchKeywords": [
+   "interpretação",
+   "coesão",
+   "metáfora",
+   "inferência",
+   "conectivos",
+   "ideia central"
+  ],
+  "schema": {
+   "items": [
+    {
+     "body": "A ideia central resume o assunto principal afirmado pelo texto. Ela nunca acrescenta fatos que o autor não escreveu.",
+     "head": "IDEIA CENTRAL",
+     "num": 1
+    },
+    {
+     "body": "A inferência autorizada conclui somente aquilo que as pistas do texto sustentam. Sem pista escrita, a conclusão vira extrapolação e deve ser descartada.",
+     "head": "INFERÊNCIA AUTORIZADA",
+     "num": 2
+    },
+    {
+     "body": "A metáfora compara de forma implícita, sem palavra comparativa. A comparação usa palavras como 'como' e 'tal qual' para explicitar a semelhança.",
+     "head": "METÁFORA E COMPARAÇÃO",
+     "num": 3
+    },
+    {
+     "body": "O pronome este retoma o último termo citado na frase. O pronome aquele retoma o primeiro termo citado na frase.",
+     "head": "ESTE E AQUELE",
+     "num": 4
+    },
+    {
+     "body": "Portanto, logo e por conseguinte indicam conclusão. Porque e pois indicam explicação, enquanto mas, porém e contudo indicam oposição.",
+     "head": "CONECTIVOS LÓGICOS",
+     "num": 5
+    }
+   ],
+   "subtitle": "A resposta certa mora dentro do texto e das pistas que ele oferece.",
+   "title": "Ler sem inventar"
+  },
+  "subject": "Língua Portuguesa",
+  "topicId": "phb-pt-interpretacao",
+  "topicTitle": "Compreensão textual, figuras de linguagem e coesão"
+ },
+ {
+  "explanations": [
+   {
+    "parts": [
+     {
+      "scene": "crase_conta",
+      "sceneText": "Chegou à sede",
+      "speaker": "Caio",
+      "speech": "O guarda chegou a sede ou chegou à sede? Eu sempre travo nesse acentinho."
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>OBRIGATÓRIA:</b> A crase é obrigatória quando a preposição a se encontra com o artigo a antes de palavra feminina determinada.",
+       "<span class='cv-schema-badge'>2</span> <b>TESTE DO AO:</b> A troca da palavra feminina por uma masculina confirma a crase quando o resultado vira ao.",
+       "<span class='cv-schema-badge'>3</span> <b>EXEMPLO:</b> A frase 'prestou apoio à comunidade' usa crase porque apoio pede a preposição a e comunidade aceita o artigo a."
+      ],
+      "text": "A <mark class='cv-hl is-blue'>crase</mark> é a fusão da preposição a com o artigo a, e o acento grave apenas avisa que a fusão aconteceu. Quem chega, chega a algum lugar, e a palavra sede aceita o artigo a, formando <mark class='cv-hl is-green'>à sede</mark>."
+     },
+     {
+      "calloutTag": "MACETE",
+      "calloutText": "Troque a palavra feminina por uma masculina e observe o resultado. Se a troca produzir <mark class='cv-hl is-green'>ao</mark>, a frase original pede <mark class='cv-hl is-green'>à</mark> com acento grave."
+     }
+    ],
+    "title": "A conta que gera o à"
+   },
+   {
+    "parts": [
+     {
+      "scene": "crase_placas",
+      "sceneText": "Placas da avenida",
+      "speaker": "Caio",
+      "speech": "Na placa está escrito 'a prazo' sem acento e 'cara a cara' também sem acento. A crase fugiu dessas placas?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>MASCULINO E VERBO:</b> A crase é proibida antes de palavra masculina, como em 'a prazo', e antes de verbo, como em 'a partir'.",
+       "<span class='cv-schema-badge'>2</span> <b>PALAVRAS REPETIDAS:</b> A crase é proibida entre palavras repetidas, como em 'cara a cara' e 'dia a dia'.",
+       "<span class='cv-schema-badge'>3</span> <b>FACULTATIVA:</b> A crase é facultativa antes de pronome possessivo feminino singular, como em 'a sua casa' e 'à sua casa'."
+      ],
+      "text": "A crase não fugiu, porque ela simplesmente não pode acontecer nesses casos. A fusão exige a preposição a e o artigo a ao mesmo tempo, e a falta de um dos dois elementos torna o acento <mark class='cv-hl'>proibido</mark>."
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "A banca coloca crase antes de substantivo masculino, de verbo no infinitivo e de palavra repetida para derrubar o candidato. Nesses três terrenos, o a fica <mark class='cv-hl is-green'>sem acento</mark>."
+     }
+    ],
+    "title": "Quando o acento é proibido"
+   },
+   {
+    "parts": [
+     {
+      "scene": "caio_bubble",
+      "sceneText": "Ideia sem acento",
+      "speaker": "Caio",
+      "speech": "Por que Parnaíba e herói têm acento, mas ideia perdeu o acento depois do Acordo Ortográfico?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>PROPAROXÍTONA:</b> Toda palavra proparoxítona recebe acento, como acontece em público, trânsito e código.",
+       "<span class='cv-schema-badge'>2</span> <b>HIATO:</b> O i e o u tônicos que formam sílaba sozinhos recebem acento, como acontece em Parnaíba e saída.",
+       "<span class='cv-schema-badge'>3</span> <b>DITONGO ABERTO:</b> O ditongo aberto perde o acento nas paroxítonas, como em ideia e assembleia, mas mantém o acento nas oxítonas, como em herói.",
+       "<span class='cv-schema-badge'>4</span> <b>VOGAIS DOBRADAS:</b> As vogais dobradas perderam o acento circunflexo, e a grafia correta atual é voo, sem acento."
+      ],
+      "text": "Cada palavra segue a regra da sua sílaba tônica. A palavra <mark class='cv-hl is-blue'>Parnaíba</mark> acentua o i tônico do hiato, a palavra <mark class='cv-hl is-blue'>herói</mark> é oxítona com ditongo aberto, e a palavra <mark class='cv-hl is-green'>ideia</mark> é paroxítona com ditongo aberto e perdeu o acento."
+     },
+     {
+      "calloutTag": "NA PROVA",
+      "calloutText": "Separe as sílabas e localize a sílaba tônica antes de julgar qualquer acento. A posição da tônica decide a regra, e a palavra <mark class='cv-hl is-green'>trânsito</mark> recebe acento porque toda proparoxítona é acentuada."
+     }
+    ],
+    "title": "Parnaíba, ideia e herói"
+   }
+  ],
+  "id": "phb-pt-ortografia-classes",
+  "legacyIds": [
+   "crase-geral"
+  ],
+  "matchKeywords": [
+   "crase",
+   "acentuação",
+   "ortografia",
+   "proparoxítona",
+   "hiato",
+   "classes de palavras"
+  ],
+  "schema": {
+   "items": [
+    {
+     "body": "A crase funde a preposição a com o artigo a antes de palavra feminina determinada. A troca por palavra masculina confirma a crase quando produz ao.",
+     "head": "A CONTA DA CRASE",
+     "num": 1
+    },
+    {
+     "body": "A crase é facultativa antes de possessivo feminino singular, como em 'a sua casa' e 'à sua casa'. A crase é proibida antes de palavra masculina, de verbo e entre palavras repetidas.",
+     "head": "FACULTATIVA E PROIBIDA",
+     "num": 2
+    },
+    {
+     "body": "Toda proparoxítona é acentuada, como público, trânsito e código. O i e o u tônicos em hiato também são acentuados, como em Parnaíba e saída.",
+     "head": "PROPAROXÍTONA E HIATO",
+     "num": 3
+    },
+    {
+     "body": "O ditongo aberto perdeu o acento nas paroxítonas, como em ideia e assembleia. O ditongo aberto manteve o acento nas oxítonas, como em herói, e a palavra voo perdeu o circunflexo.",
+     "head": "DITONGO E VOO",
+     "num": 4
+    },
+    {
+     "body": "O a funciona como artigo quando acompanha um nome feminino, como em 'a placa'. O a funciona como preposição quando liga palavras, e funciona como pronome quando substitui um nome já citado.",
+     "head": "OS PAPÉIS DO A",
+     "num": 5
+    }
+   ],
+   "subtitle": "A fusão dos dois a decide a crase, e a sílaba tônica decide o acento.",
+   "title": "Crase e acento sem tropeço"
+  },
+  "subject": "Língua Portuguesa",
+  "topicId": "phb-pt-ortografia-classes",
+  "topicTitle": "Ortografia, acentuação, classes de palavras e crase"
+ },
+ {
+  "explanations": [
+   {
+    "parts": [
+     {
+      "boxLines": [
+       "Houveram dúvidas sobre o itinerário da ronda.",
+       "Fazem duas semanas que as inscrições abriram.",
+       "O conserto dos portões terminaram ontem."
+      ],
+      "boxTitle": "AVISO DO SETOR",
+      "scene": "report_box",
+      "sceneText": "Aviso com erros"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>HAVER:</b> O verbo haver fica no singular no sentido de existir, como em 'Houve dúvidas sobre o itinerário'.",
+       "<span class='cv-schema-badge'>2</span> <b>FAZER:</b> O verbo fazer fica no singular no sentido de tempo decorrido, como em 'Faz duas semanas que as inscrições abriram'.",
+       "<span class='cv-schema-badge'>3</span> <b>NÚCLEO:</b> O núcleo conserto comanda o verbo na frase 'O conserto dos portões terminou', porque o termo dos portões é apenas um complemento do núcleo."
+      ],
+      "text": "O verbo concorda com o <mark class='cv-hl is-blue'>núcleo do sujeito</mark> e ignora o termo preposicionado que acompanha esse núcleo. Os verbos <mark class='cv-hl'>haver</mark> e <mark class='cv-hl'>fazer</mark> ficam no singular quando indicam existência e tempo decorrido, porque eles não têm sujeito nesses usos."
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "A banca pluraliza o haver no sentido de existir para testar a sua atenção. Existência e tempo decorrido pedem <mark class='cv-hl is-green'>singular</mark>, mesmo quando o complemento aparece no plural."
+     }
+    ],
+    "title": "Haver não tem sujeito"
+   },
+   {
+    "parts": [
+     {
+      "scene": "concordancia_ponte",
+      "sceneText": "Vendem-se motos",
+      "speaker": "Caio",
+      "speech": "No pátio está escrito 'Vende-se motos'. A frase está certa ou o verbo deveria estar no plural?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>SE APASSIVADOR:</b> O se apassivador aparece com verbo transitivo direto, e o verbo concorda com o sujeito paciente, como em 'Vendem-se motos'.",
+       "<span class='cv-schema-badge'>2</span> <b>SE DE INDETERMINAÇÃO:</b> O se de indeterminação aparece com verbo intransitivo ou transitivo indireto, e o verbo fica no singular, como em 'Precisa-se de guardas'.",
+       "<span class='cv-schema-badge'>3</span> <b>PARTITIVA:</b> A expressão 'a maioria dos candidatos' aceita o verbo no singular e no plural, porque a concordância pode mirar o núcleo maioria ou o termo candidatos."
+      ],
+      "text": "A frase correta é <mark class='cv-hl is-green'>Vendem-se motos</mark>, porque a palavra motos funciona como sujeito paciente da voz passiva sintética. A partícula <mark class='cv-hl is-blue'>se</mark> apassivadora acompanha o verbo, e o verbo concorda com o sujeito paciente."
+     },
+     {
+      "calloutTag": "MACETE",
+      "calloutText": "Transforme a frase para a voz passiva analítica e observe o resultado. Se a transformação produzir <mark class='cv-hl is-green'>motos são vendidas</mark>, o verbo da frase original também vai para o plural."
+     }
+    ],
+    "title": "Vendem-se motos na ponte"
+   },
+   {
+    "parts": [
+     {
+      "scene": "caio_bubble",
+      "sceneText": "Anexas e alerta",
+      "speaker": "Caio",
+      "speech": "As certidões seguem anexas ou segue anexas? E os agentes ficaram alerta ou alertas?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>ANEXO:</b> A frase correta é 'Seguem anexas as certidões', porque o verbo seguir e a palavra anexas acompanham o substantivo certidões no plural.",
+       "<span class='cv-schema-badge'>2</span> <b>BASTANTE:</b> A palavra bastante varia antes de substantivo, como em 'Bastantes candidatos', e permanece invariável como advérbio, como em 'trabalhou bastante'.",
+       "<span class='cv-schema-badge'>3</span> <b>É NECESSÁRIO:</b> A expressão 'É necessário atenção' fica no masculino porque nenhum artigo determina a palavra atenção nessa frase."
+      ],
+      "text": "A concordância nominal acompanha o substantivo quando a palavra funciona como adjetivo. A palavra <mark class='cv-hl is-blue'>alerta</mark> permanece invariável quando funciona como advérbio com o sentido de atentamente, e a expressão <mark class='cv-hl is-green'>é necessário</mark> fica no masculino quando nenhum artigo determina o substantivo seguinte."
+     },
+     {
+      "calloutTag": "NA PROVA",
+      "calloutText": "Pergunte qual palavra a forma destacada está qualificando ou modificando. A função de <mark class='cv-hl is-blue'>advérbio</mark> mantém alerta e bastante invariáveis, enquanto a função de adjetivo faz a palavra acompanhar o substantivo."
+     }
+    ],
+    "title": "Anexas, bastantes e alerta"
+   }
+  ],
+  "id": "phb-pt-sintaxe",
+  "legacyIds": [
+   "concordancia-coesao"
+  ],
+  "matchKeywords": [
+   "concordância",
+   "sujeito",
+   "haver",
+   "partícula se",
+   "anexo",
+   "vírgula"
+  ],
+  "schema": {
+   "items": [
+    {
+     "body": "O verbo concorda com o núcleo do sujeito e ignora o termo preposicionado que acompanha esse núcleo. A frase 'O conserto dos portões terminou' usa o singular porque o núcleo conserto está no singular.",
+     "head": "NÚCLEO DO SUJEITO",
+     "num": 1
+    },
+    {
+     "body": "O verbo haver fica no singular no sentido de existir, como em 'Houve dúvidas'. O verbo fazer fica no singular no sentido de tempo decorrido, como em 'Faz duas semanas'.",
+     "head": "HAVER E FAZER",
+     "num": 2
+    },
+    {
+     "body": "O se apassivador faz o verbo concordar com o sujeito paciente, como em 'Vendem-se motos'. O se de indeterminação mantém o verbo no singular, como em 'Precisa-se de guardas'.",
+     "head": "PARTÍCULA SE",
+     "num": 3
+    },
+    {
+     "body": "A expressão 'a maioria dos candidatos' aceita o verbo no singular e no plural. A expressão 'mais de um' mantém o verbo no singular, salvo quando a frase indica reciprocidade.",
+     "head": "PARTITIVA E MAIS DE UM",
+     "num": 4
+    },
+    {
+     "body": "A palavra alerta permanece invariável como advérbio, e a expressão 'é necessário' fica no masculino sem artigo antes do substantivo. A vírgula nunca separa o sujeito do verbo na mesma oração.",
+     "head": "NOMINAL E VÍRGULA",
+     "num": 5
+    }
+   ],
+   "subtitle": "O núcleo do sujeito comanda o verbo, e a função da palavra comanda a forma nominal.",
+   "title": "Concordância no alvo"
+  },
+  "subject": "Língua Portuguesa",
+  "topicId": "phb-pt-sintaxe",
+  "topicTitle": "Concordância, regência e pontuação"
+ },
+ {
+  "explanations": [
+   {
+    "parts": [
+     {
+      "scene": "pontuacao_sinal",
+      "sceneText": "Vírgula no sinal",
+      "speaker": "Caio",
+      "speech": "A frase 'Os agentes de trânsito, aplicaram as notificações' parece certa para mim. Onde está o problema?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>PROIBIDA:</b> A vírgula é proibida entre o sujeito e o verbo, entre o verbo e o complemento e logo depois da conjunção integrante que.",
+       "<span class='cv-schema-badge'>2</span> <b>ADJUNTO DESLOCADO:</b> A vírgula separa o adjunto adverbial deslocado para o início da frase, como em 'Em Parnaíba, a Guarda atua no trânsito'.",
+       "<span class='cv-schema-badge'>3</span> <b>INTERCALAÇÃO:</b> A expressão intercalada no meio da frase exige um par de vírgulas, com uma vírgula abrindo a intercalação e outra vírgula fechando a intercalação."
+      ],
+      "text": "O problema está na vírgula solitária entre o <mark class='cv-hl is-blue'>sujeito</mark> e o <mark class='cv-hl is-blue'>verbo</mark>, porque a norma culta proíbe essa separação. A vírgula correta isola elementos deslocados ou intercalados, e a frase <mark class='cv-hl is-green'>Em Parnaíba, a Guarda atua na proteção dos bens públicos</mark> mostra o adjunto adverbial deslocado com pontuação correta."
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "A banca alonga o sujeito para você aceitar a vírgula única antes do verbo. Sujeito longo continua sendo sujeito, e a ligação entre <mark class='cv-hl'>sujeito e verbo</mark> nunca recebe vírgula solitária."
+     }
+    ],
+    "title": "A vírgula que quebra a frase"
+   },
+   {
+    "parts": [
+     {
+      "scene": "caio_bubble",
+      "sceneText": "Obedecer ao regulamento",
+      "speaker": "Caio",
+      "speech": "O candidato deve obedecer o regulamento ou obedecer ao regulamento? A preposição muda o acerto da frase?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>OBDECER E ASSISTIR:</b> O verbo obedecer pede a preposição a, e o verbo assistir pede a preposição a no sentido de presenciar, como em 'assistiu ao jogo'.",
+       "<span class='cv-schema-badge'>2</span> <b>VISAR E PREFERIR:</b> O verbo visar pede a preposição a no sentido de pretender, e o verbo preferir liga os dois termos com a preposição a, como em 'prefiro café a chá'.",
+       "<span class='cv-schema-badge'>3</span> <b>SIMPATIZAR E SUJEITO:</b> O verbo simpatizar dispensa o pronome se e pede a preposição com, enquanto o adjetivo sujeito pede a preposição a, como em 'normas a que está sujeito'."
+      ],
+      "text": "A preposição decide o acerto, porque a <mark class='cv-hl is-blue'>regência</mark> é a relação de dependência entre o verbo e o seu complemento. O verbo obedecer pede a preposição a, e a frase correta é <mark class='cv-hl is-green'>obedecer ao regulamento</mark>."
+     },
+     {
+      "calloutTag": "MACETE",
+      "calloutText": "Decore os pares que a banca repete e teste cada alternativa com eles. <mark class='cv-hl is-green'>Obedecer a</mark>, <mark class='cv-hl is-green'>assistir a</mark> no sentido de presenciar e <mark class='cv-hl is-green'>preferir um termo a outro</mark> resolvem a maioria das questões de regência."
+     }
+    ],
+    "title": "Cada verbo pede a sua preposição"
+   },
+   {
+    "parts": [
+     {
+      "scene": "texto_lupa",
+      "sceneText": "Retificar o relatório",
+      "speaker": "Caio",
+      "speech": "O comandante vai retificar o relatório para corrigir a data. Retificar e ratificar significam a mesma coisa?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>RETIFICAR E RATIFICAR:</b> O verbo retificar significa corrigir ou emendar, e o verbo ratificar significa confirmar ou validar.",
+       "<span class='cv-schema-badge'>2</span> <b>MANDADO E MANDATO:</b> A palavra mandado indica a ordem escrita da autoridade judicial, e a palavra mandato indica o período de exercício de um cargo.",
+       "<span class='cv-schema-badge'>3</span> <b>FLAGRANTE E OUTROS PARES:</b> A palavra flagrante indica o ato evidente no momento da prática, enquanto infringir significa desrespeitar e cessação significa interrupção."
+      ],
+      "text": "As duas palavras são <mark class='cv-hl is-blue'>parônimas</mark>, porque elas têm grafia parecida e sentidos diferentes. O verbo <mark class='cv-hl is-green'>retificar</mark> significa corrigir, enquanto o verbo <mark class='cv-hl'>ratificar</mark> significa confirmar."
+     },
+     {
+      "calloutTag": "NA PROVA",
+      "calloutText": "Leia o contexto e pergunte qual sentido a frase exige naquele ponto. Corrigir a data pede <mark class='cv-hl is-green'>retificar</mark>, a ordem do juiz pede <mark class='cv-hl is-green'>mandado</mark> e o período do cargo pede <mark class='cv-hl is-green'>mandato</mark>."
+     }
+    ],
+    "title": "Retificar não é ratificar"
+   }
+  ],
+  "id": "phb-pt-pontuacao-regencia",
+  "matchKeywords": [
+   "regência",
+   "vírgula",
+   "parônimos",
+   "obedecer",
+   "preferir",
+   "significação"
+  ],
+  "schema": {
+   "items": [
+    {
+     "body": "A vírgula nunca separa o sujeito do verbo, mesmo quando o sujeito é longo. A vírgula também nunca separa o verbo do seu complemento na mesma oração.",
+     "head": "VÍRGULA PROIBIDA",
+     "num": 1
+    },
+    {
+     "body": "A vírgula separa o adjunto adverbial deslocado para o início da frase. A expressão intercalada exige um par de vírgulas, e a enumeração usa vírgulas entre os itens listados.",
+     "head": "VÍRGULA CERTA",
+     "num": 2
+    },
+    {
+     "body": "O verbo obedecer pede a preposição a, e o verbo assistir pede a preposição a no sentido de presenciar. O verbo visar pede a preposição a no sentido de pretender, e o verbo preferir liga os termos comparados com a preposição a.",
+     "head": "REGÊNCIA VERBAL",
+     "num": 3
+    },
+    {
+     "body": "O adjetivo sujeito pede a preposição a, como em 'normas a que está sujeito'. O adjetivo compatível pede a preposição com, e o adjetivo ansioso pede a preposição por ou para.",
+     "head": "REGÊNCIA NOMINAL",
+     "num": 4
+    },
+    {
+     "body": "O verbo retificar significa corrigir, e o verbo ratificar significa confirmar. A palavra mandado indica ordem judicial, a palavra mandato indica período de cargo, e a palavra flagrante indica ato evidente no momento da prática.",
+     "head": "PARÔNIMOS",
+     "num": 5
+    }
+   ],
+   "subtitle": "A vírgula respeita as ligações da frase, e o contexto escolhe a palavra certa.",
+   "title": "Vírgula, regência e sentido"
+  },
+  "subject": "Língua Portuguesa",
+  "topicId": "phb-pt-pontuacao-regencia",
+  "topicTitle": "Significação das palavras, regência e pontuação"
+ },
+ {
+  "id": "phb-rlm-logica",
+  "topicId": "phb-rlm-logica",
+  "topicTitle": "Proposições, tabelas-verdade e equivalências",
+  "subject": "Raciocínio Lógico e Matemático",
+  "matchKeywords": [
+   "proposição",
+   "tabela-verdade",
+   "condicional",
+   "equivalência",
+   "negação",
+   "conectivos"
+  ],
+  "explanations": [
+   {
+    "title": "Se chover, eu fico em casa",
+    "parts": [
+     {
+      "scene": "logica_setas",
+      "sceneText": "Se chover, eu fico",
+      "speaker": "Caio",
+      "speech": "Eu disse: se chover, eu fico em casa. Choveu e mesmo assim eu saí. Eu quebrei a minha promessa?"
+     },
+     {
+      "text": "A frase é uma <mark class='cv-hl is-blue'>condicional</mark>: <b>Se P, então Q</b>. Ela só é <mark class='cv-hl'>FALSA</mark> num único caso: quando P acontece e Q não acontece. No seu caso, choveu (P verdadeiro) e você saiu (Q falso), então a promessa foi quebrada.",
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>P verdadeiro e Q verdadeiro:</b> a condicional é verdadeira, pois a promessa foi cumprida.",
+       "<span class='cv-schema-badge'>2</span> <b>P verdadeiro e Q falso:</b> a condicional é falsa, pois a promessa foi quebrada.",
+       "<span class='cv-schema-badge'>3</span> <b>P falso e Q verdadeiro:</b> a condicional é verdadeira, pois a promessa nada dizia sobre esse caso.",
+       "<span class='cv-schema-badge'>4</span> <b>P falso e Q falso:</b> a condicional é verdadeira, pois a condição nem chegou a acontecer."
+      ]
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "A banca troca a ordem e oferece <mark class='cv-hl'>Se Q, então P</mark> como se fosse a mesma frase. Não é: inverter sem negar é a <mark class='cv-hl'>recíproca</mark>, e a recíproca <mark class='cv-hl is-green'>não equivale</mark> à condicional original."
+     }
+    ]
+   },
+   {
+    "title": "Dizer o mesmo de outro jeito",
+    "parts": [
+     {
+      "scene": "caio_bubble",
+      "sceneText": "Mesma frase, outra forma",
+      "speaker": "Caio",
+      "speech": "A questão diz: se o condutor usa cinto, então reduz o risco de lesão. Como eu reescrevo isso sem mudar o sentido?"
+     },
+     {
+      "text": "Existem <mark class='cv-hl is-green'>duas equivalências</mark> que salvam a questão. A primeira inverte e nega as duas partes: <mark class='cv-hl is-blue'>~Q → ~P</mark>. A segunda nega a primeira, troca o conectivo por <b>ou</b> e mantém a segunda: <mark class='cv-hl is-blue'>~P ou Q</mark>.",
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>CONTRAPOSITIVA:</b> se não reduz o risco de lesão, então o condutor não usa cinto.",
+       "<span class='cv-schema-badge'>2</span> <b>COM OU:</b> o condutor não usa cinto ou reduz o risco de lesão.",
+       "<span class='cv-schema-badge'>3</span> <b>NEGAÇÃO:</b> para negar a condicional, mantenha a primeira e negue a segunda com o conectivo <b>e</b>: o condutor usa cinto e não reduz o risco de lesão."
+      ]
+     },
+     {
+      "calloutTag": "MACETE",
+      "calloutText": "Guarde dois nomes: <mark class='cv-hl is-green'>NEYMAR</mark> para a equivalência com ou, pois você nega a primeira e mantém a segunda. E <mark class='cv-hl is-green'>MANÉ</mark> para a negação, pois você mantém a primeira, troca por <b>e</b> e nega a segunda."
+     }
+    ]
+   },
+   {
+    "title": "Nem toda frase é proposição",
+    "parts": [
+     {
+      "scene": "caio_bubble",
+      "sceneText": "Ordem não é fato",
+      "speaker": "Caio",
+      "speech": "O agente gritou: verifique o documento! Essa frase é verdadeira ou falsa? E a conta 5 mais 8 igual a 15?"
+     },
+     {
+      "text": "Uma <mark class='cv-hl is-blue'>proposição</mark> é uma frase declarativa que pode ser julgada como <mark class='cv-hl is-green'>verdadeira</mark> ou <mark class='cv-hl'>falsa</mark>. A ordem de verificar não é verdadeira nem falsa, então não é proposição. Já a conta 5 mais 8 igual a 15 é uma declaração julgável: ela é falsa, pois 5 mais 8 é igual a 13, mas continua sendo proposição.",
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>SÃO PROPOSIÇÕES:</b> declarações que aceitam o julgamento verdadeiro ou falso, mesmo quando o conteúdo está errado.",
+       "<span class='cv-schema-badge'>2</span> <b>NÃO SÃO PROPOSIÇÕES:</b> ordens, perguntas e exclamações sem declaração, pois nenhuma delas pode ser julgada.",
+       "<span class='cv-schema-badge'>3</span> <b>OU EXCLUSIVO:</b> a frase com ou em cada ponta só é verdadeira quando os valores são diferentes, um verdadeiro e outro falso.",
+       "<span class='cv-schema-badge'>4</span> <b>DE MORGAN:</b> negar uma frase com <b>e</b> troca o conectivo por <b>ou</b> e nega as duas partes, e negar uma frase com <b>ou</b> troca o conectivo por <b>e</b> e nega as duas partes."
+      ]
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "Para negar <mark class='cv-hl'>Todo A é B</mark>, a resposta certa é <mark class='cv-hl is-green'>Algum A não é B</mark>, pois basta um único contraexemplo para derrubar o todo. Quem responde <mark class='cv-hl'>Nenhum A é B</mark> cai na armadilha, pois essa frase é muito mais forte do que a negação pede."
+     }
+    ]
+   }
+  ],
+  "schema": {
+   "title": "Lógica sem tropeçar",
+   "subtitle": "Condicional, equivalências e negações do jeito que a banca cobra.",
+   "items": [
+    {
+     "num": 1,
+     "head": "CONDICIONAL P → Q",
+     "body": "Só é falsa quando P é verdadeiro e Q é falso. Nos outros três casos, ela é verdadeira."
+    },
+    {
+     "num": 2,
+     "head": "EQUIVALÊNCIAS",
+     "body": "P → Q equivale a ~Q → ~P e também a ~P ou Q. A recíproca Q → P nunca equivale à original."
+    },
+    {
+     "num": 3,
+     "head": "NEGAÇÕES",
+     "body": "Negar P → Q gera P e ~Q. Nas leis de De Morgan, negar troca e por ou, ou ou por e, negando as duas partes."
+    },
+    {
+     "num": 4,
+     "head": "TODO, ALGUM E NENHUM",
+     "body": "A negação de Todo A é B é Algum A não é B. A negação de Nenhum A é B é Algum A é B."
+    },
+    {
+     "num": 5,
+     "head": "CONECTIVOS RÁPIDOS",
+     "body": "O conectivo e só é verdadeiro com as duas partes verdadeiras. O conectivo ou só é falso com as duas partes falsas. O ou exclusivo exige valores diferentes."
+    }
+   ]
+  }
+ },
+ {
+  "id": "phb-rlm-aritmetica",
+  "topicId": "phb-rlm-aritmetica",
+  "topicTitle": "Porcentagem, razão, proporção e regra de três",
+  "subject": "Raciocínio Lógico e Matemático",
+  "matchKeywords": [
+   "porcentagem",
+   "regra de três",
+   "proporção",
+   "razão",
+   "desconto"
+  ],
+  "explanations": [
+   {
+    "title": "O preço antes do reajuste",
+    "parts": [
+     {
+      "scene": "porcentagem_barra",
+      "sceneText": "Etiqueta nova: R$ 180",
+      "speaker": "Caio",
+      "speech": "A taxa subiu 20% e agora custa 180 reais. Eu tiro 20% de 180 e descubro o preço antigo?"
+     },
+     {
+      "text": "Não tire porcentagem do preço novo. O preço antigo vale <mark class='cv-hl is-blue'>100%</mark>, e depois do aumento de 20% ele vira <mark class='cv-hl'>120%</mark>. Se 120% corresponde a 180 reais, basta dividir 180 por 1,20 para voltar ao valor de 100%.",
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>MONTE O FATOR:</b> aumento de 20% significa multiplicar por 1,20, pois 100% mais 20% resulta em 120%.",
+       "<span class='cv-schema-badge'>2</span> <b>DIVIDA:</b> 180 dividido por 1,20 é igual a 150, logo o preço antigo era de 150 reais.",
+       "<span class='cv-schema-badge'>3</span> <b>CONFIRA:</b> 20% de 150 é igual a 30, e 150 mais 30 é igual a 180, o que confirma a conta."
+      ]
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "Tirar 20% de 180 gera 144 reais, e esse valor aparece nas alternativas justamente para pegar quem faz a conta ao contrário. Na <mark class='cv-hl is-green'>porcentagem reversa</mark>, você sempre <mark class='cv-hl'>divide pelo fator</mark> em vez de descontar do valor final."
+     }
+    ]
+   },
+   {
+    "title": "Mais devagar, mais tempo",
+    "parts": [
+     {
+      "scene": "caio_bubble",
+      "sceneText": "A mesma orla, mais devagar",
+      "speaker": "Caio",
+      "speech": "A viatura fez o trecho da orla em 24 minutos a 60 por hora. Se for a 48 por hora, ela chega mais rápido ou demora mais?"
+     },
+     {
+      "text": "Demora mais, pois velocidade e tempo são grandezas <mark class='cv-hl is-blue'>inversamente proporcionais</mark> quando a distância é a mesma. Na regra de três inversa, você multiplica em linha: 60 vezes 24 é igual a 48 vezes o tempo procurado.",
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>PERCEBA A RELAÇÃO:</b> menos velocidade pede mais tempo, então a proporção é inversa.",
+       "<span class='cv-schema-badge'>2</span> <b>MULTIPLIQUE EM LINHA:</b> 60 vezes 24 é igual a 1.440, e 48 vezes o tempo também deve dar 1.440.",
+       "<span class='cv-schema-badge'>3</span> <b>DIVIDA:</b> 1.440 dividido por 48 é igual a 30, logo o tempo gasto será de 30 minutos.",
+       "<span class='cv-schema-badge'>4</span> <b>CONTRASTE DIRETO:</b> se 3 agentes atendem 45 ocorrências mantendo o ritmo, então 5 agentes atendem 75 ocorrências, pois cada agente atende 15 e 15 vezes 5 é igual a 75."
+      ]
+     },
+     {
+      "calloutTag": "NA PROVA",
+      "calloutText": "Antes de montar a conta, faça o <mark class='cv-hl is-green'>teste do bom senso</mark>: se uma grandeza sobe e a outra também sobe, a regra é direta e você cruza os valores. Se uma sobe e a outra desce, a regra é inversa e você <mark class='cv-hl'>multiplica em linha</mark>."
+     }
+    ]
+   },
+   {
+    "title": "Subiu e depois caiu",
+    "parts": [
+     {
+      "scene": "porcentagem_barra",
+      "sceneText": "Dois ajustes seguidos",
+      "speaker": "Caio",
+      "speech": "O colete custava 1.200 reais, subiu 15% e depois teve 10% de desconto. No fim, ele subiu só 5%?"
+     },
+     {
+      "text": "Não, pois cada ajuste incide sobre uma base diferente. Primeiro o colete sobe para 1.200 vezes 1,15, o que dá <mark class='cv-hl'>1.380 reais</mark>. Depois o desconto de 10% incide sobre esses 1.380 reais, e 1.380 vezes 0,90 resulta em <mark class='cv-hl is-green'>1.242 reais</mark>.",
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>AUMENTO:</b> 15% de 1.200 é igual a 180, e 1.200 mais 180 é igual a 1.380.",
+       "<span class='cv-schema-badge'>2</span> <b>DESCONTO:</b> 10% de 1.380 é igual a 138, e 1.380 menos 138 é igual a 1.242.",
+       "<span class='cv-schema-badge'>3</span> <b>CONFIRA PELOS FATORES:</b> 1,15 vezes 0,90 é igual a 1,035, e 1.200 vezes 1,035 é igual a 1.242, o que confirma o preço final."
+      ]
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "Somar 15% com menos 10% e concluir aumento de 5% gera 1.260 reais, que é a alternativa errada clássica. Em ajustes sucessivos, você <mark class='cv-hl is-green'>multiplica os fatores</mark> e nunca soma as porcentagens. Repare ainda que subir 20% e depois cair 20% leva 100 para 120 e depois para 96, sem voltar ao ponto de partida."
+     }
+    ]
+   }
+  ],
+  "schema": {
+   "title": "Porcentagem e proporção sem erro",
+   "subtitle": "Fatores, regra de três e divisão proporcional em um mapa só.",
+   "items": [
+    {
+     "num": 1,
+     "head": "TRABALHE COM FATORES",
+     "body": "Aumento de 15% vira multiplicação por 1,15. Desconto de 10% vira multiplicação por 0,90. Ajustes sucessivos multiplicam os fatores entre si."
+    },
+    {
+     "num": 2,
+     "head": "PORCENTAGEM REVERSA",
+     "body": "Para achar o valor antigo, divida o valor final pelo fator. Exemplo: 180 dividido por 1,20 é igual a 150."
+    },
+    {
+     "num": 3,
+     "head": "DIRETA OU INVERSA",
+     "body": "Na proporção direta, cruze os valores. Na inversa, multiplique em linha, como em velocidade e tempo para a mesma distância."
+    },
+    {
+     "num": 4,
+     "head": "DIVISÃO PROPORCIONAL",
+     "body": "Some as partes da razão, divida o total por essa soma e multiplique por cada parte. Exemplo: 600 reais na razão de 2 para 3 geram 240 reais e 360 reais, pois 600 dividido por 5 é igual a 120."
+    },
+    {
+     "num": 5,
+     "head": "RAZÃO E PROPORÇÃO",
+     "body": "Razão é a comparação por divisão entre duas grandezas. Proporção é a igualdade entre duas razões, e nela o produto dos meios é igual ao produto dos extremos."
+    }
+   ]
+  }
+ },
+ {
+  "id": "phb-rlm-conjuntos",
+  "topicId": "phb-rlm-conjuntos",
+  "topicTitle": "Diagramas lógicos e teoria dos conjuntos",
+  "subject": "Raciocínio Lógico e Matemático",
+  "matchKeywords": [
+   "conjuntos",
+   "venn",
+   "interseção",
+   "união",
+   "probabilidade"
+  ],
+  "explanations": [
+   {
+    "title": "Os círculos que se cruzam",
+    "parts": [
+     {
+      "scene": "venn_conjuntos",
+      "sceneText": "Dois círculos se cruzam",
+      "speaker": "Caio",
+      "speech": "O conjunto A tem os números de 1 a 5 e o conjunto B tem os números de 3 a 7. Quantos números diferentes existem nos dois juntos?"
+     },
+     {
+      "text": "Desenhe os dois círculos cruzados. A região do meio é a <mark class='cv-hl is-blue'>interseção</mark>, formada pelos números 3, 4 e 5, que pertencem aos dois conjuntos ao mesmo tempo. A <mark class='cv-hl is-green'>união</mark> reúne todos os números sem repetir nenhum: 1, 2, 3, 4, 5, 6 e 7, totalizando 7 elementos.",
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>INTERSEÇÃO:</b> os números 3, 4 e 5 estão em A e também em B, logo a interseção tem 3 elementos.",
+       "<span class='cv-schema-badge'>2</span> <b>SÓ EM A:</b> retirando a interseção de A, sobram os números 1 e 2, totalizando 2 elementos.",
+       "<span class='cv-schema-badge'>3</span> <b>SÓ EM B:</b> retirando a interseção de B, sobram os números 6 e 7, totalizando 2 elementos.",
+       "<span class='cv-schema-badge'>4</span> <b>UNIÃO:</b> some 5 elementos de A com 5 elementos de B e subtraia os 3 da interseção, pois 5 mais 5 menos 3 é igual a 7."
+      ]
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "Somar 5 com 5 e responder 10 conta a interseção duas vezes, e esse é o erro que a banca mais explora. A fórmula que protege você é <mark class='cv-hl is-green'>união igual a A mais B menos interseção</mark>, sempre subtraindo a parte comum uma única vez."
+     }
+    ]
+   },
+   {
+    "title": "O curso dos 80 guardas",
+    "parts": [
+     {
+      "scene": "venn_conjuntos",
+      "sceneText": "80 guardas, 2 módulos",
+      "speaker": "Caio",
+      "speech": "Num curso com 80 guardas, 52 fizeram Primeiros Socorros e 40 fizeram Defesa Pessoal. Todo mundo fez pelo menos um módulo. Quantos fizeram os dois?"
+     },
+     {
+      "text": "Some os dois totais: 52 mais 40 é igual a 92. Como só existem 80 guardas, o excedente de 12 foi contado duas vezes, e esse excedente é exatamente quem fez os dois módulos. Logo, <mark class='cv-hl is-green'>12 guardas</mark> estão na interseção.",
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>SOME OS TOTAIS:</b> 52 mais 40 é igual a 92, valor maior do que os 80 participantes reais.",
+       "<span class='cv-schema-badge'>2</span> <b>ACHE A INTERSEÇÃO:</b> 92 menos 80 é igual a 12, que é a quantidade de guardas nos dois módulos.",
+       "<span class='cv-schema-badge'>3</span> <b>SEPARE OS EXCLUSIVOS:</b> só Primeiros Socorros reúne 52 menos 12, ou seja, 40 guardas, e só Defesa Pessoal reúne 40 menos 12, ou seja, 28 guardas.",
+       "<span class='cv-schema-badge'>4</span> <b>CONFIRA:</b> 40 mais 28 mais 12 é igual a 80, o que fecha com o total de participantes."
+      ]
+     },
+     {
+      "calloutTag": "MACETE",
+      "calloutText": "Comece sempre pela <mark class='cv-hl is-green'>interseção</mark>, que é a região do meio do desenho. Depois calcule quem está só em cada conjunto e confira se a soma das três regiões bate com o total dado no enunciado."
+     }
+    ]
+   },
+   {
+    "title": "Quem conhece o CTB?",
+    "parts": [
+     {
+      "scene": "caio_bubble",
+      "sceneText": "Quem conhece o CTB?",
+      "speaker": "Caio",
+      "speech": "Todos os guardas do turno A conhecem o CTB e alguns moradores do bairro também conhecem. Então algum morador é guarda do turno A?"
+     },
+     {
+      "text": "Não dá para garantir. Desenhe o círculo grande de quem conhece o CTB e coloque o círculo do turno A inteiramente dentro dele. O círculo dos moradores cruza o círculo grande, mas esse cruzamento pode acontecer <mark class='cv-hl'>fora</mark> do turno A, sem tocar nele.",
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>TODO A É B:</b> o círculo de A fica inteiramente dentro do círculo de B, sem nenhuma parte de fora.",
+       "<span class='cv-schema-badge'>2</span> <b>ALGUM A É B:</b> os círculos se cruzam em pelo menos uma região, mas a frase não diz onde exatamente acontece o cruzamento.",
+       "<span class='cv-schema-badge'>3</span> <b>NENHUM A É B:</b> os círculos ficam totalmente separados, sem nenhuma região comum.",
+       "<span class='cv-schema-badge'>4</span> <b>SEM INVERSÃO:</b> saber que todo guarda do turno A conhece o CTB não permite concluir que todo conhecedor do CTB seja do turno A."
+      ]
+     },
+     {
+      "calloutTag": "NA PROVA",
+      "calloutText": "Uma conclusão só é válida quando ela é <mark class='cv-hl is-green'>forçada em todo desenho possível</mark> das premissas. Se existe um único desenho em que a conclusão falha, ela não pode ser afirmada, mesmo que pareça plausível."
+     }
+    ]
+   }
+  ],
+  "schema": {
+   "title": "Conjuntos no desenho",
+   "subtitle": "Interseção primeiro, contas depois e conclusões só quando o desenho obriga.",
+   "items": [
+    {
+     "num": 1,
+     "head": "SÍMBOLOS ESSENCIAIS",
+     "body": "Interseção reúne quem está nos dois conjuntos. União reúne quem está em pelo menos um deles. Diferença retira de um conjunto tudo o que também está no outro."
+    },
+    {
+     "num": 2,
+     "head": "FÓRMULA DA UNIÃO",
+     "body": "A quantidade da união é igual à soma das quantidades dos dois conjuntos menos a quantidade da interseção, pois a parte comum foi contada duas vezes."
+    },
+    {
+     "num": 3,
+     "head": "MÉTODO DO DESENHO",
+     "body": "Preencha primeiro a interseção, depois as regiões exclusivas de cada conjunto e por fim confira se a soma das regiões reproduz o total do enunciado."
+    },
+    {
+     "num": 4,
+     "head": "TODO, ALGUM E NENHUM",
+     "body": "Todo coloca um círculo dentro do outro. Algum exige cruzamento em algum ponto. Nenhum separa os círculos por completo."
+    },
+    {
+     "num": 5,
+     "head": "PROBABILIDADE BÁSICA",
+     "body": "A probabilidade é igual aos casos favoráveis divididos pelos casos possíveis. Exemplo: com 4 bolas azuis em 10 bolas no total, a chance de sair uma azul é 4 dividido por 10, ou seja, 40%."
+    }
+   ]
+  }
+ },
+ {
+  "id": "phb-tic-sistemas-office",
+  "topicId": "phb-tic-sistemas-office",
+  "topicTitle": "Sistemas operacionais, Office e LibreOffice",
+  "subject": "Conhecimentos de Tecnologia da Informação e Comunicação",
+  "matchKeywords": [
+   "windows",
+   "excel",
+   "calc",
+   "libreoffice",
+   "atalhos",
+   "planilha"
+  ],
+  "explanations": [
+   {
+    "title": "Apagar sem passar pela Lixeira",
+    "parts": [
+     {
+      "scene": "caio_bubble",
+      "sceneText": "Apagar para sempre?",
+      "speaker": "Caio",
+      "speech": "Eu apertei Shift mais Delete num arquivo da pasta. Ele foi para a Lixeira ou sumiu de vez?"
+     },
+     {
+      "text": "Sumiu de vez, depois da confirmação. No Windows, a tecla <mark class='cv-hl is-blue'>Delete</mark> sozinha manda o arquivo para a Lixeira, de onde ele pode ser restaurado. Já <mark class='cv-hl'>Shift + Delete</mark> ignora a Lixeira e faz a <mark class='cv-hl is-green'>exclusão permanente</mark> do arquivo.",
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>DELETE:</b> envia o arquivo para a Lixeira e permite a restauração simples depois.",
+       "<span class='cv-schema-badge'>2</span> <b>SHIFT + DELETE:</b> exclui de forma permanente, sem passar pela Lixeira.",
+       "<span class='cv-schema-badge'>3</span> <b>F2:</b> renomeia o arquivo ou a pasta que estiver selecionada no Explorador de Arquivos.",
+       "<span class='cv-schema-badge'>4</span> <b>CTRL + SHIFT + ESC:</b> abre o Gerenciador de Tarefas diretamente, sem passar pela tela de segurança."
+      ]
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "No Word em português, <mark class='cv-hl'>Ctrl + S</mark> aplica o <mark class='cv-hl'>sublinhado</mark>, e não o salvamento. Quem salva o documento no Word em português é o atalho <mark class='cv-hl is-green'>Ctrl + B</mark>, detalhe que a banca adora cobrar de quem só conhece a versão em inglês."
+     }
+    ]
+   },
+   {
+    "title": "A média que ignora o texto",
+    "parts": [
+     {
+      "scene": "tic_planilha",
+      "sceneText": "Notas na planilha",
+      "speaker": "Caio",
+      "speech": "Na planilha, A1 vale 10, A2 tem a palavra texto, A3 vale 20 e A4 está vazia. Quanto dá a média de A1 até A4?"
+     },
+     {
+      "text": "A função <mark class='cv-hl is-blue'>MÉDIA</mark> soma apenas as células com números e divide pela quantidade de células numéricas. Aqui ela soma 10 mais 20, o que dá 30, e divide por 2, pois só A1 e A3 contêm números. O resultado é <mark class='cv-hl is-green'>15</mark>.",
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>IDENTIFIQUE OS NÚMEROS:</b> apenas A1, com 10, e A3, com 20, entram na conta.",
+       "<span class='cv-schema-badge'>2</span> <b>IGNORE O RESTO:</b> a célula com texto e a célula vazia ficam fora da soma e também fora do divisor.",
+       "<span class='cv-schema-badge'>3</span> <b>DIVIDA CERTO:</b> 30 dividido por 2 é igual a 15, que é a média correta do intervalo."
+      ]
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "Dividir 30 por 4 gera 7,5, que é a alternativa feita para quem conta o texto e a célula vazia no divisor. A função <mark class='cv-hl is-green'>MÉDIA</mark> sempre divide pela <mark class='cv-hl'>quantidade de números</mark>, e não pela quantidade total de células do intervalo."
+     }
+    ]
+   },
+   {
+    "title": "Copiar sem quebrar a fórmula",
+    "parts": [
+     {
+      "scene": "tic_planilha",
+      "sceneText": "Copiar a fórmula",
+      "speaker": "Caio",
+      "speech": "Eu copiei a fórmula para a linha de baixo e o endereço da célula mudou sozinho. Como eu travo esse endereço?"
+     },
+     {
+      "text": "Use o cifrão para criar uma <mark class='cv-hl is-blue'>referência absoluta</mark>. A referência <b>A1</b> é relativa e muda quando a fórmula é copiada. Já <b>$A$1</b> trava a coluna e a linha, de modo que o endereço permanece o mesmo em qualquer cópia.",
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>A1:</b> referência relativa, pois a coluna e a linha se ajustam ao copiar a fórmula.",
+       "<span class='cv-schema-badge'>2</span> <b>$A$1:</b> referência absoluta, pois o cifrão trava a coluna A e também a linha 1.",
+       "<span class='cv-schema-badge'>3</span> <b>$A1 E A$1:</b> referências mistas, pois o cifrão trava somente a coluna no primeiro caso e somente a linha no segundo caso.",
+       "<span class='cv-schema-badge'>4</span> <b>FUNÇÃO SE:</b> a escrita =SE(B2 maior ou igual a 7; Aprovado; Reprovado) mostra o primeiro texto quando a condição é verdadeira e o segundo texto quando ela é falsa, sempre com ponto e vírgula separando os argumentos na versão em português."
+      ]
+     },
+     {
+      "calloutTag": "NA PROVA",
+      "calloutText": "O cifrão <mark class='cv-hl is-green'>trava exatamente o que vem depois dele</mark>: antes da letra, trava a coluna; antes do número, trava a linha. E lembre que no Excel e no Calc em português os argumentos das funções são separados por <mark class='cv-hl'>ponto e vírgula</mark>."
+     }
+    ]
+   }
+  ],
+  "schema": {
+   "title": "Windows, Office e planilhas",
+   "subtitle": "Atalhos, extensões e funções que a banca cobra sem piedade.",
+   "items": [
+    {
+     "num": 1,
+     "head": "ATALHOS DO WINDOWS",
+     "body": "Delete manda para a Lixeira. Shift + Delete exclui de forma permanente. F2 renomeia o item selecionado. Ctrl + Shift + Esc abre o Gerenciador de Tarefas."
+    },
+    {
+     "num": 2,
+     "head": "EXTENSÕES DO LIBREOFFICE",
+     "body": "O Writer salva em .odt, o Calc salva em .ods e o Impress salva em .odp. Os formatos .docx, .xlsx e .pptx pertencem ao Microsoft Office."
+    },
+    {
+     "num": 3,
+     "head": "FUNÇÃO MÉDIA",
+     "body": "A MÉDIA soma somente os valores numéricos e divide pela quantidade de células com números, ignorando textos e células vazias no intervalo."
+    },
+    {
+     "num": 4,
+     "head": "FUNÇÃO SE",
+     "body": "A função SE testa uma condição e devolve um valor quando ela é verdadeira e outro valor quando ela é falsa, com os argumentos separados por ponto e vírgula."
+    },
+    {
+     "num": 5,
+     "head": "REFERÊNCIAS COM CIFRÃO",
+     "body": "A referência relativa muda ao copiar. O cifrão cria a referência absoluta, como em $A$1, e trava a coluna ou a linha conforme a posição em que aparece."
+    }
+   ]
+  }
+ },
+ {
+  "id": "phb-tic-internet-seguranca",
+  "topicId": "phb-tic-internet-seguranca",
+  "topicTitle": "Internet, intranet, e-mail e segurança da informação",
+  "subject": "Conhecimentos de Tecnologia da Informação e Comunicação",
+  "matchKeywords": [
+   "vírus",
+   "phishing",
+   "firewall",
+   "backup",
+   "e-mail",
+   "segurança"
+  ],
+  "explanations": [
+   {
+    "title": "O atualizador que não era",
+    "parts": [
+     {
+      "scene": "tic_rede_cadeado",
+      "sceneText": "Atualizador oficial?",
+      "speaker": "Caio",
+      "speech": "Instalei um atualizador oficial de boletos e depois o computador começou a agir estranho sozinho. O que pode ter acontecido?"
+     },
+     {
+      "text": "Isso tem a cara de um <mark class='cv-hl is-blue'>Cavalo de Troia</mark>, também chamado de Trojan. Ele chega disfarçado de programa legítimo ou útil e, depois de executado pelo usuário, realiza ações ocultas, como abrir acesso remoto para invasores ou coletar dados da máquina.",
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>TROJAN:</b> disfarça-se de programa legítimo e executa ações maliciosas ocultas depois de ser instalado pelo usuário.",
+       "<span class='cv-schema-badge'>2</span> <b>VÍRUS:</b> precisa se alojar em um arquivo ou programa hospedeiro e depende da execução desse hospedeiro para se propagar.",
+       "<span class='cv-schema-badge'>3</span> <b>WORM:</b> propaga-se automaticamente pelas redes enviando cópias de si mesmo, sem precisar de arquivo hospedeiro.",
+       "<span class='cv-schema-badge'>4</span> <b>RANSOMWARE:</b> criptografa os arquivos da vítima e exige pagamento para liberar o acesso aos dados."
+      ]
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "O <mark class='cv-hl'>firewall</mark> filtra o tráfego que entra e sai da rede, mas ele <mark class='cv-hl'>não remove</mark> vírus já instalado no computador. Quem detecta e remove códigos maliciosos é o <mark class='cv-hl is-green'>antivírus</mark>, e confundir os dois papéis é erro clássico de prova."
+     }
+    ]
+   },
+   {
+    "title": "O e-mail que pesca senhas",
+    "parts": [
+     {
+      "scene": "report_box",
+      "boxTitle": "E-MAIL RECEBIDO",
+      "boxLines": [
+       "De: seguranca@banco-seguro-verifique.com",
+       "Sua conta será bloqueada ainda hoje.",
+       "Clique aqui e digite a sua senha para evitar o bloqueio."
+      ]
+     },
+     {
+      "text": "Esse e-mail é um golpe de <mark class='cv-hl is-blue'>phishing</mark>, a pescaria de dados por meio de mensagens e páginas falsas. Os sinais estão todos presentes: remetente com domínio estranho, ameaça de bloqueio para criar urgência e pedido direto da senha por um link.",
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>CONFIRA O REMETENTE:</b> domínios com palavras a mais ou letras trocadas indicam endereço falso.",
+       "<span class='cv-schema-badge'>2</span> <b>DESCONFIE DA URGÊNCIA:</b> ameaças de bloqueio imediato servem para fazer você clicar sem pensar.",
+       "<span class='cv-schema-badge'>3</span> <b>NUNCA DIGITE A SENHA PELO LINK:</b> acesse o banco pelo aplicativo oficial ou digitando o endereço conhecido no navegador.",
+       "<span class='cv-schema-badge'>4</span> <b>CADEADO NÃO É GARANTIA:</b> o HTTPS protege a conexão, mas um site falso também pode ter cadeado, pois ele só confirma a criptografia da conversa."
+      ]
+     },
+     {
+      "calloutTag": "NA PROVA",
+      "calloutText": "A <mark class='cv-hl'>aba anônima</mark> apenas evita salvar histórico e cookies no próprio computador. Ela <mark class='cv-hl'>não esconde</mark> a sua navegação do provedor de internet nem dos sites visitados, que continuam vendo o seu endereço de rede."
+     }
+    ]
+   },
+   {
+    "title": "Enviar sem expor ninguém",
+    "parts": [
+     {
+      "scene": "caio_bubble",
+      "sceneText": "Quarenta guardas, um aviso",
+      "speaker": "Caio",
+      "speech": "Preciso mandar um comunicado para 40 guardas por e-mail, mas ninguém pode ver o endereço dos colegas. Como eu faço isso?"
+     },
+     {
+      "text": "Coloque os endereços no campo <mark class='cv-hl is-blue'>Cco</mark>, que significa cópia oculta. Assim, cada guarda recebe a mensagem sem enxergar os endereços dos demais. Nos campos Para e Cc, ao contrário, todos os endereços ficam visíveis para todos os destinatários.",
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>PARA:</b> destinatário principal da mensagem, com o endereço visível para todos os outros.",
+       "<span class='cv-schema-badge'>2</span> <b>CC:</b> cópia visível, pois quem recebe enxerga os endereços de todos os copiados.",
+       "<span class='cv-schema-badge'>3</span> <b>CCO:</b> cópia oculta, pois cada destinatário recebe a mensagem sem ver os endereços dos demais.",
+       "<span class='cv-schema-badge'>4</span> <b>ASSUNTO:</b> guarda apenas o título da mensagem e nunca deve receber endereços de e-mail."
+      ]
+     },
+     {
+      "calloutTag": "MACETE",
+      "calloutText": "Pense na letra <mark class='cv-hl is-green'>o</mark> de Cco como a inicial de <mark class='cv-hl is-green'>oculto</mark>. E guarde o parente dele na segurança: o <mark class='cv-hl is-blue'>backup</mark> protege os dados quando algo dá errado, com cópia completa de tudo, cópia incremental apenas do que mudou desde o último backup e cópia diferencial do que mudou desde o último backup completo."
+     }
+    ]
+   }
+  ],
+  "schema": {
+   "title": "Segurança sem cair em golpe",
+   "subtitle": "Malwares, phishing, e-mail e backup do jeito que a banca cobra.",
+   "items": [
+    {
+     "num": 1,
+     "head": "MALWARES POR COMPORTAMENTO",
+     "body": "O Trojan se disfarça de programa legítimo. O vírus precisa de hospedeiro. O worm se propaga sozinho pela rede. O ransomware criptografa arquivos e pede resgate."
+    },
+    {
+     "num": 2,
+     "head": "PHISHING",
+     "body": "É a pescaria de dados com mensagens e páginas falsas. Remetente estranho, urgência exagerada e pedido de senha pelo link são os sinais clássicos do golpe."
+    },
+    {
+     "num": 3,
+     "head": "FIREWALL E ANTIVÍRUS",
+     "body": "O firewall filtra o tráfego da rede conforme regras de entrada e saída. O antivírus detecta e remove códigos maliciosos já presentes no equipamento."
+    },
+    {
+     "num": 4,
+     "head": "TIPOS DE BACKUP",
+     "body": "O backup completo copia tudo. O incremental copia o que mudou desde o último backup de qualquer tipo. O diferencial copia o que mudou desde o último backup completo."
+    },
+    {
+     "num": 5,
+     "head": "E-MAIL E PRIVACIDADE",
+     "body": "O campo Cco envia cópia oculta e preserva os endereços entre os destinatários. A aba anônima não salva o histórico local, mas não esconde a navegação do provedor."
+    }
+   ]
+  }
+ },
+ {
+  "explanations": [
+   {
+    "parts": [
+     {
+      "scene": "historia_porto",
+      "sceneText": "Porto das Barcas",
+      "speaker": "Caio",
+      "speech": "Professor, 19 de outubro é feriado aqui no Piauí, mas o aniversário de Parnaíba é em 14 de agosto. São duas festas diferentes?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>19/10/1822:</b> Parnaíba aderiu à <mark class='cv-hl is-blue'>Independência do Brasil</mark>, com a liderança de <mark class='cv-hl'>Simplício Dias da Silva</mark>. Essa data é celebrada como o Dia do Piauí.",
+       "<span class='cv-schema-badge'>2</span> <b>14/08/1844:</b> Parnaíba foi elevada à categoria de <mark class='cv-hl is-green'>cidade</mark> pela <mark class='cv-hl is-blue'>Lei Provincial nº 166</mark>. É o aniversário do município."
+      ],
+      "text": "São duas datas diferentes e as duas caem na prova. Guarde cada uma com o seu fato:"
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "A banca troca as duas datas de propósito. <mark class='cv-hl'>19/10/1822</mark> é adesão à Independência e Dia do Piauí. <mark class='cv-hl is-green'>14/08/1844</mark> é a elevação à cidade pela Lei Provincial nº 166. Quem mistura as duas perde a questão."
+     }
+    ],
+    "title": "Dois aniversários, duas datas"
+   },
+   {
+    "parts": [
+     {
+      "scene": "historia_porto",
+      "sceneText": "Rio Parnaíba",
+      "speaker": "Caio",
+      "speech": "Por que o Porto das Barcas é tão famoso na história de Parnaíba? O que saía daqui de barco?"
+     },
+     {
+      "text": "Saía <mark class='cv-hl'>charque</mark>, a carne seca e salgada que podia viajar longe sem estragar. A Carta Régia de 1701 afastou a criação de gado do litoral, e o <mark class='cv-hl is-blue'>Rio Parnaíba</mark> virou a estrada de escoamento da pecuária do sertão. No século XVIII, as oficinas de charque, as <mark class='cv-hl is-green'>charqueadas</mark>, fizeram do Porto das Barcas um polo comercial e exportador."
+     },
+     {
+      "calloutTag": "NA PROVA",
+      "calloutText": "Porto das Barcas combina com <mark class='cv-hl is-green'>pecuária e ciclo do charque</mark>. Café de altitude, minério de ferro, refinaria de petróleo e ferrovia no século XVIII são distratores impossíveis para a época e para a planície litorânea de Parnaíba."
+     }
+    ],
+    "title": "O porto que cheirava a charque"
+   },
+   {
+    "parts": [
+     {
+      "scene": "caio_bubble",
+      "sceneText": "Antes da cidade",
+      "speaker": "Caio",
+      "speech": "Antes de Parnaíba existir, quem morava aqui na beira do rio? E o que o nome Parnaíba quer dizer?"
+     },
+     {
+      "text": "A faixa litorânea entre o Piauí e o Ceará era habitada pelos indígenas <mark class='cv-hl'>Tremembés</mark>, conhecidos pela resistência e pela destreza na água. O nome Parnaíba vem do tupi-guarani e é interpretado como <mark class='cv-hl is-green'>rio de águas barrentas</mark>, um rio caudaloso e veloz, como o rio que corta a cidade."
+     },
+     {
+      "calloutTag": "MACETE",
+      "calloutText": "Litoral do norte do Piauí é terra dos <mark class='cv-hl is-green'>Tremembés</mark>. Caetés moravam no litoral de Pernambuco e Alagoas, e xavantes são do Centro-Oeste. Se a alternativa trocar o povo originário, ela já nasce errada."
+     }
+    ],
+    "title": "Quem morava aqui antes da cidade"
+   }
+  ],
+  "id": "phb-reg-historia",
+  "matchKeywords": [
+   "história",
+   "parnaíba",
+   "porto das barcas",
+   "charque",
+   "tremembés",
+   "simplício dias"
+  ],
+  "schema": {
+   "items": [
+    {
+     "body": "Os Tremembés habitavam o litoral entre Piauí e Ceará. Parnaíba, do tupi-guarani, significa rio de águas barrentas, rio caudaloso.",
+     "head": "POVO ORIGINÁRIO E NOME",
+     "num": 1
+    },
+    {
+     "body": "Com a Carta Régia de 1701, o gado ficou no interior e o Rio Parnaíba escoou a pecuária. No século XVIII, as charqueadas fizeram do Porto das Barcas um polo comercial e exportador.",
+     "head": "CICLO DO CHARQUE",
+     "num": 2
+    },
+    {
+     "body": "Parnaíba aderiu à Independência do Brasil em 19 de outubro de 1822, com Simplício Dias da Silva. A data é o Dia do Piauí.",
+     "head": "19/10/1822 — ADESÃO À INDEPENDÊNCIA",
+     "num": 3
+    },
+    {
+     "body": "A Lei Provincial nº 166 elevou Parnaíba à categoria de cidade em 14 de agosto de 1844. É o aniversário do município.",
+     "head": "14/08/1844 — ELEVAÇÃO À CIDADE",
+     "num": 4
+    },
+    {
+     "body": "7 de setembro de 1822 é o Grito do Ipiranga, 24 de janeiro de 1823 é a adesão de Oeiras e 15 de novembro de 1889 é a Proclamação da República.",
+     "head": "DATAS QUE NÃO SÃO DE PARNAÍBA",
+     "num": 5
+    }
+   ],
+   "subtitle": "Povo originário, charque no porto e as duas datas que a banca adora trocar.",
+   "title": "Parnaíba: da origem à cidade"
+  },
+  "subject": "Conhecimentos Regionais de Parnaíba",
+  "topicId": "phb-reg-historia",
+  "topicTitle": "História e formação político-administrativa de Parnaíba"
+ },
+ {
+  "explanations": [
+   {
+    "parts": [
+     {
+      "scene": "mapa_delta",
+      "sceneText": "Delta do Parnaíba",
+      "speaker": "Caio",
+      "speech": "Professor, delta não é aquela foz dentro de baía fechada? Por que o Delta do Parnaíba é tão especial?"
+     },
+     {
+      "text": "O Delta do Parnaíba é especial porque deságua direto no <mark class='cv-hl is-blue'>Oceano Atlântico</mark>. Ele é o <mark class='cv-hl is-green'>único delta em mar aberto das Américas</mark> e um dos três maiores deltas oceânicos do mundo, ao lado do Nilo e do Mekong. O rio se divide em braços e forma mais de 70 ilhas e ilhotas entre o Piauí e o Maranhão, com manguezais, dunas e igarapés. Parnaíba é a porta de entrada desse delta."
+     },
+     {
+      "calloutTag": "NA PROVA",
+      "calloutText": "Delta do Parnaíba é formação <mark class='cv-hl is-green'>natural</mark> em mar aberto, na divisa entre Piauí e Maranhão. Não é estuário artificial de hidrelétrica, não é bacia fechada e não pertence ao Rio São Francisco."
+     }
+    ],
+    "title": "Um delta que abraça o mar"
+   },
+   {
+    "parts": [
+     {
+      "scene": "mapa_delta",
+      "sceneText": "Limites de Parnaíba",
+      "speaker": "Caio",
+      "speech": "A praia de Atalaia fica em Parnaíba? Eu sempre confundo os limites da cidade no mapa."
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>NORTE:</b> <mark class='cv-hl is-blue'>Oceano Atlântico</mark>, o mar aberto do delta.",
+       "<span class='cv-schema-badge'>2</span> <b>SUL:</b> Buriti dos Lopes e Bom Princípio do Piauí.",
+       "<span class='cv-schema-badge'>3</span> <b>LESTE:</b> Luís Correia e Ilha Grande.",
+       "<span class='cv-schema-badge'>4</span> <b>OESTE:</b> Araioses, no Maranhão, separado pelo <mark class='cv-hl is-blue'>Rio Parnaíba</mark>."
+      ],
+      "text": "Vamos desenhar o mapa pelos quatro pontos cardeais:"
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "Atalaia e Coqueiro ficam em <mark class='cv-hl'>Luís Correia</mark>, não em Parnaíba. A praia parnaibana famosa é a <mark class='cv-hl is-green'>Pedra do Sal</mark>. A banca adora colocar praia do município vizinho dentro de Parnaíba."
+     }
+    ],
+    "title": "Vizinhos de Parnaíba no mapa"
+   },
+   {
+    "parts": [
+     {
+      "scene": "mapa_delta",
+      "sceneText": "Pedra do Sal",
+      "speaker": "Caio",
+      "speech": "Na Pedra do Sal tem uns cataventos gigantes girando sem parar. Aquilo é enfeite ou gera energia de verdade?"
+     },
+     {
+      "text": "Gera energia de verdade. A Praia da Pedra do Sal fica em Parnaíba, na Ilha Grande de Santa Isabel, e combina turismo litorâneo com um complexo de <mark class='cv-hl is-green'>energia eólica</mark>. A economia parnaibana é liderada pelo <mark class='cv-hl'>comércio e pelos serviços</mark>, e a cidade é a segunda maior do Piauí, polo regional de saúde, educação e ecoturismo na <mark class='cv-hl is-blue'>Rota das Emoções</mark>, com pesca e carcinicultura no estuário."
+     },
+     {
+      "calloutTag": "NA PROVA",
+      "calloutText": "Parnaíba não é a capital do estado, pois a capital é Teresina desde 1852. E a economia não depende só de agricultura: o maior motor do PIB parnaibano é o <mark class='cv-hl is-green'>setor terciário</mark>, de comércio e serviços."
+     }
+    ],
+    "title": "Pedra do Sal: vento que vira energia"
+   }
+  ],
+  "id": "phb-reg-geografia-economia",
+  "matchKeywords": [
+   "delta",
+   "geografia",
+   "pedra do sal",
+   "limites",
+   "rota das emoções",
+   "economia"
+  ],
+  "schema": {
+   "items": [
+    {
+     "body": "Norte: Oceano Atlântico. Sul: Buriti dos Lopes e Bom Princípio do Piauí. Leste: Luís Correia e Ilha Grande. Oeste: Araioses, no Maranhão, pelo Rio Parnaíba.",
+     "head": "LIMITES DO MUNICÍPIO",
+     "num": 1
+    },
+    {
+     "body": "Único delta em mar aberto das Américas, com mais de 70 ilhas entre Piauí e Maranhão. Parnaíba é a porta de entrada do delta.",
+     "head": "DELTA DO PARNAÍBA",
+     "num": 2
+    },
+    {
+     "body": "Pedra do Sal pertence a Parnaíba. Atalaia e Coqueiro pertencem a Luís Correia, o município vizinho a leste.",
+     "head": "PRAIAS: QUEM É DE QUEM",
+     "num": 3
+    },
+    {
+     "body": "A Praia da Pedra do Sal, na Ilha Grande de Santa Isabel, reúne turismo costeiro e geração de energia eólica.",
+     "head": "PEDRA DO SAL E ENERGIA EÓLICA",
+     "num": 4
+    },
+    {
+     "body": "Parnaíba é a segunda maior cidade do Piauí e polo regional de comércio, serviços, saúde e educação. O ecoturismo do delta integra a Rota das Emoções, e pesca e carcinicultura fazem parte da economia local.",
+     "head": "ECONOMIA E ROTA DAS EMOÇÕES",
+     "num": 5
+    }
+   ],
+   "subtitle": "Delta em mar aberto, vizinhos certos e a praia que gera energia.",
+   "title": "Parnaíba no mapa e na economia"
+  },
+  "subject": "Conhecimentos Regionais de Parnaíba",
+  "topicId": "phb-reg-geografia-economia",
+  "topicTitle": "Geografia, Delta do Parnaíba, cultura e economia"
+ },
+ {
+  "explanations": [
+   {
+    "parts": [
+     {
+      "scene": "lei_escudo",
+      "sceneText": "Lei 1.989/2003",
+      "speaker": "Caio",
+      "speech": "Professor, qual é a lei que criou a Guarda Civil Municipal aqui de Parnaíba?"
+     },
+     {
+      "text": "É a <mark class='cv-hl is-blue'>Lei Municipal nº 1.989/2003</mark>. Ela é o diploma originário que dispõe sobre a criação, a organização e as atribuições da Guarda Civil Municipal de Parnaíba. O edital destaca os <mark class='cv-hl'>artigos 28 a 31</mark>, que tratam do regime de trabalho, da jornada e das escalas dos guardas."
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "A banca coloca leis federais famosas como distratores: o CTB é a Lei nº 9.503/1997, o Código Penal é o Decreto-Lei nº 2.848/1940 e a Lei nº 8.112/1990 é o estatuto dos servidores federais. A lei da GCM de Parnaíba é municipal: <mark class='cv-hl is-green'>Lei nº 1.989/2003</mark>."
+     }
+    ],
+    "title": "A lei que criou a GCM"
+   },
+   {
+    "parts": [
+     {
+      "scene": "lei_escudo",
+      "sceneText": "LC 010/2017",
+      "speaker": "Caio",
+      "speech": "Por que o guarda municipal de Parnaíba também fiscaliza o trânsito da cidade?"
+     },
+     {
+      "text": "Porque a <mark class='cv-hl is-blue'>Lei Complementar Municipal nº 010/2017</mark> unificou os quadros de <mark class='cv-hl'>Agentes de Trânsito</mark> e de <mark class='cv-hl is-green'>Guardas Civis Municipais</mark> em Parnaíba. A Lei Federal nº 13.022/2014, o Estatuto Geral das Guardas Municipais, também prevê a competência de trânsito das guardas no artigo 5º, inciso VI. É por isso que Legislação de Trânsito vale 25 pontos na prova da GCM Parnaíba."
+     },
+     {
+      "calloutTag": "NA PROVA",
+      "calloutText": "A LC nº 010/2017 <mark class='cv-hl is-green'>unificou</mark> os quadros, e não extinguiu a guarda. A GCM continua civil e municipal: ela não virou Polícia Militar, não virou polícia judiciária estadual e não foi privatizada."
+     }
+    ],
+    "title": "Guarda que também cuida do trânsito"
+   },
+   {
+    "parts": [
+     {
+      "boxLines": [
+       "Idade mínima: 18 anos",
+       "Idade máxima: sem limite",
+       "Lei da mudança: LC 096/2025"
+      ],
+      "boxTitle": "EDITAL GCM PARNAÍBA",
+      "scene": "report_box",
+      "speaker": "Caio",
+      "speech": "Tenho 35 anos e quero prestar o concurso da GCM. A minha idade ainda me deixa entrar?"
+     },
+     {
+      "text": "Deixa entrar. A <mark class='cv-hl is-blue'>Lei Complementar Municipal nº 096/2025</mark> retirou o limite máximo de idade para ingresso na GCM de Parnaíba. Restou apenas a idade mínima de <mark class='cv-hl is-green'>18 anos completos</mark>, aferida até a data da matrícula no curso de formação. Essa idade mínima vem do artigo 10, inciso V, da Lei Federal nº 13.022/2014."
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "Alternativa com teto de 30 anos está <mark class='cv-hl'>desatualizada</mark>, porque a LC nº 096/2025 acabou com o limite máximo. E atenção: a GCM é uma instituição <mark class='cv-hl is-green'>civil</mark>, sem regulamento disciplinar militar."
+     }
+    ],
+    "title": "Idade para entrar: acabou o teto"
+   }
+  ],
+  "id": "phb-legmun-gcm",
+  "matchKeywords": [
+   "gcm",
+   "lei 1.989",
+   "guarda municipal",
+   "lc 096",
+   "lc 010",
+   "estatuto das guardas"
+  ],
+  "schema": {
+   "items": [
+    {
+     "body": "Diploma originário de criação, organização e atribuições da Guarda Civil Municipal de Parnaíba.",
+     "head": "LEI MUNICIPAL Nº 1.989/2003",
+     "num": 1
+    },
+    {
+     "body": "Trecho destacado no edital: regime de trabalho, jornada e escalas dos guardas municipais.",
+     "head": "ARTIGOS 28 A 31 DA LEI 1.989/2003",
+     "num": 2
+    },
+    {
+     "body": "Unificou os quadros de Agentes de Trânsito e Guardas Civis Municipais. É a razão do peso de 25 pontos de Trânsito na prova.",
+     "head": "LC MUNICIPAL Nº 010/2017",
+     "num": 3
+    },
+    {
+     "body": "Retirou o limite máximo de idade de ingresso. Vale a idade mínima de 18 anos completos até a matrícula no curso de formação.",
+     "head": "LC MUNICIPAL Nº 096/2025",
+     "num": 4
+    },
+    {
+     "body": "Estatuto Geral das Guardas Municipais. O artigo 5º, inciso VI, prevê a competência de trânsito, e o artigo 10, inciso V, exige a idade mínima de 18 anos.",
+     "head": "LEI FEDERAL Nº 13.022/2014",
+     "num": 5
+    }
+   ],
+   "subtitle": "Lei de criação, unificação com o trânsito e o fim do teto de idade.",
+   "title": "As leis da GCM Parnaíba"
+  },
+  "subject": "Legislação Municipal",
+  "topicId": "phb-legmun-gcm",
+  "topicTitle": "Lei nº 1.989/2003 e Leis Complementares da GCM Parnaíba"
+ },
+ {
+  "explanations": [
+   {
+    "parts": [
+     {
+      "scene": "cruzamento_placas",
+      "sceneText": "Vias urbanas",
+      "speaker": "Caio",
+      "speech": "Estou dirigindo numa rua sem nenhuma placa de velocidade. Como eu sei qual é o limite?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>TRÂNSITO RÁPIDO:</b> <mark class='cv-hl'>80 km/h</mark> nas vias urbanas de maior fluxo.",
+       "<span class='cv-schema-badge'>2</span> <b>ARTERIAL:</b> <mark class='cv-hl'>60 km/h</mark> nas grandes avenidas da cidade.",
+       "<span class='cv-schema-badge'>3</span> <b>COLETORA:</b> <mark class='cv-hl'>40 km/h</mark> nas vias que distribuem o trânsito dos bairros.",
+       "<span class='cv-schema-badge'>4</span> <b>LOCAL:</b> <mark class='cv-hl'>30 km/h</mark> nas ruinhas de acesso às casas."
+      ],
+      "text": "Quando não existe sinalização regulamentadora, vale a tabela do <mark class='cv-hl is-blue'>artigo 61 do CTB</mark> para as vias urbanas:"
+     },
+     {
+      "calloutTag": "MACETE",
+      "calloutText": "A sequência urbana desce de forma redonda: <mark class='cv-hl is-green'>80, 60, 40, 30</mark>. Se a alternativa trouxer 50 na coletora ou 40 na local, ela quebrou a tabela do artigo 61."
+     }
+    ],
+    "title": "Sem placa, qual é o limite?"
+   },
+   {
+    "parts": [
+     {
+      "scene": "cruzamento_placas",
+      "sceneText": "Distância do ciclista",
+      "speaker": "Caio",
+      "speech": "Passei de carro bem pertinho de um ciclista, quase raspando. Isso dá multa?"
+     },
+     {
+      "text": "Dá multa. O <mark class='cv-hl is-blue'>artigo 201 do CTB</mark> manda guardar a distância lateral mínima de <mark class='cv-hl is-green'>1,50 metro</mark> ao passar ou ultrapassar uma bicicleta. Quem passa mais perto comete infração <mark class='cv-hl'>média</mark>, punida com multa. A regra protege o usuário mais vulnerável da via."
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "O número que a banca mais usa como distrator é <mark class='cv-hl'>1,00 metro</mark>. A medida legal é <mark class='cv-hl is-green'>1,50 metro</mark>, um metro e meio de distância lateral do ciclista."
+     }
+    ],
+    "title": "Um metro e meio salva o ciclista"
+   },
+   {
+    "parts": [
+     {
+      "scene": "cruzamento_placas",
+      "sceneText": "Cruzamento sem sinal",
+      "speaker": "Caio",
+      "speech": "Cheguei num cruzamento sem placa e sem semáforo ao mesmo tempo que outro carro. Quem passa primeiro?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>CRUZAMENTO NÃO SINALIZADO:</b> tem preferência quem vem pela <mark class='cv-hl is-green'>direita</mark> do outro condutor.",
+       "<span class='cv-schema-badge'>2</span> <b>ROTATÓRIA:</b> tem preferência quem já está <mark class='cv-hl is-green'>circulando dentro dela</mark>, e quem vai entrar aguarda a vez.",
+       "<span class='cv-schema-badge'>3</span> <b>VEÍCULOS DE URGÊNCIA:</b> ambulâncias, polícia, bombeiros e fiscalização têm prioridade quando estão em serviço de urgência, com <mark class='cv-hl'>alarme sonoro e luz intermitente</mark> acionados."
+      ],
+      "text": "O <mark class='cv-hl is-blue'>artigo 29 do CTB</mark> resolve a disputa com duas regras de preferência:"
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "A banca inverte as preferências: no cruzamento sem sinal, a preferência é de quem vem pela <mark class='cv-hl is-green'>direita</mark>, e na rotatória é de quem <mark class='cv-hl is-green'>já circula</mark>. Ambulância em deslocamento comum, sem os dispositivos acionados, não tem prioridade especial."
+     }
+    ],
+    "title": "Quem passa primeiro no cruzamento?"
+   }
+  ],
+  "id": "phb-ctb-normas-gerais",
+  "matchKeywords": [
+   "circulação",
+   "preferência",
+   "velocidade",
+   "rotatória",
+   "cruzamento",
+   "competência municipal"
+  ],
+  "schema": {
+   "items": [
+    {
+     "body": "Sem sinalização regulamentadora: trânsito rápido 80 km/h, arterial 60 km/h, coletora 40 km/h e local 30 km/h.",
+     "head": "VELOCIDADES URBANAS (ART. 61)",
+     "num": 1
+    },
+    {
+     "body": "Ao passar ou ultrapassar bicicleta, guarde distância lateral mínima de 1,50 metro. Descumprir é infração média, com multa.",
+     "head": "DISTÂNCIA DO CICLISTA (ART. 201)",
+     "num": 2
+    },
+    {
+     "body": "Em cruzamento não sinalizado, tem preferência o veículo que vem pela direita do outro condutor.",
+     "head": "PREFERÊNCIA NO CRUZAMENTO (ART. 29)",
+     "num": 3
+    },
+    {
+     "body": "Na rotatória, tem preferência quem já está circulando dentro dela. Quem vai entrar deve aguardar a vez.",
+     "head": "PREFERÊNCIA NA ROTATÓRIA (ART. 29)",
+     "num": 4
+    },
+    {
+     "body": "Veículos de urgência têm prioridade em serviço de urgência, com alarme sonoro e luz intermitente acionados, conforme o artigo 29, inciso VII. Pelo artigo 24, cabe ao município planejar, operar e fiscalizar o trânsito na sua circunscrição, implantando e mantendo a sinalização.",
+     "head": "URGÊNCIA E COMPETÊNCIA MUNICIPAL",
+     "num": 5
+    }
+   ],
+   "subtitle": "Velocidades sem placa, distância do ciclista e preferências de passagem.",
+   "title": "Circular certo na cidade"
+  },
+  "subject": "Legislação de Trânsito",
+  "topicId": "phb-ctb-normas-gerais",
+  "topicTitle": "Normas gerais de circulação, conduta e competência municipal (CTB)"
+ },
+ {
+  "explanations": [
+   {
+    "parts": [
+     {
+      "scene": "cnh_pontos",
+      "sceneText": "Pontos na CNH",
+      "speaker": "Caio",
+      "speech": "Levei uma multa grave e fiquei na dúvida: quantos pontos entram na minha CNH?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>3</span> <b>LEVE:</b> <mark class='cv-hl is-green'>3 pontos</mark> na CNH.",
+       "<span class='cv-schema-badge'>4</span> <b>MÉDIA:</b> <mark class='cv-hl is-green'>4 pontos</mark> na CNH.",
+       "<span class='cv-schema-badge'>5</span> <b>GRAVE:</b> <mark class='cv-hl is-green'>5 pontos</mark> na CNH.",
+       "<span class='cv-schema-badge'>7</span> <b>GRAVÍSSIMA:</b> <mark class='cv-hl is-green'>7 pontos</mark> na CNH."
+      ],
+      "text": "Cada natureza de infração tem a sua pontuação, fixada no <mark class='cv-hl is-blue'>artigo 259 do CTB</mark>:"
+     },
+     {
+      "calloutTag": "MACETE",
+      "calloutText": "A régua é <mark class='cv-hl is-green'>3, 4, 5, 7</mark> e ela pula o 6. Infração grave vale 5 pontos, e nenhuma infração vale 6 pontos na CNH."
+     }
+    ],
+    "title": "A régua 3-4-5-7 dos pontos"
+   },
+   {
+    "parts": [
+     {
+      "scene": "cnh_pontos",
+      "sceneText": "Suspensão 20/30/40",
+      "speaker": "Caio",
+      "speech": "Fui somando multas ao longo do ano. Com quantos pontos eu perco o direito de dirigir?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>40 PONTOS:</b> suspende quem atinge 40 pontos <mark class='cv-hl is-green'>sem nenhuma gravíssima</mark>.",
+       "<span class='cv-schema-badge'>2</span> <b>30 PONTOS:</b> suspende quem atinge 30 pontos com <mark class='cv-hl'>1 gravíssima</mark> no período.",
+       "<span class='cv-schema-badge'>3</span> <b>20 PONTOS:</b> suspende quem atinge 20 pontos com <mark class='cv-hl'>2 ou mais gravíssimas</mark> no período."
+      ],
+      "text": "A suspensão por pontos olha a soma de 12 meses e a quantidade de infrações gravíssimas no período:"
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "Suspensão e cassação são <mark class='cv-hl is-blue'>penalidades</mark> aplicadas pela autoridade de trânsito, em processo próprio. Na blitz, o agente aplica <mark class='cv-hl is-green'>medidas administrativas</mark>, como retenção, remoção e recolhimento. A banca adora trocar esses dois grupos."
+     }
+    ],
+    "title": "Quando a CNH entra em suspensão"
+   },
+   {
+    "parts": [
+     {
+      "scene": "beto_radar",
+      "sceneText": "Fiscalização",
+      "speaker": "Caio",
+      "speech": "Na blitz, o agente falou em retenção, remoção e recolhimento. Qual é a diferença entre os três?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>RETENÇÃO:</b> o veículo fica parado no local até a irregularidade ser sanada.",
+       "<span class='cv-schema-badge'>2</span> <b>REMOÇÃO:</b> o veículo é levado ao depósito, como no estacionamento em vaga de pessoa com deficiência sem credencial, infração gravíssima do <mark class='cv-hl is-blue'>artigo 181, inciso XX</mark>.",
+       "<span class='cv-schema-badge'>3</span> <b>RECOLHIMENTO:</b> o documento é retido pela autoridade, como o recolhimento da CNH de quem recusa o bafômetro."
+      ],
+      "text": "São três medidas administrativas diferentes, e cada uma age sobre um alvo:"
+     },
+     {
+      "calloutTag": "NA PROVA",
+      "calloutText": "Recusar o bafômetro é infração <mark class='cv-hl'>gravíssima</mark> do artigo 165-A, com multa multiplicada por 10, suspensão por 12 meses, recolhimento da CNH e retenção do veículo. A recusa sozinha não é crime automático, pois o crime do artigo 306 exige capacidade psicomotora alterada."
+     }
+    ],
+    "title": "Blitz: reter, remover ou recolher?"
+   }
+  ],
+  "id": "phb-ctb-infracoes",
+  "legacyIds": [
+   "transito-cnh"
+  ],
+  "matchKeywords": [
+   "infração",
+   "pontos",
+   "cnh",
+   "penalidade",
+   "suspensão",
+   "categoria"
+  ],
+  "schema": {
+   "items": [
+    {
+     "body": "Leve: 3 pontos. Média: 4 pontos. Grave: 5 pontos. Gravíssima: 7 pontos. A régua 3-4-5-7 pula o número 6.",
+     "head": "PONTOS POR INFRAÇÃO (ART. 259)",
+     "num": 1
+    },
+    {
+     "body": "40 pontos sem gravíssima, 30 pontos com 1 gravíssima e 20 pontos com 2 ou mais gravíssimas no período de 12 meses.",
+     "head": "SUSPENSÃO POR PONTOS EM 12 MESES",
+     "num": 2
+    },
+    {
+     "body": "Retenção segura o veículo no local até sanar a irregularidade. Remoção leva o veículo ao depósito. Recolhimento retém documento, como a CNH. Suspensão e cassação são penalidades da autoridade, não medidas de blitz.",
+     "head": "RETENÇÃO, REMOÇÃO E RECOLHIMENTO",
+     "num": 3
+    },
+    {
+     "body": "Condutor com menos de 50 anos renova a cada 10 anos. De 50 a 69 anos, a cada 5 anos. Com 70 anos ou mais, a cada 3 anos, salvo redução indicada pelo médico.",
+     "head": "VALIDADE DO EXAME DA CNH (ART. 147)",
+     "num": 4
+    },
+    {
+     "body": "Categoria A: motocicletas e similares. Categoria B: automóveis de até 8 passageiros e 3.500 kg. Categoria C: veículos de carga acima de 3.500 kg. Categoria D: veículos com mais de 8 passageiros. Categoria E: combinação de veículos com unidade acoplada acima de 6.000 kg.",
+     "head": "CATEGORIAS DA CNH (ART. 143)",
+     "num": 5
+    }
+   ],
+   "subtitle": "A natureza da infração decide os pontos, e a medida certa depende do alvo.",
+   "title": "Pontos, suspensão e medidas"
+  },
+  "subject": "Legislação de Trânsito",
+  "topicId": "phb-ctb-infracoes",
+  "topicTitle": "Infrações, categorias de CNH, penalidades e medidas"
+ },
+ {
+  "explanations": [
+   {
+    "parts": [
+     {
+      "scene": "semaforo_crimes",
+      "sceneText": "Agente de trânsito",
+      "speaker": "Caio",
+      "speech": "O semáforo estava verde para mim, mas o agente mandou eu parar. Quem eu obedeço?"
+     },
+     {
+      "text": "Você obedece ao <mark class='cv-hl is-green'>agente de trânsito</mark>. O artigo 89 do CTB estabelece a hierarquia da sinalização: as ordens do agente prevalecem sobre as normas de circulação e sobre os sinais, e os sinais prevalecem sobre as normas de circulação. Na esquina, a ordem do agente é a palavra final."
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "Placa e semáforo nunca vencem a ordem do agente. Se a alternativa disser que o sinal verde autoriza passar contra a ordem de parar, ela inverteu a hierarquia do <mark class='cv-hl is-blue'>artigo 89 do CTB</mark>."
+     }
+    ],
+    "title": "Quem manda na esquina: o agente"
+   },
+   {
+    "parts": [
+     {
+      "scene": "cruzamento_placas",
+      "sceneText": "Placas R-1 e R-2",
+      "speaker": "Caio",
+      "speech": "Por que a placa de PARE tem oito lados, se quase toda placa de proibição é redonda?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>R-1, PARADA OBRIGATÓRIA:</b> formato <mark class='cv-hl is-green'>octogonal</mark>, com oito lados.",
+       "<span class='cv-schema-badge'>2</span> <b>R-2, DÊ A PREFERÊNCIA:</b> formato de <mark class='cv-hl is-green'>triângulo invertido</mark>, com a ponta para baixo.",
+       "<span class='cv-schema-badge'>3</span> <b>ADVERTÊNCIA:</b> placas de aviso, como lombada e área escolar, têm formato de losango amarelo."
+      ],
+      "text": "As placas de regulamentação têm formato circular como regra, com apenas duas exceções desenhadas para serem reconhecidas mesmo de costas ou à distância:"
+     },
+     {
+      "calloutTag": "MACETE",
+      "calloutText": "O PARE tem <mark class='cv-hl is-green'>8 lados</mark> para ser reconhecido de qualquer ângulo, e o triângulo de ponta para baixo manda <mark class='cv-hl is-green'>dar a preferência</mark>. São as duas únicas exceções de formato na regulamentação."
+     }
+    ],
+    "title": "As duas placas fora do círculo"
+   },
+   {
+    "parts": [
+     {
+      "scene": "semaforo_crimes",
+      "sceneText": "Sinais sonoros",
+      "speaker": "Caio",
+      "speech": "O agente apitou duas vezes bem curtinhas. Eu paro ou continuo andando?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>UM SILVO BREVE:</b> <mark class='cv-hl is-green'>siga</mark>.",
+       "<span class='cv-schema-badge'>2</span> <b>DOIS SILVOS BREVES:</b> <mark class='cv-hl is-green'>pare</mark>.",
+       "<span class='cv-schema-badge'>3</span> <b>UM SILVO LONGO:</b> <mark class='cv-hl is-green'>diminua a marcha</mark>."
+      ],
+      "text": "Você para. O Anexo II do CTB define três sinais sonoros do agente, e cada um tem um recado próprio:"
+     },
+     {
+      "calloutTag": "MACETE",
+      "calloutText": "A palavra <mark class='cv-hl is-green'>PA-RE</mark> tem duas sílabas, e o sinal de parar tem <mark class='cv-hl is-green'>dois silvos breves</mark>. Um silvo só, bem curtinho, é o siga. O silvo arrastado pede para diminuir a marcha."
+     }
+    ],
+    "title": "Apito do agente: três recados"
+   }
+  ],
+  "id": "phb-ctb-crimes-sinalizacao",
+  "matchKeywords": [
+   "sinalização",
+   "placa",
+   "agente",
+   "crime de trânsito",
+   "embriaguez",
+   "silvo"
+  ],
+  "schema": {
+   "items": [
+    {
+     "body": "As ordens do agente prevalecem sobre as normas de circulação e sobre os sinais. Os sinais prevalecem sobre as normas de circulação.",
+     "head": "HIERARQUIA DA SINALIZAÇÃO (ART. 89)",
+     "num": 1
+    },
+    {
+     "body": "R-1, Parada Obrigatória, é octogonal, com oito lados. R-2, Dê a Preferência, é um triângulo invertido. As demais placas de regulamentação são circulares, e as de advertência são losangos amarelos.",
+     "head": "PLACAS R-1 E R-2",
+     "num": 2
+    },
+    {
+     "body": "Um silvo breve significa siga. Dois silvos breves significam pare. Um silvo longo significa diminua a marcha.",
+     "head": "SILVOS DO AGENTE",
+     "num": 3
+    },
+    {
+     "body": "Dirigir com a capacidade psicomotora alterada por álcool ou outra substância psicoativa é crime do artigo 306, com detenção de 6 meses a 3 anos, multa e suspensão ou proibição de obter a CNH. Deixar de prestar socorro à vítima é crime do artigo 304, e fugir do local do acidente é crime do artigo 305.",
+     "head": "CRIMES DE TRÂNSITO (ARTS. 304 A 306)",
+     "num": 4
+    },
+    {
+     "body": "O artigo 298 agrava a pena de quem comete crime de trânsito sem CNH, com placa falsa ou adulterada, sobre faixa de pedestres ou com dano potencial para duas ou mais pessoas. Prestar pronto e integral socorro à vítima não agrava a pena e afasta a prisão em flagrante e a fiança, conforme o artigo 301.",
+     "head": "AGRAVANTES E SOCORRO (ARTS. 298 E 301)",
+     "num": 5
+    }
+   ],
+   "subtitle": "Hierarquia dos sinais, placas especiais, apitos e os crimes que a banca cobra.",
+   "title": "Sinalização e crimes de trânsito"
+  },
+  "subject": "Legislação de Trânsito",
+  "topicId": "phb-ctb-crimes-sinalizacao",
+  "topicTitle": "Sinalização viária e crimes de trânsito"
+ },
+ {
+  "explanations": [
+   {
+    "parts": [
+     {
+      "scene": "escudo_art5",
+      "sceneText": "Fundamento ou objetivo?",
+      "speaker": "Caio",
+      "speech": "Na aula de cidadania, o professor perguntou quais são os fundamentos do Brasil. Eu respondi erradicar a pobreza e errei. Por quê?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>SO-CI-DI-VA-PLU:</b> soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político.",
+       "<span class='cv-schema-badge'>2</span> <b>OBJETIVOS DO ART. 3º:</b> construir uma sociedade livre, justa e solidária, garantir o desenvolvimento nacional, erradicar a pobreza e a marginalização e promover o bem de todos.",
+       "<span class='cv-schema-badge'>3</span> <b>TESTE RÁPIDO:</b> fundamento é a base e objetivo é a meta. Se a frase começa com verbo de ação, desconfie que é objetivo."
+      ],
+      "text": "Os <mark class='cv-hl is-blue'>fundamentos</mark> do art. 1º são a base da República. Guarde pelo macete <mark class='cv-hl is-green'>SO-CI-DI-VA-PLU</mark>. Já os <mark class='cv-hl is-blue'>objetivos</mark> do art. 3º dizem para onde o Brasil deve caminhar e começam com verbos no infinitivo."
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "A banca troca <mark class='cv-hl'>fundamento</mark> por <mark class='cv-hl is-green'>objetivo</mark> para testar atenção. Erradicar a pobreza é objetivo do art. 3º, inciso III, e não fundamento do art. 1º. Em questão com EXCETO, marque justamente o item que saiu do lugar."
+     }
+    ],
+    "title": "A base da casa chamada Brasil"
+   },
+   {
+    "parts": [
+     {
+      "scene": "lei_escudo",
+      "sceneText": "Porta fechada à noite",
+      "speaker": "Caio",
+      "speech": "Sou guarda municipal e recebi uma denúncia à noite. Posso entrar na casa da pessoa sem mandado só porque desconfio de um crime lá dentro?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>REGRA:</b> sem consentimento do morador, a entrada na casa é proibida.",
+       "<span class='cv-schema-badge'>2</span> <b>EXCEÇÕES A QUALQUER HORA:</b> flagrante delito, desastre ou prestação de socorro.",
+       "<span class='cv-schema-badge'>3</span> <b>MANDADO JUDICIAL:</b> durante o dia, a entrada pode ocorrer por determinação judicial. À noite, mandado não autoriza entrada forçada em residência."
+      ],
+      "text": "Não pode. A casa é <mark class='cv-hl is-green'>asilo inviolável</mark> pelo art. 5º, inciso XI. Ninguém entra sem consentimento do morador, salvo situações bem específicas previstas na Constituição."
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "A alternativa errada costuma dizer que basta ter mandado para entrar <mark class='cv-hl'>à noite</mark>. Guarde a frase completa: mandado judicial vale <mark class='cv-hl is-green'>durante o dia</mark>. À noite, só entram as exceções de flagrante, desastre, socorro ou consentimento do morador."
+     }
+    ],
+    "title": "A porta da casa à noite"
+   },
+   {
+    "parts": [
+     {
+      "scene": "caio_bubble",
+      "sceneText": "Manifestação na praça",
+      "speaker": "Caio",
+      "speech": "Um grupo avisou que vai fazer uma manifestação pacífica na praça. A guarda pode exigir autorização prévia e proibir o ato se não gostar do tema?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>PRÉVIO AVISO:</b> a Constituição exige apenas aviso prévio à autoridade competente, para organização e segurança.",
+       "<span class='cv-schema-badge'>2</span> <b>OUTRA REUNIÃO NO LOCAL:</b> a nova reunião não pode frustrar outra anteriormente convocada para o mesmo lugar.",
+       "<span class='cv-schema-badge'>3</span> <b>ART. 144, § 8º:</b> a guarda municipal protege bens, serviços e instalações do Município, conforme dispuser a lei."
+      ],
+      "text": "Não pode exigir autorização. O art. 5º, inciso XVI, garante reunião <mark class='cv-hl is-green'>pacífica</mark>, <mark class='cv-hl is-green'>sem armas</mark> e em <mark class='cv-hl is-green'>local aberto ao público</mark>, independentemente de autorização. O papel da guarda é proteger pessoas, organizar o trânsito e preservar bens públicos."
+     },
+     {
+      "calloutTag": "MACETE",
+      "calloutText": "Na prova, troque mentalmente a palavra <mark class='cv-hl'>autorização</mark> por <mark class='cv-hl is-green'>prévio aviso</mark>. Se a alternativa exigir permissão discricionária, taxa ou decreto para reunião pacífica, ela está errada. Reunião pacífica é direito, e não favor da autoridade."
+     }
+    ],
+    "title": "Manifestação pacífica na praça"
+   }
+  ],
+  "id": "phb-const-direitos-seguranca",
+  "matchKeywords": [
+   "constituição",
+   "artigo 5",
+   "fundamentos",
+   "reunião",
+   "domicílio",
+   "artigo 144"
+  ],
+  "schema": {
+   "items": [
+    {
+     "body": "SO-CI-DI-VA-PLU: soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político.",
+     "head": "FUNDAMENTOS DO ART. 1º",
+     "num": 1
+    },
+    {
+     "body": "Construir sociedade livre, justa e solidária, garantir o desenvolvimento nacional, erradicar a pobreza e a marginalização e promover o bem de todos, sem preconceitos e sem discriminação.",
+     "head": "OBJETIVOS DO ART. 3º",
+     "num": 2
+    },
+    {
+     "body": "Art. 5º, inciso XI: sem consentimento do morador, só há entrada em flagrante delito, desastre, prestação de socorro ou, durante o dia, por determinação judicial.",
+     "head": "CASA INVIOLÁVEL",
+     "num": 3
+    },
+    {
+     "body": "Racismo é inafiançável e imprescritível. Tortura, tráfico ilícito de entorpecentes, terrorismo e crimes hediondos são inafiançáveis e insuscetíveis de graça ou anistia. A ação de grupos armados contra a ordem constitucional e o Estado Democrático é imprescritível.",
+     "head": "IMPRESCRITÍVEL NÃO É SINÔNIMO DE SEM GRAÇA",
+     "num": 4
+    },
+    {
+     "body": "Art. 144, § 8º: o Município pode constituir guarda municipal para proteger bens, serviços e instalações municipais. Art. 37, inciso II: cargo efetivo exige concurso público, ressalvada a nomeação para cargo em comissão declarado em lei de livre nomeação e exoneração.",
+     "head": "GUARDA MUNICIPAL E CONCURSO",
+     "num": 5
+    }
+   ],
+   "subtitle": "Fundamento é base, objetivo é meta e direito fundamental tem regra própria.",
+   "title": "Constituição sem troca de etiquetas"
+  },
+  "subject": "Direito Constitucional",
+  "topicId": "phb-const-direitos-seguranca",
+  "topicTitle": "Princípios fundamentais, art. 5º, Administração e art. 144 CF/88"
+ },
+ {
+  "explanations": [
+   {
+    "parts": [
+     {
+      "scene": "balanca_justica",
+      "sceneText": "Quando e onde foi?",
+      "speaker": "Caio",
+      "speech": "Uma pessoa atirou de uma cidade e a vítima foi atingida em outra. Para o Direito Penal, o crime aconteceu no momento do tiro ou no resultado?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>TEMPO É ATIVIDADE:</b> pelo art. 4º do Código Penal, o crime é praticado no momento da ação ou da omissão, mesmo que o resultado ocorra depois.",
+       "<span class='cv-schema-badge'>2</span> <b>LUGAR É UBIQUIDADE:</b> pelo art. 6º, o crime é praticado no lugar da ação ou da omissão e também onde o resultado ocorreu ou deveria ocorrer.",
+       "<span class='cv-schema-badge'>3</span> <b>LEITURA DO MACETE:</b> Lugar combina com Ubiquidade e Tempo combina com Atividade, formando a palavra LUTA."
+      ],
+      "text": "Guarde o macete <mark class='cv-hl is-green'>LUTA</mark>. Ele separa o tempo do crime do lugar do crime sem confundir as teorias."
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "A banca inverte as teorias e oferece a teoria do resultado como resposta. Para os arts. 4º e 6º do Código Penal, responda sem hesitar: tempo é <mark class='cv-hl is-green'>atividade</mark> e lugar é <mark class='cv-hl is-green'>ubiquidade</mark>."
+     }
+    ],
+    "title": "Quando e onde o crime aconteceu"
+   },
+   {
+    "parts": [
+     {
+      "scene": "lei_escudo",
+      "sceneText": "Reagir sem exagerar",
+      "speaker": "Caio",
+      "speech": "Durante uma abordagem, um homem avançou contra mim com uma barra de ferro. Se eu me defender e ele se machucar, cometi crime?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>LEGÍTIMA DEFESA:</b> repele agressão injusta atual ou iminente, contra si ou contra outra pessoa, com moderação e meios necessários.",
+       "<span class='cv-schema-badge'>2</span> <b>ESTADO DE NECESSIDADE:</b> diante de perigo atual não provocado voluntariamente, a pessoa sacrifica um bem para salvar outro de valor igual ou maior, quando não era razoável exigir conduta diferente.",
+       "<span class='cv-schema-badge'>3</span> <b>OUTRAS EXCLUDENTES DO ART. 23:</b> estrito cumprimento de dever legal e exercício regular de direito também excluem a ilicitude."
+      ],
+      "text": "Quem age em <mark class='cv-hl is-green'>legítima defesa</mark> não comete crime, porque a conduta é lícita. O art. 25 do Código Penal exige reação contra agressão injusta, atual ou iminente, usando moderadamente os meios necessários."
+     },
+     {
+      "calloutTag": "NA PROVA",
+      "calloutText": "Defesa que continua depois que a agressão termina deixa de ser legítima defesa e vira <mark class='cv-hl'>excesso</mark>. O guarda pode se defender e defender terceiros, mas deve parar quando a ameaça cessar e registrar os fatos com fidelidade."
+     }
+    ],
+    "title": "Reagir sem passar do limite"
+   },
+   {
+    "parts": [
+     {
+      "scene": "cofre_peculato",
+      "sceneText": "Dinheiro na blitz",
+      "speaker": "Caio",
+      "speech": "Um motorista me ofereceu dinheiro para eu não autuar o carro dele. Eu recusei na hora. Ele cometeu crime mesmo sem eu aceitar?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>PECULATO, ART. 312:</b> o servidor já tem a posse do bem em razão do cargo e se apropria dele ou o desvia em proveito próprio ou alheio.",
+       "<span class='cv-schema-badge'>2</span> <b>CONCUSSÃO, ART. 316:</b> o servidor exige vantagem indevida. O verbo decisivo é exigir.",
+       "<span class='cv-schema-badge'>3</span> <b>CORRUPÇÃO PASSIVA, ART. 317:</b> o servidor solicita, recebe ou aceita promessa de vantagem indevida.",
+       "<span class='cv-schema-badge'>4</span> <b>PREVARICAÇÃO, ART. 319:</b> o servidor retarda, omite ou pratica ato contra a lei para satisfazer interesse ou sentimento pessoal."
+      ],
+      "text": "Cometeu. Oferecer ou prometer vantagem indevida para o servidor omitir um ato de ofício é <mark class='cv-hl is-blue'>corrupção ativa</mark>, prevista no art. 333 do Código Penal. É crime formal, então se consuma com a oferta conhecida pelo servidor, mesmo com a recusa dele."
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "Separe pelo verbo. <mark class='cv-hl'>Exigir</mark> é concussão. <mark class='cv-hl'>Solicitar, receber ou aceitar promessa</mark> é corrupção passiva. <mark class='cv-hl is-green'>Oferecer ou prometer</mark> é corrupção ativa do particular, consumada mesmo quando o guarda recusa."
+     }
+    ],
+    "title": "O dinheiro oferecido na blitz"
+   }
+  ],
+  "id": "phb-penal-essencial",
+  "legacyIds": [
+   "direito-policia-penal"
+  ],
+  "matchKeywords": [
+   "código penal",
+   "legítima defesa",
+   "peculato",
+   "concussão",
+   "corrupção",
+   "prevaricação"
+  ],
+  "schema": {
+   "items": [
+    {
+     "body": "Lugar do crime é ubiquidade, pelo art. 6º. Tempo do crime é atividade, pelo art. 4º, no momento da ação ou da omissão.",
+     "head": "LUTA",
+     "num": 1
+    },
+    {
+     "body": "Não há crime quando a conduta ocorre em estado de necessidade, legítima defesa, estrito cumprimento de dever legal ou exercício regular de direito.",
+     "head": "EXCLUDENTES DO ART. 23",
+     "num": 2
+    },
+    {
+     "body": "A agressão deve ser injusta, atual ou iminente. A reação deve usar moderadamente os meios necessários e deve parar quando a ameaça cessar.",
+     "head": "LEGÍTIMA DEFESA TEM MEDIDA",
+     "num": 3
+    },
+    {
+     "body": "No peculato, o servidor tem a posse do dinheiro, valor ou bem móvel em razão do cargo e se apropria dele ou o desvia em proveito próprio ou alheio.",
+     "head": "PECULATO É POSSE FUNCIONAL",
+     "num": 4
+    },
+    {
+     "body": "Concussão é exigir vantagem indevida. Corrupção passiva é solicitar, receber ou aceitar promessa. Prevaricação é retardar, omitir ou praticar ato contra a lei por interesse ou sentimento pessoal. Corrupção ativa é oferecer ou prometer vantagem ao servidor.",
+     "head": "VERBOS DOS CRIMES FUNCIONAIS",
+     "num": 5
+    }
+   ],
+   "subtitle": "Tempo, lugar, defesa lícita e crimes funcionais sem confundir os nomes.",
+   "title": "Penal essencial pelo verbo e pelo limite"
+  },
+  "subject": "Direito Penal",
+  "topicId": "phb-penal-essencial",
+  "topicTitle": "Aplicação da lei penal, excludentes e crimes funcionais/patrimoniais"
+ },
+ {
+  "explanations": [
+   {
+    "parts": [
+     {
+      "scene": "prefeitura_atos",
+      "sceneText": "Secretaria nova",
+      "speaker": "Caio",
+      "speech": "A prefeitura criou uma secretaria nova para organizar o trânsito. Isso significa que nasceu outra pessoa jurídica?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>DESCONCENTRAÇÃO:</b> mesma pessoa jurídica, criação de órgãos internos e relação de hierarquia.",
+       "<span class='cv-schema-badge'>2</span> <b>DESCENTRALIZAÇÃO:</b> transferência de atribuições para outra pessoa jurídica, como uma autarquia criada por lei.",
+       "<span class='cv-schema-badge'>3</span> <b>MACETE FASE:</b> a Administração Indireta reúne Fundações Públicas, Autarquias, Sociedades de Economia Mista e Empresas Públicas."
+      ],
+      "text": "Não. Criar secretaria dentro do próprio Município é <mark class='cv-hl is-blue'>desconcentração</mark>: distribui competências entre órgãos da mesma pessoa jurídica. A secretaria não tem personalidade jurídica própria e continua dentro da Administração Direta."
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "Se a alternativa mistura secretaria, ministério ou prefeitura com autarquia na Administração Indireta, ela está errada. Órgão não tem personalidade jurídica. Entidade da Indireta tem personalidade jurídica própria e entra no macete <mark class='cv-hl is-green'>FASE</mark>."
+     }
+    ],
+    "title": "Secretaria nova não é empresa nova"
+   },
+   {
+    "parts": [
+     {
+      "scene": "dona_rosa",
+      "sceneText": "Fiscal na feira",
+      "speaker": "Caio",
+      "speech": "O fiscal encontrou alimento vencido numa barraca e interditou o local imediatamente. Ele precisava esperar uma ordem do juiz?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>DISCRICIONARIEDADE:</b> dentro dos limites da lei, a Administração avalia conveniência e oportunidade da atuação.",
+       "<span class='cv-schema-badge'>2</span> <b>AUTOEXECUTORIEDADE:</b> a Administração executa a medida sem precisar de autorização judicial prévia, quando a lei permite.",
+       "<span class='cv-schema-badge'>3</span> <b>COERCIBILIDADE:</b> a medida pode ser imposta com força pública proporcional se o particular resistir."
+      ],
+      "text": "Em regra, não precisava. O <mark class='cv-hl is-blue'>poder de polícia</mark> permite limitar direitos individuais para proteger o interesse público, como saúde, segurança e ordem urbana. A interdição imediata mostra a <mark class='cv-hl is-green'>autoexecutoriedade</mark> do ato."
+     },
+     {
+      "calloutTag": "MACETE",
+      "calloutText": "Guarde <mark class='cv-hl is-green'>DAC</mark> para os atributos do poder de polícia: Discricionariedade, Autoexecutoriedade e Coercibilidade. Poder de polícia protege a coletividade, mas continua limitado pela lei, pela finalidade pública e pela proporcionalidade."
+     }
+    ],
+    "title": "O fiscal que interdita na hora"
+   },
+   {
+    "parts": [
+     {
+      "scene": "prefeitura_atos",
+      "sceneText": "Ato errado e agora?",
+      "speaker": "Caio",
+      "speech": "A prefeitura percebeu que um ato foi praticado com vício de competência. Ela pode simplesmente revogar esse ato porque ele é ilegal?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>ANULAÇÃO:</b> corrige ilegalidade e, em regra, desfaz os efeitos desde a origem do ato.",
+       "<span class='cv-schema-badge'>2</span> <b>REVOGAÇÃO:</b> retira ato válido por mérito administrativo, com efeitos para o futuro e respeito aos direitos adquiridos.",
+       "<span class='cv-schema-badge'>3</span> <b>IMPERATIVIDADE:</b> o ato pode impor obrigação ao particular independentemente da concordância dele, quando a lei autoriza essa imposição."
+      ],
+      "text": "Não. Ato ilegal deve ser <mark class='cv-hl is-green'>anulado</mark>, porque nasceu em desacordo com a lei. A <mark class='cv-hl is-blue'>revogação</mark> serve para ato válido que se tornou inconveniente ou inoportuno para o interesse público."
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "A frase errada mais comum diz que a Administração revoga ato ilegal. Corrija na hora: <mark class='cv-hl'>ilegalidade pede anulação</mark> e <mark class='cv-hl is-green'>inconveniência de ato válido pede revogação</mark>. Quem troca os dois verbos perde a questão."
+     }
+    ],
+    "title": "Ato ilegal não se revoga"
+   }
+  ],
+  "id": "phb-adm-essencial",
+  "matchKeywords": [
+   "limpe",
+   "poder de polícia",
+   "ato administrativo",
+   "administração indireta",
+   "anulação",
+   "revogação"
+  ],
+  "schema": {
+   "items": [
+    {
+     "body": "Desconcentração cria órgãos dentro da mesma pessoa jurídica. Descentralização transfere atribuições para outra pessoa jurídica. A Administração Indireta é FASE: Fundações Públicas, Autarquias, Sociedades de Economia Mista e Empresas Públicas.",
+     "head": "DIRETA E INDIRETA",
+     "num": 1
+    },
+    {
+     "body": "A Administração Pública obedece à Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência. Legalidade significa agir conforme a lei, e impessoalidade proíbe favoritismo e perseguição.",
+     "head": "LIMPE DO ART. 37",
+     "num": 2
+    },
+    {
+     "body": "O poder hierárquico organiza e fiscaliza subordinados. O poder disciplinar apura infrações e aplica sanções a servidores e particulares ligados à Administração. O poder de polícia limita direitos em favor do interesse público.",
+     "head": "PODERES ADMINISTRATIVOS",
+     "num": 3
+    },
+    {
+     "body": "PATI ajuda a lembrar Presunção de legitimidade, Autoexecutoriedade, Tipicidade e Imperatividade. A presunção é relativa e admite prova em contrário.",
+     "head": "ATRIBUTOS DO ATO",
+     "num": 4
+    },
+    {
+     "body": "Ato ilegal é anulado. Ato válido inconveniente ou inoportuno pode ser revogado. Pelo art. 37, § 6º, a pessoa jurídica de direito público responde objetivamente pelos danos causados por seus agentes nessa qualidade, com direito de regresso contra o agente em caso de dolo ou culpa.",
+     "head": "ANULAR, REVOGAR E INDENIZAR",
+     "num": 5
+    }
+   ],
+   "subtitle": "Organização, princípios, poderes, atos e responsabilidade sem mistura.",
+   "title": "Administrativo direto ao ponto"
+  },
+  "subject": "Direito Administrativo",
+  "topicId": "phb-adm-essencial",
+  "topicTitle": "Administração direta/indireta, princípios, poderes, atos e responsabilidade"
+ },
+ {
+  "explanations": [
+   {
+    "parts": [
+     {
+      "scene": "balanca_justica",
+      "sceneText": "Suspeito não é culpado",
+      "speaker": "Caio",
+      "speech": "Um homem foi detido e algumas pessoas começaram a chamá-lo de criminoso na rua. Ele já pode ser tratado como culpado?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>DUDH, ART. 11:</b> toda pessoa acusada de ato delituoso tem direito de ser presumida inocente até a prova legal da culpabilidade.",
+       "<span class='cv-schema-badge'>2</span> <b>CF/88, ART. 5º, INCISO LVII:</b> ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória.",
+       "<span class='cv-schema-badge'>3</span> <b>PRÁTICA DO GUARDA:</b> abordar com firmeza e respeito, sem humilhação, sem exposição indevida e sem tratamento degradante."
+      ],
+      "text": "Não pode. A <mark class='cv-hl is-blue'>presunção de inocência</mark> protege toda pessoa acusada até que a culpabilidade seja provada conforme a lei, em julgamento público e com garantias de defesa."
+     },
+     {
+      "calloutTag": "NA PROVA",
+      "calloutText": "Prisão em flagrante, indiciamento, denúncia ou notícia na imprensa não transformam a pessoa em culpada. A presunção de inocência só cai com a condenação definitiva, após o processo legal e as garantias de defesa."
+     }
+    ],
+    "title": "Suspeito não é culpado"
+   },
+   {
+    "parts": [
+     {
+      "boxLines": [
+       "Toda pessoa detida deve ser conduzida, sem demora, à presença de um juiz.",
+       "O juiz verifica a legalidade da prisão e protege a pessoa contra maus-tratos."
+      ],
+      "boxTitle": "PACTO DE SÃO JOSÉ, ART. 7º, ITEM 5",
+      "scene": "report_box",
+      "sceneText": "Juiz sem demora",
+      "speaker": "Caio",
+      "speech": "Depois da prisão em flagrante, a pessoa pode ficar dias esperando sem ver um juiz?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>AUDIÊNCIA DE CUSTÓDIA:</b> o juiz verifica a legalidade da prisão, a necessidade da manutenção da custódia e a existência de tortura ou maus-tratos.",
+       "<span class='cv-schema-badge'>2</span> <b>PRAZO NO BRASIL:</b> a apresentação ocorre em até 24 horas, conforme a regulamentação do Conselho Nacional de Justiça e o art. 310 do Código de Processo Penal.",
+       "<span class='cv-schema-badge'>3</span> <b>GARANTIAS LIGADAS:</b> comunicação imediata da prisão à família ou à pessoa indicada e exame de corpo de delito quando houver lesão."
+      ],
+      "text": "Não pode. O Pacto de São José da Costa Rica, no art. 7º, item 5, determina que a pessoa detida seja conduzida <mark class='cv-hl is-green'>sem demora</mark> à presença de um juiz ou de autoridade autorizada por lei a exercer funções judiciais."
+     },
+     {
+      "calloutTag": "MACETE",
+      "calloutText": "Leia a expressão <mark class='cv-hl is-blue'>sem demora</mark> e pense em <mark class='cv-hl is-green'>audiência de custódia</mark>. O instituto protege a liberdade e também ajuda a revelar violência ilegal logo no início da custódia."
+     }
+    ],
+    "title": "O juiz vê o preso sem demora"
+   },
+   {
+    "parts": [
+     {
+      "scene": "forca_escada",
+      "sceneText": "Força na medida",
+      "speaker": "Caio",
+      "speech": "Um homem desarmado fugiu a pé depois de uma abordagem. Posso usar arma de fogo só para impedir a fuga?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>PROGRESSÃO:</b> presença, verbalização, contenção física e instrumentos de menor potencial ofensivo vêm antes de meios mais graves, conforme a resistência e o risco.",
+       "<span class='cv-schema-badge'>2</span> <b>SE HOUVER FERIMENTO:</b> deve ser assegurada assistência e socorro médico imediato aos feridos, com comunicação à família ou à pessoa indicada.",
+       "<span class='cv-schema-badge'>3</span> <b>ALGEMAS PELA SV 11:</b> o uso só é lícito em resistência, fundado receio de fuga ou perigo à integridade física própria ou alheia, com justificativa escrita."
+      ],
+      "text": "Não pode. A Lei nº 13.060/2014 prioriza instrumentos de <mark class='cv-hl is-green'>menor potencial ofensivo</mark> e exige uso progressivo e proporcional da força. Arma de fogo não é instrumento para punir fuga sem risco imediato de morte ou lesão grave."
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "A alternativa errada autoriza tiro contra fugitivo desarmado sem risco imediato ou trata algema como rotina sem justificativa. A resposta certa protege a vida, exige proporcionalidade, manda socorrer o ferido e cobra justificativa escrita para as algemas."
+     }
+    ],
+    "title": "Força progressiva e algemas com justificativa"
+   }
+  ],
+  "id": "phb-dh-essencial",
+  "matchKeywords": [
+   "direitos humanos",
+   "dudh",
+   "audiência de custódia",
+   "uso da força",
+   "algemas",
+   "pacto de são josé"
+  ],
+  "schema": {
+   "items": [
+    {
+     "body": "DUDH, art. 11, e CF/88, art. 5º, inciso LVII: ninguém é considerado culpado antes do trânsito em julgado da sentença penal condenatória.",
+     "head": "PRESUNÇÃO DE INOCÊNCIA",
+     "num": 1
+    },
+    {
+     "body": "Pacto de São José, art. 7º, item 5: a pessoa detida deve ser conduzida sem demora ao juiz. No Brasil, a apresentação ocorre em até 24 horas para controle da legalidade e de maus-tratos.",
+     "head": "AUDIÊNCIA DE CUSTÓDIA",
+     "num": 2
+    },
+    {
+     "body": "A Lei nº 13.060/2014 prioriza instrumentos de menor potencial ofensivo. A força deve ser legal, necessária, proporcional e interrompida quando cessar a resistência ou o risco.",
+     "head": "USO PROGRESSIVO DA FORÇA",
+     "num": 3
+    },
+    {
+     "body": "O agente deve assegurar socorro médico imediato, comunicar o fato à família ou à pessoa indicada pelo ferido e registrar a ocorrência de forma circunstanciada.",
+     "head": "DEPOIS DA FORÇA COM FERIMENTO",
+     "num": 4
+    },
+    {
+     "body": "A Súmula Vinculante 11 só admite algemas em resistência, fundado receio de fuga ou perigo à integridade física, com justificativa escrita. A Lei nº 13.869/2019 define crimes de abuso de autoridade e protege garantias como liberdade, integridade e devido processo.",
+     "head": "ALGEMAS E ABUSO DE AUTORIDADE",
+     "num": 5
+    }
+   ],
+   "subtitle": "Inocência presumida, juiz rápido, força proporcional e registro fiel.",
+   "title": "Direitos Humanos na atuação do guarda"
+  },
+  "subject": "Direitos Humanos",
+  "topicId": "phb-dh-essencial",
+  "topicTitle": "DUDH, Pacto de São José, CF/88 e uso progressivo da força"
+ }
+]

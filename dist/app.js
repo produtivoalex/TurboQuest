@@ -1468,7 +1468,7 @@
     bar.innerHTML = `
       <span class="post-status">${ok ? '✓ Boa! Resposta certa' : `✕ Resposta certa: ${String.fromCharCode(65 + q.answer)}`}</span>
       <div class="post-actions">
-        <button class="post-chalk-btn${ok ? '' : ' is-pulse'}" id="openChalkBtn" type="button">🎨 Ver no Caderno</button>
+        <button class="post-chalk-btn${ok ? '' : ' is-pulse'}" id="openChalkBtn" type="button">🎨 Ver na Lousa</button>
         <button class="post-next-btn" id="fastNextBtn" type="button">Próxima →</button>
       </div>
     `;
@@ -1491,24 +1491,68 @@
   let cadernoVoiceOn = true;
   let revFilterMode = 'all';
 
+  let lousaAudioManifest = null;
+
   async function loadCadernoPiloto() {
     if (cadernoPilotoCache) return cadernoPilotoCache;
+    const merged = [];
+    const covered = new Set();
+    // Etapa 2: pacotes completos da lousa (GCM) têm precedência sobre o piloto.
+    try {
+      const res = await fetch('./data/lousa-gcm.json', { cache: 'no-store' });
+      if (res.ok) {
+        for (const p of await res.json()) {
+          merged.push(p);
+          covered.add(p.id);
+          if (p.topicId) covered.add(p.topicId);
+          for (const lid of p.legacyIds || []) covered.add(lid);
+        }
+      }
+    } catch {}
+    // Piloto da Etapa 1 continua como reserva (ex.: pack de Bancárias).
     try {
       const res = await fetch('./data/caderno-vivo-piloto.json', { cache: 'no-store' });
-      if (res.ok) cadernoPilotoCache = await res.json();
+      if (res.ok) {
+        for (const p of await res.json()) {
+          if (!covered.has(p.id)) merged.push(p);
+        }
+      }
     } catch {}
-    return cadernoPilotoCache || [];
+    cadernoPilotoCache = merged;
+    return cadernoPilotoCache;
+  }
+
+  async function loadLousaAudio() {
+    if (lousaAudioManifest) return lousaAudioManifest;
+    try {
+      const res = await fetch('./data/lousa-audio.json', { cache: 'no-store' });
+      if (res.ok) lousaAudioManifest = await res.json();
+    } catch {}
+    return lousaAudioManifest || {};
+  }
+
+  function lousaRevFor(pack) {
+    const map = pState().cadernoReviews || {};
+    if (map[pack.id]) return map[pack.id];
+    for (const lid of pack.legacyIds || []) {
+      if (map[lid]) return map[lid];
+    }
+    return null;
   }
 
   function findCadernoPack(qOrTopic) {
     const list = cadernoPilotoCache || [];
+    if (qOrTopic && typeof qOrTopic === 'object') {
+      const byTopic = list.find(p => p.topicId && (p.topicId === qOrTopic.topicId || p.topicId === qOrTopic.canonicalTopicId || p.id === qOrTopic.topicId));
+      if (byTopic) return byTopic;
+    }
     const txt = typeof qOrTopic === 'string'
       ? qOrTopic.toLowerCase()
       : `${qOrTopic.subject || ''} ${qOrTopic.topic || ''} ${qOrTopic.statement || ''}`.toLowerCase();
     const hit = list.find(p => (p.matchKeywords || []).some(k => txt.includes(k)));
     if (hit) return hit;
 
-    // Dynamic fallback pack from question / chalkScene so every topic works in Caderno Vivo!
+    // Dynamic fallback pack from question / chalkScene so every topic works na Lousa!
     const q = typeof qOrTopic === 'string' ? { topic: qOrTopic, subject: 'Revisão', options: ['Conceito principal'], answer: 0 } : qOrTopic;
     const cs = getQuestionChalkScene(q);
     const letter = String.fromCharCode(65 + (q.answer ?? 0));
@@ -1630,6 +1674,220 @@
         <text x="264" y="68" fill="#4ade80" font-size="14" text-anchor="middle">10 km ➔ R$ 35</text>
       </svg>`;
     }
+    const cap = part.sceneText ? `<text x="170" y="104" fill="#fde047" font-size="12" text-anchor="middle" font-weight="700">${escapeSvgTxt(part.sceneText)}</text>` : '';
+    const stick = (x, color) => `<circle class="c-draw" cx="${x}" cy="26" r="9" fill="none" stroke="${color}" stroke-width="2.2"/><line class="c-draw" x1="${x}" y1="35" x2="${x}" y2="60" stroke="${color}" stroke-width="2.2"/><line class="c-draw" x1="${x - 13}" y1="44" x2="${x + 13}" y2="44" stroke="${color}" stroke-width="2.2"/><line class="c-draw" x1="${x}" y1="60" x2="${x - 11}" y2="80" stroke="${color}" stroke-width="2.2"/><line class="c-draw" x1="${x}" y1="60" x2="${x + 11}" y2="80" stroke="${color}" stroke-width="2.2"/>`;
+    if (sceneKey === 'texto_lupa') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        <rect class="c-draw" x="30" y="14" width="190" height="72" rx="6" fill="rgba(255,255,255,0.04)" stroke="${W}" stroke-width="1.8"/>
+        <line class="c-draw" x1="46" y1="32" x2="204" y2="32" stroke="#94a3b8" stroke-width="2.4"/>
+        <line class="c-draw" x1="46" y1="48" x2="204" y2="48" stroke="#94a3b8" stroke-width="2.4"/>
+        <line class="c-draw" x1="46" y1="64" x2="150" y2="64" stroke="#fde047" stroke-width="2.8"/>
+        <circle class="c-draw" cx="238" cy="52" r="26" fill="rgba(96,165,250,0.10)" stroke="#60a5fa" stroke-width="2.6"/>
+        <line class="c-draw" x1="256" y1="70" x2="282" y2="94" stroke="#60a5fa" stroke-width="4"/>
+        ${cap}
+      </svg>`;
+    }
+    if (sceneKey === 'concordancia_ponte') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        <rect class="c-draw" x="26" y="52" width="86" height="34" rx="5" fill="rgba(96,165,250,0.12)" stroke="#60a5fa" stroke-width="2"/>
+        <text x="69" y="74" fill="#bfdbfe" font-size="12" text-anchor="middle" font-weight="800">SUJEITO</text>
+        <rect class="c-draw" x="228" y="52" width="86" height="34" rx="5" fill="rgba(74,222,128,0.12)" stroke="#4ade80" stroke-width="2"/>
+        <text x="271" y="74" fill="#bbf7d0" font-size="12" text-anchor="middle" font-weight="800">VERBO</text>
+        <path class="c-draw" d="M112 56 Q170 18 228 56" fill="none" stroke="#fde047" stroke-width="2.6"/>
+        <text x="170" y="34" fill="#fde047" font-size="14" text-anchor="middle" font-weight="800">concordam ✓</text>
+        ${cap}
+      </svg>`;
+    }
+    if (sceneKey === 'pontuacao_sinal') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        <line class="c-draw" x1="90" y1="96" x2="90" y2="24" stroke="#94a3b8" stroke-width="3"/>
+        <rect class="c-draw" x="44" y="10" width="92" height="42" rx="6" fill="rgba(253,224,71,0.10)" stroke="#fde047" stroke-width="2.2"/>
+        <text x="90" y="42" fill="#fde047" font-size="30" text-anchor="middle" font-weight="800">,</text>
+        <line class="c-draw" x1="160" y1="40" x2="300" y2="40" stroke="#94a3b8" stroke-width="2.4"/>
+        <text x="230" y="32" fill="#f8fafc" font-size="12" text-anchor="middle">sujeito, verbo</text>
+        <line class="c-draw" x1="196" y1="48" x2="222" y2="72" stroke="#f87171" stroke-width="2.6"/>
+        <line class="c-draw" x1="222" y1="48" x2="196" y2="72" stroke="#f87171" stroke-width="2.6"/>
+        ${cap}
+      </svg>`;
+    }
+    if (sceneKey === 'logica_setas') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        <rect class="c-draw" x="30" y="16" width="62" height="30" rx="5" fill="rgba(96,165,250,0.12)" stroke="#60a5fa" stroke-width="2"/>
+        <text x="61" y="37" fill="#bfdbfe" font-size="15" text-anchor="middle" font-weight="800">P</text>
+        <path class="c-draw" d="M98 31 H140 M132 25 L140 31 L132 37" fill="none" stroke="#fde047" stroke-width="2.4"/>
+        <rect class="c-draw" x="146" y="16" width="62" height="30" rx="5" fill="rgba(74,222,128,0.12)" stroke="#4ade80" stroke-width="2"/>
+        <text x="177" y="37" fill="#bbf7d0" font-size="15" text-anchor="middle" font-weight="800">Q</text>
+        <rect class="c-draw" x="228" y="16" width="80" height="30" rx="5" fill="rgba(255,255,255,0.05)" stroke="${W}" stroke-width="2"/>
+        <text x="268" y="37" fill="#f8fafc" font-size="13" text-anchor="middle" font-weight="800">P → Q</text>
+        <text x="170" y="74" fill="#fde047" font-size="14" text-anchor="middle" font-weight="800">~Q → ~P  ✓ equivalente</text>
+        ${cap}
+      </svg>`;
+    }
+    if (sceneKey === 'porcentagem_barra') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        <rect class="c-draw" x="30" y="30" width="280" height="30" rx="5" fill="none" stroke="${W}" stroke-width="2"/>
+        <rect class="c-draw" x="30" y="30" width="210" height="30" rx="5" fill="rgba(74,222,128,0.28)" stroke="#4ade80" stroke-width="2"/>
+        <text x="135" y="50" fill="#bbf7d0" font-size="14" text-anchor="middle" font-weight="800">75%</text>
+        <text x="170" y="80" fill="#f8fafc" font-size="12" text-anchor="middle">todo = 100%</text>
+        ${cap}
+      </svg>`;
+    }
+    if (sceneKey === 'venn_conjuntos') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        <circle class="c-draw" cx="138" cy="52" r="38" fill="rgba(96,165,250,0.14)" stroke="#60a5fa" stroke-width="2.4"/>
+        <circle class="c-draw" cx="202" cy="52" r="38" fill="rgba(253,224,71,0.14)" stroke="#fde047" stroke-width="2.4"/>
+        <text x="112" y="56" fill="#bfdbfe" font-size="15" text-anchor="middle" font-weight="800">A</text>
+        <text x="228" y="56" fill="#fde047" font-size="15" text-anchor="middle" font-weight="800">B</text>
+        <text x="170" y="50" fill="#4ade80" font-size="11" text-anchor="middle" font-weight="800">A∩B</text>
+        ${cap}
+      </svg>`;
+    }
+    if (sceneKey === 'tic_rede_cadeado') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        <rect class="c-draw" x="36" y="26" width="96" height="58" rx="5" fill="rgba(255,255,255,0.04)" stroke="${W}" stroke-width="2"/>
+        <text x="84" y="60" fill="#f8fafc" font-size="11" text-anchor="middle">e-mail</text>
+        <path class="c-draw" d="M170 40 Q186 26 202 40 M178 52 Q186 44 194 52" fill="none" stroke="#60a5fa" stroke-width="2.4"/>
+        <circle cx="186" cy="62" r="3.4" fill="#60a5fa"/>
+        <rect class="c-draw" x="238" y="44" width="52" height="40" rx="5" fill="rgba(74,222,128,0.14)" stroke="#4ade80" stroke-width="2.4"/>
+        <path class="c-draw" d="M248 44 V34 a16 16 0 0 1 32 0 v10" fill="none" stroke="#4ade80" stroke-width="2.4"/>
+        <circle cx="264" cy="64" r="5" fill="#4ade80"/>
+        ${cap}
+      </svg>`;
+    }
+    if (sceneKey === 'tic_planilha') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        <rect class="c-draw" x="52" y="14" width="236" height="72" rx="5" fill="rgba(255,255,255,0.04)" stroke="${W}" stroke-width="2"/>
+        <line class="c-draw" x1="52" y1="38" x2="288" y2="38" stroke="#94a3b8" stroke-width="1.6"/>
+        <line class="c-draw" x1="52" y1="62" x2="288" y2="62" stroke="#94a3b8" stroke-width="1.6"/>
+        <line class="c-draw" x1="130" y1="14" x2="130" y2="86" stroke="#94a3b8" stroke-width="1.6"/>
+        <line class="c-draw" x1="209" y1="14" x2="209" y2="86" stroke="#94a3b8" stroke-width="1.6"/>
+        <text x="91" y="32" fill="#93c5fd" font-size="11" text-anchor="middle">A1</text>
+        <text x="170" y="56" fill="#fde047" font-size="12" text-anchor="middle" font-weight="700">=SOMA(A1:A3)</text>
+        <text x="248" y="80" fill="#4ade80" font-size="12" text-anchor="middle" font-weight="800">resultado</text>
+        ${cap}
+      </svg>`;
+    }
+    if (sceneKey === 'historia_porto') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        <path class="c-draw" d="M60 70 L96 88 H220 L248 70 Z" fill="none" stroke="#60a5fa" stroke-width="2.4"/>
+        <line class="c-draw" x1="154" y1="70" x2="154" y2="20" stroke="#f8fafc" stroke-width="2.2"/>
+        <path class="c-draw" d="M154 22 L196 58 H154 Z" fill="rgba(253,224,71,0.16)" stroke="#fde047" stroke-width="2"/>
+        <path class="c-draw" d="M20 96 Q50 88 80 96 T140 96 T200 96 T260 96 T320 96" fill="none" stroke="#60a5fa" stroke-width="2.2"/>
+        ${cap}
+      </svg>`;
+    }
+    if (sceneKey === 'mapa_delta') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        <path class="c-draw" d="M40 54 H150" fill="none" stroke="#60a5fa" stroke-width="3"/>
+        <path class="c-draw" d="M150 54 L250 24 M150 54 H262 M150 54 L250 84" fill="none" stroke="#60a5fa" stroke-width="2.4"/>
+        <circle class="c-draw" cx="282" cy="24" r="7" fill="none" stroke="#f87171" stroke-width="2.2"/>
+        <text x="282" y="46" fill="#fda4af" font-size="10" text-anchor="middle">Parnaíba</text>
+        <text x="70" y="44" fill="#93c5fd" font-size="11" text-anchor="middle">Rio Parnaíba</text>
+        ${cap}
+      </svg>`;
+    }
+    if (sceneKey === 'lei_escudo') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        <path class="c-draw" d="M170 12 L214 26 V54 C214 76 196 90 170 98 C144 90 126 76 126 54 V26 Z" fill="rgba(96,165,250,0.12)" stroke="#60a5fa" stroke-width="2.6"/>
+        <text x="170" y="58" fill="#bfdbfe" font-size="15" text-anchor="middle" font-weight="800">GCM</text>
+        ${stick(66, '#f8fafc')}
+        ${cap}
+      </svg>`;
+    }
+    if (sceneKey === 'cruzamento_placas') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        <path class="c-draw" d="M150 8 V102 M190 8 V102 M16 46 H324 M16 70 H324" fill="none" stroke="#64748b" stroke-width="2.4"/>
+        <line class="c-draw" x1="170" y1="8" x2="170" y2="102" stroke="#fde047" stroke-width="2" stroke-dasharray="7 6"/>
+        <polygon class="c-draw" points="262,16 282,16 296,30 296,50 282,64 262,64 248,50 248,30" fill="rgba(239,68,68,0.18)" stroke="#f87171" stroke-width="2.4"/>
+        <text x="272" y="45" fill="#fca5a5" font-size="12" text-anchor="middle" font-weight="800">PARE</text>
+        ${stick(66, '#60a5fa')}
+        ${cap}
+      </svg>`;
+    }
+    if (sceneKey === 'cnh_pontos') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        <rect class="c-draw" x="30" y="18" width="130" height="70" rx="7" fill="rgba(96,165,250,0.10)" stroke="#60a5fa" stroke-width="2.2"/>
+        <circle class="c-draw" cx="58" cy="44" r="11" fill="none" stroke="#f8fafc" stroke-width="2"/>
+        <line class="c-draw" x1="80" y1="38" x2="144" y2="38" stroke="#94a3b8" stroke-width="2.2"/>
+        <line class="c-draw" x1="80" y1="52" x2="144" y2="52" stroke="#94a3b8" stroke-width="2.2"/>
+        <text x="95" y="80" fill="#bfdbfe" font-size="12" text-anchor="middle" font-weight="800">CNH</text>
+        <circle class="c-draw" cx="206" cy="34" r="15" fill="none" stroke="#4ade80" stroke-width="2.2"/>
+        <text x="206" y="39" fill="#4ade80" font-size="13" text-anchor="middle" font-weight="800">3</text>
+        <circle class="c-draw" cx="244" cy="34" r="15" fill="none" stroke="#fde047" stroke-width="2.2"/>
+        <text x="244" y="39" fill="#fde047" font-size="13" text-anchor="middle" font-weight="800">5</text>
+        <circle class="c-draw" cx="282" cy="34" r="15" fill="none" stroke="#f87171" stroke-width="2.2"/>
+        <text x="282" y="39" fill="#f87171" font-size="13" text-anchor="middle" font-weight="800">7</text>
+        <text x="244" y="72" fill="#f8fafc" font-size="11" text-anchor="middle">pontos por gravidade</text>
+        ${cap}
+      </svg>`;
+    }
+    if (sceneKey === 'semaforo_crimes') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        <rect class="c-draw" x="56" y="8" width="46" height="88" rx="8" fill="rgba(255,255,255,0.04)" stroke="${W}" stroke-width="2.2"/>
+        <circle cx="79" cy="26" r="9" fill="#ef4444"/>
+        <circle cx="79" cy="52" r="9" fill="#fde047"/>
+        <circle cx="79" cy="78" r="9" fill="#22c55e"/>
+        <path class="c-draw" d="M170 30 H300 M292 24 L300 30 L292 36" fill="none" stroke="#60a5fa" stroke-width="2.4"/>
+        <text x="235" y="56" fill="#f8fafc" font-size="12" text-anchor="middle">agente manda parar</text>
+        <text x="235" y="76" fill="#fde047" font-size="12" text-anchor="middle" font-weight="800">a ordem dele prevalece</text>
+        ${cap}
+      </svg>`;
+    }
+    if (sceneKey === 'balanca_justica') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        <line class="c-draw" x1="170" y1="14" x2="170" y2="84" stroke="#fde047" stroke-width="2.6"/>
+        <line class="c-draw" x1="80" y1="26" x2="260" y2="26" stroke="#fde047" stroke-width="2.6"/>
+        <path class="c-draw" d="M80 26 L58 56 H102 Z" fill="none" stroke="#60a5fa" stroke-width="2.2"/>
+        <path class="c-draw" d="M260 26 L238 56 H282 Z" fill="none" stroke="#4ade80" stroke-width="2.2"/>
+        <line class="c-draw" x1="138" y1="92" x2="202" y2="92" stroke="#fde047" stroke-width="3"/>
+        ${cap}
+      </svg>`;
+    }
+    if (sceneKey === 'escudo_art5') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        <path class="c-draw" d="M170 10 L218 24 V52 C218 76 198 92 170 100 C142 92 122 76 122 52 V24 Z" fill="rgba(74,222,128,0.10)" stroke="#4ade80" stroke-width="2.6"/>
+        <text x="170" y="50" fill="#bbf7d0" font-size="14" text-anchor="middle" font-weight="800">art. 5º</text>
+        <text x="170" y="70" fill="#f8fafc" font-size="11" text-anchor="middle">CF/88</text>
+        ${stick(62, '#f8fafc')}
+        ${stick(278, '#60a5fa')}
+        ${cap}
+      </svg>`;
+    }
+    if (sceneKey === 'prefeitura_atos') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        <polygon class="c-draw" points="70,34 150,12 230,34" fill="none" stroke="#f8fafc" stroke-width="2.2"/>
+        <line class="c-draw" x1="86" y1="40" x2="86" y2="82" stroke="#f8fafc" stroke-width="2.2"/>
+        <line class="c-draw" x1="118" y1="40" x2="118" y2="82" stroke="#f8fafc" stroke-width="2.2"/>
+        <line class="c-draw" x1="150" y1="40" x2="150" y2="82" stroke="#f8fafc" stroke-width="2.2"/>
+        <line class="c-draw" x1="182" y1="40" x2="182" y2="82" stroke="#f8fafc" stroke-width="2.2"/>
+        <line class="c-draw" x1="214" y1="40" x2="214" y2="82" stroke="#f8fafc" stroke-width="2.2"/>
+        <line class="c-draw" x1="66" y1="88" x2="234" y2="88" stroke="#f8fafc" stroke-width="2.6"/>
+        <rect class="c-draw" x="252" y="52" width="72" height="26" rx="4" fill="rgba(253,224,71,0.12)" stroke="#fde047" stroke-width="2"/>
+        <text x="288" y="69" fill="#fde047" font-size="11" text-anchor="middle" font-weight="800">ATO</text>
+        ${cap}
+      </svg>`;
+    }
+    if (sceneKey === 'cofre_peculato') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        <rect class="c-draw" x="110" y="16" width="110" height="76" rx="8" fill="rgba(255,255,255,0.04)" stroke="${W}" stroke-width="2.4"/>
+        <circle class="c-draw" cx="165" cy="54" r="20" fill="none" stroke="#fde047" stroke-width="2.4"/>
+        <circle cx="165" cy="54" r="5" fill="#fde047"/>
+        <text x="165" y="86" fill="#f8fafc" font-size="11" text-anchor="middle">bem público</text>
+        <line class="c-draw" x1="248" y1="30" x2="292" y2="74" stroke="#f87171" stroke-width="3.2"/>
+        <line class="c-draw" x1="292" y1="30" x2="248" y2="74" stroke="#f87171" stroke-width="3.2"/>
+        ${cap}
+      </svg>`;
+    }
+    if (sceneKey === 'forca_escada') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        <path class="c-draw" d="M36 88 H104 V68 H172 V48 H240 V28 H308" fill="none" stroke="#60a5fa" stroke-width="2.8"/>
+        <text x="70" y="80" fill="#bfdbfe" font-size="10" text-anchor="middle">presença</text>
+        <text x="138" y="60" fill="#bfdbfe" font-size="10" text-anchor="middle">verbal</text>
+        <text x="206" y="40" fill="#fde047" font-size="10" text-anchor="middle">contenção</text>
+        <text x="274" y="20" fill="#fda4af" font-size="10" text-anchor="middle">força</text>
+        ${cap}
+      </svg>`;
+    }
     // bank_selic
     return `<svg class="cv-svg" viewBox="0 0 340 100" aria-hidden="true">
       <circle class="c-draw" cx="54" cy="50" r="24" fill="none" stroke="#60a5fa" stroke-width="2.2"/>
@@ -1644,6 +1902,75 @@
     </svg>`;
   }
 
+  // ---- Voz da lousa: MP3 neural pré-gerado (Edge TTS) com fallback para a
+  // melhor voz neural pt-BR do navegador. A escrita acompanha a fala. ----
+  let lousaVoiceCache = null;
+  function pickLousaVoice() {
+    if (!('speechSynthesis' in window)) return null;
+    if (lousaVoiceCache) return lousaVoiceCache;
+    const voices = window.speechSynthesis.getVoices() || [];
+    let best = null;
+    let bestScore = -1;
+    for (const v of voices) {
+      const lang = String(v.lang || '').toLowerCase().replace('_', '-');
+      if (!lang.startsWith('pt')) continue;
+      const name = String(v.name || '').toLowerCase();
+      let score = 10;
+      if (lang === 'pt-br') score += 20;
+      if (/francisca|antonio|thalita/.test(name)) score += 60;
+      if (/natural|neural|online/.test(name)) score += 45;
+      if (/google/.test(name)) score += 35;
+      if (/microsoft/.test(name)) score += 20;
+      if (v.default) score += 4;
+      if (score > bestScore) { bestScore = score; best = v; }
+    }
+    lousaVoiceCache = best;
+    return best;
+  }
+  if ('speechSynthesis' in window) {
+    window.speechSynthesis.onvoiceschanged = () => { lousaVoiceCache = null; pickLousaVoice(); };
+  }
+
+  function lousaPlain(html) {
+    return String(html || '')
+      .replace(/<[^>]+>/g, ' ')
+      .replace(/&nbsp;/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  function tokenizeLousaWords(root) {
+    const words = [];
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+      acceptNode(node) {
+        if (!node.nodeValue || !node.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+        const p = node.parentElement;
+        if (!p || p.closest('svg') || p.closest('.cv-schema-badge') || p.closest('.cv-callout-tag')) return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    const nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    for (const node of nodes) {
+      const frag = document.createDocumentFragment();
+      for (const piece of node.nodeValue.split(/(\s+)/)) {
+        if (!piece) continue;
+        if (/^\s+$/.test(piece)) { frag.appendChild(document.createTextNode(piece)); continue; }
+        const s = document.createElement('span');
+        s.className = 'cv-w';
+        s.textContent = piece;
+        frag.appendChild(s);
+        words.push({ el: s, weight: piece.length + 1, end: 0 });
+      }
+      node.parentNode.replaceChild(frag, node);
+    }
+    let acc = 0;
+    for (const w of words) { acc += w.weight; w.end = acc; }
+    return { words, total: acc };
+  }
+
+  const LOUSA_PENCIL_SVG = `<svg viewBox="0 0 34 34" width="34" height="34" aria-hidden="true"><g transform="rotate(38 17 17)"><rect x="13" y="2" width="8" height="18" rx="1.5" fill="#f59e0b"/><rect x="13" y="2" width="8" height="4" rx="1.5" fill="#f472b6"/><polygon points="13,20 21,20 17,31" fill="#fde68a"/><polygon points="15.4,26.4 18.6,26.4 17,31" fill="#1f2937"/></g></svg>`;
+
   function openCadernoVivo(pack, startExplIdx = 0, onNextQuestion = null) {
     const modal = $('#cadernoModal');
     const body = $('#cadernoModalBody');
@@ -1651,16 +1978,144 @@
     let explIdx = Math.min(startExplIdx, (pack.explanations?.length || 1) - 1);
     let mode = 'pencil'; // 'pencil' | 'schema'
     let partIdx = 0;
+    let writing = null;
+    const reducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches;
 
-    function speakText(str) {
-      if (!cadernoVoiceOn || !('speechSynthesis' in window)) return;
-      window.speechSynthesis.cancel();
-      const plain = String(str || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
-      if (!plain) return;
-      const u = new SpeechSynthesisUtterance(plain);
-      u.lang = 'pt-BR';
-      u.rate = 1.05;
-      window.speechSynthesis.speak(u);
+    function stopWriting() {
+      if (writing) { writing.cancel(); writing = null; }
+    }
+
+    // Escreve as palavras progressivamente com o lápis acompanhando o ponto
+    // exato da escrita, sincronizado com o áudio neural ou com a voz do
+    // navegador. onDone roda quando a escrita termina.
+    function writeWithVoice(rootEl, text, audioInfo, onDone) {
+      stopWriting();
+      const sheet = body.querySelector('.cv-sheet');
+      const { words, total } = tokenizeLousaWords(rootEl);
+      const pencil = document.createElement('div');
+      pencil.className = 'cv-pencil';
+      pencil.innerHTML = LOUSA_PENCIL_SVG;
+      if (sheet) sheet.appendChild(pencil);
+
+      let raf = 0;
+      let audio = null;
+      let finished = false;
+      let shown = 0;
+
+      function setProgress(p) {
+        const target = Math.min(1, Math.max(0, p)) * total;
+        while (shown < words.length && words[shown].end <= target) {
+          words[shown].el.classList.add('is-on');
+          shown++;
+        }
+        if (sheet && shown > 0 && shown <= words.length) {
+          const wr = words[shown - 1].el.getBoundingClientRect();
+          const sr = sheet.getBoundingClientRect();
+          pencil.style.left = `${wr.right - sr.left - 5}px`;
+          pencil.style.top = `${wr.bottom - sr.top - 30}px`;
+          pencil.classList.add('is-on');
+        }
+        if (p >= 1) finish();
+      }
+
+      function finish() {
+        if (finished) return;
+        finished = true;
+        for (const w of words) w.el.classList.add('is-on');
+        pencil.classList.remove('is-on');
+        cancelAnimationFrame(raf);
+        if (writing && writing.token === token) writing = null;
+        onDone?.();
+      }
+
+      function cancelAll() {
+        if (finished) return;
+        finished = true;
+        cancelAnimationFrame(raf);
+        if (audio) { audio.pause(); audio.removeAttribute('src'); }
+        window.speechSynthesis?.cancel?.();
+        pencil.remove();
+      }
+
+      const token = {};
+      writing = { token, cancel: cancelAll, finish: () => { if (audio) audio.pause(); window.speechSynthesis?.cancel?.(); finish(); } };
+
+      if (reducedMotion || words.length === 0) {
+        setProgress(1);
+        if (cadernoVoiceOn && text) playVoiceOnly(text, audioInfo);
+        return;
+      }
+
+      const plain = lousaPlain(text);
+      const startedAt = performance.now();
+      let estDur = Math.min(14, Math.max(1.2, plain.length / 14.5));
+
+      function timerLoop() {
+        const p = (performance.now() - startedAt) / (estDur * 1000);
+        setProgress(p);
+        if (!finished && p < 1) raf = requestAnimationFrame(timerLoop);
+      }
+
+      function playVoiceOnly(t, info) {
+        if (info?.src) {
+          audio = new Audio(info.src);
+          audio.play().catch(() => speakFallback(t));
+        } else {
+          speakFallback(t);
+        }
+      }
+
+      function speakFallback(t) {
+        if (!cadernoVoiceOn || !('speechSynthesis' in window) || !t) { timerLoop(); return; }
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(t);
+        const voice = pickLousaVoice();
+        if (voice) u.voice = voice;
+        u.lang = 'pt-BR';
+        u.rate = 0.98;
+        u.pitch = 1.0;
+        let boundarySeen = false;
+        u.onboundary = e => {
+          if (typeof e.charIndex === 'number' && t.length) {
+            boundarySeen = true;
+            setProgress(e.charIndex / t.length);
+          }
+        };
+        u.onend = () => setProgress(1);
+        u.onerror = () => timerLoop();
+        window.speechSynthesis.speak(u);
+        // Sem eventos de fronteira (comum no Android), o temporizador assume.
+        setTimeout(() => { if (!finished && !boundarySeen) timerLoop(); }, 350);
+      }
+
+      if (cadernoVoiceOn && audioInfo?.src) {
+        audio = new Audio(audioInfo.src);
+        audio.preload = 'auto';
+        if (audioInfo.dur) estDur = audioInfo.dur;
+        audio.addEventListener('loadedmetadata', () => { if (audio.duration && isFinite(audio.duration)) estDur = audio.duration; });
+        audio.addEventListener('ended', () => setProgress(1));
+        audio.addEventListener('error', () => { audio = null; speakFallback(plain); });
+        let lastAudioTime = -1;
+        let lastAdvanceAt = performance.now();
+        const audioLoop = () => {
+          if (finished || !audio) return;
+          const now = performance.now();
+          if (audio.currentTime !== lastAudioTime) { lastAudioTime = audio.currentTime; lastAdvanceAt = now; }
+          if (audio.duration && isFinite(audio.duration) && now - lastAdvanceAt < 1600) {
+            setProgress(audio.currentTime / audio.duration);
+          } else {
+            // Áudio travado ou sem duração: o temporizador assume a escrita.
+            setProgress((now - startedAt) / (estDur * 1000));
+          }
+          if (!finished) raf = requestAnimationFrame(audioLoop);
+        };
+        audio.play().then(() => audioLoop()).catch(() => { audio = null; speakFallback(plain); });
+      } else if (cadernoVoiceOn) {
+        speakFallback(plain);
+      } else {
+        estDur = Math.min(8, Math.max(0.9, plain.length / 24));
+        timerLoop();
+      }
     }
 
     function renderModal() {
@@ -1707,7 +2162,7 @@
         <div class="cv-topbar">
           <div class="cv-topbar-info">
             <b>${escapeSvgTxt(pack.topicTitle)}</b>
-            <small>${mode === 'schema' ? 'Resumo esquematizado' : `Explicação ${explIdx + 1} de ${expls.length}`}</small>
+            <small>${mode === 'schema' ? 'Explicação na Lousa · Resumo esquematizado' : `Explicação na Lousa · Explicação ${explIdx + 1} de ${expls.length}`}</small>
           </div>
           <div style="display:flex;gap:6px;align-items:center">
             <button class="cv-voice-btn${cadernoVoiceOn ? ' is-on' : ''}" id="cvVoiceBtn" type="button">${cadernoVoiceOn ? '🔊 Voz ligada' : '🔇 Voz'}</button>
@@ -1732,38 +2187,65 @@
         </div>
       `;
 
-      const curP = parts[partIdx];
-      if (mode === 'pencil' && curP) {
-        speakText(`${partIdx === 0 ? curExpl.title + '. ' : ''}${curP.speech || ''} ${curP.text || ''} ${(curP.bullets || []).join('. ')} ${curP.calloutText || ''}`);
-      } else if (mode === 'schema') {
-        speakText(`${pack.schema?.title || ''}. ${(pack.schema?.items || []).map(i => `${i.head}. ${i.body}`).join(' ')}`);
-      }
+      // Escrita progressiva com lápis, sincronizada com a voz neural.
+      (async () => {
+        const manifest = await loadLousaAudio();
+        const packAudio = manifest[pack.id] || {};
+        if (modal.hidden) return;
+        if (mode === 'pencil') {
+          const curP = parts[partIdx];
+          const newPartEl = body.querySelector('.cv-part.is-new');
+          if (!curP || !newPartEl) return;
+          const tapBtn = body.querySelector('#cvTapNextBtn');
+          if (tapBtn) { tapBtn.classList.add('is-writing'); tapBtn.innerHTML = '<span class="cv-tap-dot"></span> Escrevendo na lousa'; }
+          const text = `${partIdx === 0 ? curExpl.title + '. ' : ''}${curP.speech || ''} ${curP.text || ''} ${(curP.bullets || []).join('. ')} ${curP.calloutText || ''}`;
+          writeWithVoice(newPartEl, text, packAudio.parts?.[`${explIdx}-${partIdx}`], () => {
+            if (tapBtn) { tapBtn.classList.remove('is-writing'); tapBtn.innerHTML = '<span class="cv-tap-dot"></span> Toque na tela'; }
+          });
+        } else {
+          const items = [...body.querySelectorAll('.cv-sheet .cv-callout')];
+          const scItems = pack.schema?.items || [];
+          let chain = Promise.resolve();
+          items.forEach((el, i) => {
+            chain = chain.then(() => new Promise(resolve => {
+              if (modal.hidden) return resolve();
+              const it = scItems[i] || {};
+              const prefix = i === 0 ? `${pack.schema?.title || ''}. ` : '';
+              writeWithVoice(el, `${prefix}${it.head || ''}. ${it.body || ''}`, packAudio.schema?.[i], resolve);
+            }));
+          });
+        }
+      })();
 
-      body.querySelector('#cvCloseBtn').onclick = () => { window.speechSynthesis?.cancel?.(); modal.hidden = true; };
+      body.querySelector('#cvCloseBtn').onclick = () => { stopWriting(); window.speechSynthesis?.cancel?.(); modal.hidden = true; };
       body.querySelector('#cvVoiceBtn').onclick = () => {
         cadernoVoiceOn = !cadernoVoiceOn;
+        stopWriting();
         if (!cadernoVoiceOn) window.speechSynthesis?.cancel?.();
         renderModal();
       };
-      body.querySelector('#cvTabPencil').onclick = () => { mode = 'pencil'; partIdx = 0; renderModal(); };
-      body.querySelector('#cvTabSchema').onclick = () => { mode = 'schema'; renderModal(); };
+      body.querySelector('#cvTabPencil').onclick = () => { stopWriting(); mode = 'pencil'; partIdx = 0; renderModal(); };
+      body.querySelector('#cvTabSchema').onclick = () => { stopWriting(); mode = 'schema'; renderModal(); };
       body.querySelector('#cvTapNextBtn')?.addEventListener('click', () => {
         sfx()?.click();
+        if (writing) { writing.finish(); return; }
         partIdx++;
         renderModal();
       });
       body.querySelector('#cvNextExplBtn')?.addEventListener('click', () => {
         sfx()?.click();
+        stopWriting();
         explIdx = (explIdx + 1) % expls.length;
         partIdx = 0;
         renderModal();
       });
       body.querySelector('#cvDoneBtn').onclick = () => {
+        stopWriting();
         window.speechSynthesis?.cancel?.();
         modal.hidden = true;
         const ps = pState();
         ps.cadernoReviews ||= {};
-        const prev = ps.cadernoReviews[pack.id] || { count: 0 };
+        const prev = lousaRevFor(pack) || { count: 0 };
         const intervals = [1, 7, 15, 30];
         const days = intervals[Math.min(prev.count, intervals.length - 1)];
         ps.cadernoReviews[pack.id] = { count: prev.count + 1, lastAt: Date.now(), nextAt: Date.now() + days * 86400000 };
@@ -1790,8 +2272,11 @@
       if (!('speechSynthesis' in window)) return;
       window.speechSynthesis.cancel();
       const utter = new SpeechSynthesisUtterance(`${st.title}. ${st.text || ''}. ${(st.calcLines || []).join('. ')}`);
+      const voice = pickLousaVoice();
+      if (voice) utter.voice = voice;
       utter.lang = 'pt-BR';
-      utter.rate = 1.04;
+      utter.rate = 0.98;
+      utter.pitch = 1.0;
       window.speechSynthesis.speak(utter);
     }
 
@@ -2726,7 +3211,7 @@
 
     let dueCount = 0, todayCount = 0, okCount = 0;
     const allTopics = [...topicMap.values()].map(t => {
-      const rv = revMap[t.key];
+      const rv = lousaRevFor(t.pack);
       const nextAt = rv?.nextAt || 0;
       let status = 'new';
       if (rv) {
@@ -2759,7 +3244,7 @@
 
     const filters = [
       { id: 'all', label: 'Todos' },
-      { id: 'pilot', label: '✨ Caderno Vivo (Piloto)' },
+      { id: 'pilot', label: '✨ Explicação na Lousa' },
       { id: 'due', label: `🔥 Para Revisar (${dueCount + todayCount})` }
     ];
     if ($('#revFilterBar')) {
@@ -2791,7 +3276,7 @@
             <span class="rev-badge ${badgeCls}">${badgeTxt}</span>
           </div>
           <div class="rev-topic-actions">
-            <button class="blue" type="button" style="flex:1;padding:8px 10px;font-size:12px">📖 Caderno Vivo</button>
+            <button class="blue" type="button" style="flex:1;padding:8px 10px;font-size:12px">📖 Explicação na Lousa</button>
           </div>
         `;
         card.querySelector('button').onclick = () => { sfx()?.click(); openCadernoVivo(t.pack, 0); };
@@ -3616,6 +4101,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-20-caderno-vivo-etapa1').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa2').then(r => r.update()).catch(() => {});
   }
 })();

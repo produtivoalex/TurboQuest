@@ -40,7 +40,7 @@ export const PARNAIBA_MANIFEST = {
       name: 'Guarda Civil Municipal (GCM) — Parnaíba (PI)',
       vacancies: 25,
       reserveVacancies: 75,
-      salary: 'R$ 5.184,00',
+      salary: 'R$ 5.187,20',
       requirements: 'Ensino Médio completo + CNH categorias AB ou superior',
       subjects: [
         { name: 'Língua Portuguesa', questions: 10, points: 15, pointsPerQuestion: 1.5, group: 'Conhecimentos Gerais' },
@@ -1817,7 +1817,7 @@ export const PARNAIBA_PART1_QUESTIONS = [
     ],
     shortcut: {
       type: 'EXATO',
-      text: 'GCM Parnaíba 2026: 40 horas semanais em regime de plantão (remuneração inicial R$ 5.184,00).',
+      text: 'GCM Parnaíba 2026: 40 horas semanais em regime de plantão (remuneração inicial R$ 5.187,20).',
       flow: ['Jornada = 40h semanais', 'Regime = plantão/escala', 'Marque letra C'],
       why: 'Dado objetivo do edital alinhado ao regime operacional da Lei 1.989/2003.'
     },

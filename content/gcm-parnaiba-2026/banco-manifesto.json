@@ -4,7 +4,7 @@
   "mode": "pos_edital",
   "area": "seguranca_publica",
   "status": "published",
-  "catalogAuditDate": "2026-12-06",
+  "catalogAuditDate": "2026-12-20",
   "saleReadiness": {
     "status": "ready",
     "blockers": [],
@@ -24,7 +24,7 @@
     "category": "concurso_publico",
     "categoryLabel": "Concurso Público · GCM Parnaíba (PI)",
     "notice": "Edital nº 001/2026 — Prefeitura Municipal de Parnaíba (PI) / Guarda Civil Municipal",
-    "consolidatedNoticeDate": "2026-11-30",
+    "consolidatedNoticeDate": "2026-12-02",
     "totalQuestions": 60,
     "alternatives": 5,
     "totalPoints": 100,
@@ -39,8 +39,15 @@
       "id": "gcm-parnaiba",
       "name": "Guarda Civil Municipal (GCM) — Parnaíba (PI)",
       "vacancies": 25,
+      "vacancyBreakdown": {
+        "amplaConcorrencia": 10,
+        "feminino": 5,
+        "pcd": 2,
+        "pessoasNegras": 8,
+        "note": "Distribuição das 25 vagas imediatas após a retificação de 02/12/2026 (Lei Municipal nº 4.054/2025, reserva de 30% para Pessoas Negras)."
+      },
       "reserveVacancies": 75,
-      "salary": "R$ 5.184,00",
+      "salary": "R$ 5.187,20",
       "requirements": "Ensino Médio completo + CNH categorias AB ou superior",
       "subjects": [
         {
@@ -122,7 +129,7 @@
       "type": "official_exam_page",
       "title": "Página oficial do Concurso GCM Parnaíba — Instituto IGEDUC",
       "url": "https://igeduc.selecao.net.br/informacoes/190/",
-      "versionDate": "2026-11-30",
+      "versionDate": "2026-12-02",
       "status": "current"
     },
     {

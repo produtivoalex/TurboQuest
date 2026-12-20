@@ -1,0 +1,1180 @@
+{
+ "phb-pt-interpretacao": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/phb-pt-interpretacao/e0-p0.mp3",
+    "dur": 2.74
+   },
+   "0-1": {
+    "src": "audio/lousa/phb-pt-interpretacao/e0-p1.mp3",
+    "dur": 35.88
+   },
+   "0-2": {
+    "src": "audio/lousa/phb-pt-interpretacao/e0-p2.mp3",
+    "dur": 11.45
+   },
+   "1-0": {
+    "src": "audio/lousa/phb-pt-interpretacao/e1-p0.mp3",
+    "dur": 8.28
+   },
+   "1-1": {
+    "src": "audio/lousa/phb-pt-interpretacao/e1-p1.mp3",
+    "dur": 36.63
+   },
+   "1-2": {
+    "src": "audio/lousa/phb-pt-interpretacao/e1-p2.mp3",
+    "dur": 10.73
+   },
+   "2-0": {
+    "src": "audio/lousa/phb-pt-interpretacao/e2-p0.mp3",
+    "dur": 8.74
+   },
+   "2-1": {
+    "src": "audio/lousa/phb-pt-interpretacao/e2-p1.mp3",
+    "dur": 31.87
+   },
+   "2-2": {
+    "src": "audio/lousa/phb-pt-interpretacao/e2-p2.mp3",
+    "dur": 11.62
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/phb-pt-interpretacao/s0.mp3",
+    "dur": 10.61
+   },
+   {
+    "src": "audio/lousa/phb-pt-interpretacao/s1.mp3",
+    "dur": 12.36
+   },
+   {
+    "src": "audio/lousa/phb-pt-interpretacao/s2.mp3",
+    "dur": 12.0
+   },
+   {
+    "src": "audio/lousa/phb-pt-interpretacao/s3.mp3",
+    "dur": 8.86
+   },
+   {
+    "src": "audio/lousa/phb-pt-interpretacao/s4.mp3",
+    "dur": 10.92
+   }
+  ]
+ },
+ "phb-pt-ortografia-classes": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/phb-pt-ortografia-classes/e0-p0.mp3",
+    "dur": 7.25
+   },
+   "0-1": {
+    "src": "audio/lousa/phb-pt-ortografia-classes/e0-p1.mp3",
+    "dur": 35.04
+   },
+   "0-2": {
+    "src": "audio/lousa/phb-pt-ortografia-classes/e0-p2.mp3",
+    "dur": 9.5
+   },
+   "1-0": {
+    "src": "audio/lousa/phb-pt-ortografia-classes/e1-p0.mp3",
+    "dur": 9.72
+   },
+   "1-1": {
+    "src": "audio/lousa/phb-pt-ortografia-classes/e1-p1.mp3",
+    "dur": 35.83
+   },
+   "1-2": {
+    "src": "audio/lousa/phb-pt-ortografia-classes/e1-p2.mp3",
+    "dur": 12.05
+   },
+   "2-0": {
+    "src": "audio/lousa/phb-pt-ortografia-classes/e2-p0.mp3",
+    "dur": 8.86
+   },
+   "2-1": {
+    "src": "audio/lousa/phb-pt-ortografia-classes/e2-p1.mp3",
+    "dur": 46.39
+   },
+   "2-2": {
+    "src": "audio/lousa/phb-pt-ortografia-classes/e2-p2.mp3",
+    "dur": 13.2
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/phb-pt-ortografia-classes/s0.mp3",
+    "dur": 13.63
+   },
+   {
+    "src": "audio/lousa/phb-pt-ortografia-classes/s1.mp3",
+    "dur": 14.78
+   },
+   {
+    "src": "audio/lousa/phb-pt-ortografia-classes/s2.mp3",
+    "dur": 12.22
+   },
+   {
+    "src": "audio/lousa/phb-pt-ortografia-classes/s3.mp3",
+    "dur": 13.66
+   },
+   {
+    "src": "audio/lousa/phb-pt-ortografia-classes/s4.mp3",
+    "dur": 13.8
+   }
+  ]
+ },
+ "phb-pt-sintaxe": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/phb-pt-sintaxe/e0-p0.mp3",
+    "dur": 2.38
+   },
+   "0-1": {
+    "src": "audio/lousa/phb-pt-sintaxe/e0-p1.mp3",
+    "dur": 38.23
+   },
+   "0-2": {
+    "src": "audio/lousa/phb-pt-sintaxe/e0-p2.mp3",
+    "dur": 11.3
+   },
+   "1-0": {
+    "src": "audio/lousa/phb-pt-sintaxe/e1-p0.mp3",
+    "dur": 9.0
+   },
+   "1-1": {
+    "src": "audio/lousa/phb-pt-sintaxe/e1-p1.mp3",
+    "dur": 43.8
+   },
+   "1-2": {
+    "src": "audio/lousa/phb-pt-sintaxe/e1-p2.mp3",
+    "dur": 11.5
+   },
+   "2-0": {
+    "src": "audio/lousa/phb-pt-sintaxe/e2-p0.mp3",
+    "dur": 8.93
+   },
+   "2-1": {
+    "src": "audio/lousa/phb-pt-sintaxe/e2-p1.mp3",
+    "dur": 46.58
+   },
+   "2-2": {
+    "src": "audio/lousa/phb-pt-sintaxe/e2-p2.mp3",
+    "dur": 13.56
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/phb-pt-sintaxe/s0.mp3",
+    "dur": 16.13
+   },
+   {
+    "src": "audio/lousa/phb-pt-sintaxe/s1.mp3",
+    "dur": 12.55
+   },
+   {
+    "src": "audio/lousa/phb-pt-sintaxe/s2.mp3",
+    "dur": 12.26
+   },
+   {
+    "src": "audio/lousa/phb-pt-sintaxe/s3.mp3",
+    "dur": 13.46
+   },
+   {
+    "src": "audio/lousa/phb-pt-sintaxe/s4.mp3",
+    "dur": 14.62
+   }
+  ]
+ },
+ "phb-pt-pontuacao-regencia": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/phb-pt-pontuacao-regencia/e0-p0.mp3",
+    "dur": 9.55
+   },
+   "0-1": {
+    "src": "audio/lousa/phb-pt-pontuacao-regencia/e0-p1.mp3",
+    "dur": 47.35
+   },
+   "0-2": {
+    "src": "audio/lousa/phb-pt-pontuacao-regencia/e0-p2.mp3",
+    "dur": 12.58
+   },
+   "1-0": {
+    "src": "audio/lousa/phb-pt-pontuacao-regencia/e1-p0.mp3",
+    "dur": 10.08
+   },
+   "1-1": {
+    "src": "audio/lousa/phb-pt-pontuacao-regencia/e1-p1.mp3",
+    "dur": 44.26
+   },
+   "1-2": {
+    "src": "audio/lousa/phb-pt-pontuacao-regencia/e1-p2.mp3",
+    "dur": 12.53
+   },
+   "2-0": {
+    "src": "audio/lousa/phb-pt-pontuacao-regencia/e2-p0.mp3",
+    "dur": 9.96
+   },
+   "2-1": {
+    "src": "audio/lousa/phb-pt-pontuacao-regencia/e2-p1.mp3",
+    "dur": 41.21
+   },
+   "2-2": {
+    "src": "audio/lousa/phb-pt-pontuacao-regencia/e2-p2.mp3",
+    "dur": 11.5
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/phb-pt-pontuacao-regencia/s0.mp3",
+    "dur": 13.39
+   },
+   {
+    "src": "audio/lousa/phb-pt-pontuacao-regencia/s1.mp3",
+    "dur": 13.22
+   },
+   {
+    "src": "audio/lousa/phb-pt-pontuacao-regencia/s2.mp3",
+    "dur": 16.3
+   },
+   {
+    "src": "audio/lousa/phb-pt-pontuacao-regencia/s3.mp3",
+    "dur": 13.39
+   },
+   {
+    "src": "audio/lousa/phb-pt-pontuacao-regencia/s4.mp3",
+    "dur": 16.75
+   }
+  ]
+ },
+ "phb-rlm-logica": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/phb-rlm-logica/e0-p0.mp3",
+    "dur": 9.12
+   },
+   "0-1": {
+    "src": "audio/lousa/phb-rlm-logica/e0-p1.mp3",
+    "dur": 37.82
+   },
+   "0-2": {
+    "src": "audio/lousa/phb-rlm-logica/e0-p2.mp3",
+    "dur": 11.42
+   },
+   "1-0": {
+    "src": "audio/lousa/phb-rlm-logica/e1-p0.mp3",
+    "dur": 10.39
+   },
+   "1-1": {
+    "src": "audio/lousa/phb-rlm-logica/e1-p1.mp3",
+    "dur": 31.66
+   },
+   "1-2": {
+    "src": "audio/lousa/phb-rlm-logica/e1-p2.mp3",
+    "dur": 11.9
+   },
+   "2-0": {
+    "src": "audio/lousa/phb-rlm-logica/e2-p0.mp3",
+    "dur": 10.85
+   },
+   "2-1": {
+    "src": "audio/lousa/phb-rlm-logica/e2-p1.mp3",
+    "dur": 53.66
+   },
+   "2-2": {
+    "src": "audio/lousa/phb-rlm-logica/e2-p2.mp3",
+    "dur": 14.21
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/phb-rlm-logica/s0.mp3",
+    "dur": 10.37
+   },
+   {
+    "src": "audio/lousa/phb-rlm-logica/s1.mp3",
+    "dur": 9.75
+   },
+   {
+    "src": "audio/lousa/phb-rlm-logica/s2.mp3",
+    "dur": 10.03
+   },
+   {
+    "src": "audio/lousa/phb-rlm-logica/s3.mp3",
+    "dur": 8.14
+   },
+   {
+    "src": "audio/lousa/phb-rlm-logica/s4.mp3",
+    "dur": 13.1
+   }
+  ]
+ },
+ "phb-rlm-aritmetica": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/phb-rlm-aritmetica/e0-p0.mp3",
+    "dur": 11.52
+   },
+   "0-1": {
+    "src": "audio/lousa/phb-rlm-aritmetica/e0-p1.mp3",
+    "dur": 46.97
+   },
+   "0-2": {
+    "src": "audio/lousa/phb-rlm-aritmetica/e0-p2.mp3",
+    "dur": 16.61
+   },
+   "1-0": {
+    "src": "audio/lousa/phb-rlm-aritmetica/e1-p0.mp3",
+    "dur": 11.86
+   },
+   "1-1": {
+    "src": "audio/lousa/phb-rlm-aritmetica/e1-p1.mp3",
+    "dur": 54.36
+   },
+   "1-2": {
+    "src": "audio/lousa/phb-rlm-aritmetica/e1-p2.mp3",
+    "dur": 14.45
+   },
+   "2-0": {
+    "src": "audio/lousa/phb-rlm-aritmetica/e2-p0.mp3",
+    "dur": 11.45
+   },
+   "2-1": {
+    "src": "audio/lousa/phb-rlm-aritmetica/e2-p1.mp3",
+    "dur": 57.22
+   },
+   "2-2": {
+    "src": "audio/lousa/phb-rlm-aritmetica/e2-p2.mp3",
+    "dur": 25.27
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/phb-rlm-aritmetica/s0.mp3",
+    "dur": 17.47
+   },
+   {
+    "src": "audio/lousa/phb-rlm-aritmetica/s1.mp3",
+    "dur": 11.69
+   },
+   {
+    "src": "audio/lousa/phb-rlm-aritmetica/s2.mp3",
+    "dur": 10.1
+   },
+   {
+    "src": "audio/lousa/phb-rlm-aritmetica/s3.mp3",
+    "dur": 18.86
+   },
+   {
+    "src": "audio/lousa/phb-rlm-aritmetica/s4.mp3",
+    "dur": 12.98
+   }
+  ]
+ },
+ "phb-rlm-conjuntos": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/phb-rlm-conjuntos/e0-p0.mp3",
+    "dur": 11.14
+   },
+   "0-1": {
+    "src": "audio/lousa/phb-rlm-conjuntos/e0-p1.mp3",
+    "dur": 51.17
+   },
+   "0-2": {
+    "src": "audio/lousa/phb-rlm-conjuntos/e0-p2.mp3",
+    "dur": 15.91
+   },
+   "1-0": {
+    "src": "audio/lousa/phb-rlm-conjuntos/e1-p0.mp3",
+    "dur": 13.8
+   },
+   "1-1": {
+    "src": "audio/lousa/phb-rlm-conjuntos/e1-p1.mp3",
+    "dur": 51.6
+   },
+   "1-2": {
+    "src": "audio/lousa/phb-rlm-conjuntos/e1-p2.mp3",
+    "dur": 12.31
+   },
+   "2-0": {
+    "src": "audio/lousa/phb-rlm-conjuntos/e2-p0.mp3",
+    "dur": 10.8
+   },
+   "2-1": {
+    "src": "audio/lousa/phb-rlm-conjuntos/e2-p1.mp3",
+    "dur": 45.07
+   },
+   "2-2": {
+    "src": "audio/lousa/phb-rlm-conjuntos/e2-p2.mp3",
+    "dur": 12.65
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/phb-rlm-conjuntos/s0.mp3",
+    "dur": 14.11
+   },
+   {
+    "src": "audio/lousa/phb-rlm-conjuntos/s1.mp3",
+    "dur": 11.35
+   },
+   {
+    "src": "audio/lousa/phb-rlm-conjuntos/s2.mp3",
+    "dur": 11.59
+   },
+   {
+    "src": "audio/lousa/phb-rlm-conjuntos/s3.mp3",
+    "dur": 10.2
+   },
+   {
+    "src": "audio/lousa/phb-rlm-conjuntos/s4.mp3",
+    "dur": 16.92
+   }
+  ]
+ },
+ "phb-tic-sistemas-office": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/phb-tic-sistemas-office/e0-p0.mp3",
+    "dur": 8.86
+   },
+   "0-1": {
+    "src": "audio/lousa/phb-tic-sistemas-office/e0-p1.mp3",
+    "dur": 38.93
+   },
+   "0-2": {
+    "src": "audio/lousa/phb-tic-sistemas-office/e0-p2.mp3",
+    "dur": 14.42
+   },
+   "1-0": {
+    "src": "audio/lousa/phb-tic-sistemas-office/e1-p0.mp3",
+    "dur": 11.4
+   },
+   "1-1": {
+    "src": "audio/lousa/phb-tic-sistemas-office/e1-p1.mp3",
+    "dur": 33.89
+   },
+   "1-2": {
+    "src": "audio/lousa/phb-tic-sistemas-office/e1-p2.mp3",
+    "dur": 15.72
+   },
+   "2-0": {
+    "src": "audio/lousa/phb-tic-sistemas-office/e2-p0.mp3",
+    "dur": 9.34
+   },
+   "2-1": {
+    "src": "audio/lousa/phb-tic-sistemas-office/e2-p1.mp3",
+    "dur": 51.31
+   },
+   "2-2": {
+    "src": "audio/lousa/phb-tic-sistemas-office/e2-p2.mp3",
+    "dur": 14.18
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/phb-tic-sistemas-office/s0.mp3",
+    "dur": 16.15
+   },
+   {
+    "src": "audio/lousa/phb-tic-sistemas-office/s1.mp3",
+    "dur": 15.31
+   },
+   {
+    "src": "audio/lousa/phb-tic-sistemas-office/s2.mp3",
+    "dur": 10.66
+   },
+   {
+    "src": "audio/lousa/phb-tic-sistemas-office/s3.mp3",
+    "dur": 11.45
+   },
+   {
+    "src": "audio/lousa/phb-tic-sistemas-office/s4.mp3",
+    "dur": 12.79
+   }
+  ]
+ },
+ "phb-tic-internet-seguranca": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/phb-tic-internet-seguranca/e0-p0.mp3",
+    "dur": 10.54
+   },
+   "0-1": {
+    "src": "audio/lousa/phb-tic-internet-seguranca/e0-p1.mp3",
+    "dur": 45.48
+   },
+   "0-2": {
+    "src": "audio/lousa/phb-tic-internet-seguranca/e0-p2.mp3",
+    "dur": 14.28
+   },
+   "1-0": {
+    "src": "audio/lousa/phb-tic-internet-seguranca/e1-p0.mp3",
+    "dur": 2.74
+   },
+   "1-1": {
+    "src": "audio/lousa/phb-tic-internet-seguranca/e1-p1.mp3",
+    "dur": 46.78
+   },
+   "1-2": {
+    "src": "audio/lousa/phb-tic-internet-seguranca/e1-p2.mp3",
+    "dur": 12.84
+   },
+   "2-0": {
+    "src": "audio/lousa/phb-tic-internet-seguranca/e2-p0.mp3",
+    "dur": 10.63
+   },
+   "2-1": {
+    "src": "audio/lousa/phb-tic-internet-seguranca/e2-p1.mp3",
+    "dur": 40.15
+   },
+   "2-2": {
+    "src": "audio/lousa/phb-tic-internet-seguranca/e2-p2.mp3",
+    "dur": 18.24
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/phb-tic-internet-seguranca/s0.mp3",
+    "dur": 15.77
+   },
+   {
+    "src": "audio/lousa/phb-tic-internet-seguranca/s1.mp3",
+    "dur": 11.81
+   },
+   {
+    "src": "audio/lousa/phb-tic-internet-seguranca/s2.mp3",
+    "dur": 12.34
+   },
+   {
+    "src": "audio/lousa/phb-tic-internet-seguranca/s3.mp3",
+    "dur": 13.06
+   },
+   {
+    "src": "audio/lousa/phb-tic-internet-seguranca/s4.mp3",
+    "dur": 12.6
+   }
+  ]
+ },
+ "phb-reg-historia": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/phb-reg-historia/e0-p0.mp3",
+    "dur": 12.29
+   },
+   "0-1": {
+    "src": "audio/lousa/phb-reg-historia/e0-p1.mp3",
+    "dur": 29.28
+   },
+   "0-2": {
+    "src": "audio/lousa/phb-reg-historia/e0-p2.mp3",
+    "dur": 19.27
+   },
+   "1-0": {
+    "src": "audio/lousa/phb-reg-historia/e1-p0.mp3",
+    "dur": 8.54
+   },
+   "1-1": {
+    "src": "audio/lousa/phb-reg-historia/e1-p1.mp3",
+    "dur": 22.18
+   },
+   "1-2": {
+    "src": "audio/lousa/phb-reg-historia/e1-p2.mp3",
+    "dur": 15.1
+   },
+   "2-0": {
+    "src": "audio/lousa/phb-reg-historia/e2-p0.mp3",
+    "dur": 9.19
+   },
+   "2-1": {
+    "src": "audio/lousa/phb-reg-historia/e2-p1.mp3",
+    "dur": 17.64
+   },
+   "2-2": {
+    "src": "audio/lousa/phb-reg-historia/e2-p2.mp3",
+    "dur": 13.85
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/phb-reg-historia/s0.mp3",
+    "dur": 13.51
+   },
+   {
+    "src": "audio/lousa/phb-reg-historia/s1.mp3",
+    "dur": 14.71
+   },
+   {
+    "src": "audio/lousa/phb-reg-historia/s2.mp3",
+    "dur": 15.0
+   },
+   {
+    "src": "audio/lousa/phb-reg-historia/s3.mp3",
+    "dur": 15.86
+   },
+   {
+    "src": "audio/lousa/phb-reg-historia/s4.mp3",
+    "dur": 16.61
+   }
+  ]
+ },
+ "phb-reg-geografia-economia": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/phb-reg-geografia-economia/e0-p0.mp3",
+    "dur": 9.24
+   },
+   "0-1": {
+    "src": "audio/lousa/phb-reg-geografia-economia/e0-p1.mp3",
+    "dur": 23.76
+   },
+   "0-2": {
+    "src": "audio/lousa/phb-reg-geografia-economia/e0-p2.mp3",
+    "dur": 12.46
+   },
+   "1-0": {
+    "src": "audio/lousa/phb-reg-geografia-economia/e1-p0.mp3",
+    "dur": 8.54
+   },
+   "1-1": {
+    "src": "audio/lousa/phb-reg-geografia-economia/e1-p1.mp3",
+    "dur": 18.65
+   },
+   "1-2": {
+    "src": "audio/lousa/phb-reg-geografia-economia/e1-p2.mp3",
+    "dur": 11.83
+   },
+   "2-0": {
+    "src": "audio/lousa/phb-reg-geografia-economia/e2-p0.mp3",
+    "dur": 10.58
+   },
+   "2-1": {
+    "src": "audio/lousa/phb-reg-geografia-economia/e2-p1.mp3",
+    "dur": 25.25
+   },
+   "2-2": {
+    "src": "audio/lousa/phb-reg-geografia-economia/e2-p2.mp3",
+    "dur": 15.07
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/phb-reg-geografia-economia/s0.mp3",
+    "dur": 16.25
+   },
+   {
+    "src": "audio/lousa/phb-reg-geografia-economia/s1.mp3",
+    "dur": 10.46
+   },
+   {
+    "src": "audio/lousa/phb-reg-geografia-economia/s2.mp3",
+    "dur": 9.72
+   },
+   {
+    "src": "audio/lousa/phb-reg-geografia-economia/s3.mp3",
+    "dur": 9.98
+   },
+   {
+    "src": "audio/lousa/phb-reg-geografia-economia/s4.mp3",
+    "dur": 17.14
+   }
+  ]
+ },
+ "phb-legmun-gcm": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/phb-legmun-gcm/e0-p0.mp3",
+    "dur": 7.3
+   },
+   "0-1": {
+    "src": "audio/lousa/phb-legmun-gcm/e0-p1.mp3",
+    "dur": 21.22
+   },
+   "0-2": {
+    "src": "audio/lousa/phb-legmun-gcm/e0-p2.mp3",
+    "dur": 27.55
+   },
+   "1-0": {
+    "src": "audio/lousa/phb-legmun-gcm/e1-p0.mp3",
+    "dur": 7.87
+   },
+   "1-1": {
+    "src": "audio/lousa/phb-legmun-gcm/e1-p1.mp3",
+    "dur": 28.18
+   },
+   "1-2": {
+    "src": "audio/lousa/phb-legmun-gcm/e1-p2.mp3",
+    "dur": 15.02
+   },
+   "2-0": {
+    "src": "audio/lousa/phb-legmun-gcm/e2-p0.mp3",
+    "dur": 9.43
+   },
+   "2-1": {
+    "src": "audio/lousa/phb-legmun-gcm/e2-p1.mp3",
+    "dur": 25.06
+   },
+   "2-2": {
+    "src": "audio/lousa/phb-legmun-gcm/e2-p2.mp3",
+    "dur": 15.55
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/phb-legmun-gcm/s0.mp3",
+    "dur": 13.9
+   },
+   {
+    "src": "audio/lousa/phb-legmun-gcm/s1.mp3",
+    "dur": 12.36
+   },
+   {
+    "src": "audio/lousa/phb-legmun-gcm/s2.mp3",
+    "dur": 12.94
+   },
+   {
+    "src": "audio/lousa/phb-legmun-gcm/s3.mp3",
+    "dur": 13.15
+   },
+   {
+    "src": "audio/lousa/phb-legmun-gcm/s4.mp3",
+    "dur": 16.42
+   }
+  ]
+ },
+ "phb-ctb-normas-gerais": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/phb-ctb-normas-gerais/e0-p0.mp3",
+    "dur": 8.5
+   },
+   "0-1": {
+    "src": "audio/lousa/phb-ctb-normas-gerais/e0-p1.mp3",
+    "dur": 28.9
+   },
+   "0-2": {
+    "src": "audio/lousa/phb-ctb-normas-gerais/e0-p2.mp3",
+    "dur": 13.34
+   },
+   "1-0": {
+    "src": "audio/lousa/phb-ctb-normas-gerais/e1-p0.mp3",
+    "dur": 7.99
+   },
+   "1-1": {
+    "src": "audio/lousa/phb-ctb-normas-gerais/e1-p1.mp3",
+    "dur": 17.71
+   },
+   "1-2": {
+    "src": "audio/lousa/phb-ctb-normas-gerais/e1-p2.mp3",
+    "dur": 11.47
+   },
+   "2-0": {
+    "src": "audio/lousa/phb-ctb-normas-gerais/e2-p0.mp3",
+    "dur": 9.24
+   },
+   "2-1": {
+    "src": "audio/lousa/phb-ctb-normas-gerais/e2-p1.mp3",
+    "dur": 28.01
+   },
+   "2-2": {
+    "src": "audio/lousa/phb-ctb-normas-gerais/e2-p2.mp3",
+    "dur": 15.34
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/phb-ctb-normas-gerais/s0.mp3",
+    "dur": 18.55
+   },
+   {
+    "src": "audio/lousa/phb-ctb-normas-gerais/s1.mp3",
+    "dur": 13.01
+   },
+   {
+    "src": "audio/lousa/phb-ctb-normas-gerais/s2.mp3",
+    "dur": 9.67
+   },
+   {
+    "src": "audio/lousa/phb-ctb-normas-gerais/s3.mp3",
+    "dur": 10.27
+   },
+   {
+    "src": "audio/lousa/phb-ctb-normas-gerais/s4.mp3",
+    "dur": 22.51
+   }
+  ]
+ },
+ "phb-ctb-infracoes": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/phb-ctb-infracoes/e0-p0.mp3",
+    "dur": 9.72
+   },
+   "0-1": {
+    "src": "audio/lousa/phb-ctb-infracoes/e0-p1.mp3",
+    "dur": 20.14
+   },
+   "0-2": {
+    "src": "audio/lousa/phb-ctb-infracoes/e0-p2.mp3",
+    "dur": 10.61
+   },
+   "1-0": {
+    "src": "audio/lousa/phb-ctb-infracoes/e1-p0.mp3",
+    "dur": 8.64
+   },
+   "1-1": {
+    "src": "audio/lousa/phb-ctb-infracoes/e1-p1.mp3",
+    "dur": 23.66
+   },
+   "1-2": {
+    "src": "audio/lousa/phb-ctb-infracoes/e1-p2.mp3",
+    "dur": 16.06
+   },
+   "2-0": {
+    "src": "audio/lousa/phb-ctb-infracoes/e2-p0.mp3",
+    "dur": 9.94
+   },
+   "2-1": {
+    "src": "audio/lousa/phb-ctb-infracoes/e2-p1.mp3",
+    "dur": 30.12
+   },
+   "2-2": {
+    "src": "audio/lousa/phb-ctb-infracoes/e2-p2.mp3",
+    "dur": 20.14
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/phb-ctb-infracoes/s0.mp3",
+    "dur": 18.94
+   },
+   {
+    "src": "audio/lousa/phb-ctb-infracoes/s1.mp3",
+    "dur": 11.59
+   },
+   {
+    "src": "audio/lousa/phb-ctb-infracoes/s2.mp3",
+    "dur": 18.53
+   },
+   {
+    "src": "audio/lousa/phb-ctb-infracoes/s3.mp3",
+    "dur": 18.22
+   },
+   {
+    "src": "audio/lousa/phb-ctb-infracoes/s4.mp3",
+    "dur": 28.42
+   }
+  ]
+ },
+ "phb-ctb-crimes-sinalizacao": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/phb-ctb-crimes-sinalizacao/e0-p0.mp3",
+    "dur": 8.28
+   },
+   "0-1": {
+    "src": "audio/lousa/phb-ctb-crimes-sinalizacao/e0-p1.mp3",
+    "dur": 19.75
+   },
+   "0-2": {
+    "src": "audio/lousa/phb-ctb-crimes-sinalizacao/e0-p2.mp3",
+    "dur": 13.06
+   },
+   "1-0": {
+    "src": "audio/lousa/phb-ctb-crimes-sinalizacao/e1-p0.mp3",
+    "dur": 8.14
+   },
+   "1-1": {
+    "src": "audio/lousa/phb-ctb-crimes-sinalizacao/e1-p1.mp3",
+    "dur": 26.54
+   },
+   "1-2": {
+    "src": "audio/lousa/phb-ctb-crimes-sinalizacao/e1-p2.mp3",
+    "dur": 11.69
+   },
+   "2-0": {
+    "src": "audio/lousa/phb-ctb-crimes-sinalizacao/e2-p0.mp3",
+    "dur": 8.5
+   },
+   "2-1": {
+    "src": "audio/lousa/phb-ctb-crimes-sinalizacao/e2-p1.mp3",
+    "dur": 15.36
+   },
+   "2-2": {
+    "src": "audio/lousa/phb-ctb-crimes-sinalizacao/e2-p2.mp3",
+    "dur": 11.9
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/phb-ctb-crimes-sinalizacao/s0.mp3",
+    "dur": 15.48
+   },
+   {
+    "src": "audio/lousa/phb-ctb-crimes-sinalizacao/s1.mp3",
+    "dur": 16.73
+   },
+   {
+    "src": "audio/lousa/phb-ctb-crimes-sinalizacao/s2.mp3",
+    "dur": 10.22
+   },
+   {
+    "src": "audio/lousa/phb-ctb-crimes-sinalizacao/s3.mp3",
+    "dur": 27.89
+   },
+   {
+    "src": "audio/lousa/phb-ctb-crimes-sinalizacao/s4.mp3",
+    "dur": 27.14
+   }
+  ]
+ },
+ "phb-const-direitos-seguranca": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/phb-const-direitos-seguranca/e0-p0.mp3",
+    "dur": 11.18
+   },
+   "0-1": {
+    "src": "audio/lousa/phb-const-direitos-seguranca/e0-p1.mp3",
+    "dur": 45.24
+   },
+   "0-2": {
+    "src": "audio/lousa/phb-const-direitos-seguranca/e0-p2.mp3",
+    "dur": 15.41
+   },
+   "1-0": {
+    "src": "audio/lousa/phb-const-direitos-seguranca/e1-p0.mp3",
+    "dur": 11.18
+   },
+   "1-1": {
+    "src": "audio/lousa/phb-const-direitos-seguranca/e1-p1.mp3",
+    "dur": 32.28
+   },
+   "1-2": {
+    "src": "audio/lousa/phb-const-direitos-seguranca/e1-p2.mp3",
+    "dur": 15.7
+   },
+   "2-0": {
+    "src": "audio/lousa/phb-const-direitos-seguranca/e2-p0.mp3",
+    "dur": 12.14
+   },
+   "2-1": {
+    "src": "audio/lousa/phb-const-direitos-seguranca/e2-p1.mp3",
+    "dur": 40.78
+   },
+   "2-2": {
+    "src": "audio/lousa/phb-const-direitos-seguranca/e2-p2.mp3",
+    "dur": 15.84
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/phb-const-direitos-seguranca/s0.mp3",
+    "dur": 15.84
+   },
+   {
+    "src": "audio/lousa/phb-const-direitos-seguranca/s1.mp3",
+    "dur": 15.65
+   },
+   {
+    "src": "audio/lousa/phb-const-direitos-seguranca/s2.mp3",
+    "dur": 13.44
+   },
+   {
+    "src": "audio/lousa/phb-const-direitos-seguranca/s3.mp3",
+    "dur": 21.55
+   },
+   {
+    "src": "audio/lousa/phb-const-direitos-seguranca/s4.mp3",
+    "dur": 24.19
+   }
+  ]
+ },
+ "phb-penal-essencial": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/phb-penal-essencial/e0-p0.mp3",
+    "dur": 11.42
+   },
+   "0-1": {
+    "src": "audio/lousa/phb-penal-essencial/e0-p1.mp3",
+    "dur": 32.81
+   },
+   "0-2": {
+    "src": "audio/lousa/phb-penal-essencial/e0-p2.mp3",
+    "dur": 12.65
+   },
+   "1-0": {
+    "src": "audio/lousa/phb-penal-essencial/e1-p0.mp3",
+    "dur": 10.73
+   },
+   "1-1": {
+    "src": "audio/lousa/phb-penal-essencial/e1-p1.mp3",
+    "dur": 45.7
+   },
+   "1-2": {
+    "src": "audio/lousa/phb-penal-essencial/e1-p2.mp3",
+    "dur": 14.09
+   },
+   "2-0": {
+    "src": "audio/lousa/phb-penal-essencial/e2-p0.mp3",
+    "dur": 10.78
+   },
+   "2-1": {
+    "src": "audio/lousa/phb-penal-essencial/e2-p1.mp3",
+    "dur": 54.1
+   },
+   "2-2": {
+    "src": "audio/lousa/phb-penal-essencial/e2-p2.mp3",
+    "dur": 14.02
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/phb-penal-essencial/s0.mp3",
+    "dur": 12.36
+   },
+   {
+    "src": "audio/lousa/phb-penal-essencial/s1.mp3",
+    "dur": 12.74
+   },
+   {
+    "src": "audio/lousa/phb-penal-essencial/s2.mp3",
+    "dur": 11.71
+   },
+   {
+    "src": "audio/lousa/phb-penal-essencial/s3.mp3",
+    "dur": 11.57
+   },
+   {
+    "src": "audio/lousa/phb-penal-essencial/s4.mp3",
+    "dur": 19.7
+   }
+  ]
+ },
+ "phb-adm-essencial": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/phb-adm-essencial/e0-p0.mp3",
+    "dur": 10.44
+   },
+   "0-1": {
+    "src": "audio/lousa/phb-adm-essencial/e0-p1.mp3",
+    "dur": 37.7
+   },
+   "0-2": {
+    "src": "audio/lousa/phb-adm-essencial/e0-p2.mp3",
+    "dur": 15.96
+   },
+   "1-0": {
+    "src": "audio/lousa/phb-adm-essencial/e1-p0.mp3",
+    "dur": 10.94
+   },
+   "1-1": {
+    "src": "audio/lousa/phb-adm-essencial/e1-p1.mp3",
+    "dur": 36.77
+   },
+   "1-2": {
+    "src": "audio/lousa/phb-adm-essencial/e1-p2.mp3",
+    "dur": 15.89
+   },
+   "2-0": {
+    "src": "audio/lousa/phb-adm-essencial/e2-p0.mp3",
+    "dur": 10.7
+   },
+   "2-1": {
+    "src": "audio/lousa/phb-adm-essencial/e2-p1.mp3",
+    "dur": 34.2
+   },
+   "2-2": {
+    "src": "audio/lousa/phb-adm-essencial/e2-p2.mp3",
+    "dur": 13.94
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/phb-adm-essencial/s0.mp3",
+    "dur": 20.5
+   },
+   {
+    "src": "audio/lousa/phb-adm-essencial/s1.mp3",
+    "dur": 16.25
+   },
+   {
+    "src": "audio/lousa/phb-adm-essencial/s2.mp3",
+    "dur": 17.47
+   },
+   {
+    "src": "audio/lousa/phb-adm-essencial/s3.mp3",
+    "dur": 12.29
+   },
+   {
+    "src": "audio/lousa/phb-adm-essencial/s4.mp3",
+    "dur": 21.89
+   }
+  ]
+ },
+ "phb-dh-essencial": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/phb-dh-essencial/e0-p0.mp3",
+    "dur": 9.96
+   },
+   "0-1": {
+    "src": "audio/lousa/phb-dh-essencial/e0-p1.mp3",
+    "dur": 38.47
+   },
+   "0-2": {
+    "src": "audio/lousa/phb-dh-essencial/e0-p2.mp3",
+    "dur": 13.99
+   },
+   "1-0": {
+    "src": "audio/lousa/phb-dh-essencial/e1-p0.mp3",
+    "dur": 8.21
+   },
+   "1-1": {
+    "src": "audio/lousa/phb-dh-essencial/e1-p1.mp3",
+    "dur": 44.88
+   },
+   "1-2": {
+    "src": "audio/lousa/phb-dh-essencial/e1-p2.mp3",
+    "dur": 11.14
+   },
+   "2-0": {
+    "src": "audio/lousa/phb-dh-essencial/e2-p0.mp3",
+    "dur": 10.8
+   },
+   "2-1": {
+    "src": "audio/lousa/phb-dh-essencial/e2-p1.mp3",
+    "dur": 48.5
+   },
+   "2-2": {
+    "src": "audio/lousa/phb-dh-essencial/e2-p2.mp3",
+    "dur": 17.52
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/phb-dh-essencial/s0.mp3",
+    "dur": 16.2
+   },
+   {
+    "src": "audio/lousa/phb-dh-essencial/s1.mp3",
+    "dur": 16.06
+   },
+   {
+    "src": "audio/lousa/phb-dh-essencial/s2.mp3",
+    "dur": 15.89
+   },
+   {
+    "src": "audio/lousa/phb-dh-essencial/s3.mp3",
+    "dur": 12.84
+   },
+   {
+    "src": "audio/lousa/phb-dh-essencial/s4.mp3",
+    "dur": 22.9
+   }
+  ]
+ }
+}
