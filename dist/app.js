@@ -1355,14 +1355,14 @@
       return q.chalkScene;
     }
     const letter = String.fromCharCode(65 + (q.answer ?? 0));
-    const rightOpt = String(q.options?.[q.answer] || '').replace(/\s+/g, ' ').trim().slice(0, 28);
+    const rightOpt = String(q.options?.[q.answer] || '').replace(/\s+/g, ' ').trim();
     return {
       sceneType: 'law_story',
-      subj: String(q.subject || 'Tema').slice(0, 22),
+      subj: String(q.subject || 'Tema'),
       steps: [
-        { title: `O que cai: ${String(q.subject || 'Tema').slice(0, 20)}`, labels: [String(q.topic || 'Conceito').slice(0, 26)], calcLines: [] },
-        { title: 'Resolva comigo', labels: [rightOpt, 'Armadilha da banca'], calcLines: [] },
-        { title: `Gabarito: Letra ${letter}`, labels: [`✓ ${rightOpt}`], calcLines: [] }
+        { title: '1. Entenda o ponto', text: String(q.explanation || q.topic || 'Conceito'), calcLines: [] },
+        { title: '2. O segredo da questão', text: String(q.trap || rightOpt), calcLines: [] },
+        { title: `3. Gabarito: Letra ${letter}`, text: rightOpt, calcLines: [] }
       ]
     };
   }
@@ -3284,6 +3284,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-19-lousa-branca').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-19-lousa-sem-corte').then(r => r.update()).catch(() => {});
   }
 })();
