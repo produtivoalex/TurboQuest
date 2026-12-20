@@ -29879,7 +29879,7 @@
    "Integridade",
    "Transparência"
   ],
-  "analogy": "Pense numa casa bem administrada: ela responde rápido aos moradores, age com integridade, inspira confiança, melhora as regras, presta contas e mostra tudo às claras. O Decreto nº 9.203/2017 lista esses princípios da governança: capacidade de resposta, integridade, confiabilidade, melhoria regulatória, prestação de contas e responsabilidade, e transparência.",
+  "analogy": "Pense numa casa bem administrada: responde rápido aos moradores, age com integridade, inspira confiança, melhora as regras, presta contas e mostra tudo às claras. São os princípios da governança do Decreto nº 9.203/2017: resposta, integridade, confiabilidade, melhoria regulatória, contas e transparência.",
   "bullets": [
    "Resposta e integridade",
    "Confiabilidade e contas",
@@ -29893,7 +29893,7 @@
   "scene": "mapa",
   "labels": [
    "Liderança",
-   "Estratégia e controle"
+   "Estratégia"
   ],
   "analogy": "Num navio bem conduzido, há o capitão que lidera, o mapa que traça a rota e o vigia que confere o caminho. O Decreto nº 9.203/2017 define os mecanismos da governança pública como liderança, estratégia e controle.",
   "bullets": [
@@ -29924,7 +29924,7 @@
   "speech": "Na Lei de Acesso, a regra é mostrar ou esconder?",
   "scene": "cofre",
   "labels": [
-   "Publicidade é regra",
+   "Publicidade",
    "Sigilo é exceção"
   ],
   "analogy": "Imagine uma loja com a vitrine sempre aberta e só um cofre pequeno trancado para o que é realmente sensível. A Lei de Acesso à Informação segue essa lógica: a publicidade é o preceito geral, e o sigilo, a exceção, que precisa ser fundamentada.",
@@ -29940,8 +29940,8 @@
   "speech": "Divulgar sem ninguém pedir tem nome próprio?",
   "scene": "placa",
   "labels": [
-   "Transparência ativa",
-   "Sem solicitação"
+   "Transparência",
+   "Sem pedido"
   ],
   "analogy": "Pense no mural da escola atualizado toda semana com notas e gastos, antes de qualquer pai perguntar. Quando o órgão divulga despesas, contratos e licitações por iniciativa própria, isso é transparência ativa: informação pública oferecida sem solicitação.",
   "bullets": [
@@ -29957,7 +29957,7 @@
   "scene": "fila",
   "labels": [
    "20 dias",
-   "Mais 10 justificados"
+   "Mais 10 dias"
   ],
   "analogy": "É como encomendar um documento no cartório: há um prazo marcado no calendário para entregar. Na Lei de Acesso, se a informação não está disponível de imediato, o órgão responde em até 20 dias, prorrogáveis por mais 10 mediante justificativa expressa ao requerente.",
   "bullets": [
@@ -30101,7 +30101,7 @@
   "scene": "cofre",
   "labels": [
    "Sigilosa",
-   "Segurança do Estado"
+   "Segurança total"
   ],
   "analogy": "Imagine o plano de defesa de uma cidade guardado a sete chaves: escondê-lo protege todos os moradores. Informação sigilosa, na Lei de Acesso, é a submetida temporariamente à restrição por ser imprescindível à segurança da sociedade e do Estado.",
   "bullets": [
@@ -30133,7 +30133,7 @@
   "scene": "placa",
   "labels": [
    "Recurso público",
-   "Só a parcela pública"
+   "Parcela pública"
   ],
   "analogy": "Imagine uma lanterna apontada só para a parte da mesa paga com dinheiro público: o resto continua privado. A entidade sem fins lucrativos que recebe recursos públicos dá publicidade à parcela recebida e à sua destinação, sem prejuízo das prestações de contas exigidas.",
   "bullets": [
@@ -30164,8 +30164,8 @@
   "speech": "Que tipo de informação a lei chama de privilegiada?",
   "scene": "cofre",
   "labels": [
-   "Sigilosa ou decisória",
-   "Repercussão econômica"
+   "Sigilosa",
+   "Efeito econômico"
   ],
   "analogy": "Pense numa carta selada com uma notícia que mexe com dinheiro: quem lê antes de todo mundo leva vantagem injusta. Informação privilegiada é a que trata de assuntos sigilosos ou é relevante para decisões do Executivo federal, com repercussão econômica ou financeira e ainda sem amplo conhecimento público.",
   "bullets": [
@@ -30196,8 +30196,8 @@
   "speech": "Posso prestar consultoria a quem espera minha decisão?",
   "scene": "balcao",
   "labels": [
-   "Consultoria paga",
-   "Interesse na decisão"
+   "Consultoria",
+   "Interesse na causa"
   ],
   "analogy": "Pense num árbitro que recebe para treinar um dos times que ele vai apitar: mesmo sem apitar torto, a situação já cheira mal. Prestar serviços a pessoa ou empresa com interesse em decisão do agente público configura conflito de interesses pela Lei nº 12.813/2013.",
   "bullets": [
@@ -30212,7 +30212,7 @@
   "speech": "Beneficiar a empresa do meu irmão conta como conflito?",
   "scene": "balanca",
   "labels": [
-   "Parente até 3º grau",
+   "Parente próximo",
    "Ato em benefício"
   ],
   "analogy": "Imagine um juiz julgando a causa da empresa do próprio irmão sem avisar ninguém: o parentesco contamina a decisão. A lei configura conflito quando o agente pratica ato em benefício de empresa da qual participem cônjuge, companheiro ou parentes até o terceiro grau, sem declarar o impedimento.",
@@ -30229,7 +30229,7 @@
   "scene": "fila",
   "labels": [
    "6 meses",
-   "Remuneração compensatória"
+   "Salário compensado"
   ],
   "analogy": "Pense num jogador que troca de time e precisa esperar para enfrentar o clube antigo, recebendo salário durante a espera. Ao deixar o cargo, o agente fica impedido por 6 meses de prestar serviços a quem tinha interesse em suas decisões, com direito a remuneração compensatória nesse período.",
   "bullets": [
@@ -30276,7 +30276,7 @@
   "speech": "Nomear meu cunhado para cargo de confiança pode?",
   "scene": "balanca",
   "labels": [
-   "Afinidade até 3º grau",
+   "Afinidade",
    "Cunhado incluído"
   ],
   "analogy": "Na foto de família, o cunhado aparece ao lado da irmã: ele é parente por afinidade. A vedação ao nepotismo alcança cônjuge, companheiro e parentes em linha reta, colateral ou por afinidade até o terceiro grau, incluídos os cunhados, conforme o Decreto nº 7.203/2010 e a Súmula Vinculante nº 13.",
@@ -30309,7 +30309,7 @@
   "scene": "cofre",
   "labels": [
    "Cargo em comissão",
-   "Terceirização incluída"
+   "Terceirização"
   ],
   "analogy": "Pense numa casa com a porta da frente trancada, mas a dos fundos aberta: fechar só uma não adianta. A vedação ao nepotismo alcança cargos em comissão e funções de confiança e também contratos que permitam admitir familiares por meio de empresas prestadoras de serviços.",
   "bullets": [
@@ -30325,7 +30325,7 @@
   "scene": "cofre",
   "labels": [
    "Patrimonialismo",
-   "Confusão de patrimônios"
+   "Confusão total"
   ],
   "analogy": "Imagine um rei que trata o tesouro do reino como a própria carteira: paga a festa da filha com o dinheiro dos impostos. No modelo patrimonialista, o patrimônio público se confundia com o patrimônio privado do governante, sem fronteira entre o que era do Estado e o que era dele.",
   "bullets": [
@@ -30357,7 +30357,7 @@
   "scene": "livro",
   "labels": [
    "Impessoalidade",
-   "Hierarquia e legalidade"
+   "Hierarquia"
   ],
   "analogy": "Imagine um cartório onde o atendimento segue a senha e o regulamento, igual para o rico e para o pobre. O modelo burocrático se apoia em impessoalidade, hierarquia, formalismo, legalidade e profissionalização, justamente para frear os abusos do patrimonialismo.",
   "bullets": [
@@ -30372,7 +30372,7 @@
   "speech": "Por que a burocracia passou a ser criticada?",
   "scene": "fila",
   "labels": [
-   "Excesso de formalismo",
+   "Formalismo demais",
    "Lentidão"
   ],
   "analogy": "Pense numa fila em que cada papel precisa de três carimbos e duas assinaturas, e ninguém resolve o problema de verdade. A burocracia foi criticada por se tornar rígida, lenta e focada nos procedimentos, perdendo de vista os resultados para a população.",
@@ -30389,7 +30389,7 @@
   "scene": "livro",
   "labels": [
    "Regras escritas",
-   "Divisão do trabalho"
+   "Trabalho dividido"
   ],
   "analogy": "Imagine uma orquestra com partitura escrita: cada músico sabe sua parte, segue o maestro e toca igual em qualquer cidade. Para Weber, a burocracia é a dominação racional-legal: regras escritas, divisão do trabalho, hierarquia de cargos e impessoalidade.",
   "bullets": [
@@ -30405,7 +30405,7 @@
   "scene": "mapa",
   "labels": [
    "Resultados",
-   "Qualidade e desempenho"
+   "Qualidade"
   ],
   "analogy": "Num time de futebol, o que conta é o placar e a qualidade do jogo, não quantos formulários o técnico preencheu. A administração gerencial foca em resultados, eficiência, qualidade dos serviços e controle pelo desempenho alcançado.",
   "bullets": [
@@ -30468,7 +30468,7 @@
   "speech": "Quais eram os objetivos da reforma gerencial?",
   "scene": "placa",
   "labels": [
-   "Eficiência e qualidade",
+   "Eficiência",
    "Custo menor"
   ],
   "analogy": "Imagine reformar uma padaria para assar pão melhor, atender mais rápido e gastar menos gás, conferindo as vendas toda semana. A reforma gerencial buscou aumentar a eficiência, melhorar a qualidade dos serviços, reduzir custos e fortalecer o controle de resultados.",
@@ -30485,7 +30485,7 @@
   "scene": "livro",
   "labels": [
    "EC 19/1998",
-   "Eficiência no art. 37"
+   "Art. 37 alterado"
   ],
   "analogy": "Pense numa placa de trânsito que ganhou uma palavra nova depois de uma reforma na estrada. O princípio da eficiência entrou expressamente no caput do art. 37 da Constituição pela Emenda Constitucional nº 19, de 1998, a chamada Reforma Administrativa.",
   "bullets": [
@@ -30516,7 +30516,7 @@
   "speech": "O que a governança pública busca alinhar?",
   "scene": "mapa",
   "labels": [
-   "Planejar e executar",
+   "Planejar",
    "Transparência"
   ],
   "analogy": "Pense num maestro que faz a orquestra tocar no mesmo compasso, do ensaio ao concerto, com a partitura à vista de todos. A governança pública alinha planejamento, execução e controle, promovendo transparência, prestação de contas e foco em resultados.",
@@ -30533,7 +30533,7 @@
   "scene": "balanca",
   "labels": [
    "Desempenho",
-   "Impacto das políticas"
+   "Impacto real"
   ],
   "analogy": "Imagine um fiscal de obras que, além de conferir as notas, volta meses depois para ver se a ponte resolveu o trânsito. Com a reforma gerencial, o controle passa a avaliar também desempenho, resultados alcançados e impacto das políticas públicas, sem abandonar a legalidade.",
   "bullets": [
@@ -30549,7 +30549,7 @@
   "scene": "placa",
   "labels": [
    "Gerencial",
-   "Autonomia e resultado"
+   "Autonomia"
   ],
   "analogy": "Pense em três etiquetas coladas em três caixas: confusão de patrimônios, regra escrita e resultado cobrado. A relação correta é a do modelo gerencial: descentralização, autonomia administrativa e responsabilização dos gestores pelos resultados.",
   "bullets": [
@@ -30564,8 +30564,8 @@
   "speech": "A reforma gerencial enfraqueceu os princípios constitucionais?",
   "scene": "livro",
   "labels": [
-   "Princípios reforçados",
-   "Eficiência em destaque"
+   "Princípios fortes",
+   "Eficiência"
   ],
   "analogy": "Imagine reforçar os alicerces de uma casa ao reformar a cozinha: a estrutura fica mais forte, não mais fraca. A reforma gerencial reforçou os princípios constitucionais da Administração, com destaque para a eficiência incluída pela EC nº 19/1998.",
   "bullets": [
@@ -30597,7 +30597,7 @@
   "scene": "balcao",
   "labels": [
    "Publicização",
-   "Organização não estatal"
+   "Não estatal"
   ],
   "analogy": "Imagine uma escola pública administrada por uma organização da própria comunidade, com metas e contas prestadas ao governo. No PDRAE, serviços não exclusivos, como universidades e hospitais, seriam executados por organizações públicas não estatais, pela publicização, com controle por resultados.",
   "bullets": [
@@ -30613,7 +30613,7 @@
   "scene": "balanca",
   "labels": [
    "Contrato de gestão",
-   "Autonomia por metas"
+   "Metas cobradas"
   ],
   "analogy": "Pense num filho que ganha a chave de casa em troca de notas boas no boletim: liberdade com compromisso. A agência executiva, autarquia ou fundação qualificada, assina contrato de gestão e recebe autonomia ampliada em troca de metas e controle de resultados.",
   "bullets": [
@@ -30629,7 +30629,7 @@
   "scene": "mapa",
   "labels": [
    "Recursos e metas",
-   "Impacto na sociedade"
+   "Impacto social"
   ],
   "analogy": "Imagine um programa de merenda escolar: gastar pouco por refeição é eficiência; servir todas as crianças previstas é eficácia; e as crianças ficarem mais saudáveis é efetividade. Eficiência liga resultados e recursos, eficácia mede o alcance das metas e efetividade avalia o impacto na sociedade.",
   "bullets": [
@@ -30645,7 +30645,7 @@
   "scene": "balcao",
   "labels": [
    "Cidadão-cliente",
-   "Qualidade do serviço"
+   "Qualidade"
   ],
   "analogy": "Pense numa loja que arruma as prateleiras pensando em quem entra, e pergunta ao final se o cliente saiu satisfeito. A orientação para o cidadão-cliente manda organizar os serviços a partir das necessidades do cidadão, com qualidade e avaliação de satisfação.",
   "bullets": [
@@ -30661,7 +30661,7 @@
   "scene": "cofre",
   "labels": [
    "Prebenda",
-   "Benesse do governante"
+   "Presente do rei"
   ],
   "analogy": "Imagine um rei distribuindo cargos como presentes de aniversário aos amigos da corte, para renderem renda e prestígio. No patrimonialismo, os cargos públicos eram tratados como prebendas e benesses concedidas pelo governante aos apadrinhados, sem relação com mérito.",
   "bullets": [
@@ -30677,7 +30677,7 @@
   "scene": "fila",
   "labels": [
    "Concurso público",
-   "Mérito e impessoalidade"
+   "Mérito"
   ],
   "analogy": "Pense numa corrida em que todos largam da mesma linha e vence quem corre melhor, sem empurrão do organizador. O concurso público é instrumento do modelo burocrático: assegura impessoalidade, seleção por mérito e profissionalização, contra o nepotismo patrimonialista.",
   "bullets": [
@@ -30692,8 +30692,8 @@
   "speech": "Autonomia com metas e avaliação depois expressa o quê?",
   "scene": "cruzamento",
   "labels": [
-   "Autonomia de meios",
-   "Controle posterior"
+   "Meios livres",
+   "Controle no fim"
   ],
   "analogy": "Imagine um entregador livre para escolher o caminho, mas cobrado pela entrega no prazo ao fim do dia. Autonomia orçamentária, metas pactuadas e avaliação pelos resultados, com menos controle prévio dos meios, expressam a lógica gerencial: controle a posteriori de resultados.",
   "bullets": [
@@ -30708,8 +30708,8 @@
   "speech": "Indicadores e relatório público combinam com qual modelo?",
   "scene": "placa",
   "labels": [
-   "Indicadores e metas",
-   "Prestação de contas"
+   "Indicadores",
+   "Contas públicas"
   ],
   "analogy": "Pense num painel na parede da repartição mostrando o tempo de atendimento, as metas do trimestre e o relatório aberto à população. Acompanhar indicadores, definir metas e prestar contas publicamente é prática do modelo gerencial, com foco em resultados, transparência e responsabilização.",
   "bullets": [
@@ -30740,8 +30740,8 @@
   "speech": "Administração de pessoal e gestão de pessoas diferem como?",
   "scene": "balanca",
   "labels": [
-   "Operacional e legalista",
-   "Estratégico"
+   "Papelada",
+   "Estratégia"
   ],
   "analogy": "Imagine a diferença entre só registrar o ponto dos funcionários e montar um plano para a equipe render mais e crescer. A administração de pessoal é operacional e legalista; a gestão de pessoas é estratégica, voltada a desempenho, motivação e capacitação.",
   "bullets": [
@@ -30773,7 +30773,7 @@
   "scene": "placa",
   "labels": [
    "Concurso público",
-   "Legalidade e mérito"
+   "Mérito"
   ],
   "analogy": "Imagine a porta de um prédio público com uma única entrada e a mesma prova para todos que querem passar. No setor público, recrutamento e seleção observam legalidade, impessoalidade e mérito, concretizados sobretudo pelo concurso público.",
   "bullets": [
@@ -30789,7 +30789,7 @@
   "scene": "mapa",
   "labels": [
    "Medir desempenho",
-   "Capacitar e progredir"
+   "Capacitar"
   ],
   "analogy": "Pense num espelho honesto: ele mostra o que está bom e o que precisa de ajuste antes da foto oficial. A avaliação de desempenho mensura o desempenho, identifica necessidades de capacitação e subsidia progressões funcionais, melhorando os resultados da instituição.",
   "bullets": [
@@ -30821,7 +30821,7 @@
   "scene": "balcao",
   "labels": [
    "Clima positivo",
-   "Mais produtividade"
+   "Produtividade"
   ],
   "analogy": "Imagine uma cozinha onde todos se respeitam e se ajudam: os pratos saem melhores e mais rápido. Um clima organizacional positivo contribui para maior produtividade, comprometimento e qualidade dos serviços prestados à sociedade.",
   "bullets": [
@@ -30836,8 +30836,8 @@
   "speech": "Clima e cultura organizacional são a mesma coisa?",
   "scene": "mapa",
   "labels": [
-   "Clima é o momento",
-   "Cultura é duradoura"
+   "Clima: momento",
+   "Cultura: valores"
   ],
   "analogy": "Pense numa casa: o clima é o humor de hoje, que muda com uma notícia boa; a cultura são os costumes de anos, como almoçar junto no domingo. Clima é a percepção compartilhada do ambiente em dado momento; cultura é o conjunto profundo e duradouro de valores e práticas da organização.",
   "bullets": [
@@ -30852,7 +30852,7 @@
   "speech": "O que a qualidade de vida no trabalho abrange?",
   "scene": "balanca",
   "labels": [
-   "Bem-estar completo",
+   "Bem-estar",
    "Menos estresse"
   ],
   "analogy": "Imagine cuidar de uma planta: luz, água e terra boa ao mesmo tempo. A qualidade de vida no trabalho compreende ações voltadas ao bem-estar físico, psicológico e social dos servidores, reduzindo o estresse e melhorando as condições de trabalho.",
@@ -30884,8 +30884,8 @@
   "speech": "Como deve ser a liderança no setor público?",
   "scene": "cruzamento",
   "labels": [
-   "Ética e participativa",
-   "Orientada a resultados"
+   "Ética",
+   "Resultados"
   ],
   "analogy": "Imagine o capitão de um time que joga limpo, ouve os companheiros e mantém o olho no placar. A liderança no setor público deve ser ética, participativa e orientada para resultados, favorecendo cooperação e o alcance dos objetivos institucionais.",
   "bullets": [
@@ -30901,7 +30901,7 @@
   "scene": "fila",
   "labels": [
    "Cooperação",
-   "Competências somadas"
+   "Competências"
   ],
   "analogy": "Numa orquestra, nenhum instrumento faz a sinfonia sozinho: juntos, eles completam a música. O trabalho em equipe favorece a cooperação e a integração de competências complementares, potencializando o alcance dos objetivos institucionais.",
   "bullets": [
@@ -30917,7 +30917,7 @@
   "scene": "mapa",
   "labels": [
    "Conhecimentos",
-   "Habilidades e atitudes"
+   "Habilidades"
   ],
   "analogy": "Pense num técnico que sabe o que cada jogador conhece, o que sabe fazer e como se comporta em campo. A gestão por competências identifica, desenvolve e utiliza conhecimentos, habilidades e atitudes necessários ao desempenho eficaz dos servidores.",
   "bullets": [
@@ -30932,7 +30932,7 @@
   "speech": "Competência é só ter diploma e experiência?",
   "scene": "livro",
   "labels": [
-   "CHA mobilizado",
+   "CHA em ação",
    "Entrega resultado"
   ],
   "analogy": "Imagine um cozinheiro com diploma na parede, mas que nunca acerta o ponto do arroz: falta entregar. Competência é mobilizar conhecimentos, habilidades e atitudes para entregar resultados no contexto de trabalho; diploma e tempo de serviço, sozinhos, não garantem competência.",
@@ -30948,8 +30948,8 @@
   "speech": "Como a gestão de pessoas evoluiu no Brasil?",
   "scene": "mapa",
   "labels": [
-   "Registros funcionais",
-   "Estratégia e competências"
+   "Registros",
+   "Estratégia"
   ],
   "analogy": "Pense num arquivo que antes só guardava fichas e carimbos e hoje ajuda a planejar a viagem inteira. A gestão de pessoas passou de um modelo focado em registros funcionais e cumprimento de normas para uma abordagem estratégica de desenvolvimento de competências e resultados.",
   "bullets": [
@@ -30964,7 +30964,7 @@
   "speech": "Mapear competências ligadas às metas é atuação de que tipo?",
   "scene": "mapa",
   "labels": [
-   "Atuação estratégica",
+   "Estratégia",
    "Pessoas alinhadas"
   ],
   "analogy": "Imagine um técnico que estuda o próximo adversário e treina exatamente as jogadas que o jogo pede. Mapear as competências necessárias às metas do órgão e desenvolver os servidores nelas é atuação estratégica, alinhando pessoas aos objetivos institucionais.",
@@ -31013,7 +31013,7 @@
   "scene": "balcao",
   "labels": [
    "Pontos fortes",
-   "Pontos de melhoria"
+   "Melhorias"
   ],
   "analogy": "Pense num espelho que, além de mostrar o rosto, aponta onde pentear melhor o cabelo. O feedback permite ao servidor conhecer seus pontos fortes e de melhoria, orientando seu desenvolvimento e os planos de capacitação.",
   "bullets": [
@@ -31028,8 +31028,8 @@
   "speech": "Pesquisa de percepção dos servidores mede o quê?",
   "scene": "placa",
   "labels": [
-   "Percepção compartilhada",
-   "Clima organizacional"
+   "Percepção atual",
+   "Clima"
   ],
   "analogy": "Imagine um termômetro colocado na sala: ele mede como o ambiente está agora, não a história da casa. Pesquisas sobre como os servidores percebem liderança, comunicação e condições de trabalho medem o clima organizacional.",
   "bullets": [
@@ -31044,8 +31044,8 @@
   "speech": "Ouvir a equipe e acompanhar resultados exemplifica o quê?",
   "scene": "cruzamento",
   "labels": [
-   "Liderança participativa",
-   "Resultados acompanhados"
+   "Participativa",
+   "Resultados"
   ],
   "analogy": "Pense num maestro que coloca cada músico no instrumento certo, ouve a orquestra no ensaio e confere o concerto com transparência. Distribuir tarefas pelas competências, ouvir a equipe e acompanhar resultados exemplifica liderança participativa e orientada para resultados.",
   "bullets": [
@@ -31060,8 +31060,8 @@
   "speech": "Por que gestão de pessoas melhora o serviço público?",
   "scene": "balcao",
   "labels": [
-   "Servidor valorizado",
-   "Serviço de qualidade"
+   "Valorizado",
+   "Serviço melhor"
   ],
   "analogy": "Imagine um restaurante onde a equipe é bem tratada e treinada: o cliente percebe no prato e no atendimento. Servidores valorizados, capacitados e alinhados aos objetivos tendem a entregar serviços melhores à sociedade.",
   "bullets": [
@@ -31076,8 +31076,8 @@
   "speech": "O que consiste o mapeamento de competências?",
   "scene": "mapa",
   "labels": [
-   "Necessário x disponível",
-   "Lacunas reveladas"
+   "Necessário x real",
+   "Lacunas"
   ],
   "analogy": "Pense numa lista de compras comparada com a despensa: o que falta aparece na hora. Mapear competências é identificar as competências necessárias ao desempenho das atividades e compará-las com as disponíveis na equipe, revelando lacunas e talentos.",
   "bullets": [
@@ -31092,8 +31092,8 @@
   "speech": "Alocar pela competência aplica qual modelo?",
   "scene": "cruzamento",
   "labels": [
-   "Gestão por competências",
-   "Valor onde rende"
+   "Competências",
+   "Lugar certo"
   ],
   "analogy": "Imagine colocar o melhor nadador na prova de natação, e não na corrida: o talento rende onde é mais necessário. Alocar o servidor conforme sua competência, na unidade que mais demanda esse trabalho, aplica a gestão por competências, aproveitando o capital humano onde ele gera mais valor.",
   "bullets": [
@@ -31108,8 +31108,8 @@
   "speech": "RH limitado à papelada atua em qual modelo?",
   "scene": "livro",
   "labels": [
-   "Folha e frequência",
-   "Administração de pessoal"
+   "Folha e ponto",
+   "Pessoal"
   ],
   "analogy": "Pense num escritório que só carimba ponto, paga salário e guarda pastas, sem nunca treinar ninguém. Um setor limitado a frequência, folha de pagamento e arquivos funcionais, sem desenvolvimento nem alinhamento estratégico, atua no modelo de administração de pessoal.",
   "bullets": [
@@ -32910,5 +32910,2213 @@
   "speech": "Quem confere o gasto pode cozinhar no meu lugar?",
   "title": "Conferir a conta sem virar o cozinheiro",
   "trap": "A banca transforma o fiscalizador em gestor ou em juiz do mérito. O controle externo confere legalidade, legitimidade e economicidade."
+ },
+ "prf-adm-051": {
+  "title": "A estrada longa da formação",
+  "speech": "Educação é um curso rápido ou uma caminhada longa?",
+  "scene": "mapa",
+  "labels": [
+   "Formação ampla",
+   "Contínua"
+  ],
+  "analogy": "Pense numa estrada que acompanha a pessoa a vida inteira, com paisagens novas a cada trecho. Educação é o processo amplo e contínuo de formação geral, voltado ao crescimento intelectual e profissional do servidor ao longo do tempo.",
+  "bullets": [
+   "Processo amplo",
+   "Contínuo no tempo",
+   "Formação geral"
+  ],
+  "trap": "A banca pode reduzir educação a um curso específico de curta duração. Isso é treinamento; educação é formação ampla e contínua."
+ },
+ "prf-adm-052": {
+  "title": "O treino de hoje para o jogo de hoje",
+  "speech": "Treinamento resolve problema de agora ou de daqui a anos?",
+  "scene": "fila",
+  "labels": [
+   "Curto prazo",
+   "Tarefa específica"
+  ],
+  "analogy": "Imagine o treino de véspera de jogo: ele corrige o passe errado para a partida de amanhã. Treinamento é processo de curto prazo, focado em capacitar o servidor para o desempenho imediato de tarefas específicas.",
+  "bullets": [
+   "Curto prazo",
+   "Tarefa específica",
+   "Uso imediato"
+  ],
+  "trap": "A banca pode esticar o treinamento para o futuro da carreira. Preparar para novas funções é desenvolvimento; treinamento é para a tarefa de agora."
+ },
+ "prf-adm-053": {
+  "title": "Preparar o jogador para ser capitão",
+  "speech": "Desenvolvimento prepara para o cargo de hoje ou para o futuro?",
+  "scene": "mapa",
+  "labels": [
+   "Longo prazo",
+   "Novas funções"
+  ],
+  "analogy": "Pense num jovem jogador preparado por anos para virar capitão do time: o investimento mira o futuro. Desenvolvimento é processo de médio e longo prazo, direcionado ao crescimento profissional e à preparação para novas funções e maiores responsabilidades.",
+  "bullets": [
+   "Horizonte longo",
+   "Crescimento profissional",
+   "Novas funções"
+  ],
+  "trap": "A banca pode confundir desenvolvimento com curso rápido de tarefa. Desenvolvimento prepara para o futuro; treinamento resolve o presente."
+ },
+ "prf-adm-054": {
+  "title": "O curso de redação que corrige o relatório",
+  "speech": "Curso para corrigir dificuldade atual é treinamento ou desenvolvimento?",
+  "scene": "livro",
+  "labels": [
+   "Lacuna atual",
+   "Treinamento"
+  ],
+  "analogy": "Imagine um funcionário que tropeça nos relatórios de hoje e faz um curso prático de redação para acertar já na próxima semana. Corrigir lacuna atual de desempenho em tarefa específica é treinamento: curto prazo e uso imediato do aprendizado.",
+  "bullets": [
+   "Dificuldade de hoje",
+   "Tarefa específica",
+   "Correção imediata"
+  ],
+  "trap": "A banca pode chamar qualquer curso de desenvolvimento. Se corrige lacuna presente em tarefa específica, é treinamento."
+ },
+ "prf-adm-055": {
+  "title": "Medir a distância até a margem",
+  "speech": "O que o levantamento de necessidades de treinamento identifica?",
+  "scene": "mapa",
+  "labels": [
+   "Esperado x real",
+   "Lacunas"
+  ],
+  "analogy": "Pense em medir a distância entre onde o barco está e a margem onde ele precisa chegar. O levantamento de necessidades de treinamento identifica as lacunas de competências entre o desempenho esperado e o desempenho real dos servidores.",
+  "bullets": [
+   "Desempenho esperado",
+   "Desempenho real",
+   "Lacuna entre os dois"
+  ],
+  "trap": "A banca pode tratar o LNT como escolha de cursos por gosto ou por catálogo. Ele nasce da diferença entre o esperado e o real."
+ },
+ "prf-adm-056": {
+  "title": "O mapa grande antes do caminho",
+  "speech": "O nível organizacional do LNT olha para o quê?",
+  "scene": "mapa",
+  "labels": [
+   "Organização",
+   "Estratégia"
+  ],
+  "analogy": "Antes de traçar a rua, o planejador olha o mapa inteiro da cidade. No nível organizacional do levantamento de necessidades, o foco é alinhar o treinamento aos objetivos estratégicos da organização.",
+  "bullets": [
+   "Olhar para a estratégia",
+   "Objetivos da organização",
+   "Treinamento alinhado"
+  ],
+  "trap": "A banca pode trocar os níveis, ligando o organizacional ao cargo ou à pessoa. Organização é estratégia; cargo é tarefa; pessoa é individual."
+ },
+ "prf-adm-057": {
+  "title": "Olhar o cargo antes de treinar",
+  "speech": "Analisar as atividades do cargo é LNT de qual nível?",
+  "scene": "livro",
+  "labels": [
+   "Tarefas",
+   "Competências"
+  ],
+  "analogy": "Imagine estudar a receita para saber quais habilidades o cozinheiro precisa dominar. Analisar as atividades de um cargo e as competências que elas exigem, para definir o que treinar, é o levantamento de necessidades no nível das tarefas.",
+  "bullets": [
+   "Atividades do cargo",
+   "Competências exigidas",
+   "Nível das tarefas"
+  ],
+  "trap": "A banca pode chamar a análise do cargo de nível individual. Individual é a pessoa; cargo e suas atividades são o nível das tarefas."
+ },
+ "prf-adm-058": {
+  "title": "A planilha que só ele não domina",
+  "speech": "Necessidade de um servidor específico é qual nível do LNT?",
+  "scene": "balcao",
+  "labels": [
+   "Individual",
+   "Necessidade dele"
+  ],
+  "analogy": "Pense num aluno que tropeça só na tabuada do sete: a ajuda é desenhada para ele. Identificar que determinado servidor precisa aperfeiçoar o uso de planilhas para suas rotinas é levantamento de necessidades no nível individual.",
+  "bullets": [
+   "Uma pessoa específica",
+   "Lacuna própria dela",
+   "Nível individual"
+  ],
+  "trap": "A banca pode subir a necessidade de uma pessoa para o nível organizacional. Necessidade de um servidor é nível individual."
+ },
+ "prf-adm-059": {
+  "title": "O diagnóstico vem antes do remédio",
+  "speech": "Em que posição do ciclo fica o levantamento de necessidades?",
+  "scene": "fila",
+  "labels": [
+   "Etapa inicial",
+   "Fundamenta o resto"
+  ],
+  "analogy": "Nenhum médico receita remédio antes de diagnosticar o paciente. No ciclo do treinamento, o levantamento de necessidades é a etapa inicial, que fundamenta o desenho, a execução e a avaliação do treinamento.",
+  "bullets": [
+   "Primeira etapa do ciclo",
+   "Base do desenho",
+   "Guia execução e avaliação"
+  ],
+  "trap": "A banca pode colocar o LNT no fim, como avaliação. Ele abre o ciclo e fundamenta todas as etapas seguintes."
+ },
+ "prf-adm-060": {
+  "title": "A roda de conversa que ensina junto",
+  "speech": "Qual é a vantagem típica do treinamento presencial?",
+  "scene": "balcao",
+  "labels": [
+   "Interação direta",
+   "Troca de vivência"
+  ],
+  "analogy": "Pense numa roda de conversa em que cada um conta como resolveu o problema na sua repartição. O treinamento presencial favorece a interação direta, a troca de experiências e o aprendizado coletivo, com contato imediato entre instrutor e participantes.",
+  "bullets": [
+   "Contato direto",
+   "Experiências trocadas",
+   "Aprendizado coletivo"
+  ],
+  "trap": "A banca pode creditar ao presencial o menor custo e a flexibilidade de horário. Isso é vantagem do EAD; presencial ganha na interação."
+ },
+ "prf-adm-061": {
+  "title": "A aula que cabe no bolso e no horário",
+  "speech": "Por que o treinamento a distância se destaca?",
+  "scene": "mapa",
+  "labels": [
+   "Maior alcance",
+   "Custo menor"
+  ],
+  "analogy": "Imagine uma aula transmitida para servidores de todo o país, assistida no horário que cada um pode. O treinamento a distância se destaca por permitir maior alcance, redução de custos e flexibilidade de horários.",
+  "bullets": [
+   "Alcança mais gente",
+   "Custa menos",
+   "Horário flexível"
+  ],
+  "trap": "A banca pode atribuir ao EAD a interação presencial como vantagem central. O forte do EAD é alcance, custo menor e flexibilidade."
+ },
+ "prf-adm-062": {
+  "title": "Aprender fazendo, ao lado de quem sabe",
+  "speech": "Como funciona o treinamento no trabalho?",
+  "scene": "cruzamento",
+  "labels": [
+   "Na atividade",
+   "Acompanhamento"
+  ],
+  "analogy": "Pense num aprendiz de mecânico que aprende consertando o carro ao lado do mestre, trocando de tarefa para conhecer a oficina inteira. O treinamento no trabalho ocorre durante a execução das atividades, com orientação prática, rodízio de funções e acompanhamento por servidores experientes.",
+  "bullets": [
+   "Aprende executando",
+   "Rodízio de funções",
+   "Experiente acompanha"
+  ],
+  "trap": "A banca pode confundir treinamento no trabalho com curso em sala. Ele acontece na própria atividade, com acompanhamento prático."
+ },
+ "prf-adm-063": {
+  "title": "O sorriso no fim da aula",
+  "speech": "O nível 1 de Kirkpatrick mede o quê?",
+  "scene": "balcao",
+  "labels": [
+   "Nível 1",
+   "Reação"
+  ],
+  "analogy": "Pense na pesquisa de satisfação do restaurante: ela pergunta se o cliente gostou do jantar, não se aprendeu a cozinhar. No modelo de Kirkpatrick, o nível 1, reação, mede a satisfação dos participantes com o treinamento.",
+  "bullets": [
+   "Satisfação medida",
+   "Gostou ou não gostou",
+   "Primeiro nível"
+  ],
+  "trap": "A banca pode dizer que o nível 1 mede aprendizagem ou resultados. Reação é só satisfação; aprendizagem é o nível 2."
+ },
+ "prf-adm-064": {
+  "title": "A prova no fim do curso",
+  "speech": "O nível 2 de Kirkpatrick verifica o quê?",
+  "scene": "livro",
+  "labels": [
+   "Nível 2",
+   "Aprendizagem"
+  ],
+  "analogy": "Imagine a prova aplicada ao fim do curso para saber se o conteúdo entrou de verdade. O nível 2 de Kirkpatrick, aprendizagem, verifica a aquisição de conhecimentos e habilidades pelos participantes.",
+  "bullets": [
+   "Conhecimento adquirido",
+   "Habilidade desenvolvida",
+   "Segundo nível"
+  ],
+  "trap": "A banca pode trocar aprendizagem por satisfação ou por aplicação no trabalho. Satisfação é nível 1; aplicação é nível 3."
+ },
+ "prf-adm-065": {
+  "title": "A técnica nova aparece no serviço",
+  "speech": "Aplicar no trabalho o que aprendeu é qual nível?",
+  "scene": "cruzamento",
+  "labels": [
+   "Nível 3",
+   "Comportamento"
+  ],
+  "analogy": "Pense em voltar semanas depois e ver o funcionário usando, na rotina, a técnica ensinada no curso. Verificar se os servidores aplicam no trabalho o que aprenderam corresponde ao nível 3 de Kirkpatrick, comportamento.",
+  "bullets": [
+   "Aprendizado transferido",
+   "Uso na rotina",
+   "Terceiro nível"
+  ],
+  "trap": "A banca pode chamar a aplicação prática de aprendizagem. Aprendizagem é saber; comportamento é usar no trabalho."
+ },
+ "prf-adm-066": {
+  "title": "A fila do cidadão ficou mais curta",
+  "speech": "Medir impacto no atendimento é qual nível de Kirkpatrick?",
+  "scene": "fila",
+  "labels": [
+   "Nível 4",
+   "Resultados"
+  ],
+  "analogy": "Imagine conferir, meses depois da capacitação, se a fila do balcão diminuiu e o cidadão saiu mais satisfeito. Medir o impacto do treinamento nos resultados organizacionais, como tempo de atendimento e satisfação dos usuários, é o nível 4, resultados.",
+  "bullets": [
+   "Impacto organizacional",
+   "Atendimento mais rápido",
+   "Usuário satisfeito"
+  ],
+  "trap": "A banca pode parar no comportamento dos servidores. Resultado organizacional, como fila menor, é o nível 4."
+ },
+ "prf-adm-067": {
+  "title": "Gostar da aula não prova que funcionou",
+  "speech": "Avaliar só a satisfação basta para dizer que o curso é eficaz?",
+  "scene": "balanca",
+  "labels": [
+   "Só satisfação",
+   "Sem prova"
+  ],
+  "analogy": "Pense num show em que a plateia aplaudiu de pé, mas ninguém aprendeu a tocar o instrumento. Avaliar só a reação não assegura aprendizagem, mudança de comportamento nem resultados organizacionais; a avaliação completa percorre os quatro níveis de Kirkpatrick.",
+  "bullets": [
+   "Reação favorável",
+   "Aprendizagem incerta",
+   "Resultado não provado"
+  ],
+  "trap": "A banca pode tratar questionário de satisfação como prova de eficácia. Gostar do curso não prova que ele funcionou."
+ },
+ "prf-adm-068": {
+  "title": "A escola que nunca fecha as portas",
+  "speech": "O que é educação corporativa no setor público?",
+  "scene": "livro",
+  "labels": [
+   "Contínuo",
+   "Metas do órgão"
+  ],
+  "analogy": "Imagine uma escola dentro do órgão, sempre aberta, com cursos formais e aprendizado no dia a dia, tudo mirando as metas da instituição. A educação corporativa promove desenvolvimento contínuo alinhado às metas institucionais, integrando ações formais e informais e o aprendizado organizacional.",
+  "bullets": [
+   "Aprendizado contínuo",
+   "Alinhado às metas",
+   "Formal e informal juntos"
+  ],
+  "trap": "A banca pode reduzir educação corporativa a um curso isolado. Ela é estratégia contínua ligada às metas institucionais."
+ },
+ "prf-adm-069": {
+  "title": "O caderno de receitas da repartição",
+  "speech": "Para que serve a gestão do conhecimento?",
+  "scene": "cofre",
+  "labels": [
+   "Compartilhar",
+   "Não perder saber"
+  ],
+  "analogy": "Pense num caderno de receitas da família: cada um anota o que sabe, todos consultam e nada se perde quando alguém viaja. A gestão do conhecimento cria, compartilha, armazena e utiliza o conhecimento organizacional, evitando a perda de saberes institucionais.",
+  "bullets": [
+   "Criar e compartilhar",
+   "Armazenar e utilizar",
+   "Saber não se perde"
+  ],
+  "trap": "A banca pode tratar gestão do conhecimento como simples arquivo de documentos. Ela cria, compartilha, guarda e usa o saber para decidir melhor."
+ },
+ "prf-adm-070": {
+  "title": "Treinar o time para jogar melhor",
+  "speech": "Desenvolver competência é só guardar certificado de curso?",
+  "scene": "placa",
+  "labels": [
+   "Conhecimento",
+   "Atitude"
+  ],
+  "analogy": "É como treinar um jogador: não basta anotar os treinos numa ficha. Ele precisa saber a jogada, ter habilidade com a bola e vontade de correr. No trabalho, desenvolver competência fortalece esse trio para a pessoa entregar bem e assumir tarefas maiores.",
+  "bullets": [
+   "Saber, fazer e querer bem",
+   "Não é só registrar curso",
+   "Prepara para novos desafios"
+  ],
+  "trap": "A banca troca desenvolver por arquivar papel: certificado guardado não melhora o desempenho de ninguém."
+ },
+ "prf-adm-071": {
+  "title": "A escola que forma quem atende o povo",
+  "speech": "Escola de governo é tipo empresa que vende curso solto?",
+  "scene": "livro",
+  "labels": [
+   "Formação",
+   "Servidor"
+  ],
+  "analogy": "Pense numa escola feita para os funcionários de uma grande empresa pública. Ela não vende curso para qualquer um: forma quem já trabalha ali, para atender melhor. A Enap faz isso com servidores: capacita e desenvolve de forma contínua.",
+  "bullets": [
+   "Forma servidores públicos",
+   "Capacitação contínua",
+   "Não julga nem fiscaliza"
+  ],
+  "trap": "A banca mistura escola com corregedoria: escola de governo ensina e desenvolve, não pune servidor."
+ },
+ "prf-adm-072": {
+  "title": "Primeiro o exame, depois o remédio",
+  "speech": "Posso começar o curso antes de saber o que falta aprender?",
+  "scene": "placa",
+  "labels": [
+   "Necessidade",
+   "Avaliação"
+  ],
+  "analogy": "É como ir ao médico: primeiro ele examina para achar o problema, depois monta o tratamento, aplica e por fim confere se melhorou. No treinamento é igual: levanta a necessidade, desenha o curso, executa e avalia o resultado.",
+  "bullets": [
+   "Levantar a necessidade",
+   "Desenhar e executar",
+   "Avaliar o resultado"
+  ],
+  "trap": "A banca embaralha a ordem: sem saber o que falta, qualquer curso vira chute no escuro."
+ },
+ "prf-adm-073": {
+  "title": "Preparar o reserva para virar capitão",
+  "speech": "Programa de dois anos para futura chefia é treino rápido?",
+  "scene": "fila",
+  "labels": [
+   "Futuro chefe",
+   "Longo prazo"
+  ],
+  "analogy": "Num time, treino rápido corrige o chute de hoje. Já preparar o reserva para ser capitão leva tempo, com mentoria e rodízio de funções. O programa de dois anos faz isso: prepara o servidor para chefiar no futuro, não só para a tarefa de agora.",
+  "bullets": [
+   "Olha para o futuro",
+   "Mentoria e rodízio",
+   "Prepara para chefiar"
+  ],
+  "trap": "A banca chama de treinamento: treinamento resolve a tarefa de hoje; preparar para chefiar é desenvolvimento."
+ },
+ "prf-adm-074": {
+  "title": "Conferir se a aula realmente funcionou",
+  "speech": "Avaliar o curso é só contar quem apareceu na sala?",
+  "scene": "balanca",
+  "labels": [
+   "Objetivo",
+   "Impacto"
+  ],
+  "analogy": "Depois de uma aula de direção, não basta conferir a lista de presença. O que importa é saber se o aluno aprendeu e passou a dirigir melhor. Avaliar treinamento é isso: ver se o objetivo foi alcançado e se o trabalho melhorou.",
+  "bullets": [
+   "Objetivo foi alcançado?",
+   "Trabalho melhorou?",
+   "Presença não basta"
+  ],
+  "trap": "A banca reduz avaliação a chamada de presença: presença não prova aprendizado nem melhora no serviço."
+ },
+ "prf-adm-075": {
+  "title": "Aprender o botão antes de abrir a loja",
+  "speech": "Sistema novo amanhã: mando o pessoal para um curso geral?",
+  "scene": "balcao",
+  "labels": [
+   "Sistema novo",
+   "Uso imediato"
+  ],
+  "analogy": "Se a loja troca o caixa amanhã, o funcionário precisa treinar naquele caixa hoje, com a mão na massa. Curso geral e distante não resolve. Para o sistema novo de protocolo, o certo é treinamento prático e específico, para usar já no primeiro dia.",
+  "bullets": [
+   "Necessidade imediata",
+   "Treino prático e direto",
+   "Uso já no primeiro dia"
+  ],
+  "trap": "A banca oferece curso de liderança de longo prazo: quem precisa operar o sistema amanhã precisa de treino prático agora."
+ },
+ "prf-leg-001": {
+  "title": "A rua segura é tarefa de todo mundo",
+  "speech": "Segurança é só trabalho da polícia, eu não tenho nada com isso?",
+  "scene": "cruzamento",
+  "labels": [
+   "Dever do Estado",
+   "Direito de todos"
+  ],
+  "analogy": "Imagine a rua do seu bairro: a prefeitura cuida da iluminação, a polícia patrulha, e o morador ajuda avisando um problema. A Constituição diz algo parecido: segurança é dever do Estado, mas também direito e responsabilidade de todos.",
+  "bullets": [
+   "Dever do Estado",
+   "Direito de todos",
+   "Responsabilidade compartilhada"
+  ],
+  "trap": "A banca diz que é dever só da polícia: a Constituição coloca a sociedade junto, sem tirar o dever do Estado."
+ },
+ "prf-leg-002": {
+  "title": "Proteger a praça, as pessoas e as casas",
+  "speech": "Segurança pública serve para arrecadar multa e encher o caixa?",
+  "scene": "mapa",
+  "labels": [
+   "Ordem pública",
+   "Pessoas e bens"
+  ],
+  "analogy": "Pense numa praça bem cuidada: as pessoas passeiam tranquilas, as lojas ficam intactas e ninguém bagunça o lugar. A finalidade da segurança pública é essa: preservar a ordem e proteger pessoas e patrimônio. Incolumidade quer dizer justamente essa proteção.",
+  "bullets": [
+   "Preservar a ordem",
+   "Proteger pessoas",
+   "Proteger o patrimônio"
+  ],
+  "trap": "A banca troca a finalidade por arrecadação: multa é consequência, não o objetivo da segurança pública."
+ },
+ "prf-leg-003": {
+  "title": "O segundo nome da lista de guardiões",
+  "speech": "Na lista da Constituição, a PRF aparece em que posição?",
+  "scene": "placa",
+  "labels": [
+   "Inciso II",
+   "PRF"
+  ],
+  "analogy": "É como a escalação de um time escrita em ordem: primeiro vem a Polícia Federal, logo depois a Polícia Rodoviária Federal. Na lista do artigo 144, a PRF ocupa o segundo lugar, o inciso II.",
+  "bullets": [
+   "Artigo 144 da CF",
+   "PRF no inciso II",
+   "PF vem logo antes"
+  ],
+  "trap": "A banca troca os lugares da lista: quem abre é a Polícia Federal; a PRF é a segunda."
+ },
+ "prf-leg-004": {
+  "title": "Um guarda fixo da estrada, não um bico",
+  "speech": "A PRF é um órgão temporário que o estado pode manter?",
+  "scene": "cruzamento",
+  "labels": [
+   "Permanente",
+   "Da União"
+  ],
+  "analogy": "Pense num guarda contratado de forma fixa para cuidar da estrada, com carreira própria e salário pago pela União. A PRF é assim: órgão permanente, organizado e mantido pela União, estruturado em carreira. Nada de temporário nem de estado ou município.",
+  "bullets": [
+   "Órgão permanente",
+   "Mantido pela União",
+   "Estruturado em carreira"
+  ],
+  "trap": "A banca troca a União pelo estado: quem organiza e mantém a PRF é a União."
+ },
+ "prf-leg-005": {
+  "title": "O vigia das estradas grandes do país",
+  "speech": "A PRF cuida de trem e de rua de bairro também?",
+  "scene": "mapa",
+  "labels": [
+   "Rodovias federais",
+   "Patrulhamento"
+  ],
+  "analogy": "Cada vigia tem seu território: um cuida do trilho do trem, outro da rua do bairro. O território da PRF são as rodovias federais, onde ela faz o patrulhamento ostensivo, ou seja, visível, circulando para prevenir e agir.",
+  "bullets": [
+   "Rodovias federais",
+   "Patrulhamento visível",
+   "Missão da PRF"
+  ],
+  "trap": "A banca troca rodovia por ferrovia: trilho é da Polícia Ferroviária; asfalto federal é da PRF."
+ },
+ "prf-leg-006": {
+  "title": "Quem investiga o crime da União",
+  "speech": "Investigação federal é a PRF que faz com exclusividade?",
+  "scene": "livro",
+  "labels": [
+   "Polícia Federal",
+   "Investigação"
+  ],
+  "analogy": "Num condomínio, o vigia da portaria observa a rua, mas quem apura um furto interno é outra equipe. Na União, a função de polícia judiciária, que apura infrações, é exclusiva da Polícia Federal, não da PRF.",
+  "bullets": [
+   "Polícia judiciária da União",
+   "Exclusividade da PF",
+   "PRF patrulha rodovias"
+  ],
+  "trap": "A banca entrega a investigação à PRF: patrulhar rodovia é dela; investigar pela União é da PF."
+ },
+ "prf-leg-007": {
+  "title": "O guarda do trilho do trem",
+  "speech": "Quem patrulha a linha do trem: a PRF ou outra polícia?",
+  "scene": "mapa",
+  "labels": [
+   "Ferrovias federais",
+   "PFF"
+  ],
+  "analogy": "Se a PRF é o vigia do asfalto, a Polícia Ferroviária Federal é o vigia do trilho. A Constituição destina a ela o patrulhamento ostensivo das ferrovias federais. Cada uma no seu caminho: estrada de um lado, trilho do outro.",
+  "bullets": [
+   "Ferrovias federais",
+   "Polícia Ferroviária",
+   "Trilho, não asfalto"
+  ],
+  "trap": "A banca mistura os caminhos: PRF cuida de rodovia; ferrovia federal é da Polícia Ferroviária."
+ },
+ "prf-leg-008": {
+  "title": "O chefe da delegacia é delegado de carreira",
+  "speech": "Quem comanda a polícia civil: um juiz ou um delegado?",
+  "scene": "balcao",
+  "labels": [
+   "Delegado",
+   "Polícia civil"
+  ],
+  "analogy": "Numa delegacia, quem chefia a equipe que apura crimes é o delegado, profissional de carreira aprovado em concurso. A Constituição diz o mesmo: as polícias civis são dirigidas por delegados de polícia de carreira.",
+  "bullets": [
+   "Chefia da polícia civil",
+   "Delegado de carreira",
+   "Apura infrações penais"
+  ],
+  "trap": "A banca coloca juiz ou oficial militar no comando: a chefia da polícia civil é do delegado de carreira."
+ },
+ "prf-leg-009": {
+  "title": "A viatura que roda pela cidade",
+  "speech": "Polícia militar serve para investigar crime na delegacia?",
+  "scene": "cruzamento",
+  "labels": [
+   "Polícia militar",
+   "Ordem pública"
+  ],
+  "analogy": "A viatura que você vê rodando pelo bairro, pronta para agir na hora, é a polícia militar. O papel dela é o policiamento ostensivo e a preservação da ordem pública nas ruas da cidade. Investigar depois é trabalho da polícia civil.",
+  "bullets": [
+   "Policiamento ostensivo",
+   "Preserva a ordem pública",
+   "Atua nas ruas da cidade"
+  ],
+  "trap": "A banca troca PM por polícia civil: a PM previne na rua; a civil apura o crime depois."
+ },
+ "prf-leg-010": {
+  "title": "Quem guarda a porta do presídio",
+  "speech": "Segurança de presídio é tarefa da guarda municipal?",
+  "scene": "cofre",
+  "labels": [
+   "Polícia penal",
+   "Presídio"
+  ],
+  "analogy": "Cada lugar tem seu guardião: a rua tem a PM, a rodovia tem a PRF e o presídio tem a polícia penal. Desde 2019, a Constituição entrega a segurança dos estabelecimentos penais às polícias penais federal, estaduais e distrital.",
+  "bullets": [
+   "Segurança de presídios",
+   "Polícias penais",
+   "Federal, estadual e distrital"
+  ],
+  "trap": "A banca entrega o presídio à PM ou à guarda municipal: a segurança penal é da polícia penal."
+ },
+ "prf-leg-011": {
+  "title": "O vigia da escola e da praça do município",
+  "speech": "Guarda municipal pode patrulhar rodovia federal?",
+  "scene": "placa",
+  "labels": [
+   "Guarda municipal",
+   "Bens do município"
+  ],
+  "analogy": "O vigia da escola municipal cuida do prédio, do pátio e dos equipamentos da prefeitura. A guarda municipal tem esse papel: proteger os bens, serviços e instalações do município, conforme a lei. Rodovia federal não entra nessa lista.",
+  "bullets": [
+   "Protege bens municipais",
+   "Serviços e instalações",
+   "Conforme dispuser a lei"
+  ],
+  "trap": "A banca amplia o território da guarda: ela protege o patrimônio do município, não a rodovia federal."
+ },
+ "prf-leg-012": {
+  "title": "Organizar a casa para funcionar melhor",
+  "speech": "A lei organiza as polícias para unificar todas as carreiras?",
+  "scene": "livro",
+  "labels": [
+   "Lei organiza",
+   "Eficiência"
+  ],
+  "analogy": "Quando uma empresa arruma os setores, o objetivo é o trabalho render melhor, não juntar todos os cargos num só. A Constituição manda a lei disciplinar a organização dos órgãos de segurança para garantir a eficiência das atividades.",
+  "bullets": [
+   "Lei disciplina a organização",
+   "Meta: eficiência",
+   "Sem unificar carreiras"
+  ],
+  "trap": "A banca inventa unificação de carreiras: a lei organiza para dar eficiência, não para fundir os órgãos."
+ },
+ "prf-leg-013": {
+  "title": "Abordagem na estrada federal em ação",
+  "speech": "Equipe da PRF aborda carro suspeito na rodovia: é qual regra?",
+  "scene": "cruzamento",
+  "labels": [
+   "Rodovia federal",
+   "Parágrafo 2º"
+  ],
+  "analogy": "Imagine a cena: viatura da PRF circulando pela rodovia federal e abordando um veículo suspeito. Isso é exatamente a missão escrita no parágrafo 2º do artigo 144: patrulhamento ostensivo das rodovias federais.",
+  "bullets": [
+   "Patrulhamento ostensivo",
+   "Rodovia federal",
+   "Parágrafo 2º do art. 144"
+  ],
+  "trap": "A banca chama de polícia judiciária: abordar em patrulha na rodovia é a missão do parágrafo 2º."
+ },
+ "prf-leg-014": {
+  "title": "Furto na rua do bairro: quem patrulha?",
+  "speech": "Roubaram numa rua da cidade: chamo a PRF para patrulhar?",
+  "scene": "mapa",
+  "labels": [
+   "Rua da cidade",
+   "Polícia militar"
+  ],
+  "analogy": "Se o furto acontece numa rua de bairro, longe de rodovia federal, quem faz o policiamento ostensivo ali é a polícia militar do estado. A PRF cuida das rodovias federais; cada polícia tem seu território de patrulha.",
+  "bullets": [
+   "Rua de bairro: PM",
+   "Rodovia federal: PRF",
+   "Cada um no seu território"
+  ],
+  "trap": "A banca manda a PRF para o bairro: o policiamento ostensivo urbano é da polícia militar."
+ },
+ "prf-leg-015": {
+  "title": "Nome gravado na pedra da Constituição",
+  "speech": "Um decreto do presidente consegue acabar com a PRF?",
+  "scene": "livro",
+  "labels": [
+   "Está na CF",
+   "Só emenda muda"
+  ],
+  "analogy": "É como um nome gravado na pedra fundamental de um prédio: não sai com uma simples ordem do síndico. A PRF está escrita na Constituição, então só uma emenda constitucional poderia retirá-la de lá. Decreto ou lei comum não apagam a Constituição.",
+  "bullets": [
+   "PRF está na Constituição",
+   "Decreto não revoga a CF",
+   "Só emenda constitucional"
+  ],
+  "trap": "A banca aceita decreto ou lei ordinária: norma menor não apaga o que a Constituição escreveu."
+ },
+ "prf-leg-016": {
+  "title": "Uma escada de cargos para subir",
+  "speech": "Estruturado em carreira quer dizer só temporário?",
+  "scene": "fila",
+  "labels": [
+   "Carreira própria",
+   "Cargos escalonados"
+  ],
+  "analogy": "Pense numa escada dentro da empresa: a pessoa entra num degrau e pode subir com o tempo, em cargos organizados. Estruturado em carreira quer dizer isso: a PRF tem carreira própria, com cargos escalonados, e não um grupo de temporários.",
+  "bullets": [
+   "Carreira própria",
+   "Cargos organizados",
+   "Nada de temporários"
+  ],
+  "trap": "A banca nega os cargos efetivos: carreira própria é justamente o contrário de trabalho temporário."
+ },
+ "prf-leg-017": {
+  "title": "A Constituição dá o mapa, a lei detalha",
+  "speech": "Na forma da lei quer dizer que a lei pode mudar a missão?",
+  "scene": "mapa",
+  "labels": [
+   "CF fixa a missão",
+   "Lei detalha"
+  ],
+  "analogy": "A Constituição funciona como o mapa principal: ela já diz que a PRF patrulha rodovias federais. A lei entra como o guia de ruas, detalhando como esse patrulhamento acontece. Detalhar não é trocar o destino do mapa.",
+  "bullets": [
+   "Missão fixada na CF",
+   "Lei detalha o exercício",
+   "Núcleo não muda"
+  ],
+  "trap": "A banca deixa a lei redefinir a missão: a lei detalha o como, sem contrariar o que a CF fixou."
+ },
+ "prf-leg-018": {
+  "title": "O convidado que não é da família policial",
+  "speech": "A ANTT entra na lista de órgãos de segurança do art. 144?",
+  "scene": "placa",
+  "labels": [
+   "Rol do art. 144",
+   "ANTT fora"
+  ],
+  "analogy": "Na foto de família das polícias do artigo 144 só aparecem órgãos policiais e bombeiros. A ANTT é uma agência que regula transportes terrestres: trabalha com regras do setor, mas não é órgão de segurança pública dessa lista.",
+  "bullets": [
+   "Rol só de órgãos policiais",
+   "ANTT é agência reguladora",
+   "Fora do art. 144"
+  ],
+  "trap": "A banca coloca a ANTT na foto: regular transporte não transforma agência em órgão do rol constitucional."
+ },
+ "prf-leg-019": {
+  "title": "Incolumidade é sair inteiro e protegido",
+  "speech": "Incolumidade tem a ver com arrecadar multa de trânsito?",
+  "scene": "balanca",
+  "labels": [
+   "Proteção",
+   "Integridade"
+  ],
+  "analogy": "Quando você chega em casa inteiro, sem machucado e com seus bens intactos, houve proteção. Incolumidade é essa palavra difícil para uma ideia simples: proteção e integridade das pessoas e do patrimônio.",
+  "bullets": [
+   "Proteção das pessoas",
+   "Integridade dos bens",
+   "Ideia simples, palavra difícil"
+  ],
+  "trap": "A banca liga a palavra a multa: incolumidade fala de proteger gente e bens, não de arrecadar."
+ },
+ "prf-leg-020": {
+  "title": "O vizinho não manda na sua casa",
+  "speech": "Lei do estado pode assumir a manutenção da PRF?",
+  "scene": "cofre",
+  "labels": [
+   "PRF é da União",
+   "Estado não assume"
+  ],
+  "analogy": "É como o vizinho querer reformar sua casa e pagar suas contas sem ser dono dela. A PRF é organizada e mantida pela União, então uma lei estadual não pode assumir sua organização nem sua manutenção.",
+  "bullets": [
+   "Organizada pela União",
+   "Mantida pela União",
+   "Estado não assume"
+  ],
+  "trap": "A banca usa o todos são responsáveis como desculpa: isso não transfere a PRF da União para o estado."
+ },
+ "prf-leg-021": {
+  "title": "Cada estrada com seu fiscal",
+  "speech": "Rodovia estadual fiscalizada pelo estado fere a Constituição?",
+  "scene": "cruzamento",
+  "labels": [
+   "Rodovia estadual",
+   "Órgão estadual"
+  ],
+  "analogy": "Pense em duas estradas vizinhas: a federal, cuidada pela PRF, e a estadual, cuidada pelos órgãos do estado. Esse arranjo combina com a Constituição, porque a destinação da PRF é voltada às rodovias federais.",
+  "bullets": [
+   "PRF: rodovias federais",
+   "Estado: rodovias estaduais",
+   "Arranjo compatível com a CF"
+  ],
+  "trap": "A banca diz que a PRF sumiu dos estados: ela nunca foi a fiscal constitucional da rodovia estadual."
+ },
+ "prf-leg-022": {
+  "title": "Dois parágrafos, dois caminhos",
+  "speech": "Qual a diferença entre o parágrafo 2º e o 3º do art. 144?",
+  "scene": "mapa",
+  "labels": [
+   "§ 2º: rodovia",
+   "§ 3º: ferrovia"
+  ],
+  "analogy": "Os dois parágrafos são quase gêmeos: órgão permanente, da União e em carreira. A diferença está no caminho de cada um: o parágrafo 2º cuida das rodovias federais, com a PRF, e o 3º das ferrovias federais, com a Polícia Ferroviária.",
+  "bullets": [
+   "Fórmula quase igual",
+   "Muda o caminho",
+   "Rodovia x ferrovia"
+  ],
+  "trap": "A banca troca os parágrafos: o 2º é rodovia e o 3º é ferrovia, nessa ordem."
+ },
+ "prf-leg-023": {
+  "title": "Ordem na rua e gente protegida",
+  "speech": "Preservar a ordem dispensa proteger pessoas e bens?",
+  "scene": "placa",
+  "labels": [
+   "Ordem pública",
+   "Mais proteção"
+  ],
+  "analogy": "Uma rua boa para viver tem duas coisas ao mesmo tempo: ninguém bagunça a ordem e as pessoas andam protegidas. A Constituição junta os dois objetivos: preservar a ordem pública e a incolumidade das pessoas e do patrimônio.",
+  "bullets": [
+   "Ordem pública",
+   "Proteção de pessoas e bens",
+   "Objetivos que se somam"
+  ],
+  "trap": "A banca separa o que a Constituição juntou: ordem e proteção caminham lado a lado no caput."
+ },
+ "prf-leg-024": {
+  "title": "Trabalhar junto sem trocar de função",
+  "speech": "Operação conjunta muda a missão constitucional da PRF?",
+  "scene": "fila",
+  "labels": [
+   "Cooperação",
+   "Missão intacta"
+  ],
+  "analogy": "Num mutirão, cada vizinho ajuda com sua ferramenta: um com a escada, outro com a tinta. Trabalhar junto não troca a função de ninguém. Na operação conjunta, a PRF continua destinada ao patrulhamento das rodovias federais.",
+  "bullets": [
+   "Cooperar é permitido",
+   "Destinação não muda",
+   "Cada órgão na sua missão"
+  ],
+  "trap": "A banca transforma cooperação em troca de missão: somar forças não reescreve a Constituição."
+ },
+ "prf-leg-025": {
+  "title": "Todo mundo ajuda, o Estado não some",
+  "speech": "Se é responsabilidade de todos, o Estado pode largar a segurança?",
+  "scene": "balcao",
+  "labels": [
+   "Sociedade ajuda",
+   "Estado tem o dever"
+  ],
+  "analogy": "Cuidar da rua é como cuidar de uma praça: os moradores ajudam, mas a prefeitura continua responsável pela manutenção. A Constituição diz que segurança é dever do Estado e responsabilidade de todos, sem dar poder de polícia a qualquer cidadão.",
+  "bullets": [
+   "Estado mantém o dever",
+   "Sociedade participa",
+   "Sem poder de polícia geral"
+  ],
+  "trap": "A banca apaga o Estado ou libera geral: participar não é virar polícia nem dispensar o Estado."
+ },
+ "prf-leg-026": {
+  "title": "O quintal de trabalho da PRF no CTB",
+  "speech": "No CTB, a PRF atua em qualquer rua do país?",
+  "scene": "mapa",
+  "labels": [
+   "Rodovias federais",
+   "Estradas federais"
+  ],
+  "analogy": "Todo profissional tem seu local de trabalho. No Código de Trânsito, o local da PRF são as rodovias e estradas federais: é nesse âmbito que ela exerce as competências listadas no artigo 20.",
+  "bullets": [
+   "Âmbito do art. 20",
+   "Rodovias e estradas federais",
+   "Não é qualquer via"
+  ],
+  "trap": "A banca amplia o quintal para todas as vias: o CTB limita a atuação às rodovias e estradas federais."
+ },
+ "prf-leg-027": {
+  "title": "Cumprir a regra e fazer cumprir",
+  "speech": "O inciso I manda a PRF expedir carteira de motorista?",
+  "scene": "livro",
+  "labels": [
+   "Inciso I",
+   "Fazer cumprir"
+  ],
+  "analogy": "É como o fiscal da feira: ele segue as regras e garante que os outros também sigam, dentro da sua área. O inciso I do artigo 20 manda a PRF cumprir e fazer cumprir a legislação de trânsito no âmbito das suas atribuições.",
+  "bullets": [
+   "Cumprir a legislação",
+   "Fazer cumprir",
+   "Dentro das atribuições"
+  ],
+  "trap": "A banca entrega carteira e licenciamento à PRF: essas tarefas são de outros órgãos do sistema."
+ },
+ "prf-leg-028": {
+  "title": "Patrulha visível para manter a ordem",
+  "speech": "Patrulhamento ostensivo serve para encher o caixa de multas?",
+  "scene": "cruzamento",
+  "labels": [
+   "Inciso II",
+   "Ordem e proteção"
+  ],
+  "analogy": "A viatura circulando visível na rodovia inibe o crime e protege quem passa. O inciso II manda a PRF patrulhar de forma ostensiva, com operações de segurança para preservar a ordem, as pessoas e o patrimônio da União e de terceiros.",
+  "bullets": [
+   "Patrulhamento ostensivo",
+   "Preserva a ordem",
+   "Protege pessoas e patrimônio"
+  ],
+  "trap": "A banca troca o objetivo por arrecadação: a patrulha existe para ordem e proteção, não para receita."
+ },
+ "prf-leg-029": {
+  "title": "Fiscalizar, advertir por escrito e multar",
+  "speech": "A PRF pode cassar a carteira de motorista na fiscalização?",
+  "scene": "placa",
+  "labels": [
+   "Inciso III",
+   "Multa aplicada"
+  ],
+  "analogy": "O fiscal da estrada pode parar, advertir por escrito e aplicar multa, além das medidas administrativas cabíveis. O inciso III dá à PRF esse pacote, com notificação do infrator e cobrança dos valores devidos.",
+  "bullets": [
+   "Fiscalização de trânsito",
+   "Advertência escrita e multa",
+   "Medidas administrativas"
+  ],
+  "trap": "A banca acrescenta suspensão e cassação: o inciso III fala de advertência escrita, multa e medidas cabíveis."
+ },
+ "prf-leg-030": {
+  "title": "Medir a cena depois do acidente",
+  "speech": "Levantar o local do acidente é tarefa de qual inciso?",
+  "scene": "mapa",
+  "labels": [
+   "Inciso IV",
+   "Local do sinistro"
+  ],
+  "analogy": "Depois de um acidente, alguém precisa registrar como ficou a cena e como foi o socorro às vítimas. O inciso IV entrega à PRF esse levantamento dos locais de sinistros e dos serviços de atendimento, socorro e salvamento.",
+  "bullets": [
+   "Levanta o local",
+   "Registra o socorro",
+   "Inciso IV do art. 20"
+  ],
+  "trap": "A banca mistura levantamento com perícia: levantamento do local e do socorro é o inciso IV."
+ },
+ "prf-leg-031": {
+  "title": "Quem autoriza a escolta da carga gigante",
+  "speech": "Escolta de carga enorme: a PRF credencia ou só observa?",
+  "scene": "fila",
+  "labels": [
+   "Inciso V",
+   "Escolta aprovada"
+  ],
+  "analogy": "Para mover uma peça gigante pela rodovia, a empresa precisa de escolta credenciada e de cuidados de segurança. O inciso V manda a PRF credenciar esses serviços e adotar medidas de segurança para remoção, escolta e carga indivisível.",
+  "bullets": [
+   "Credencia escoltas",
+   "Cuida da segurança",
+   "Carga indivisível"
+  ],
+  "trap": "A banca troca credenciar por licenciar empresa: a PRF credencia o serviço de escolta, não a transportadora."
+ },
+ "prf-leg-032": {
+  "title": "Estrada livre e vizinho respeitado",
+  "speech": "A PRF pode expropriar a casa ao lado da rodovia?",
+  "scene": "cruzamento",
+  "labels": [
+   "Inciso VI",
+   "Livre circulação"
+  ],
+  "analogy": "Pense numa rua que precisa ficar desobstruída: se algo bloqueia a passagem, o responsável pede ajuda urgente e interdita a obra irregular. O inciso VI manda a PRF assegurar a livre circulação e zelar pelo direito de vizinhança.",
+  "bullets": [
+   "Assegura a circulação",
+   "Pede medidas emergenciais",
+   "Interdita obra irregular"
+  ],
+  "trap": "A banca dá poder de expropriar e licenciar obra: a PRF pede medidas ao órgão rodoviário e interdita o irregular."
+ },
+ "prf-leg-033": {
+  "title": "Contar os acidentes para prevenir os próximos",
+  "speech": "Estudo de causas de acidente vai para qual órgão?",
+  "scene": "livro",
+  "labels": [
+   "Inciso VII",
+   "Dados e estudos"
+  ],
+  "analogy": "É como anotar onde o telhado sempre vaza para consertar antes da próxima chuva. A PRF coleta dados e estuda as causas dos sinistros, indica medidas preventivas e encaminha tudo ao órgão rodoviário federal.",
+  "bullets": [
+   "Coleta dados estatísticos",
+   "Estuda as causas",
+   "Envia ao órgão rodoviário"
+  ],
+  "trap": "A banca manda o estudo ao órgão errado: quem recebe é o órgão rodoviário federal."
+ },
+ "prf-leg-034": {
+  "title": "Colocar o plano nacional em prática",
+  "speech": "Implementar a política nacional de segurança é qual inciso?",
+  "scene": "placa",
+  "labels": [
+   "Inciso VIII",
+   "Política nacional"
+  ],
+  "analogy": "Um plano no papel não muda nada até alguém executá-lo na rua. O inciso VIII manda a PRF implementar as medidas da Política Nacional de Segurança e Educação de Trânsito, tirando o plano do papel.",
+  "bullets": [
+   "Implementa as medidas",
+   "Política nacional",
+   "Segurança e educação"
+  ],
+  "trap": "A banca confunde implementar com criar projeto: implementar a política nacional é o inciso VIII."
+ },
+ "prf-leg-035": {
+  "title": "Aula de trânsito seguindo o roteiro nacional",
+  "speech": "Projeto de educação da PRF segue diretriz de quem?",
+  "scene": "livro",
+  "labels": [
+   "Inciso IX",
+   "Regras do Contran"
+  ],
+  "analogy": "O professor pode montar sua aula, mas segue o currículo definido pela escola. Nos projetos de educação e segurança de trânsito, a PRF promove e participa seguindo as diretrizes do Contran, o órgão nacional que orienta o tema.",
+  "bullets": [
+   "Projetos de educação",
+   "Diretrizes do Contran",
+   "Inciso IX do art. 20"
+  ],
+  "trap": "A banca troca o Contran por outro órgão: as diretrizes dos projetos são do Contran."
+ },
+ "prf-leg-036": {
+  "title": "Órgãos conversando para acertar as multas",
+  "speech": "Compensar multa entre órgãos é tarefa de qual inciso?",
+  "scene": "balcao",
+  "labels": [
+   "Inciso X",
+   "Compensa multas"
+  ],
+  "analogy": "É como lojas de uma rede acertando contas entre si para o cliente não pagar duas vezes. O inciso X manda a PRF se integrar aos outros órgãos do sistema para arrecadar e compensar multas e unificar o licenciamento.",
+  "bullets": [
+   "Integração entre órgãos",
+   "Compensação de multas",
+   "Licenciamento unificado"
+  ],
+  "trap": "A banca troca integração por fiscalização: compensar multas e unificar licenciamento é o inciso X."
+ },
+ "prf-leg-037": {
+  "title": "Fiscal do escapamento barulhento",
+  "speech": "Poluente e ruído de veículo: a PRF fiscaliza?",
+  "scene": "placa",
+  "labels": [
+   "Inciso XI",
+   "Poluentes e ruído"
+  ],
+  "analogy": "Se um caminhão solta fumaça demais e faz barulho acima do limite, alguém precisa conferir. O inciso XI manda a PRF fiscalizar poluentes e ruído dos veículos e da carga, apoiando os órgãos ambientais quando solicitado.",
+  "bullets": [
+   "Fiscaliza poluentes",
+   "Fiscaliza ruído",
+   "Apoia órgãos ambientais"
+  ],
+  "trap": "A banca esquece o apoio ambiental: a PRF fiscaliza e apoia os órgãos ambientais quando solicitada."
+ },
+ "prf-leg-038": {
+  "title": "Suspensão que já vem escrita na infração",
+  "speech": "Suspensão prevista na própria infração: quem aplica?",
+  "scene": "balanca",
+  "labels": [
+   "Inciso XII",
+   "Suspensão direta"
+  ],
+  "analogy": "Algumas infrações já trazem a suspensão escrita na própria regra, como uma penalidade embutida. Nesses casos, o inciso XII manda a PRF aplicar a suspensão e comunicar o órgão máximo executivo de trânsito da União.",
+  "bullets": [
+   "Suspensão da própria infração",
+   "PRF aplica",
+   "Comunica à União"
+  ],
+  "trap": "A banca confunde com suspensão por pontos: a do inciso XII é a prevista especificamente para a infração."
+ },
+ "prf-leg-039": {
+  "title": "O exame detalhado da cena do acidente",
+  "speech": "Perícia administrativa em sinistro é qual inciso?",
+  "scene": "mapa",
+  "labels": [
+   "Inciso XIII",
+   "Perícia do local"
+  ],
+  "analogy": "Depois do acidente, além de registrar a cena, pode ser preciso um exame técnico detalhado do local. O inciso XIII entrega à PRF a perícia administrativa nos locais de sinistros de trânsito.",
+  "bullets": [
+   "Perícia administrativa",
+   "Locais de sinistros",
+   "Inciso XIII do art. 20"
+  ],
+  "trap": "A banca troca perícia por levantamento: perícia administrativa é o inciso XIII, levantamento é o IV."
+ },
+ "prf-leg-040": {
+  "title": "A PRF na lista do sistema de trânsito",
+  "speech": "Onde o CTB coloca a PRF no Sistema Nacional de Trânsito?",
+  "scene": "livro",
+  "labels": [
+   "Art. 7º, V",
+   "Sistema nacional"
+  ],
+  "analogy": "O Sistema Nacional de Trânsito é como um time com vários órgãos trabalhando juntos. Na lista de integrantes do artigo 7º do CTB, a PRF aparece no inciso V.",
+  "bullets": [
+   "Sistema Nacional de Trânsito",
+   "Art. 7º, inciso V",
+   "PRF é integrante"
+  ],
+  "trap": "A banca troca o artigo: no CTB, a PRF entra no sistema pelo artigo 7º, inciso V."
+ },
+ "prf-leg-041": {
+  "title": "Carteira de motorista sai do órgão estadual",
+  "speech": "Quem expede e cassa a CNH: a PRF ou o órgão estadual?",
+  "scene": "balcao",
+  "labels": [
+   "CNH",
+   "Órgão estadual"
+  ],
+  "analogy": "A PRF fiscaliza na rodovia, mas quem emite a carteira de motorista é o órgão executivo estadual de trânsito, por delegação da União. É ele também que pode cassar a CNH, conforme o artigo 22 do CTB.",
+  "bullets": [
+   "Expede a CNH",
+   "Órgão estadual de trânsito",
+   "Por delegação da União"
+  ],
+  "trap": "A banca entrega a CNH à PRF: fiscalizar na estrada não é emitir carteira."
+ },
+ "prf-leg-042": {
+  "title": "Quem coloca a placa na estrada",
+  "speech": "Instalar e manter a sinalização é tarefa da PRF?",
+  "scene": "placa",
+  "labels": [
+   "Sinalização",
+   "Órgão rodoviário"
+  ],
+  "analogy": "Quem constrói e mantém a estrada também cuida das placas e dos equipamentos de controle viário. Essa tarefa é dos órgãos executivos rodoviários, cada um na sua circunscrição. A PRF fiscaliza o trânsito, não instala a sinalização.",
+  "bullets": [
+   "Implanta sinalização",
+   "Mantém e opera",
+   "Órgão rodoviário"
+  ],
+  "trap": "A banca troca fiscalizar por sinalizar: placa e equipamento são do órgão rodoviário."
+ },
+ "prf-leg-043": {
+  "title": "Desenhar a via é outra profissão",
+  "speech": "Planejar e projetar o trânsito da via cabe à PRF?",
+  "scene": "mapa",
+  "labels": [
+   "Projeta a via",
+   "Órgão rodoviário"
+  ],
+  "analogy": "Antes de a viatura patrulhar, alguém precisa desenhar a via, regulamentar a circulação e operar o trânsito de veículos, pedestres e animais. Esse trabalho de projeto é dos órgãos executivos rodoviários, conforme o artigo 21.",
+  "bullets": [
+   "Planeja e projeta",
+   "Regulamenta e opera",
+   "Órgão rodoviário"
+  ],
+  "trap": "A banca mistura patrulhar com projetar: projetar e regulamentar a via é do órgão rodoviário."
+ },
+ "prf-leg-044": {
+  "title": "Multa aplicada e guincho cobrado",
+  "speech": "Autuar, multar e cobrar a remoção: qual inciso sustenta?",
+  "scene": "cruzamento",
+  "labels": [
+   "Autua e multa",
+   "Cobra a remoção"
+  ],
+  "analogy": "Na cena, a PRF autua por excesso de velocidade, aplica a multa e cobra a remoção do veículo guinchado. Tudo isso está no pacote do inciso III: fiscalização, penalidades, medidas administrativas e arrecadação dos valores.",
+  "bullets": [
+   "Fiscaliza e autua",
+   "Aplica a multa",
+   "Arrecada remoção"
+  ],
+  "trap": "A banca procura inciso de estatística ou educação: autuar e cobrar remoção é o inciso III."
+ },
+ "prf-leg-045": {
+  "title": "A peça gigante precisa de escolta credenciada",
+  "speech": "Carga enorme na rodovia: a PRF credencia a escolta?",
+  "scene": "fila",
+  "labels": [
+   "Carga indivisível",
+   "Escolta aprovada"
+  ],
+  "analogy": "Transportar uma turbina gigante exige escolta preparada e medidas de segurança no caminho. O inciso V manda a PRF credenciar os serviços de escolta, fiscalizar e cuidar da segurança desse transporte.",
+  "bullets": [
+   "Credencia a escolta",
+   "Fiscaliza o serviço",
+   "Segurança da carga"
+  ],
+  "trap": "A banca manda a PRF fazer toda a escolta sozinha: ela credencia e fiscaliza os serviços de escolta."
+ },
+ "prf-leg-046": {
+  "title": "Obra irregular invadindo a faixa da estrada",
+  "speech": "Construção irregular na faixa de domínio: a PRF demole?",
+  "scene": "placa",
+  "labels": [
+   "Faixa de domínio",
+   "Interdição"
+  ],
+  "analogy": "Se uma obra irregular avança sobre a faixa de domínio e atrapalha a circulação, a PRF zela pelo direito de vizinhança e promove a interdição da construção não autorizada. Demolir com equipe própria não é a atribuição descrita.",
+  "bullets": [
+   "Zela pela vizinhança",
+   "Promove a interdição",
+   "Construção não autorizada"
+  ],
+  "trap": "A banca manda demolir ou regularizar: a PRF promove a interdição da construção irregular."
+ },
+ "prf-leg-047": {
+  "title": "Primeiro registra, depois examina a fundo",
+  "speech": "Levantamento e perícia no mesmo acidente: quais incisos?",
+  "scene": "mapa",
+  "labels": [
+   "Levantar: IV",
+   "Perícia: XIII"
+  ],
+  "analogy": "Depois de um acidente grave, a PRF primeiro levanta o local e os serviços de socorro, e depois realiza a perícia administrativa. São dois passos diferentes: levantamento é o inciso IV e perícia administrativa é o XIII.",
+  "bullets": [
+   "Levantamento: inciso IV",
+   "Perícia: inciso XIII",
+   "Dois passos distintos"
+  ],
+  "trap": "A banca inverte a ordem: quem levanta é o IV e quem faz perícia administrativa é o XIII."
+ },
+ "prf-leg-048": {
+  "title": "Pontos na carteira: quem suspende?",
+  "speech": "Atingiu o limite de pontos: a PRF suspende a carteira?",
+  "scene": "balanca",
+  "labels": [
+   "Limite de pontos",
+   "Órgão estadual"
+  ],
+  "analogy": "É como o cartão de pontos da carteira: quem soma e aplica a suspensão por acúmulo é o órgão executivo estadual de trânsito, quando o limite do artigo 261 é atingido. A PRF autua, mas não conduz esse processo por pontos.",
+  "bullets": [
+   "Suspensão por pontos",
+   "Órgão estadual conduz",
+   "PRF só autua"
+  ],
+  "trap": "A banca dá o processo à PRF porque ela autuou: suspensão por pontos é do órgão estadual."
+ },
+ "prf-leg-049": {
+  "title": "Campanha educativa com roteiro nacional",
+  "speech": "Campanha da PRF segue diretriz de qual conselho?",
+  "scene": "livro",
+  "labels": [
+   "Educação viária",
+   "Contran orienta"
+  ],
+  "analogy": "Uma campanha nacional precisa falar a mesma língua em todo o país. Por isso, os projetos e programas de educação e segurança da PRF seguem as diretrizes do Contran, o Conselho Nacional de Trânsito.",
+  "bullets": [
+   "Projetos de educação",
+   "Diretrizes do Contran",
+   "Conselho Nacional de Trânsito"
+  ],
+  "trap": "A banca troca o conselho nacional por órgão estadual: a diretriz é do Contran."
+ },
+ "prf-leg-050": {
+  "title": "O relatório vai para quem cuida da estrada",
+  "speech": "Estudo de causas de acidente: a PRF envia para quem?",
+  "scene": "balcao",
+  "labels": [
+   "Estudo pronto",
+   "Órgão rodoviário"
+  ],
+  "analogy": "Quem descobre onde a estrada causa acidentes entrega o relatório a quem pode melhorar a via. O inciso VII manda a PRF encaminhar os estudos sobre sinistros ao órgão rodoviário federal.",
+  "bullets": [
+   "Estuda as causas",
+   "Indica medidas preventivas",
+   "Envia ao órgão rodoviário"
+  ],
+  "trap": "A banca manda o estudo ao órgão de trânsito estadual: o destino é o órgão rodoviário federal."
+ },
+ "prf-leg-051": {
+  "title": "O decreto que desenha o trabalho da PRF",
+  "speech": "O Decreto 1.655/1995 serve para quê, no fundo?",
+  "scene": "livro",
+  "labels": [
+   "Decreto 1.655/1995",
+   "Define competência"
+  ],
+  "analogy": "A Constituição diz a missão geral, e o Decreto nº 1.655/1995 funciona como a descrição detalhada do cargo: sua ementa indica que ele define a competência da PRF no âmbito das rodovias federais.",
+  "bullets": [
+   "Define a competência",
+   "Detalha as atribuições",
+   "Rodovias federais"
+  ],
+  "trap": "A banca troca definir competência por criar a PRF: quem prevê a PRF é a Constituição."
+ },
+ "prf-leg-052": {
+  "title": "A casa ministerial da PRF no decreto",
+  "speech": "No Decreto 1.655, a PRF integra qual ministério?",
+  "scene": "placa",
+  "labels": [
+   "Órgão permanente",
+   "Ministério Justiça"
+  ],
+  "analogy": "Todo órgão mora dentro de uma estrutura maior. No texto do Decreto nº 1.655/1995, a PRF é órgão permanente integrante da estrutura regimental do Ministério da Justiça, com competências nas rodovias federais.",
+  "bullets": [
+   "Órgão permanente",
+   "Estrutura do Ministério da Justiça",
+   "Texto do decreto de 1995"
+  ],
+  "trap": "A banca troca o ministério: no decreto de 1995, a PRF integra o Ministério da Justiça."
+ },
+ "prf-leg-053": {
+  "title": "Primeira tarefa da lista do decreto",
+  "speech": "Patrulhamento ostensivo no decreto é o inciso I?",
+  "scene": "cruzamento",
+  "labels": [
+   "Decreto 1.655",
+   "Inciso I"
+  ],
+  "analogy": "A lista do Decreto nº 1.655/1995 começa pela tarefa mais visível: realizar o patrulhamento ostensivo, com operações de segurança pública para preservar a ordem, as pessoas e o patrimônio.",
+  "bullets": [
+   "Patrulhamento ostensivo",
+   "Operações de segurança",
+   "Inciso I do decreto"
+  ],
+  "trap": "A banca embaralha a lista do decreto: patrulhamento ostensivo abre a lista, no inciso I."
+ },
+ "prf-leg-054": {
+  "title": "Autoridade de trânsito que faz convênios",
+  "speech": "Exercer autoridade de polícia de trânsito é qual inciso?",
+  "scene": "balcao",
+  "labels": [
+   "Autoridade viária",
+   "Inciso II"
+  ],
+  "analogy": "Além de patrulhar, a PRF exerce poderes de autoridade de polícia de trânsito: cumpre e faz cumprir as normas, inspeciona e fiscaliza, e pode firmar convênios com organizações similares. No decreto, isso é o inciso II.",
+  "bullets": [
+   "Autoridade de polícia de trânsito",
+   "Inspeciona e fiscaliza",
+   "Convênios similares"
+  ],
+  "trap": "A banca mistura com o inciso I: patrulhar é o I; autoridade de trânsito e convênios são o II."
+ },
+ "prf-leg-055": {
+  "title": "Multa, estadia e remoção no mesmo inciso",
+  "speech": "Aplicar e arrecadar multas no decreto é qual inciso?",
+  "scene": "cofre",
+  "labels": [
+   "Multas e valores",
+   "Inciso III"
+  ],
+  "analogy": "Quem fiscaliza também aplica e arrecada: multas de trânsito e valores de estadia, remoção de veículos, objetos e animais e escolta de cargas excepcionais. No Decreto nº 1.655/1995, esse pacote é o inciso III.",
+  "bullets": [
+   "Aplica e arrecada multas",
+   "Estadia e remoção",
+   "Escolta de carga excepcional"
+  ],
+  "trap": "A banca separa multa de remoção: no decreto, aplicar e arrecadar tudo isso é o inciso III."
+ },
+ "prf-leg-056": {
+  "title": "Prevenir, atender e salvar na rodovia",
+  "speech": "Socorro a vítimas no decreto aparece em qual inciso?",
+  "scene": "fila",
+  "labels": [
+   "Prevenção e ajuda",
+   "Inciso IV"
+  ],
+  "analogy": "A PRF não só fiscaliza: ela também executa serviços de prevenção, atendimento de acidentes e salvamento de vítimas nas rodovias federais. No Decreto nº 1.655/1995, essa missão de socorro é o inciso IV.",
+  "bullets": [
+   "Prevenção de acidentes",
+   "Atendimento e salvamento",
+   "Inciso IV do decreto"
+  ],
+  "trap": "A banca troca socorro por perícia: atender e salvar vítimas é o inciso IV do decreto."
+ },
+ "prf-leg-057": {
+  "title": "Perícia, boletim e bafômetro no mesmo pacote",
+  "speech": "Teste de dosagem alcoólica no decreto é qual inciso?",
+  "scene": "placa",
+  "labels": [
+   "Perícia e boletim",
+   "Inciso V"
+  ],
+  "analogy": "Para esclarecer como um acidente aconteceu, a PRF realiza perícias, levantamentos, boletins de ocorrência, investigações e testes de dosagem alcoólica. Esse conjunto de procedimentos é o inciso V do decreto.",
+  "bullets": [
+   "Perícias e levantamentos",
+   "Boletins e investigações",
+   "Teste de dosagem alcoólica"
+  ],
+  "trap": "A banca espalha os procedimentos: perícia, boletim e dosagem alcoólica estão juntos no inciso V."
+ },
+ "prf-leg-058": {
+  "title": "Escolta credenciada também no decreto",
+  "speech": "Credenciar escolta no Decreto 1.655 é qual inciso?",
+  "scene": "mapa",
+  "labels": [
+   "Escolta e remoção",
+   "Inciso VI"
+  ],
+  "analogy": "O decreto repete o cuidado com cargas especiais: credenciar os serviços de escolta, fiscalizar e adotar medidas de segurança para remoção de veículos, escolta e transporte de cargas indivisíveis. Isso é o inciso VI.",
+  "bullets": [
+   "Credencia escoltas",
+   "Medidas de segurança",
+   "Inciso VI do decreto"
+  ],
+  "trap": "A banca confunde com o CTB: no decreto de 1995, escolta e carga indivisível são o inciso VI."
+ },
+ "prf-leg-059": {
+  "title": "Circulação livre e vizinho sob controle",
+  "speech": "Livre circulação e vizinhança no decreto: qual inciso?",
+  "scene": "cruzamento",
+  "labels": [
+   "Livre circulação",
+   "Inciso VII"
+  ],
+  "analogy": "A rodovia precisa fluir: a PRF assegura a livre circulação, pode pedir medidas emergenciais ao órgão rodoviário e zela pelo direito de vizinhança, promovendo a interdição de construções irregulares. No decreto, é o inciso VII.",
+  "bullets": [
+   "Assegura a circulação",
+   "Pede medidas emergenciais",
+   "Inciso VII do decreto"
+  ],
+  "trap": "A banca troca os números do CTB e do decreto: no decreto de 1995, livre circulação é o inciso VII."
+ },
+ "prf-leg-060": {
+  "title": "Escolta de autoridades na rodovia",
+  "speech": "Escolta do Presidente na rodovia é tarefa de qual inciso?",
+  "scene": "fila",
+  "labels": [
+   "Escolta oficial",
+   "Inciso VIII"
+  ],
+  "analogy": "Quando o Presidente da República, ministros, chefes de Estado ou diplomatas se deslocam, a PRF pode executar medidas de segurança, planejamento e escoltas. No Decreto nº 1.655/1995, essa atribuição é o inciso VIII.",
+  "bullets": [
+   "Segurança e planejamento",
+   "Escoltas de autoridades",
+   "Inciso VIII do decreto"
+  ],
+  "trap": "A banca mistura escolta de autoridade com escolta de carga: autoridade é o inciso VIII do decreto."
+ },
+ "prf-leg-061": {
+  "title": "Proteger crianças e adolescentes na estrada",
+  "speech": "Fiscalizar tráfico de menores é qual inciso do decreto?",
+  "scene": "balanca",
+  "labels": [
+   "Menores protegidos",
+   "Inciso IX"
+  ],
+  "analogy": "Na rodovia, a PRF também protege os mais vulneráveis: fiscaliza e controla o tráfico de menores, adotando as providências do Estatuto da Criança e do Adolescente. No decreto, essa proteção é o inciso IX.",
+  "bullets": [
+   "Fiscaliza tráfico de menores",
+   "Providências do ECA",
+   "Inciso IX do decreto"
+  ],
+  "trap": "A banca troca proteção de menores por crime comum: tráfico de menores com o ECA é o inciso IX."
+ },
+ "prf-leg-062": {
+  "title": "Aliada contra crimes na rodovia",
+  "speech": "Colaborar contra tráfico e furtos é qual inciso?",
+  "scene": "mapa",
+  "labels": [
+   "Combate ao crime",
+   "Inciso X"
+  ],
+  "analogy": "A rodovia pode ser rota de crimes, e a PRF colabora para preveni-los e reprimi-los: crimes contra a vida, o patrimônio e o meio ambiente, furtos e roubos, tráfico de entorpecentes e contrabando. No decreto, é o inciso X.",
+  "bullets": [
+   "Colabora e atua",
+   "Prevenção e repressão",
+   "Inciso X do decreto"
+  ],
+  "trap": "A banca reduz a PRF ao trânsito: o inciso X inclui colaborar contra vários crimes na rodovia."
+ },
+ "prf-leg-063": {
+  "title": "A carteira funcional que abre portas",
+  "speech": "Identidade funcional do policial da PRF confere o quê?",
+  "scene": "placa",
+  "labels": [
+   "Carteira funcional",
+   "Porte e acesso"
+  ],
+  "analogy": "A carteira funcional do servidor policial da PRF funciona como um passe oficial: confere livre porte de arma e franco acesso aos locais sob fiscalização do órgão, nos termos da lei. É o que diz o artigo 2º do decreto.",
+  "bullets": [
+   "Livre porte de arma",
+   "Franco acesso fiscalizado",
+   "Servidor policial da PRF"
+  ],
+  "trap": "A banca estende o passe a qualquer servidor: o artigo 2º fala do servidor policial da PRF."
+ },
+ "prf-leg-064": {
+  "title": "Prioridade para chegar e se comunicar",
+  "speech": "Em serviço, o policial da PRF tem prioridade em quê?",
+  "scene": "fila",
+  "labels": [
+   "Prioridade total",
+   "Transporte e fala"
+  ],
+  "analogy": "Quem está em serviço urgente precisa chegar rápido e falar sem espera. O artigo 2º do decreto assegura aos servidores policiais da PRF, quando em serviço, prioridade em todos os tipos de transporte e comunicação.",
+  "bullets": [
+   "Quando em serviço",
+   "Prioridade no transporte",
+   "Prioridade na comunicação"
+  ],
+  "trap": "A banca limita a prioridade a um só meio: o decreto fala em todos os tipos de transporte e comunicação."
+ },
+ "prf-leg-065": {
+  "title": "Crachá administrativo não vira porte de arma",
+  "speech": "Agente administrativo pode portar arma pelo art. 2º?",
+  "scene": "balcao",
+  "labels": [
+   "Administrativo",
+   "Porte não vale"
+  ],
+  "analogy": "O agente administrativo cuida do escritório e dos processos, sem atribuição policial. O artigo 2º do decreto trata do documento de identidade funcional dos servidores policiais da PRF, então ele não autoriza o porte para quem não é policial.",
+  "bullets": [
+   "Art. 2º é do policial",
+   "Administrativo não é policial",
+   "Porte não se estende"
+  ],
+  "trap": "A banca mistura os cargos da PRF: o porte do artigo 2º é do servidor policial, não do administrativo."
+ },
+ "prf-leg-066": {
+  "title": "O decreto que arrumou a casa do ministério",
+  "speech": "O Decreto 6.061/2007 aprovou exatamente o quê?",
+  "scene": "livro",
+  "labels": [
+   "Nova estrutura",
+   "Ministério Justiça"
+  ],
+  "analogy": "Pense num decreto que redesenha o organograma de uma empresa inteira. O Decreto nº 6.061/2007 aprovou a Estrutura Regimental e o Quadro de Cargos em Comissão e Funções Gratificadas do Ministério da Justiça.",
+  "bullets": [
+   "Estrutura Regimental aprovada",
+   "Quadro de cargos e funções",
+   "Ministério da Justiça"
+  ],
+  "trap": "A banca troca o objeto do decreto: ele aprova a estrutura do Ministério da Justiça, não cria a PRF."
+ },
+ "prf-leg-067": {
+  "title": "O departamento com duas fontes de tarefas",
+  "speech": "O DPRF exerce competências de quais normas?",
+  "scene": "placa",
+  "labels": [
+   "Art. 20 do CTB",
+   "Decreto 1.655/1995"
+  ],
+  "analogy": "O Departamento de Polícia Rodoviária Federal tem suas tarefas escritas em dois lugares principais: o artigo 20 do CTB e o Decreto nº 1.655/1995. O artigo 37 do Anexo I do Decreto nº 6.061/2007 aponta exatamente essas duas fontes.",
+  "bullets": [
+   "Competências do CTB",
+   "Competências do decreto",
+   "Art. 37 do Anexo I"
+  ],
+  "trap": "A banca troca as fontes: o DPRF exerce o que mandam o artigo 20 do CTB e o Decreto 1.655/1995."
+ },
+ "prf-leg-068": {
+  "title": "Segurança pública na lista do ministério",
+  "speech": "A área do Ministério da Justiça incluía quais polícias?",
+  "scene": "mapa",
+  "labels": [
+   "Segurança pública",
+   "Polícias federais"
+  ],
+  "analogy": "Na lista de assuntos do Ministério da Justiça aprovada em 2007 estavam a segurança pública e as Polícias Federal, Rodoviária Federal e Ferroviária Federal e do Distrito Federal. É a área de competência descrita no Anexo I do decreto.",
+  "bullets": [
+   "Segurança pública",
+   "PF, PRF e PFF",
+   "E a do Distrito Federal"
+  ],
+  "trap": "A banca corta polícias da lista: a área incluía PF, PRF, Polícia Ferroviária e a do Distrito Federal."
+ },
+ "prf-leg-069": {
+  "title": "Um departamento com lugar próprio no organograma",
+  "speech": "No Ministério da Justiça, o DPRF era que tipo de órgão?",
+  "scene": "livro",
+  "labels": [
+   "Órgão singular",
+   "DPRF"
+  ],
+  "analogy": "No organograma do ministério, cada peça tem um tipo: assistência direta, órgãos específicos singulares, colegiados e entidades vinculadas. O Departamento de Polícia Rodoviária Federal figurava como órgão específico singular.",
+  "bullets": [
+   "Órgão específico singular",
+   "Dentro do ministério",
+   "Não é entidade vinculada"
+  ],
+  "trap": "A banca chama o DPRF de autarquia ou vinculada: ele é órgão específico singular do ministério."
+ },
+ "prf-leg-070": {
+  "title": "Noventa dias para publicar o regimento",
+  "speech": "O regimento interno do ministério tinha que prazo?",
+  "scene": "placa",
+  "labels": [
+   "Regimento interno",
+   "Noventa dias"
+  ],
+  "analogy": "Depois de aprovar a nova estrutura, o ministério precisava publicar seu regimento interno, como o manual de regras da casa. O artigo 4º do Decreto nº 6.061/2007 deu o prazo de noventa dias para aprovação e publicação no Diário Oficial.",
+  "bullets": [
+   "Regimento interno",
+   "Aprovado pelo Ministro",
+   "Prazo de noventa dias"
+  ],
+  "trap": "A banca troca o prazo: o decreto fixou noventa dias para o regimento interno."
+ },
+ "prf-leg-071": {
+  "title": "A estrutura nova aposentou a antiga",
+  "speech": "O Decreto 6.061/2007 revogou qual decreto anterior?",
+  "scene": "livro",
+  "labels": [
+   "Revogou o 5.834",
+   "Estrutura anterior"
+  ],
+  "analogy": "Quando uma empresa troca o organograma, o desenho antigo sai de cena. O Decreto nº 6.061/2007 revogou expressamente o Decreto nº 5.834/2006, que tratava da estrutura anterior do Ministério da Justiça.",
+  "bullets": [
+   "Revogação expressa",
+   "Decreto 5.834/2006",
+   "Estrutura anterior substituída"
+  ],
+  "trap": "A banca diz que revogou o Decreto 1.655/1995: quem caiu foi o 5.834/2006, da estrutura anterior."
+ },
+ "prf-leg-072": {
+  "title": "Cargos de confiança mudando de ministério",
+  "speech": "Os cargos DAS remanejados foram para onde?",
+  "scene": "fila",
+  "labels": [
+   "Cargos DAS",
+   "Destino: Justiça"
+  ],
+  "analogy": "Com a nova estrutura, alguns cargos de direção e assessoramento precisaram mudar de casa. O artigo 2º do Decreto nº 6.061/2007 remanejou cargos DAS da Secretaria de Gestão do Planejamento para o Ministério da Justiça.",
+  "bullets": [
+   "Remanejamento de cargos DAS",
+   "Destino: Ministério da Justiça",
+   "Por causa da nova estrutura"
+  ],
+  "trap": "A banca inverte a mudança: os cargos saíram do Planejamento e foram para o Ministério da Justiça."
+ },
+ "prf-leg-073": {
+  "title": "Cada norma com seu papel no estudo",
+  "speech": "Como CF, CTB e os dois decretos se encaixam?",
+  "scene": "mapa",
+  "labels": [
+   "CF fixa a missão",
+   "Decretos detalham"
+  ],
+  "analogy": "Pense em camadas: a Constituição fixa a destinação da PRF; o CTB e o Decreto nº 1.655/1995 detalham suas competências; e o Decreto nº 6.061/2007 organiza a estrutura do ministério. Cada norma cumpre um papel.",
+  "bullets": [
+   "CF: destinação",
+   "CTB e 1.655: competências",
+   "6.061: estrutura"
+  ],
+  "trap": "A banca troca os papéis das normas: estrutura é do 6.061; competências são do CTB e do 1.655."
+ },
+ "prf-leg-074": {
+  "title": "Decreto não apaga a Constituição",
+  "speech": "Decreto pode passar o patrulhamento da PRF ao estado?",
+  "scene": "balanca",
+  "labels": [
+   "Destinação na CF",
+   "Decreto não muda"
+  ],
+  "analogy": "Um decreto é como uma ordem interna: ele organiza o trabalho, mas não pode rasgar o contrato maior, que é a Constituição. Como o patrulhamento das rodovias federais está no artigo 144, um decreto não pode transferi-lo a órgão estadual.",
+  "bullets": [
+   "Missão está na CF",
+   "Decreto é norma menor",
+   "Transferência inválida"
+  ],
+  "trap": "A banca trata decreto como emenda: norma infralegal não contraria a destinação constitucional da PRF."
+ },
+ "prf-leg-075": {
+  "title": "Dois decretos que o administrativo precisa conhecer",
+  "speech": "Por que o agente administrativo estuda esses decretos?",
+  "scene": "livro",
+  "labels": [
+   "Competência",
+   "Estrutura"
+  ],
+  "analogy": "Quem trabalha no administrativo da PRF precisa saber o que o órgão pode fazer e como ele se organiza. O Decreto nº 1.655/1995 trata da competência, e o nº 6.061/2007 da estrutura do ministério onde o DPRF exerce suas tarefas.",
+  "bullets": [
+   "1.655: competência",
+   "6.061: estrutura",
+   "Base do trabalho administrativo"
+  ],
+  "trap": "A banca troca os temas dos decretos: competência é do 1.655; estrutura regimental é do 6.061."
+ },
+ "prf-dadm-001": {
+  "title": "A prefeitura fazendo o serviço com as próprias mãos",
+  "speech": "Município coleta lixo com secretaria própria: é o quê?",
+  "scene": "balcao",
+  "labels": [
+   "Centralização",
+   "Serviço direto"
+  ],
+  "analogy": "É como o dono da loja atender no balcão ele mesmo, sem contratar outra empresa. Quando o município presta a coleta diretamente, por sua secretaria, há centralização: o próprio ente executa, sem passar a atividade a outra pessoa jurídica.",
+  "bullets": [
+   "Próprio ente executa",
+   "Sem nova pessoa jurídica",
+   "Centralização administrativa"
+  ],
+  "trap": "A banca chama de descentralização: sem transferir a outra pessoa jurídica, não há descentralização."
+ },
+ "prf-dadm-002": {
+  "title": "Dividir a casa em quartos sem mudar de dono",
+  "speech": "Criar secretarias dentro do ministério é qual fenômeno?",
+  "scene": "mapa",
+  "labels": [
+   "Desconcentração",
+   "Mesma pessoa"
+  ],
+  "analogy": "Pense numa casa grande dividida em quartos para organizar a família: continua sendo a mesma casa. Criar secretarias e departamentos dentro do ministério distribui competências internamente, sem criar nova pessoa jurídica. Isso é desconcentração.",
+  "bullets": [
+   "Distribui por dentro",
+   "Cria órgãos subordinados",
+   "Sem nova pessoa jurídica"
+  ],
+  "trap": "A banca confunde com descentralização: desconcentração acontece dentro da mesma pessoa jurídica."
+ },
+ "prf-dadm-003": {
+  "title": "Passar a tarefa para outra empresa da família",
+  "speech": "Lei transfere atividade a entidade própria: é o quê?",
+  "scene": "fila",
+  "labels": [
+   "Descentralização",
+   "Outra pessoa"
+  ],
+  "analogy": "Agora imagine a família abrir uma empresa separada para cuidar de um serviço. Quando a lei transfere a execução a uma entidade com personalidade jurídica própria, há descentralização: outra pessoa jurídica passa a atuar.",
+  "bullets": [
+   "Outra pessoa jurídica",
+   "Transferência por lei",
+   "Descentralização"
+  ],
+  "trap": "A banca chama de desconcentração: se nasceu outra pessoa jurídica, o fenômeno é descentralização."
+ },
+ "prf-dadm-004": {
+  "title": "O braço age, o corpo responde",
+  "speech": "Órgão público tem personalidade jurídica própria?",
+  "scene": "placa",
+  "labels": [
+   "Sem personalidade",
+   "Ente responde"
+  ],
+  "analogy": "O órgão é como o braço de uma pessoa: ele age, mas quem responde é o corpo inteiro. Órgãos públicos são centros de competência sem personalidade jurídica, e sua atuação é imputada ao ente federativo a que pertencem.",
+  "bullets": [
+   "Centro de competência",
+   "Sem personalidade jurídica",
+   "Atuação imputada ao ente"
+  ],
+  "trap": "A banca dá personalidade ao órgão: órgão não é pessoa jurídica; quem responde é o ente."
+ },
+ "prf-dadm-005": {
+  "title": "O INSS é a autarquia do benefício",
+  "speech": "O INSS é empresa pública ou autarquia federal?",
+  "scene": "balcao",
+  "labels": [
+   "INSS",
+   "Autarquia federal"
+  ],
+  "analogy": "O INSS cuida de uma atividade típica de Estado, a previdência, com autonomia própria. Por isso ele é uma autarquia federal: pessoa jurídica de direito público, criada por lei específica para executar essa missão.",
+  "bullets": [
+   "Autarquia federal",
+   "Direito público",
+   "Atividade típica de Estado"
+  ],
+  "trap": "A banca troca autarquia por empresa pública: atividade previdenciária típica de Estado é de autarquia."
+ },
+ "prf-dadm-006": {
+  "title": "Patrimônio separado para uma missão pública",
+  "speech": "FUNAI e IBGE são que tipo de entidade indireta?",
+  "scene": "livro",
+  "labels": [
+   "Fundações públicas",
+   "Patrimônio afetado"
+  ],
+  "analogy": "Uma fundação é como separar um patrimônio e dedicá-lo a uma finalidade: cuidar dos povos indígenas, no caso da FUNAI, ou produzir estatísticas, no IBGE. As duas são fundações públicas federais da administração indireta.",
+  "bullets": [
+   "Fundações públicas",
+   "Patrimônio com finalidade",
+   "Administração indireta"
+  ],
+  "trap": "A banca chama de autarquia: FUNAI e IBGE são fundações públicas federais."
+ },
+ "prf-dadm-007": {
+  "title": "Banco público com capital só do governo",
+  "speech": "A Caixa é empresa pública ou sociedade de economia mista?",
+  "scene": "cofre",
+  "labels": [
+   "Caixa Econômica",
+   "Capital só público"
+  ],
+  "analogy": "A Caixa é um banco de direito privado cujo capital é exclusivamente público, sem sócios privados. Empresa pública é isso: capital integralmente público e liberdade para adotar qualquer forma jurídica admitida.",
+  "bullets": [
+   "Empresa pública",
+   "Capital só público",
+   "Direito privado"
+  ],
+  "trap": "A banca mistura capital público e privado: na Caixa, o capital é exclusivamente público."
+ },
+ "prf-dadm-008": {
+  "title": "Sócios públicos e privados na mesma empresa",
+  "speech": "A Petrobras tem capital só público ou misto?",
+  "scene": "balanca",
+  "labels": [
+   "Petrobras",
+   "Capital misto"
+  ],
+  "analogy": "A Petrobras é uma sociedade anônima com ações do governo e de investidores privados, mas o controle votante é público. Isso é sociedade de economia mista: capital misto, forma de sociedade anônima e controle estatal.",
+  "bullets": [
+   "Sociedade de economia mista",
+   "Capital público e privado",
+   "Controle público votante"
+  ],
+  "trap": "A banca chama de empresa pública: havendo capital privado, é sociedade de economia mista."
+ },
+ "prf-dadm-009": {
+  "title": "A PRF é órgão, não empresa separada",
+  "speech": "A PRF é entidade indireta ou órgão direto?",
+  "scene": "cruzamento",
+  "labels": [
+   "Órgão direto",
+   "Órgão da União"
+  ],
+  "analogy": "A PRF não é uma empresa separada do governo: ela é um órgão dentro da estrutura do Ministério da Justiça e Segurança Pública, sem personalidade jurídica própria. Seus atos são imputados à União.",
+  "bullets": [
+   "Órgão da administração direta",
+   "Sem personalidade própria",
+   "Atos imputados à União"
+  ],
+  "trap": "A banca transforma a PRF em autarquia: ela é órgão direto, parte da estrutura do ministério."
+ },
+ "prf-dadm-010": {
+  "title": "Fiscalizar sem mandar no dia a dia",
+  "speech": "Ministério manda na autarquia como chefe direto?",
+  "scene": "balanca",
+  "labels": [
+   "Supervisão",
+   "Sem hierarquia"
+  ],
+  "analogy": "É como um síndico que confere se a empresa contratada cumpre o contrato, sem dirigir os funcionários dela. Entre ministério e autarquia há tutela ou supervisão: controle finalístico, sem hierarquia e sem ordens diretas.",
+  "bullets": [
+   "Controle finalístico",
+   "Sem hierarquia",
+   "Autonomia preservada"
+  ],
+  "trap": "A banca inventa hierarquia: ministério supervisiona a finalidade, não comanda a autarquia."
+ },
+ "prf-dadm-011": {
+  "title": "Entregar a casa ou só emprestar a chave",
+  "speech": "Outorga e delegação transferem a mesma coisa?",
+  "scene": "cofre",
+  "labels": [
+   "Outorga: tudo",
+   "Delegação: uso"
+  ],
+  "analogy": "Na outorga, é como transferir a casa e a chave: a lei passa titularidade e execução à entidade indireta. Na delegação, empresta-se só a chave: transfere-se apenas a execução, em geral por contrato, e a titularidade continua pública.",
+  "bullets": [
+   "Outorga: titularidade e execução",
+   "Delegação: só execução",
+   "Lei x contrato"
+  ],
+  "trap": "A banca iguala as duas: outorga transfere titularidade; delegação, só a execução."
+ },
+ "prf-dadm-012": {
+  "title": "Entidade nova só nasce com lei específica",
+  "speech": "Autarquia pode ser criada por decreto do presidente?",
+  "scene": "livro",
+  "labels": [
+   "Lei específica",
+   "Art. 37, XIX"
+  ],
+  "analogy": "Criar uma entidade pública é como fundar uma instituição: precisa de autorização formal. A Constituição exige lei específica para criar autarquias e autorizar empresas públicas, sociedades de economia mista e fundações.",
+  "bullets": [
+   "Somente lei específica",
+   "Cria autarquia",
+   "Autoriza as demais"
+  ],
+  "trap": "A banca aceita decreto: criar autarquia ou autorizar estatal exige lei específica."
+ },
+ "prf-dadm-013": {
+  "title": "O estado faz tudo, mas divide o trabalho",
+  "speech": "Estado com várias secretarias: centralização ou o quê?",
+  "scene": "mapa",
+  "labels": [
+   "Centralização",
+   "E desconcentração"
+  ],
+  "analogy": "O estado executa os serviços diretamente, sem passar a outra pessoa jurídica: isso é centralização. Ao mesmo tempo, divide o trabalho entre secretarias e departamentos hierarquizados: isso é desconcentração. Os dois fenômenos andam juntos aqui.",
+  "bullets": [
+   "Executa diretamente",
+   "Divide por dentro",
+   "Centraliza e desconcentra"
+  ],
+  "trap": "A banca escolhe só um fenômeno: há centralização e desconcentração ao mesmo tempo."
+ },
+ "prf-dadm-014": {
+  "title": "Duas fundações, dois regimes",
+  "speech": "Fundação pública de direito privado nasce como?",
+  "scene": "balanca",
+  "labels": [
+   "Pública: lei cria",
+   "Privada: autoriza"
+  ],
+  "analogy": "A fundação pública de direito público nasce direto da lei e segue regime parecido com o das autarquias. Já a de direito privado é apenas autorizada por lei e ganha vida com o registro dos atos constitutivos.",
+  "bullets": [
+   "Pública: criada por lei",
+   "Privada: autorizada por lei",
+   "Regimes diferentes"
+  ],
+  "trap": "A banca trata as duas igual: uma é criada por lei; a outra, autorizada e registrada."
+ },
+ "prf-dadm-015": {
+  "title": "Forma livre de um lado, S.A. do outro",
+  "speech": "Qual a diferença de forma e capital entre as estatais?",
+  "scene": "placa",
+  "labels": [
+   "Pública: livre",
+   "Mista: S.A."
+  ],
+  "analogy": "A empresa pública tem capital só público e pode adotar qualquer forma admitida em direito. A sociedade de economia mista tem capital misto e forma obrigatória de sociedade anônima, com maioria votante do poder público.",
+  "bullets": [
+   "Pública: capital só público",
+   "Mista: capital misto",
+   "Mista é sempre S.A."
+  ],
+  "trap": "A banca troca forma e capital: forma livre é da empresa pública; S.A. obrigatória é da mista."
+ },
+ "prf-dadm-016": {
+  "title": "Filha nova só com permissão da lei",
+  "speech": "Estatal pode criar subsidiária sem autorização da lei?",
+  "scene": "fila",
+  "labels": [
+   "Subsidiária",
+   "Lei em cada caso"
+  ],
+  "analogy": "É como abrir uma filial com dinheiro público: precisa de permissão formal. A Constituição exige autorização legislativa em cada caso para criar subsidiárias e para participar do capital de empresa privada.",
+  "bullets": [
+   "Subsidiária exige lei",
+   "Participação exige lei",
+   "Autorização em cada caso"
+  ],
+  "trap": "A banca dispensa a lei: subsidiária e participação em empresa privada pedem autorização legislativa."
+ },
+ "prf-dadm-017": {
+  "title": "O ministro confere o rumo, não dirige o barco",
+  "speech": "Na supervisão, o ministro pode revogar ato por mérito?",
+  "scene": "balanca",
+  "labels": [
+   "Controle do fim",
+   "Gestão livre"
+  ],
+  "analogy": "O ministro é como quem confere se o barco segue a rota e as regras, sem tomar o leme. Na supervisão ministerial, ele exerce controle finalístico e de legalidade, sem revogar atos por mérito nem dirigir a entidade.",
+  "bullets": [
+   "Controle de legalidade",
+   "Controle finalístico",
+   "Não substitui a gestão"
+  ],
+  "trap": "A banca entrega o leme ao ministro: supervisão não é hierarquia nem gestão direta."
+ },
+ "prf-dadm-018": {
+  "title": "Autarquia com autonomia reforçada",
+  "speech": "ANTT é autarquia comum ou de regime especial?",
+  "scene": "placa",
+  "labels": [
+   "Agência reguladora",
+   "Regime especial"
+  ],
+  "analogy": "A agência reguladora é uma autarquia com blindagem extra: dirigentes com mandato fixo e poder de criar normas técnicas para o setor. Por isso as agências, como a ANTT, são autarquias sob regime especial.",
+  "bullets": [
+   "Autarquia de regime especial",
+   "Dirigentes com mandato",
+   "Poder normativo técnico"
+  ],
+  "trap": "A banca chama de autarquia comum: o regime especial dá autonomia reforçada à agência."
+ },
+ "prf-dadm-019": {
+  "title": "Estatutário de um lado, celetista do outro",
+  "speech": "Empregado de empresa pública é estatutário?",
+  "scene": "balcao",
+  "labels": [
+   "Concurso público",
+   "Regime CLT"
+  ],
+  "analogy": "Nas autarquias, o servidor é estatutário. Nas empresas públicas e sociedades de economia mista, o empregado entra por concurso, mas é regido pela CLT, sem estabilidade de servidor estatutário.",
+  "bullets": [
+   "Ingresso por concurso",
+   "Empresas: regime CLT",
+   "Sem estabilidade estatutária"
+  ],
+  "trap": "A banca dá estabilidade de estatutário ao celetista: empregado de estatal é CLT, ainda que concursado."
+ },
+ "prf-dadm-020": {
+  "title": "As quatro peças da administração indireta",
+  "speech": "Quais entidades formam a administração indireta federal?",
+  "scene": "livro",
+  "labels": [
+   "Decreto-Lei 200",
+   "Quatro entidades"
+  ],
+  "analogy": "A administração indireta federal é um conjunto de quatro peças: autarquias, fundações públicas, empresas públicas e sociedades de economia mista. Todas têm personalidade jurídica própria, diferente dos órgãos diretos.",
+  "bullets": [
+   "Autarquias e fundações",
+   "Empresas públicas e mistas",
+   "Personalidade própria"
+  ],
+  "trap": "A banca inclui órgão direto na lista: indireta é só entidade com personalidade jurídica própria."
+ },
+ "prf-dadm-021": {
+  "title": "Pedágio privado, estrada continua pública",
+  "speech": "Concessão de rodovia transfere a titularidade?",
+  "scene": "cruzamento",
+  "labels": [
+   "Concessão",
+   "Só a execução"
+  ],
+  "analogy": "A empresa cobra pedágio e cuida da rodovia por sua conta e risco, mas a estrada continua sendo serviço público da União. Na concessão, transfere-se apenas a execução: é descentralização por delegação.",
+  "bullets": [
+   "Execução com a concessionária",
+   "Titularidade continua pública",
+   "Delegação por contrato"
+  ],
+  "trap": "A banca entrega a titularidade à empresa: na concessão, só a execução muda de mãos."
+ },
+ "prf-dadm-022": {
+  "title": "Reclamar ao ministro não muda o mérito",
+  "speech": "Ministro pode reformar decisão legal da autarquia?",
+  "scene": "balanca",
+  "labels": [
+   "Sem hierarquia",
+   "Recurso limitado"
+  ],
+  "analogy": "Sem hierarquia, o ministro não é chefe da autarquia para trocar uma decisão legal só por achá-la inconveniente. O recurso hierárquico impróprio só cabe quando a lei prevê, e não serve para reformar mérito.",
+  "bullets": [
+   "Sem hierarquia",
+   "Mérito não se reforma",
+   "Recurso só se a lei prevê"
+  ],
+  "trap": "A banca trata supervisão como chefia: ministro não reforma decisão legal da autarquia por mérito."
+ },
+ "prf-dadm-023": {
+  "title": "Nasce no registro, morre por lei",
+  "speech": "Fundação privada pública ganha personalidade quando?",
+  "scene": "livro",
+  "labels": [
+   "Registro constitui",
+   "Extinção por lei"
+  ],
+  "analogy": "A lei autoriza a fundação de direito privado, mas ela só ganha personalidade quando registra seus atos constitutivos, como uma empresa que nasce no cartório. Para extinguir, também é preciso lei.",
+  "bullets": [
+   "Autorizada por lei",
+   "Personalidade no registro",
+   "Extinção depende de lei"
+  ],
+  "trap": "A banca faz a fundação nascer só com a lei: sem registro, não há personalidade jurídica."
+ },
+ "prf-dadm-024": {
+  "title": "Quem compete no mercado joga pelas regras dele",
+  "speech": "Estatal que compete tem imunidade tributária total?",
+  "scene": "cofre",
+  "labels": [
+   "Vende no mercado",
+   "Regime privado"
+  ],
+  "analogy": "Se a empresa pública vende no mercado competindo com particulares, ela joga predominantemente pelas regras privadas. Por isso, em regra, não invoca imunidade tributária recíproca nem impenhorabilidade como se fosse a Fazenda.",
+  "bullets": [
+   "Compete com particulares",
+   "Regime predominantemente privado",
+   "Sem privilégio de Fazenda"
+  ],
+  "trap": "A banca dá escudo de Fazenda a quem compete: atividade econômica estatal segue o regime privado."
+ },
+ "prf-dadm-025": {
+  "title": "Três medidas, três fenômenos",
+  "speech": "Superintendência, autarquia e concessão: o que é cada uma?",
+  "scene": "mapa",
+  "labels": [
+   "Três fenômenos",
+   "Um de cada tipo"
+  ],
+  "analogy": "Criar superintendência subordinada dentro do ministério é desconcentração. Criar autarquia por lei é descentralização por outorga. Conceder serviço a empresa privada é descentralização por delegação. Cada medida, um fenômeno.",
+  "bullets": [
+   "Superintendência: desconcentração",
+   "Autarquia: outorga",
+   "Concessão: delegação"
+  ],
+  "trap": "A banca embaralha os três: dentro do órgão é desconcentração; entidade nova é outorga; contrato é delegação."
+ },
+ "prf-dadm-026": {
+  "title": "A decisão oficial que produz efeito jurídico",
+  "speech": "Ato administrativo é qualquer papel da repartição?",
+  "scene": "placa",
+  "labels": [
+   "Decisão unilateral",
+   "Efeitos jurídicos"
+  ],
+  "analogy": "Ato administrativo é a decisão oficial da Administração, tomada sozinha sob as regras do direito público, que produz efeitos jurídicos: cria, modifica ou declara direitos e obrigações. Não é qualquer papel interno sem efeito.",
+  "bullets": [
+   "Manifestação unilateral",
+   "Regime de direito público",
+   "Produz efeitos jurídicos"
+  ],
+  "trap": "A banca reduz ato a documento interno: ato administrativo produz efeito jurídico no mundo real."
+ },
+ "prf-dadm-027": {
+  "title": "Só assina quem a lei autorizou",
+  "speech": "Competência é escolha livre do agente público?",
+  "scene": "balcao",
+  "labels": [
+   "Competência legal",
+   "Delegar e avocar"
+  ],
+  "analogy": "É como a chave da sala do cofre: só usa quem foi autorizado. A competência é o poder que a lei dá ao agente para praticar o ato; é elemento vinculado e admite delegação e avocação nos limites legais.",
+  "bullets": [
+   "Poder dado pela lei",
+   "Elemento vinculado",
+   "Delegação e avocação legais"
+  ],
+  "trap": "A banca trata competência como liberdade: sem autorização legal, o agente não pode praticar o ato."
+ },
+ "prf-dadm-028": {
+  "title": "O destino certo do ato público",
+  "speech": "Agente pode usar o ato para fim pessoal?",
+  "scene": "mapa",
+  "labels": [
+   "Finalidade legal",
+   "Desvio é vício"
+  ],
+  "analogy": "Todo ato público tem um destino escrito na lei: o interesse público. A finalidade é elemento vinculado, e o agente não escolhe o fim. Usar o ato para objetivo diverso é desvio de finalidade, um vício que invalida o ato.",
+  "bullets": [
+   "Fim de interesse público",
+   "Elemento vinculado",
+   "Desvio invalida o ato"
+  ],
+  "trap": "A banca libera o agente para escolher o fim: finalidade vem da lei, não da vontade pessoal."
+ },
+ "prf-dadm-029": {
+  "title": "A roupa oficial do ato",
+  "speech": "Forma do ato é só um detalhe sem importância?",
+  "scene": "livro",
+  "labels": [
+   "Roupa do ato",
+   "Forma prescrita"
+  ],
+  "analogy": "A forma é a roupa com que o ato aparece: escrita, assinatura, publicação. Em regra, a lei prescreve essa forma, e descumpri-la pode gerar vício. Forma não é enfeite: é o modo de exteriorização do ato.",
+  "bullets": [
+   "Modo de exteriorizar",
+   "Em regra vinculada",
+   "Escrita e publicação"
+  ],
+  "trap": "A banca trata forma como detalhe livre: em regra, a lei prescreve como o ato deve aparecer."
+ },
+ "prf-dadm-030": {
+  "title": "O porquê e o conteúdo do ato",
+  "speech": "Motivo e objeto do ato são a mesma coisa?",
+  "scene": "balanca",
+  "labels": [
+   "Motivo: o porquê",
+   "Objeto: o conteúdo"
+  ],
+  "analogy": "Motivo é o porquê: a situação de fato e de direito que autoriza o ato. Objeto é o conteúdo: o que o ato decide e muda na ordem jurídica. Um explica a razão; o outro é a decisão em si.",
+  "bullets": [
+   "Motivo: razão do ato",
+   "Objeto: conteúdo decidido",
+   "Não são sinônimos"
+  ],
+  "trap": "A banca mistura motivo com objeto: um é a razão, o outro é o que o ato dispõe."
+ },
+ "prf-dadm-031": {
+  "title": "Presume-se certo até provarem o contrário",
+  "speech": "Ato administrativo é sempre válido sem discussão?",
+  "scene": "balanca",
+  "labels": [
+   "Presunção relativa",
+   "Prova em contrário"
+  ],
+  "analogy": "O ato administrativo nasce com um voto de confiança: presume-se verdadeiro e conforme o direito. Mas é presunção relativa: quem se sentir prejudicado pode provar o contrário e derrubar o ato.",
+  "bullets": [
+   "Presume-se legítimo",
+   "Presunção relativa",
+   "Admite prova contrária"
+  ],
+  "trap": "A banca torna a presunção absoluta: ela vale até prova em contrário, não para sempre."
+ },
+ "prf-dadm-032": {
+  "title": "Ordem que vale mesmo sem concordância",
+  "speech": "Todo ato administrativo obriga terceiros?",
+  "scene": "placa",
+  "labels": [
+   "Imperatividade",
+   "Nem todo ato tem"
+  ],
+  "analogy": "Certos atos impõem obrigações mesmo contra a vontade do particular, como uma multa. Isso é imperatividade. Mas nem todo ato a possui: certidões apenas declaram, e atos negociais dependem de acordo.",
+  "bullets": [
+   "Impõe obrigações",
+   "Independe de concordância",
+   "Nem todo ato possui"
+  ],
+  "trap": "A banca dá imperatividade a tudo: certidão e ato negocial não impõem obrigação a ninguém."
+ },
+ "prf-dadm-033": {
+  "title": "Ato público precisa estar no catálogo da lei",
+  "speech": "A Administração pode inventar um ato novo?",
+  "scene": "livro",
+  "labels": [
+   "Tipicidade",
+   "Previsto em lei"
+  ],
+  "analogy": "É como um cardápio oficial: a Administração só pode servir os pratos previstos. A tipicidade exige que o ato corresponda a figuras previamente definidas em lei, protegendo o cidadão de atos inventados e arbitrários.",
+  "bullets": [
+   "Ato previsto em lei",
+   "Sem ato inominado",
+   "Garantia do cidadão"
+  ],
+  "trap": "A banca libera ato inventado: sem previsão legal do tipo, o ato fere a tipicidade."
+ },
+ "prf-dadm-034": {
+  "title": "Executar direto, sem pedir ao juiz antes",
+  "speech": "A Administração precisa de juiz para apreender mercadoria?",
+  "scene": "cofre",
+  "labels": [
+   "Execução direta",
+   "Sem juiz prévio"
+  ],
+  "analogy": "Em certos casos, a Administração executa o ato por conta própria, sem autorização judicial prévia: apreende mercadoria irregular ou interdita local perigoso. Isso é autoexecutoriedade, quando a lei permite ou a urgência exige.",
+  "bullets": [
+   "Executa diretamente",
+   "Sem autorização judicial",
+   "Nos casos legais"
+  ],
+  "trap": "A banca exige juiz para tudo: a autoexecutoriedade permite agir direto nos casos previstos."
+ },
+ "prf-dadm-035": {
+  "title": "Preencheu os requisitos, a licença sai",
+  "speech": "Licença pode ser negada por conveniência?",
+  "scene": "balcao",
+  "labels": [
+   "Licença vinculada",
+   "Direito seu"
+  ],
+  "analogy": "Se você cumpre todos os requisitos para dirigir, a licença não depende do humor do balcão: é direito seu. A licença é ato vinculado e declaratório: preenchidos os requisitos legais, a Administração deve expedi-la.",
+  "bullets": [
+   "Ato vinculado",
+   "Requisitos preenchidos",
+   "Direito subjetivo"
+  ],
+  "trap": "A banca trata licença como favor: cumpridos os requisitos, expedir é obrigação, não escolha."
+ },
+ "prf-dadm-036": {
+  "title": "Permissão temporária que pode ser negada",
+  "speech": "Autorização para evento em área pública é direito garantido?",
+  "scene": "fila",
+  "labels": [
+   "Autorização",
+   "Uso precário"
+  ],
+  "analogy": "Usar a praça para um evento privado depende de análise de conveniência: a Administração pode negar e pode revogar depois. A autorização é ato discricionário, unilateral e precário, sem gerar direito adquirido.",
+  "bullets": [
+   "Discricionária e precária",
+   "Pode ser negada",
+   "Sem direito adquirido"
+  ],
+  "trap": "A banca confunde autorização com licença: autorização é escolha administrativa; licença é direito."
+ },
+ "prf-dadm-037": {
+  "title": "Serviço público delegado só com licitação",
+  "speech": "Concessão de serviço público pode ser dada sem licitação?",
+  "scene": "cruzamento",
+  "labels": [
+   "Concessão",
+   "Licitação sempre"
+  ],
+  "analogy": "Entregar um serviço público a uma empresa é como escolher quem vai cuidar da estrada: precisa de competição justa. O artigo 175 da Constituição exige licitação para concessão e permissão de serviço público, formalizadas por contrato.",
+  "bullets": [
+   "Contratos administrativos",
+   "Licitação obrigatória",
+   "Art. 175 da CF"
+  ],
+  "trap": "A banca dispensa a licitação: concessão e permissão de serviço público sempre a exigem."
+ },
+ "prf-dadm-038": {
+  "title": "Aprovar é concordar, homologar é conferir",
+  "speech": "Aprovação e homologação são a mesma coisa?",
+  "scene": "balanca",
+  "labels": [
+   "Aprovação: sim",
+   "Homologa: confere"
+  ],
+  "analogy": "Aprovar é dizer concordo, avaliando conveniência e oportunidade, antes ou depois do ato. Homologar é conferir se o ato anterior cumpriu os requisitos legais, sem juízo de conveniência. Um é escolha; o outro, conferência.",
+  "bullets": [
+   "Aprovação é discricionária",
+   "Homologação é vinculada",
+   "Conferir x concordar"
+  ],
+  "trap": "A banca iguala os dois: aprovação julga conveniência; homologação apenas confere a legalidade."
  }
 }
