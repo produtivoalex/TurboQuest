@@ -1176,5 +1176,749 @@
     "dur": 18.7
    }
   ]
+ },
+ "bank-sfn-estrutura": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/bank-sfn-estrutura/e0-p0.mp3",
+    "dur": 6.66
+   },
+   "0-1": {
+    "src": "audio/lousa/bank-sfn-estrutura/e0-p1.mp3",
+    "dur": 30.44
+   },
+   "0-2": {
+    "src": "audio/lousa/bank-sfn-estrutura/e0-p2.mp3",
+    "dur": 13.96
+   },
+   "1-0": {
+    "src": "audio/lousa/bank-sfn-estrutura/e1-p0.mp3",
+    "dur": 6.34
+   },
+   "1-1": {
+    "src": "audio/lousa/bank-sfn-estrutura/e1-p1.mp3",
+    "dur": 27.56
+   },
+   "1-2": {
+    "src": "audio/lousa/bank-sfn-estrutura/e1-p2.mp3",
+    "dur": 11.72
+   },
+   "2-0": {
+    "src": "audio/lousa/bank-sfn-estrutura/e2-p0.mp3",
+    "dur": 5.7
+   },
+   "2-1": {
+    "src": "audio/lousa/bank-sfn-estrutura/e2-p1.mp3",
+    "dur": 24.01
+   },
+   "2-2": {
+    "src": "audio/lousa/bank-sfn-estrutura/e2-p2.mp3",
+    "dur": 11.78
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/bank-sfn-estrutura/s0.mp3",
+    "dur": 11.98
+   },
+   {
+    "src": "audio/lousa/bank-sfn-estrutura/s1.mp3",
+    "dur": 10.79
+   },
+   {
+    "src": "audio/lousa/bank-sfn-estrutura/s2.mp3",
+    "dur": 14.79
+   },
+   {
+    "src": "audio/lousa/bank-sfn-estrutura/s3.mp3",
+    "dur": 9.1
+   },
+   {
+    "src": "audio/lousa/bank-sfn-estrutura/s4.mp3",
+    "dur": 12.74
+   }
+  ]
+ },
+ "bank-produtos-garantias": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/bank-produtos-garantias/e0-p0.mp3",
+    "dur": 7.78
+   },
+   "0-1": {
+    "src": "audio/lousa/bank-produtos-garantias/e0-p1.mp3",
+    "dur": 29.13
+   },
+   "0-2": {
+    "src": "audio/lousa/bank-produtos-garantias/e0-p2.mp3",
+    "dur": 15.88
+   },
+   "1-0": {
+    "src": "audio/lousa/bank-produtos-garantias/e1-p0.mp3",
+    "dur": 6.44
+   },
+   "1-1": {
+    "src": "audio/lousa/bank-produtos-garantias/e1-p1.mp3",
+    "dur": 26.44
+   },
+   "1-2": {
+    "src": "audio/lousa/bank-produtos-garantias/e1-p2.mp3",
+    "dur": 10.02
+   },
+   "2-0": {
+    "src": "audio/lousa/bank-produtos-garantias/e2-p0.mp3",
+    "dur": 6.89
+   },
+   "2-1": {
+    "src": "audio/lousa/bank-produtos-garantias/e2-p1.mp3",
+    "dur": 25.03
+   },
+   "2-2": {
+    "src": "audio/lousa/bank-produtos-garantias/e2-p2.mp3",
+    "dur": 14.92
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/bank-produtos-garantias/s0.mp3",
+    "dur": 11.88
+   },
+   {
+    "src": "audio/lousa/bank-produtos-garantias/s1.mp3",
+    "dur": 12.97
+   },
+   {
+    "src": "audio/lousa/bank-produtos-garantias/s2.mp3",
+    "dur": 10.22
+   },
+   {
+    "src": "audio/lousa/bank-produtos-garantias/s3.mp3",
+    "dur": 8.78
+   },
+   {
+    "src": "audio/lousa/bank-produtos-garantias/s4.mp3",
+    "dur": 8.71
+   }
+  ]
+ },
+ "bank-lavagem-compliance": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/bank-lavagem-compliance/e0-p0.mp3",
+    "dur": 7.14
+   },
+   "0-1": {
+    "src": "audio/lousa/bank-lavagem-compliance/e0-p1.mp3",
+    "dur": 22.25
+   },
+   "0-2": {
+    "src": "audio/lousa/bank-lavagem-compliance/e0-p2.mp3",
+    "dur": 12.62
+   },
+   "1-0": {
+    "src": "audio/lousa/bank-lavagem-compliance/e1-p0.mp3",
+    "dur": 6.73
+   },
+   "1-1": {
+    "src": "audio/lousa/bank-lavagem-compliance/e1-p1.mp3",
+    "dur": 27.14
+   },
+   "1-2": {
+    "src": "audio/lousa/bank-lavagem-compliance/e1-p2.mp3",
+    "dur": 14.15
+   },
+   "2-0": {
+    "src": "audio/lousa/bank-lavagem-compliance/e2-p0.mp3",
+    "dur": 5.96
+   },
+   "2-1": {
+    "src": "audio/lousa/bank-lavagem-compliance/e2-p1.mp3",
+    "dur": 28.78
+   },
+   "2-2": {
+    "src": "audio/lousa/bank-lavagem-compliance/e2-p2.mp3",
+    "dur": 16.04
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/bank-lavagem-compliance/s0.mp3",
+    "dur": 8.49
+   },
+   {
+    "src": "audio/lousa/bank-lavagem-compliance/s1.mp3",
+    "dur": 7.91
+   },
+   {
+    "src": "audio/lousa/bank-lavagem-compliance/s2.mp3",
+    "dur": 7.24
+   },
+   {
+    "src": "audio/lousa/bank-lavagem-compliance/s3.mp3",
+    "dur": 11.82
+   },
+   {
+    "src": "audio/lousa/bank-lavagem-compliance/s4.mp3",
+    "dur": 10.76
+   }
+  ]
+ },
+ "bank-pix-open-cambio": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/bank-pix-open-cambio/e0-p0.mp3",
+    "dur": 5.86
+   },
+   "0-1": {
+    "src": "audio/lousa/bank-pix-open-cambio/e0-p1.mp3",
+    "dur": 26.38
+   },
+   "0-2": {
+    "src": "audio/lousa/bank-pix-open-cambio/e0-p2.mp3",
+    "dur": 9.54
+   },
+   "1-0": {
+    "src": "audio/lousa/bank-pix-open-cambio/e1-p0.mp3",
+    "dur": 8.1
+   },
+   "1-1": {
+    "src": "audio/lousa/bank-pix-open-cambio/e1-p1.mp3",
+    "dur": 24.07
+   },
+   "1-2": {
+    "src": "audio/lousa/bank-pix-open-cambio/e1-p2.mp3",
+    "dur": 8.36
+   },
+   "2-0": {
+    "src": "audio/lousa/bank-pix-open-cambio/e2-p0.mp3",
+    "dur": 6.79
+   },
+   "2-1": {
+    "src": "audio/lousa/bank-pix-open-cambio/e2-p1.mp3",
+    "dur": 25.35
+   },
+   "2-2": {
+    "src": "audio/lousa/bank-pix-open-cambio/e2-p2.mp3",
+    "dur": 9.61
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/bank-pix-open-cambio/s0.mp3",
+    "dur": 13.22
+   },
+   {
+    "src": "audio/lousa/bank-pix-open-cambio/s1.mp3",
+    "dur": 9.8
+   },
+   {
+    "src": "audio/lousa/bank-pix-open-cambio/s2.mp3",
+    "dur": 8.17
+   },
+   {
+    "src": "audio/lousa/bank-pix-open-cambio/s3.mp3",
+    "dur": 10.12
+   },
+   {
+    "src": "audio/lousa/bank-pix-open-cambio/s4.mp3",
+    "dur": 10.34
+   }
+  ]
+ },
+ "bank-bnb-fne-microcredito": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/bank-bnb-fne-microcredito/e0-p0.mp3",
+    "dur": 6.66
+   },
+   "0-1": {
+    "src": "audio/lousa/bank-bnb-fne-microcredito/e0-p1.mp3",
+    "dur": 38.18
+   },
+   "0-2": {
+    "src": "audio/lousa/bank-bnb-fne-microcredito/e0-p2.mp3",
+    "dur": 9.48
+   },
+   "1-0": {
+    "src": "audio/lousa/bank-bnb-fne-microcredito/e1-p0.mp3",
+    "dur": 7.72
+   },
+   "1-1": {
+    "src": "audio/lousa/bank-bnb-fne-microcredito/e1-p1.mp3",
+    "dur": 26.92
+   },
+   "1-2": {
+    "src": "audio/lousa/bank-bnb-fne-microcredito/e1-p2.mp3",
+    "dur": 10.89
+   },
+   "2-0": {
+    "src": "audio/lousa/bank-bnb-fne-microcredito/e2-p0.mp3",
+    "dur": 6.76
+   },
+   "2-1": {
+    "src": "audio/lousa/bank-bnb-fne-microcredito/e2-p1.mp3",
+    "dur": 30.47
+   },
+   "2-2": {
+    "src": "audio/lousa/bank-bnb-fne-microcredito/e2-p2.mp3",
+    "dur": 8.07
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/bank-bnb-fne-microcredito/s0.mp3",
+    "dur": 16.81
+   },
+   {
+    "src": "audio/lousa/bank-bnb-fne-microcredito/s1.mp3",
+    "dur": 10.12
+   },
+   {
+    "src": "audio/lousa/bank-bnb-fne-microcredito/s2.mp3",
+    "dur": 8.97
+   },
+   {
+    "src": "audio/lousa/bank-bnb-fne-microcredito/s3.mp3",
+    "dur": 13.7
+   },
+   {
+    "src": "audio/lousa/bank-bnb-fne-microcredito/s4.mp3",
+    "dur": 10.09
+   }
+  ]
+ },
+ "bank-cef-fgts-habitacao": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/bank-cef-fgts-habitacao/e0-p0.mp3",
+    "dur": 5.83
+   },
+   "0-1": {
+    "src": "audio/lousa/bank-cef-fgts-habitacao/e0-p1.mp3",
+    "dur": 28.3
+   },
+   "0-2": {
+    "src": "audio/lousa/bank-cef-fgts-habitacao/e0-p2.mp3",
+    "dur": 8.46
+   },
+   "1-0": {
+    "src": "audio/lousa/bank-cef-fgts-habitacao/e1-p0.mp3",
+    "dur": 6.95
+   },
+   "1-1": {
+    "src": "audio/lousa/bank-cef-fgts-habitacao/e1-p1.mp3",
+    "dur": 28.39
+   },
+   "1-2": {
+    "src": "audio/lousa/bank-cef-fgts-habitacao/e1-p2.mp3",
+    "dur": 6.95
+   },
+   "2-0": {
+    "src": "audio/lousa/bank-cef-fgts-habitacao/e2-p0.mp3",
+    "dur": 6.95
+   },
+   "2-1": {
+    "src": "audio/lousa/bank-cef-fgts-habitacao/e2-p1.mp3",
+    "dur": 27.56
+   },
+   "2-2": {
+    "src": "audio/lousa/bank-cef-fgts-habitacao/e2-p2.mp3",
+    "dur": 12.1
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/bank-cef-fgts-habitacao/s0.mp3",
+    "dur": 13.03
+   },
+   {
+    "src": "audio/lousa/bank-cef-fgts-habitacao/s1.mp3",
+    "dur": 10.63
+   },
+   {
+    "src": "audio/lousa/bank-cef-fgts-habitacao/s2.mp3",
+    "dur": 11.11
+   },
+   {
+    "src": "audio/lousa/bank-cef-fgts-habitacao/s3.mp3",
+    "dur": 9.86
+   },
+   {
+    "src": "audio/lousa/bank-cef-fgts-habitacao/s4.mp3",
+    "dur": 8.14
+   }
+  ]
+ },
+ "bank-vendas-atendimento": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/bank-vendas-atendimento/e0-p0.mp3",
+    "dur": 8.71
+   },
+   "0-1": {
+    "src": "audio/lousa/bank-vendas-atendimento/e0-p1.mp3",
+    "dur": 28.17
+   },
+   "0-2": {
+    "src": "audio/lousa/bank-vendas-atendimento/e0-p2.mp3",
+    "dur": 11.78
+   },
+   "1-0": {
+    "src": "audio/lousa/bank-vendas-atendimento/e1-p0.mp3",
+    "dur": 8.33
+   },
+   "1-1": {
+    "src": "audio/lousa/bank-vendas-atendimento/e1-p1.mp3",
+    "dur": 20.84
+   },
+   "1-2": {
+    "src": "audio/lousa/bank-vendas-atendimento/e1-p2.mp3",
+    "dur": 9.61
+   },
+   "2-0": {
+    "src": "audio/lousa/bank-vendas-atendimento/e2-p0.mp3",
+    "dur": 8.97
+   },
+   "2-1": {
+    "src": "audio/lousa/bank-vendas-atendimento/e2-p1.mp3",
+    "dur": 21.99
+   },
+   "2-2": {
+    "src": "audio/lousa/bank-vendas-atendimento/e2-p2.mp3",
+    "dur": 13.32
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/bank-vendas-atendimento/s0.mp3",
+    "dur": 13.38
+   },
+   {
+    "src": "audio/lousa/bank-vendas-atendimento/s1.mp3",
+    "dur": 12.58
+   },
+   {
+    "src": "audio/lousa/bank-vendas-atendimento/s2.mp3",
+    "dur": 8.94
+   },
+   {
+    "src": "audio/lousa/bank-vendas-atendimento/s3.mp3",
+    "dur": 7.91
+   },
+   {
+    "src": "audio/lousa/bank-vendas-atendimento/s4.mp3",
+    "dur": 10.76
+   }
+  ]
+ },
+ "bank-pt-cesgranrio": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/bank-pt-cesgranrio/e0-p0.mp3",
+    "dur": 10.06
+   },
+   "0-1": {
+    "src": "audio/lousa/bank-pt-cesgranrio/e0-p1.mp3",
+    "dur": 23.66
+   },
+   "0-2": {
+    "src": "audio/lousa/bank-pt-cesgranrio/e0-p2.mp3",
+    "dur": 11.69
+   },
+   "1-0": {
+    "src": "audio/lousa/bank-pt-cesgranrio/e1-p0.mp3",
+    "dur": 8.23
+   },
+   "1-1": {
+    "src": "audio/lousa/bank-pt-cesgranrio/e1-p1.mp3",
+    "dur": 26.31
+   },
+   "1-2": {
+    "src": "audio/lousa/bank-pt-cesgranrio/e1-p2.mp3",
+    "dur": 11.53
+   },
+   "2-0": {
+    "src": "audio/lousa/bank-pt-cesgranrio/e2-p0.mp3",
+    "dur": 10.82
+   },
+   "2-1": {
+    "src": "audio/lousa/bank-pt-cesgranrio/e2-p1.mp3",
+    "dur": 21.45
+   },
+   "2-2": {
+    "src": "audio/lousa/bank-pt-cesgranrio/e2-p2.mp3",
+    "dur": 12.74
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/bank-pt-cesgranrio/s0.mp3",
+    "dur": 11.98
+   },
+   {
+    "src": "audio/lousa/bank-pt-cesgranrio/s1.mp3",
+    "dur": 9.35
+   },
+   {
+    "src": "audio/lousa/bank-pt-cesgranrio/s2.mp3",
+    "dur": 10.06
+   },
+   {
+    "src": "audio/lousa/bank-pt-cesgranrio/s3.mp3",
+    "dur": 9.48
+   },
+   {
+    "src": "audio/lousa/bank-pt-cesgranrio/s4.mp3",
+    "dur": 13.45
+   }
+  ]
+ },
+ "bank-matfin-juros-sistemas": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/bank-matfin-juros-sistemas/e0-p0.mp3",
+    "dur": 10.38
+   },
+   "0-1": {
+    "src": "audio/lousa/bank-matfin-juros-sistemas/e0-p1.mp3",
+    "dur": 25.26
+   },
+   "0-2": {
+    "src": "audio/lousa/bank-matfin-juros-sistemas/e0-p2.mp3",
+    "dur": 15.75
+   },
+   "1-0": {
+    "src": "audio/lousa/bank-matfin-juros-sistemas/e1-p0.mp3",
+    "dur": 8.2
+   },
+   "1-1": {
+    "src": "audio/lousa/bank-matfin-juros-sistemas/e1-p1.mp3",
+    "dur": 37.9
+   },
+   "1-2": {
+    "src": "audio/lousa/bank-matfin-juros-sistemas/e1-p2.mp3",
+    "dur": 12.46
+   },
+   "2-0": {
+    "src": "audio/lousa/bank-matfin-juros-sistemas/e2-p0.mp3",
+    "dur": 8.62
+   },
+   "2-1": {
+    "src": "audio/lousa/bank-matfin-juros-sistemas/e2-p1.mp3",
+    "dur": 27.08
+   },
+   "2-2": {
+    "src": "audio/lousa/bank-matfin-juros-sistemas/e2-p2.mp3",
+    "dur": 21.19
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/bank-matfin-juros-sistemas/s0.mp3",
+    "dur": 18.06
+   },
+   {
+    "src": "audio/lousa/bank-matfin-juros-sistemas/s1.mp3",
+    "dur": 15.69
+   },
+   {
+    "src": "audio/lousa/bank-matfin-juros-sistemas/s2.mp3",
+    "dur": 8.94
+   },
+   {
+    "src": "audio/lousa/bank-matfin-juros-sistemas/s3.mp3",
+    "dur": 8.33
+   },
+   {
+    "src": "audio/lousa/bank-matfin-juros-sistemas/s4.mp3",
+    "dur": 14.06
+   }
+  ]
+ },
+ "bank-ti-seguranca-dados": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/bank-ti-seguranca-dados/e0-p0.mp3",
+    "dur": 8.23
+   },
+   "0-1": {
+    "src": "audio/lousa/bank-ti-seguranca-dados/e0-p1.mp3",
+    "dur": 27.08
+   },
+   "0-2": {
+    "src": "audio/lousa/bank-ti-seguranca-dados/e0-p2.mp3",
+    "dur": 12.01
+   },
+   "1-0": {
+    "src": "audio/lousa/bank-ti-seguranca-dados/e1-p0.mp3",
+    "dur": 7.5
+   },
+   "1-1": {
+    "src": "audio/lousa/bank-ti-seguranca-dados/e1-p1.mp3",
+    "dur": 25.99
+   },
+   "1-2": {
+    "src": "audio/lousa/bank-ti-seguranca-dados/e1-p2.mp3",
+    "dur": 10.7
+   },
+   "2-0": {
+    "src": "audio/lousa/bank-ti-seguranca-dados/e2-p0.mp3",
+    "dur": 6.89
+   },
+   "2-1": {
+    "src": "audio/lousa/bank-ti-seguranca-dados/e2-p1.mp3",
+    "dur": 19.3
+   },
+   "2-2": {
+    "src": "audio/lousa/bank-ti-seguranca-dados/e2-p2.mp3",
+    "dur": 10.34
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/bank-ti-seguranca-dados/s0.mp3",
+    "dur": 16.01
+   },
+   {
+    "src": "audio/lousa/bank-ti-seguranca-dados/s1.mp3",
+    "dur": 12.52
+   },
+   {
+    "src": "audio/lousa/bank-ti-seguranca-dados/s2.mp3",
+    "dur": 12.97
+   },
+   {
+    "src": "audio/lousa/bank-ti-seguranca-dados/s3.mp3",
+    "dur": 15.14
+   },
+   {
+    "src": "audio/lousa/bank-ti-seguranca-dados/s4.mp3",
+    "dur": 13.61
+   }
+  ]
+ },
+ "bank-atualidades-mercado": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/bank-atualidades-mercado/e0-p0.mp3",
+    "dur": 6.92
+   },
+   "0-1": {
+    "src": "audio/lousa/bank-atualidades-mercado/e0-p1.mp3",
+    "dur": 24.52
+   },
+   "0-2": {
+    "src": "audio/lousa/bank-atualidades-mercado/e0-p2.mp3",
+    "dur": 10.82
+   },
+   "1-0": {
+    "src": "audio/lousa/bank-atualidades-mercado/e1-p0.mp3",
+    "dur": 7.08
+   },
+   "1-1": {
+    "src": "audio/lousa/bank-atualidades-mercado/e1-p1.mp3",
+    "dur": 22.25
+   },
+   "1-2": {
+    "src": "audio/lousa/bank-atualidades-mercado/e1-p2.mp3",
+    "dur": 11.98
+   },
+   "2-0": {
+    "src": "audio/lousa/bank-atualidades-mercado/e2-p0.mp3",
+    "dur": 6.5
+   },
+   "2-1": {
+    "src": "audio/lousa/bank-atualidades-mercado/e2-p1.mp3",
+    "dur": 22.82
+   },
+   "2-2": {
+    "src": "audio/lousa/bank-atualidades-mercado/e2-p2.mp3",
+    "dur": 7.85
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/bank-atualidades-mercado/s0.mp3",
+    "dur": 15.43
+   },
+   {
+    "src": "audio/lousa/bank-atualidades-mercado/s1.mp3",
+    "dur": 11.72
+   },
+   {
+    "src": "audio/lousa/bank-atualidades-mercado/s2.mp3",
+    "dur": 12.71
+   },
+   {
+    "src": "audio/lousa/bank-atualidades-mercado/s3.mp3",
+    "dur": 12.78
+   },
+   {
+    "src": "audio/lousa/bank-atualidades-mercado/s4.mp3",
+    "dur": 12.55
+   }
+  ]
+ },
+ "bank-ingles-instrumental": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/bank-ingles-instrumental/e0-p0.mp3",
+    "dur": 8.14
+   },
+   "0-1": {
+    "src": "audio/lousa/bank-ingles-instrumental/e0-p1.mp3",
+    "dur": 17.0
+   },
+   "0-2": {
+    "src": "audio/lousa/bank-ingles-instrumental/e0-p2.mp3",
+    "dur": 8.65
+   },
+   "1-0": {
+    "src": "audio/lousa/bank-ingles-instrumental/e1-p0.mp3",
+    "dur": 9.77
+   },
+   "1-1": {
+    "src": "audio/lousa/bank-ingles-instrumental/e1-p1.mp3",
+    "dur": 21.16
+   },
+   "1-2": {
+    "src": "audio/lousa/bank-ingles-instrumental/e1-p2.mp3",
+    "dur": 10.95
+   },
+   "2-0": {
+    "src": "audio/lousa/bank-ingles-instrumental/e2-p0.mp3",
+    "dur": 7.56
+   },
+   "2-1": {
+    "src": "audio/lousa/bank-ingles-instrumental/e2-p1.mp3",
+    "dur": 18.92
+   },
+   "2-2": {
+    "src": "audio/lousa/bank-ingles-instrumental/e2-p2.mp3",
+    "dur": 8.42
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/bank-ingles-instrumental/s0.mp3",
+    "dur": 13.51
+   },
+   {
+    "src": "audio/lousa/bank-ingles-instrumental/s1.mp3",
+    "dur": 9.67
+   },
+   {
+    "src": "audio/lousa/bank-ingles-instrumental/s2.mp3",
+    "dur": 10.18
+   },
+   {
+    "src": "audio/lousa/bank-ingles-instrumental/s3.mp3",
+    "dur": 14.15
+   },
+   {
+    "src": "audio/lousa/bank-ingles-instrumental/s4.mp3",
+    "dur": 11.02
+   }
+  ]
  }
 }

@@ -1497,18 +1497,21 @@
     if (cadernoPilotoCache) return cadernoPilotoCache;
     const merged = [];
     const covered = new Set();
-    // Etapa 2: pacotes completos da lousa (GCM) têm precedência sobre o piloto.
-    try {
-      const res = await fetch('./data/lousa-gcm.json', { cache: 'no-store' });
-      if (res.ok) {
-        for (const p of await res.json()) {
-          merged.push(p);
-          covered.add(p.id);
-          if (p.topicId) covered.add(p.topicId);
-          for (const lid of p.legacyIds || []) covered.add(lid);
+    // Etapas 2 e 3: pacotes completos da lousa (GCM e Bancárias) têm
+    // precedência sobre o piloto da Etapa 1.
+    for (const file of ['./data/lousa-gcm.json', './data/lousa-bancarias.json']) {
+      try {
+        const res = await fetch(file, { cache: 'no-store' });
+        if (res.ok) {
+          for (const p of await res.json()) {
+            merged.push(p);
+            covered.add(p.id);
+            if (p.topicId) covered.add(p.topicId);
+            for (const lid of p.legacyIds || []) covered.add(lid);
+          }
         }
-      }
-    } catch {}
+      } catch {}
+    }
     // Piloto da Etapa 1 continua como reserva (ex.: pack de Bancárias).
     try {
       const res = await fetch('./data/caderno-vivo-piloto.json', { cache: 'no-store' });
@@ -1904,6 +1907,130 @@
         ${cap}
       </svg>`;
     }
+    if (sceneKey === 'sfn_piramide') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        <rect class="c-draw" x="138" y="8" width="64" height="20" rx="4" fill="rgba(253,224,71,0.12)" stroke="#fde047" stroke-width="2.2"/>
+        <text x="170" y="22" fill="#fde047" font-size="11" text-anchor="middle" font-weight="800">CMN</text>
+        <rect class="c-draw" x="86" y="36" width="74" height="20" rx="4" fill="rgba(96,165,250,0.12)" stroke="#60a5fa" stroke-width="2.2"/>
+        <text x="123" y="50" fill="#bfdbfe" font-size="11" text-anchor="middle" font-weight="800">BACEN</text>
+        <rect class="c-draw" x="180" y="36" width="74" height="20" rx="4" fill="rgba(96,165,250,0.12)" stroke="#60a5fa" stroke-width="2.2"/>
+        <text x="217" y="50" fill="#bfdbfe" font-size="11" text-anchor="middle" font-weight="800">CVM</text>
+        <rect class="c-draw" x="56" y="64" width="228" height="20" rx="4" fill="rgba(74,222,128,0.10)" stroke="#4ade80" stroke-width="2.2"/>
+        <text x="170" y="78" fill="#bbf7d0" font-size="11" text-anchor="middle">bancos e instituições</text>
+        ${cap}
+      </svg>`;
+    }
+    if (sceneKey === 'cofre_fgc') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        <rect class="c-draw" x="86" y="18" width="104" height="72" rx="8" fill="rgba(255,255,255,0.04)" stroke="${W}" stroke-width="2.4"/>
+        <circle class="c-draw" cx="138" cy="54" r="18" fill="none" stroke="#fde047" stroke-width="2.4"/>
+        <text x="138" y="58" fill="#fde047" font-size="11" text-anchor="middle" font-weight="800">R$</text>
+        <path class="c-draw" d="M248 14 L282 24 V48 C282 66 268 78 248 84 C228 78 214 66 214 48 V24 Z" fill="rgba(74,222,128,0.10)" stroke="#4ade80" stroke-width="2.4"/>
+        <text x="248" y="48" fill="#bbf7d0" font-size="12" text-anchor="middle" font-weight="800">FGC</text>
+        <text x="248" y="64" fill="#f8fafc" font-size="9.5" text-anchor="middle">250 mil</text>
+        ${cap}
+      </svg>`;
+    }
+    if (sceneKey === 'funil_lavagem') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        <path class="c-draw" d="M96 14 H244 L192 52 V78 H148 V52 Z" fill="rgba(248,113,113,0.08)" stroke="#f87171" stroke-width="2.4"/>
+        <text x="170" y="32" fill="#fda4af" font-size="10.5" text-anchor="middle">colocação</text>
+        <text x="170" y="60" fill="#fde047" font-size="10.5" text-anchor="middle">ocultação</text>
+        <rect class="c-draw" x="128" y="82" width="84" height="18" rx="4" fill="rgba(74,222,128,0.10)" stroke="#4ade80" stroke-width="2"/>
+        <text x="170" y="95" fill="#bbf7d0" font-size="10.5" text-anchor="middle">integração</text>
+        ${cap}
+      </svg>`;
+    }
+    if (sceneKey === 'pix_celular') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        <rect class="c-draw" x="56" y="14" width="52" height="80" rx="8" fill="rgba(255,255,255,0.04)" stroke="${W}" stroke-width="2.4"/>
+        <rect x="66" y="30" width="14" height="14" fill="#4ade80"/>
+        <rect x="84" y="30" width="10" height="10" fill="#f8fafc"/>
+        <rect x="66" y="50" width="10" height="10" fill="#f8fafc"/>
+        <rect x="82" y="52" width="12" height="12" fill="#4ade80"/>
+        <path class="c-draw" d="M122 54 H196 M186 46 L198 54 L186 62" fill="none" stroke="#4ade80" stroke-width="2.8"/>
+        <text x="160" y="40" fill="#bbf7d0" font-size="11" text-anchor="middle" font-weight="800">Pix</text>
+        <rect class="c-draw" x="212" y="14" width="52" height="80" rx="8" fill="rgba(255,255,255,0.04)" stroke="${W}" stroke-width="2.4"/>
+        <path class="c-draw" d="M226 54 L236 64 L252 42" fill="none" stroke="#4ade80" stroke-width="3"/>
+        <text x="238" y="86" fill="#f8fafc" font-size="9.5" text-anchor="middle">na hora</text>
+        ${cap}
+      </svg>`;
+    }
+    if (sceneKey === 'planta_credito') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        <circle class="c-draw" cx="78" cy="26" r="13" fill="rgba(253,224,71,0.15)" stroke="#fde047" stroke-width="2.2"/>
+        <path class="c-draw" d="M170 92 V48 M170 62 C150 62 142 50 142 38 C156 38 166 46 170 56 C174 44 186 36 198 36 C198 50 188 62 170 62" fill="none" stroke="#4ade80" stroke-width="2.6"/>
+        <line class="c-draw" x1="110" y1="94" x2="230" y2="94" stroke="#fb923c" stroke-width="2.6"/>
+        <circle class="c-draw" cx="262" cy="40" r="16" fill="rgba(253,224,71,0.12)" stroke="#fde047" stroke-width="2.2"/>
+        <text x="262" y="45" fill="#fde047" font-size="11" text-anchor="middle" font-weight="800">R$</text>
+        ${cap}
+      </svg>`;
+    }
+    if (sceneKey === 'casa_fgts') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        <polygon class="c-draw" points="84,44 150,14 216,44" fill="none" stroke="#f8fafc" stroke-width="2.4"/>
+        <rect class="c-draw" x="100" y="44" width="100" height="48" fill="none" stroke="#f8fafc" stroke-width="2.4"/>
+        <rect class="c-draw" x="136" y="62" width="28" height="30" fill="rgba(96,165,250,0.15)" stroke="#60a5fa" stroke-width="2"/>
+        <circle class="c-draw" cx="262" cy="44" r="17" fill="rgba(253,224,71,0.12)" stroke="#fde047" stroke-width="2.2"/>
+        <text x="262" y="48" fill="#fde047" font-size="10" text-anchor="middle" font-weight="800">FGTS</text>
+        <path class="c-draw" d="M246 74 H278 M262 74 V88" stroke="#fde047" stroke-width="2.2"/>
+        ${cap}
+      </svg>`;
+    }
+    if (sceneKey === 'balcao_atendimento') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        ${stick(88, '#f8fafc')}
+        <rect class="c-draw" x="140" y="58" width="96" height="12" rx="3" fill="rgba(96,165,250,0.15)" stroke="#60a5fa" stroke-width="2.2"/>
+        <line class="c-draw" x1="150" y1="70" x2="150" y2="92" stroke="#60a5fa" stroke-width="2.2"/>
+        <line class="c-draw" x1="226" y1="70" x2="226" y2="92" stroke="#60a5fa" stroke-width="2.2"/>
+        ${stick(272, '#4ade80')}
+        <rect class="c-draw" x="158" y="22" width="60" height="22" rx="6" fill="rgba(253,224,71,0.10)" stroke="#fde047" stroke-width="2"/>
+        <text x="188" y="37" fill="#fde047" font-size="10.5" text-anchor="middle">CDC</text>
+        ${cap}
+      </svg>`;
+    }
+    if (sceneKey === 'juros_curva') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        <path class="c-draw" d="M56 14 V88 H300" fill="none" stroke="#cbd5e1" stroke-width="2.2"/>
+        <path class="c-draw" d="M60 84 C130 82 180 70 220 48 C250 32 276 22 296 16" fill="none" stroke="#f87171" stroke-width="2.8"/>
+        <path class="c-draw" d="M60 84 L296 34" fill="none" stroke="#60a5fa" stroke-width="2.2" stroke-dasharray="5 4"/>
+        <text x="238" y="30" fill="#fda4af" font-size="10.5" text-anchor="middle">compostos</text>
+        <text x="120" y="66" fill="#bfdbfe" font-size="10.5" text-anchor="middle">simples</text>
+        ${cap}
+      </svg>`;
+    }
+    if (sceneKey === 'nuvem_dados') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        <path class="c-draw" d="M110 70 a24 24 0 1 1 8-47 a30 30 0 0 1 56-6 a22 22 0 1 1 12 53 Z" fill="rgba(96,165,250,0.10)" stroke="#60a5fa" stroke-width="2.4"/>
+        <rect class="c-draw" x="156" y="46" width="28" height="22" rx="4" fill="rgba(74,222,128,0.15)" stroke="#4ade80" stroke-width="2.2"/>
+        <path class="c-draw" d="M162 46 v-6 a8 8 0 0 1 16 0 v6" fill="none" stroke="#4ade80" stroke-width="2.2"/>
+        <circle cx="170" cy="57" r="3.4" fill="#4ade80"/>
+        <path class="c-draw" d="M238 30 l26 18 M264 30 l-26 18" stroke="#f87171" stroke-width="2.6"/>
+        ${cap}
+      </svg>`;
+    }
+    if (sceneKey === 'grafico_mercado') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        <rect class="c-draw" x="70" y="56" width="26" height="34" fill="rgba(96,165,250,0.25)" stroke="#60a5fa" stroke-width="2"/>
+        <rect class="c-draw" x="116" y="44" width="26" height="46" fill="rgba(96,165,250,0.25)" stroke="#60a5fa" stroke-width="2"/>
+        <rect class="c-draw" x="162" y="30" width="26" height="60" fill="rgba(74,222,128,0.25)" stroke="#4ade80" stroke-width="2"/>
+        <path class="c-draw" d="M66 66 L130 50 L176 36 L240 22 M228 20 L242 20 L242 34" fill="none" stroke="#fde047" stroke-width="2.6"/>
+        <circle class="c-draw" cx="282" cy="36" r="15" fill="rgba(253,224,71,0.12)" stroke="#fde047" stroke-width="2.2"/>
+        <text x="282" y="40" fill="#fde047" font-size="9.5" text-anchor="middle" font-weight="800">Drex</text>
+        ${cap}
+      </svg>`;
+    }
+    if (sceneKey === 'globo_ingles') {
+      return `<svg class="cv-svg" viewBox="0 0 340 110" aria-hidden="true">
+        <circle class="c-draw" cx="120" cy="54" r="34" fill="rgba(96,165,250,0.10)" stroke="#60a5fa" stroke-width="2.4"/>
+        <ellipse class="c-draw" cx="120" cy="54" rx="16" ry="34" fill="none" stroke="#60a5fa" stroke-width="1.8"/>
+        <line class="c-draw" x1="86" y1="54" x2="154" y2="54" stroke="#60a5fa" stroke-width="1.8"/>
+        <rect class="c-draw" x="186" y="26" width="104" height="30" rx="8" fill="rgba(74,222,128,0.10)" stroke="#4ade80" stroke-width="2.2"/>
+        <text x="238" y="45" fill="#bbf7d0" font-size="12" text-anchor="middle" font-weight="800">banking</text>
+        <text x="238" y="76" fill="#f8fafc" font-size="11" text-anchor="middle">bancário</text>
+        ${cap}
+      </svg>`;
+    }
     // bank_selic
     return `<svg class="cv-svg" viewBox="0 0 340 100" aria-hidden="true">
       <circle class="c-draw" cx="54" cy="50" r="24" fill="none" stroke="#60a5fa" stroke-width="2.2"/>
@@ -1995,7 +2122,7 @@
 
   const LOUSA_PENCIL_SVG = `<svg viewBox="0 0 34 34" width="34" height="34" aria-hidden="true"><g transform="rotate(38 17 17)"><rect x="13" y="2" width="8" height="18" rx="1.5" fill="#f59e0b"/><rect x="13" y="2" width="8" height="4" rx="1.5" fill="#f472b6"/><polygon points="13,20 21,20 17,31" fill="#fde68a"/><polygon points="15.4,26.4 18.6,26.4 17,31" fill="#1f2937"/></g></svg>`;
 
-  function openCadernoVivo(pack, startExplIdx = 0, onNextQuestion = null) {
+  function openCadernoVivo(pack, startExplIdx = 0, onNextQuestion = null, opts = {}) {
     const modal = $('#cadernoModal');
     const body = $('#cadernoModalBody');
     if (!modal || !body || !pack) return;
@@ -2194,7 +2321,7 @@
         <div class="cv-topbar">
           <div class="cv-topbar-info">
             <b>${escapeSvgTxt(pack.topicTitle)}</b>
-            <small>${mode === 'schema' ? 'Explicação na Lousa · Resumo esquematizado' : `Explicação na Lousa · Explicação ${explIdx + 1} de ${expls.length}`}</small>
+            <small>${opts.queueLabel ? `${escapeSvgTxt(opts.queueLabel)} · ` : ''}${mode === 'schema' ? 'Explicação na Lousa · Resumo esquematizado' : `Explicação na Lousa · Explicação ${explIdx + 1} de ${expls.length}`}</small>
           </div>
           <div style="display:flex;gap:6px;align-items:center">
             <button class="cv-voice-btn${cadernoVoiceOn ? ' is-on' : ''}" id="cvVoiceBtn" type="button">${cadernoVoiceOn ? '🔊 Voz ligada' : '🔇 Voz'}</button>
@@ -2214,7 +2341,7 @@
           </div>
           <div style="display:flex;gap:6px">
             ${mode === 'pencil' && expls.length > 1 ? `<button class="outline" id="cvNextExplBtn" type="button" style="padding:7px 11px;font-size:12px">Outra explicação (${((explIdx + 1) % expls.length) + 1}/${expls.length})</button>` : ''}
-            <button class="blue" id="cvDoneBtn" type="button" style="padding:8px 14px;font-size:12.5px">${onNextQuestion ? 'Próxima questão →' : 'Entendi ✓'}</button>
+            <button class="blue" id="cvDoneBtn" type="button" style="padding:8px 14px;font-size:12.5px">${escapeSvgTxt(opts.doneLabel || (onNextQuestion ? 'Próxima questão →' : 'Entendi ✓'))}</button>
           </div>
         </div>
       `;
@@ -2284,7 +2411,8 @@
         const days = intervals[Math.min(prev.count, intervals.length - 1)];
         ps.cadernoReviews[pack.id] = { count: prev.count + 1, lastAt: Date.now(), nextAt: Date.now() + days * 86400000 };
         save();
-        if (onNextQuestion) onNextQuestion();
+        if (opts.onDone) opts.onDone();
+        else if (onNextQuestion) onNextQuestion();
         else if (document.querySelector('#profile.active')) renderProfile();
       };
     }
@@ -2449,6 +2577,19 @@
     const mode = manifest?.mode || 'pos_edital';
     ps.records[q.id] = ok ? E.schedule(record, true, 'good', now, mode) : E.schedule(record, false, null, now, mode);
     E.updateCanonicalRecord(state, q, ok, ok ? 'good' : null, now);
+
+    // Errou: o tópico entra na fila da revisão automática de hoje, sem
+    // zerar o histórico de revisões já feitas.
+    if (!ok) {
+      const pack = findCadernoPack(q);
+      if (pack && !pack.isDynamic) {
+        ps.cadernoReviews ||= {};
+        const prev = lousaRevFor(pack) || { count: 0, lastAt: 0, nextAt: 0 };
+        if (!prev.nextAt || prev.nextAt > now) {
+          ps.cadernoReviews[pack.id] = { count: prev.count || 0, lastAt: prev.lastAt || 0, nextAt: now };
+        }
+      }
+    }
 
     sessionResult.done++;
     if (ok) sessionResult.correct++;
@@ -3272,11 +3413,36 @@
     if ($('#revMemPct')) $('#revMemPct').textContent = `${Math.max(65, health)}%`;
 
     const nextTopic = allTopics.find(t => t.status === 'due') || allTopics.find(t => t.status === 'today') || allTopics.find(t => t.isPilot) || allTopics[0];
+    // Revisão automática completa (Etapa 3): fila com vencidos, de hoje e
+    // novos, em sequência, sem precisar escolher tópico por tópico.
+    const autoQueue = [
+      ...allTopics.filter(t => t.status === 'due'),
+      ...allTopics.filter(t => t.status === 'today'),
+      ...allTopics.filter(t => t.status === 'new')
+    ];
+    function startAutoReview() {
+      if (!autoQueue.length) { showOverlayFx('✅ Revisão em dia: nada vencido por aqui.'); return; }
+      const openAt = (i) => {
+        const t = autoQueue[i];
+        openCadernoVivo(t.pack, 0, null, {
+          queueLabel: `Revisão automática · ${i + 1} de ${autoQueue.length}`,
+          doneLabel: i < autoQueue.length - 1 ? 'Próxima revisão →' : 'Concluir revisão ✓',
+          onDone: () => {
+            if (i < autoQueue.length - 1) openAt(i + 1);
+            else {
+              renderProfile();
+              showOverlayFx(`🎉 Revisão automática concluída: ${autoQueue.length} tópico(s) revisado(s).`);
+            }
+          }
+        });
+      };
+      openAt(0);
+    }
     if ($('#revNowBtn')) {
-      $('#revNowBtn').innerHTML = nextTopic
-        ? `<span class="rev-now-main">🔁 Revisar Agora</span><span class="rev-now-topic">${escapeSvgTxt(nextTopic.title)}</span>`
-        : '<span class="rev-now-main">🔁 Revisar Agora</span>';
-      $('#revNowBtn').onclick = () => { if (nextTopic) openCadernoVivo(nextTopic.pack, 0); };
+      $('#revNowBtn').innerHTML = autoQueue.length
+        ? `<span class="rev-now-main">🔁 Revisão Automática · ${autoQueue.length} tópico(s)</span><span class="rev-now-topic">Começa por: ${escapeSvgTxt(autoQueue[0].title)}</span>`
+        : '<span class="rev-now-main">🔁 Revisão Automática</span><span class="rev-now-topic">Tudo em dia por aqui</span>';
+      $('#revNowBtn').onclick = startAutoReview;
     }
 
     const filters = [
@@ -4138,6 +4304,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa2h').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa3').then(r => r.update()).catch(() => {});
   }
 })();

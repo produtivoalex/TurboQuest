@@ -1,0 +1,1386 @@
+[
+ {
+  "explanations": [
+   {
+    "parts": [
+     {
+      "scene": "sfn_piramide",
+      "sceneText": "A pirâmide do SFN",
+      "speaker": "Caio",
+      "speech": "Se o meu banco fizer algo errado, quem é que fiscaliza ele: o CMN ou o Banco Central?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>NORMATIVO:</b> CMN, CNSP e CNPC criam as regras do sistema.",
+       "<span class='cv-schema-badge'>2</span> <b>SUPERVISOR:</b> BACEN, CVM, SUSEP e PREVIC fiscalizam e executam as regras.",
+       "<span class='cv-schema-badge'>3</span> <b>OPERADOR:</b> bancos comerciais, múltiplos, de desenvolvimento e cooperativas atendem o público."
+      ],
+      "text": "Pense no Sistema Financeiro Nacional como uma pirâmide de três andares. No topo fica quem <mark class='cv-hl is-blue'>manda nas regras</mark>, no meio quem <mark class='cv-hl'>supervisiona</mark> e embaixo quem <mark class='cv-hl is-green'>atende o cliente</mark>:"
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "O <mark class='cv-hl is-blue'>CMN só normatiza</mark>: ele formula a política da moeda e do crédito, mas não executa nada e não fiscaliza banco nenhum. Quem fiscaliza as instituições financeiras é o <mark class='cv-hl is-green'>BACEN</mark>. Se a alternativa disser que o CMN fiscaliza bancos, ela está errada."
+     }
+    ],
+    "title": "Quem manda e quem faz"
+   },
+   {
+    "parts": [
+     {
+      "scene": "sfn_piramide",
+      "sceneText": "BACEN no meio da pirâmide",
+      "speaker": "Dona Rosa",
+      "speech": "Quem imprime o dinheiro que eu saco no caixa eletrônico é a Casa da Moeda ou o Banco Central?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>EMITE MOEDA:</b> só o BACEN coloca dinheiro em circulação.",
+       "<span class='cv-schema-badge'>2</span> <b>COMPULSÓRIO:</b> recebe os depósitos compulsórios dos bancos.",
+       "<span class='cv-schema-badge'>3</span> <b>REDESCONTO:</b> empresta liquidez aos bancos que precisam.",
+       "<span class='cv-schema-badge'>4</span> <b>FISCALIZA:</b> supervisiona as instituições financeiras."
+      ],
+      "text": "Quem <mark class='cv-hl is-green'>emite o papel-moeda e a moeda metálica</mark> no Brasil é exclusivamente o Banco Central, conforme a Lei nº 4.595/1964 e o artigo 164 da Constituição. O BACEN também é conhecido como o <mark class='cv-hl is-blue'>banco dos bancos</mark>:"
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "A Cesgranrio adora colocar a <mark class='cv-hl'>Casa da Moeda agindo de forma autônoma</mark> ou o <mark class='cv-hl'>CMN emitindo moeda</mark> como alternativa. Nenhuma das duas emite dinheiro por conta própria: a emissão é competência <mark class='cv-hl is-green'>exclusiva do BACEN</mark>."
+     }
+    ],
+    "title": "O banco dos bancos"
+   },
+   {
+    "parts": [
+     {
+      "scene": "bank_selic",
+      "sceneText": "Banco múltiplo em ação",
+      "speaker": "Beto",
+      "speech": "Quero abrir um banco múltiplo. Quantas carteiras eu preciso ter para começar?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>COMERCIAL:</b> conta corrente e crédito de curto prazo.",
+       "<span class='cv-schema-badge'>2</span> <b>INVESTIMENTO:</b> captação e crédito de médio e longo prazo.",
+       "<span class='cv-schema-badge'>3</span> <b>OUTRAS:</b> desenvolvimento (só bancos públicos), crédito imobiliário, crédito, financiamento e investimento e arrendamento mercantil."
+      ],
+      "text": "Um banco múltiplo opera com <mark class='cv-hl is-green'>pelo menos duas carteiras</mark>, e uma delas é obrigatoriamente a <mark class='cv-hl is-blue'>Comercial</mark> ou a de <mark class='cv-hl is-blue'>Investimento</mark>. As carteiras possíveis são:"
+     },
+     {
+      "calloutTag": "MACETE",
+      "calloutText": "Guarde a regra numérica: <mark class='cv-hl is-green'>mínimo de 2 carteiras</mark>, com <mark class='cv-hl is-blue'>Comercial ou Investimento obrigatória</mark>. Alternativa pedindo quatro carteiras, seguro obrigatório ou autorização do Senado está inventando requisito que não existe."
+     }
+    ],
+    "title": "Duas carteiras no mínimo"
+   }
+  ],
+  "id": "bank-sfn-estrutura",
+  "matchKeywords": [
+   "cmn",
+   "bacen",
+   "cvm",
+   "sistema financeiro nacional",
+   "banco múltiplo"
+  ],
+  "schema": {
+   "items": [
+    {
+     "body": "O Conselho Monetário Nacional é o órgão normativo máximo do SFN: formula a política da moeda e do crédito, mas não executa nem fiscaliza instituições.",
+     "head": "CMN SÓ NORMATIZA",
+     "num": 1
+    },
+    {
+     "body": "O Banco Central emite moeda com exclusividade, recebe depósitos compulsórios, faz o redesconto de liquidez e fiscaliza as instituições financeiras.",
+     "head": "BACEN EXECUTA E FISCALIZA",
+     "num": 2
+    },
+    {
+     "body": "Andar normativo: CMN, CNSP e CNPC. Andar supervisor: BACEN, CVM, SUSEP e PREVIC. Andar operador: bancos comerciais, múltiplos, de desenvolvimento e cooperativas.",
+     "head": "PIRÂMIDE DO SFN",
+     "num": 3
+    },
+    {
+     "body": "Precisa de no mínimo duas carteiras, sendo uma obrigatoriamente Comercial ou de Investimento. Desenvolvimento é carteira exclusiva de bancos públicos.",
+     "head": "BANCO MÚLTIPLO",
+     "num": 4
+    },
+    {
+     "body": "A estrutura do SFN e as atribuições do BACEN estão na Lei nº 4.595/1964, e a emissão de moeda pelo Banco Central também está no artigo 164 da Constituição Federal.",
+     "head": "BASE LEGAL",
+     "num": 5
+    }
+   ],
+   "subtitle": "Quem normatiza, quem supervisiona e quem opera no sistema financeiro.",
+   "title": "SFN em três andares"
+  },
+  "subject": "Conhecimentos Bancários",
+  "topicId": "bank-sfn-estrutura",
+  "topicTitle": "Sistema Financeiro Nacional (CMN, BACEN, CVM e Bancos)"
+ },
+ {
+  "explanations": [
+   {
+    "parts": [
+     {
+      "scene": "cofre_fgc",
+      "sceneText": "O cofre do FGC",
+      "speaker": "Dona Rosa",
+      "speech": "Tenho 200 mil em CDB e 100 mil na poupança, tudo no mesmo banco. Se ele quebrar, recebo os 300 mil?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>TETO POR BANCO:</b> R$ 250 mil por CPF ou CNPJ e por conglomerado.",
+       "<span class='cv-schema-badge'>2</span> <b>TETO GLOBAL:</b> R$ 1 milhão a cada 4 anos para o mesmo CPF.",
+       "<span class='cv-schema-badge'>3</span> <b>SOMA TUDO:</b> poupança, CDB e outros créditos elegíveis no mesmo banco entram na mesma conta do teto."
+      ],
+      "text": "Não recebe tudo. O Fundo Garantidor de Créditos cobre até <mark class='cv-hl is-green'>R$ 250 mil por CPF ou CNPJ</mark> em cada instituição ou conglomerado financeiro. E existe um segundo teto:"
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "No exemplo da Dona Rosa, são 200 mil de CDB mais 100 mil de poupança no mesmo banco: total de 300 mil, mas o FGC paga só <mark class='cv-hl is-green'>R$ 250 mil</mark>. A banca tenta fazer você somar um teto para cada produto, e isso não existe: o teto é <mark class='cv-hl is-blue'>um só por conglomerado</mark>."
+     }
+    ],
+    "title": "O teto de 250 mil"
+   },
+   {
+    "parts": [
+     {
+      "scene": "cofre_fgc",
+      "sceneText": "Nem tudo entra no cofre",
+      "speaker": "Caio",
+      "speech": "Meu gerente ofereceu debênture e fundo de investimento. Os dois têm a garantia do FGC?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>DEBÊNTURES:</b> são títulos de empresas não financeiras, não dívida de banco.",
+       "<span class='cv-schema-badge'>2</span> <b>FUNDOS:</b> têm patrimônio separado sob gestão, não são passivo bancário.",
+       "<span class='cv-schema-badge'>3</span> <b>TAMBÉM FORA:</b> CRI, CRA e ações não contam com o FGC."
+      ],
+      "text": "Nenhum dos dois tem. O FGC cobre <mark class='cv-hl is-green'>créditos bancários típicos</mark>, como depósitos à vista, poupança, CDB, RDB, LCI, LCA e LH. Já os investimentos abaixo ficam <mark class='cv-hl'>fora da cobertura</mark>:"
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "Cuidado com os nomes parecidos: <mark class='cv-hl is-green'>LCI e LCA têm FGC</mark>, mas <mark class='cv-hl'>CRI e CRA não têm</mark>. A Cesgranrio troca as letras para testar se você decorou a lista certa."
+     }
+    ],
+    "title": "O que o FGC não cobre"
+   },
+   {
+    "parts": [
+     {
+      "scene": "bank_selic",
+      "sceneText": "Dois títulos, um viaja",
+      "speaker": "Beto",
+      "speech": "CDB e RDB parecem a mesma coisa. Qual é a diferença de verdade entre eles?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>CDB:</b> é transferível por endosso e negociável no mercado secundário.",
+       "<span class='cv-schema-badge'>2</span> <b>RDB:</b> é intransferível e inegociável, fica com o titular até o vencimento.",
+       "<span class='cv-schema-badge'>3</span> <b>LCI E LCA:</b> são isentas de IR para pessoa física e lastreadas em crédito imobiliário e do agronegócio."
+      ],
+      "text": "Os dois são títulos de renda fixa de captação a prazo, com <mark class='cv-hl is-blue'>IR regressivo</mark> e <mark class='cv-hl is-green'>cobertura do FGC</mark>. A diferença está na negociabilidade:"
+     },
+     {
+      "calloutTag": "MACETE",
+      "calloutText": "Use a letra do nome: o <mark class='cv-hl is-green'>CDB é Certificado e circula</mark> por endosso, enquanto o <mark class='cv-hl'>RDB é Recibo e fica retido</mark> com quem aplicou. Alternativa dizendo que o RDB é isento de IR ou que o CDB não tem FGC está errada."
+     }
+    ],
+    "title": "CDB viaja, RDB fica"
+   }
+  ],
+  "id": "bank-produtos-garantias",
+  "matchKeywords": [
+   "fgc",
+   "cdb",
+   "rdb",
+   "lci",
+   "debêntures"
+  ],
+  "schema": {
+   "items": [
+    {
+     "body": "Até R$ 250 mil por CPF ou CNPJ e por conglomerado financeiro, com teto global de R$ 1 milhão a cada 4 anos para o mesmo CPF.",
+     "head": "TETO DO FGC",
+     "num": 1
+    },
+    {
+     "body": "Com FGC: conta corrente, poupança, CDB, RDB, LCI, LCA e LH. Sem FGC: fundos de investimento, debêntures, CRI, CRA e ações.",
+     "head": "COM E SEM FGC",
+     "num": 2
+    },
+    {
+     "body": "Os dois têm IR regressivo e FGC. A diferença é a negociabilidade: CDB é transferível por endosso; RDB é intransferível e inegociável.",
+     "head": "CDB X RDB",
+     "num": 3
+    },
+    {
+     "body": "São isentas de Imposto de Renda para pessoa física. A LCI é lastreada em crédito imobiliário e a LCA em crédito do agronegócio.",
+     "head": "LCI E LCA",
+     "num": 4
+    },
+    {
+     "body": "Aval é garantia cambial dada em título de crédito. Fiança é garantia contratual e, em regra, o fiador tem o benefício de ordem.",
+     "head": "AVAL X FIANÇA",
+     "num": 5
+    }
+   ],
+   "subtitle": "Teto do FGC, o que ele cobre e a diferença entre os títulos.",
+   "title": "Produtos e garantias sem tropeçar"
+  },
+  "subject": "Conhecimentos Bancários",
+  "topicId": "bank-produtos-garantias",
+  "topicTitle": "Produtos Bancários, FGC e Garantias (Aval, Fiança, Alienação)"
+ },
+ {
+  "explanations": [
+   {
+    "parts": [
+     {
+      "scene": "funil_lavagem",
+      "sceneText": "O funil da lavagem",
+      "speaker": "Caio",
+      "speech": "O criminoso fez várias transferências e abriu empresa de fachada para sumir com o rastro. Que fase é essa?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>COLOCAÇÃO:</b> o dinheiro ilícito entra no sistema financeiro ou econômico.",
+       "<span class='cv-schema-badge'>2</span> <b>OCULTAÇÃO:</b> camadas de transferências e operações quebram o rastro da origem.",
+       "<span class='cv-schema-badge'>3</span> <b>INTEGRAÇÃO:</b> o capital volta à economia com aparência formal e lícita."
+      ],
+      "text": "Essa é a fase da <mark class='cv-hl is-blue'>ocultação</mark>. A lavagem de dinheiro, prevista na Lei nº 9.613/1998, acontece em três fases que o mnemônico <mark class='cv-hl is-green'>COI</mark> resume:"
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "A troca clássica é confundir <mark class='cv-hl is-blue'>ocultação</mark> com <mark class='cv-hl is-green'>integração</mark>. Viu múltiplas transferências e empresas de fachada para dificultar o rastreio? É ocultação. Viu o dinheiro reaparecendo como investimento ou bem com cara de lícito? É integração."
+     }
+    ],
+    "title": "As três fases do crime"
+   },
+   {
+    "parts": [
+     {
+      "scene": "report_box",
+      "sceneText": "Aviso sigiloso ao COAF",
+      "speaker": "Dona Rosa",
+      "speech": "Percebi uma operação estranha na conta de um cliente. Devo chamar ele na gerência para avisar que vou reportar?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>COMUNICA:</b> a operação suspeita vai ao COAF, conforme o artigo 11 da Lei nº 9.613/1998.",
+       "<span class='cv-schema-badge'>2</span> <b>SIGILO TOTAL:</b> o cliente não pode saber que foi comunicado.",
+       "<span class='cv-schema-badge'>3</span> <b>PROTEÇÃO:</b> quem comunica de boa-fé fica isento de responsabilidade civil e administrativa."
+      ],
+      "text": "Nunca avise. Ao identificar operação suspeita, o banco comunica o COAF no prazo legal mantendo <mark class='cv-hl is-blue'>sigilo absoluto</mark>, sem dar ciência ao cliente nem a qualquer outra pessoa:"
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "O banco <mark class='cv-hl'>não é polícia</mark>: ele não investiga o crime nem bloqueia a conta por conta própria. O papel da instituição é <mark class='cv-hl is-green'>comunicar a operação suspeita ao COAF</mark> e guardar sigilo. Alternativa mandando avisar o cliente ou esperar condenação penal está errada."
+     }
+    ],
+    "title": "Comunicar sem avisar"
+   },
+   {
+    "parts": [
+     {
+      "scene": "funil_lavagem",
+      "sceneText": "Cliente sob lupa",
+      "speaker": "Beto",
+      "speech": "Um político conhecido quer abrir conta aqui. O cadastro dele é igual ao de todo mundo?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>DILIGÊNCIA REFORÇADA:</b> o PEP passa por análise mais profunda do cadastro e das operações.",
+       "<span class='cv-schema-badge'>2</span> <b>ALTA ADMINISTRAÇÃO:</b> a abertura e a manutenção do relacionamento exigem aprovação superior.",
+       "<span class='cv-schema-badge'>3</span> <b>GUARDA DE REGISTROS:</b> cadastros e transações ficam guardados por no mínimo 5 anos após o encerramento da conta ou a conclusão da operação."
+      ],
+      "text": "Não é igual. Político é <mark class='cv-hl is-blue'>PEP, Pessoa Exposta Politicamente</mark>, e o banco aplica o KYC, o conheça seu cliente, com cuidado redobrado:"
+     },
+     {
+      "calloutTag": "MACETE",
+      "calloutText": "Guarde os dois números do compliance: <mark class='cv-hl is-green'>PEP pede diligência reforçada</mark> e o arquivo fica por <mark class='cv-hl is-blue'>no mínimo 5 anos</mark>, conforme o artigo 10 da Lei nº 9.613/1998. A Circular do BACEN nº 3.978/2020 ainda prevê 10 anos para os dossiês de prevenção à lavagem."
+     }
+    ],
+    "title": "PEP e o arquivo de 5 anos"
+   }
+  ],
+  "id": "bank-lavagem-compliance",
+  "matchKeywords": [
+   "lavagem de dinheiro",
+   "coaf",
+   "ocultação",
+   "kyc",
+   "pep"
+  ],
+  "schema": {
+   "items": [
+    {
+     "body": "Primeira fase da lavagem: o dinheiro de origem ilícita é inserido no sistema financeiro ou econômico.",
+     "head": "COLOCAÇÃO",
+     "num": 1
+    },
+    {
+     "body": "Segunda fase: múltiplas transferências, compras de ativos e empresas de fachada criam camadas para quebrar o rastro da origem do dinheiro.",
+     "head": "OCULTAÇÃO",
+     "num": 2
+    },
+    {
+     "body": "Terceira fase: o capital retorna à economia com aparência formal de licitude, como investimento ou bem adquirido.",
+     "head": "INTEGRAÇÃO",
+     "num": 3
+    },
+    {
+     "body": "Operação suspeita é comunicada ao COAF no prazo legal, com sigilo absoluto e sem dar ciência ao cliente. Quem comunica de boa-fé é isento de responsabilidade civil e administrativa.",
+     "head": "COMUNICAÇÃO AO COAF",
+     "num": 4
+    },
+    {
+     "body": "Pessoa Exposta Politicamente exige diligência reforçada e aprovação da alta administração. Cadastros e registros de transações são guardados por no mínimo 5 anos.",
+     "head": "PEP E GUARDA DE REGISTROS",
+     "num": 5
+    }
+   ],
+   "subtitle": "As fases do crime e o papel do banco diante do COAF.",
+   "title": "Prevenção à lavagem em cinco pontos"
+  },
+  "subject": "Conhecimentos Bancários",
+  "topicId": "bank-lavagem-compliance",
+  "topicTitle": "Prevenção à Lavagem de Dinheiro, COAF e Compliance"
+ },
+ {
+  "explanations": [
+   {
+    "parts": [
+     {
+      "scene": "bank_selic",
+      "sceneText": "Copom aperta o freio",
+      "speaker": "Dona Marta",
+      "speech": "Fui financiar a geladeira e a parcela ficou bem mais cara. O que aconteceu com os juros?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>SELIC SOBE:</b> o crédito encarece e o consumo desacelera.",
+       "<span class='cv-schema-badge'>2</span> <b>NOME DA POLÍTICA:</b> contracionista, também chamada de restritiva.",
+       "<span class='cv-schema-badge'>3</span> <b>OBJETIVO:</b> conter a inflação e ancorar as expectativas."
+      ],
+      "text": "Quando a inflação pressiona, o <mark class='cv-hl is-blue'>Copom</mark> eleva a taxa Selic. Com a Selic alta, o crédito fica caro e a renda fixa fica mais atrativa. O resultado é menos consumo e menos investimento no curto prazo, e a inflação perde força."
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "A Cesgranrio inverte o efeito e afirma que subir a Selic injeta moeda e acelera o consumo. Guarde o sentido certo: <mark class='cv-hl is-green'>Selic alta freia a economia</mark> e combate a inflação."
+     }
+    ],
+    "title": "O freio da inflação"
+   },
+   {
+    "parts": [
+     {
+      "scene": "bank_selic",
+      "sceneText": "BC vende títulos",
+      "speaker": "Caio",
+      "speech": "Ouvi dizer que o Banco Central vendeu títulos públicos hoje. Isso coloca ou tira dinheiro da economia?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>BC VENDE TÍTULOS:</b> entrega o papel, recolhe os reais e enxuga a liquidez.",
+       "<span class='cv-schema-badge'>2</span> <b>BC COMPRA TÍTULOS:</b> entrega os reais, recolhe o papel e injeta liquidez.",
+       "<span class='cv-schema-badge'>3</span> <b>COMPULSÓRIO ALTO:</b> sobra menos dinheiro para os bancos emprestarem."
+      ],
+      "text": "Nas operações de <mark class='cv-hl is-blue'>mercado aberto</mark>, o Banco Central usa títulos públicos federais para controlar a quantidade de reais em circulação. A pergunta que resolve a questão é simples: para onde vai o dinheiro?"
+     },
+     {
+      "calloutTag": "MACETE",
+      "calloutText": "Pense no cofre do Banco Central. Se o dinheiro <mark class='cv-hl is-green'>entra no cofre</mark>, a política é contracionista. Se o dinheiro sai do cofre, a política é expansionista."
+     }
+    ],
+    "title": "Vender papel para tirar dinheiro da rua"
+   },
+   {
+    "parts": [
+     {
+      "scene": "pix_celular",
+      "sceneText": "Pix em segundos",
+      "speaker": "Rafael",
+      "speech": "Preciso pagar o fornecedor agora, domingo à noite, e o banco dele é diferente do meu. O Pix funciona?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>PIX:</b> liquidação em segundos, a qualquer hora, via SPI.",
+       "<span class='cv-schema-badge'>2</span> <b>OPEN FINANCE:</b> compartilhar dados exige consentimento prévio e explícito do cliente."
+      ],
+      "text": "Funciona. O <mark class='cv-hl is-blue'>Pix</mark> é o arranjo de pagamentos instantâneos do Banco Central e liquida em segundos pelo Sistema de Pagamentos Instantâneos, o SPI. Ele opera 24 horas por dia e 7 dias por semana, inclusive em finais de semana e feriados, entre contas de instituições diferentes."
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "A banca tenta limitar o Pix a dias úteis e ao mesmo banco. Não caia nessa: o Pix funciona <mark class='cv-hl is-green'>24 horas por dia, 7 dias por semana</mark>, entre instituições diferentes."
+     }
+    ],
+    "title": "Pix no domingo à noite"
+   }
+  ],
+  "id": "bank-pix-open-cambio",
+  "matchKeywords": [
+   "selic",
+   "copom",
+   "pix",
+   "open finance",
+   "compulsório"
+  ],
+  "schema": {
+   "items": [
+    {
+     "body": "Para conter a inflação, o Banco Central sobe a taxa Selic, sobe o depósito compulsório ou vende títulos públicos. As três medidas tiram força do consumo e do crédito.",
+     "head": "POLÍTICA CONTRACIONISTA",
+     "num": 1
+    },
+    {
+     "body": "Quando o Banco Central vende títulos públicos, ele recolhe reais e enxuga a liquidez. Quando compra títulos, ele injeta reais no sistema e expande a liquidez.",
+     "head": "OPEN MARKET",
+     "num": 2
+    },
+    {
+     "body": "Subir o compulsório reduz o dinheiro disponível para empréstimos. Por isso, o compulsório alto também é uma medida contracionista.",
+     "head": "DEPÓSITO COMPULSÓRIO",
+     "num": 3
+    },
+    {
+     "body": "O Pix liquida pagamentos em segundos pelo SPI, 24 horas por dia e 7 dias por semana, inclusive em finais de semana e feriados, entre contas de instituições diferentes.",
+     "head": "PIX",
+     "num": 4
+    },
+    {
+     "body": "O compartilhamento de dados no Open Finance exige consentimento prévio e explícito do cliente. Sem a autorização do cliente, os dados não são compartilhados.",
+     "head": "OPEN FINANCE",
+     "num": 5
+    }
+   ],
+   "subtitle": "Quem freia, quem acelera e como o dinheiro anda em segundos.",
+   "title": "Política monetária e Pix sem confusão"
+  },
+  "subject": "Conhecimentos Bancários",
+  "topicId": "bank-pix-open-cambio",
+  "topicTitle": "Política Monetária (Copom/Selic), Câmbio, PIX e Open Finance"
+ },
+ {
+  "explanations": [
+   {
+    "parts": [
+     {
+      "scene": "planta_credito",
+      "sceneText": "Crédito para produzir",
+      "speaker": "Seu Antônio",
+      "speech": "Sou pequeno produtor e quero financiar a minha roça. Existe um fundo feito para a nossa região?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>FNE:</b> fundo constitucional criado pela Lei nº 7.827, de 1989.",
+       "<span class='cv-schema-badge'>2</span> <b>OPERADOR:</b> o Banco do Nordeste do Brasil, o BNB.",
+       "<span class='cv-schema-badge'>3</span> <b>FOCO:</b> setores produtivos como agropecuária, indústria, comércio, serviços e infraestrutura regional."
+      ],
+      "text": "Existe. A <mark class='cv-hl is-blue'>Lei nº 7.827, de 1989</mark>, criou o Fundo Constitucional de Financiamento do Nordeste, o FNE. O objetivo do fundo é contribuir para o desenvolvimento econômico e social da Região Nordeste, financiando os setores produtivos em consonância com o plano regional de desenvolvimento. Quem opera o FNE é o Banco do Nordeste do Brasil, o BNB."
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "A banca desvia o FNE para grandes conglomerados de fora da região. A lei manda o contrário: o fundo existe para <mark class='cv-hl is-green'>desenvolver o Nordeste</mark> financiando quem produz na região."
+     }
+    ],
+    "title": "A lei que financia o Nordeste"
+   },
+   {
+    "parts": [
+     {
+      "scene": "caio_bubble",
+      "sceneText": "Mapa da área do BNB",
+      "speaker": "Caio",
+      "speech": "Moro no norte de Minas Gerais. O Banco do Nordeste também atua aqui ou só nos estados nordestinos?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>NOVE ESTADOS:</b> Alagoas, Bahia, Ceará, Maranhão, Paraíba, Pernambuco, Piauí, Rio Grande do Norte e Sergipe.",
+       "<span class='cv-schema-badge'>2</span> <b>MAIS DOIS PEDAÇOS:</b> o norte de Minas Gerais e o norte do Espírito Santo.",
+       "<span class='cv-schema-badge'>3</span> <b>REFERÊNCIA:</b> a área de atuação da SUDENE."
+      ],
+      "text": "Também atua aí. A área de atuação do BNB e de aplicação do FNE coincide com a área da <mark class='cv-hl is-blue'>SUDENE</mark>. Ela reúne os nove estados do Nordeste e ainda os municípios do norte de Minas Gerais e do norte do Espírito Santo."
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "A pegadinha clássica da Cesgranrio apaga o norte de Minas e do Espírito Santo do mapa. Grave a área completa: <mark class='cv-hl is-green'>nove estados do Nordeste, mais o norte de Minas Gerais e o norte do Espírito Santo</mark>."
+     }
+    ],
+    "title": "O mapa maior do que parece"
+   },
+   {
+    "parts": [
+     {
+      "scene": "planta_credito",
+      "sceneText": "Aval solidário",
+      "speaker": "Dona Socorro",
+      "speech": "Tenho uma vendinha pequena e não tenho garantia para oferecer ao banco. Como consigo crédito?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>CREDIAMIGO:</b> microcrédito urbano, para quem empreende na cidade.",
+       "<span class='cv-schema-badge'>2</span> <b>AGROAMIGO:</b> microcrédito rural, ligado ao PRONAF B.",
+       "<span class='cv-schema-badge'>3</span> <b>MÉTODO:</b> aval solidário e orientação durante o crédito."
+      ],
+      "text": "A lei coloca o pequeno na frente da fila. O artigo 3º da Lei nº 7.827, de 1989, dá tratamento preferencial a <mark class='cv-hl is-blue'>mini e pequenos produtores rurais</mark> e a micro e pequenas empresas, com atenção especial ao semiárido. No microcrédito, o BNB trabalha com aval solidário e orientação ao cliente."
+     },
+     {
+      "calloutTag": "MACETE",
+      "calloutText": "Na dúvida entre os dois programas, olhe o cenário da questão. Venda na cidade pede <mark class='cv-hl is-green'>Crediamigo</mark>. Produção no campo pede <mark class='cv-hl is-green'>Agroamigo</mark>."
+     }
+    ],
+    "title": "Crédito pequeno, grupo unido"
+   }
+  ],
+  "id": "bank-bnb-fne-microcredito",
+  "matchKeywords": [
+   "fne",
+   "crediamigo",
+   "agroamigo",
+   "banco do nordeste",
+   "semiárido"
+  ],
+  "schema": {
+   "items": [
+    {
+     "body": "O Fundo Constitucional de Financiamento do Nordeste foi criado pela Lei nº 7.827, de 1989, para contribuir com o desenvolvimento econômico e social da Região Nordeste por meio de financiamentos aos setores produtivos.",
+     "head": "O QUE É O FNE",
+     "num": 1
+    },
+    {
+     "body": "O Banco do Nordeste do Brasil, o BNB, é o operador do FNE e executa os programas de financiamento em consonância com o plano regional de desenvolvimento.",
+     "head": "QUEM OPERA",
+     "num": 2
+    },
+    {
+     "body": "A área do BNB e do FNE é a área da SUDENE: os nove estados do Nordeste, mais o norte de Minas Gerais e o norte do Espírito Santo.",
+     "head": "ÁREA DE ATUAÇÃO",
+     "num": 3
+    },
+    {
+     "body": "O artigo 3º da Lei nº 7.827, de 1989, prioriza mini e pequenos produtores rurais, micro e pequenas empresas, projetos no semiárido e o uso de matérias-primas e mão de obra locais.",
+     "head": "PRIORIDADES DA LEI",
+     "num": 4
+    },
+    {
+     "body": "O Crediamigo atende o microcrédito urbano e o Agroamigo atende o microcrédito rural do PRONAF B. Os dois trabalham com aval solidário e orientação ao cliente.",
+     "head": "MICROCRÉDITO",
+     "num": 5
+    }
+   ],
+   "subtitle": "A lei, o mapa, a prioridade e o microcrédito do Nordeste.",
+   "title": "FNE e BNB em cinco linhas"
+  },
+  "subject": "Conhecimentos Bancários",
+  "topicId": "bank-bnb-fne-microcredito",
+  "topicTitle": "FNE, Crediamigo, Agroamigo e Desenvolvimento do Nordeste (BNB)"
+ },
+ {
+  "explanations": [
+   {
+    "parts": [
+     {
+      "scene": "cofre_fgc",
+      "sceneText": "Contas do FGTS",
+      "speaker": "Juliana",
+      "speech": "Meu FGTS fica guardado onde? É a Caixa que decide as regras do fundo?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>CAIXA:</b> Agente Operador do FGTS, que executa e centraliza as contas.",
+       "<span class='cv-schema-badge'>2</span> <b>CONSELHO CURADOR:</b> órgão colegiado que define normas, diretrizes e orçamento."
+      ],
+      "text": "A Caixa guarda e opera, mas não manda sozinha. Pela <mark class='cv-hl is-blue'>Lei nº 8.036, de 1990</mark>, a Caixa Econômica Federal é o Agente Operador do FGTS. Ela centraliza os recursos, mantém e controla as contas vinculadas e opera os repasses. As normas e diretrizes vêm do Conselho Curador do FGTS."
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "A confusão clássica troca os papéis e coloca a Caixa como quem define as regras. Grave a divisão: <mark class='cv-hl is-green'>a Caixa opera, o Conselho Curador normatiza</mark>."
+     }
+    ],
+    "title": "Quem opera e quem manda"
+   },
+   {
+    "parts": [
+     {
+      "scene": "casa_fgts",
+      "sceneText": "Depósito todo mês",
+      "speaker": "Marcos",
+      "speech": "Olhei meu contracheque e não vi desconto de FGTS. Quem deposita esse dinheiro na minha conta?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>REGRA GERAL:</b> depósito mensal de 8% da remuneração.",
+       "<span class='cv-schema-badge'>2</span> <b>APRENDIZ:</b> depósito mensal de 2% da remuneração.",
+       "<span class='cv-schema-badge'>3</span> <b>DESCONTO NO SALÁRIO:</b> nenhum, pois o encargo é do empregador."
+      ],
+      "text": "Quem deposita é o empregador, sem descontar nada do seu salário. O artigo 15 da Lei nº 8.036, de 1990, manda depositar todo mês <mark class='cv-hl is-blue'>8% da remuneração</mark> paga ou devida ao trabalhador, na conta vinculada do FGTS. Para o contrato de aprendizagem, o percentual é de 2%."
+     },
+     {
+      "calloutTag": "MACETE",
+      "calloutText": "Guarde o trio do artigo 15: <mark class='cv-hl is-green'>8% na regra, 2% para aprendiz e zero desconto</mark> no salário do trabalhador."
+     }
+    ],
+    "title": "Oito por cento que não sai do seu bolso"
+   },
+   {
+    "parts": [
+     {
+      "scene": "casa_fgts",
+      "sceneText": "FGTS e moradia",
+      "speaker": "Dona Cleusa",
+      "speech": "Quero sair do aluguel e comprar minha casa. O dinheiro do FGTS ajuda a financiar moradia?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>DESTINOS PRIORITÁRIOS:</b> habitação popular e saneamento.",
+       "<span class='cv-schema-badge'>2</span> <b>LOTERIAS FEDERAIS:</b> operação exclusiva da Caixa.",
+       "<span class='cv-schema-badge'>3</span> <b>PENHOR CIVIL:</b> monopólio da Caixa sobre joias e objetos preciosos."
+      ],
+      "text": "Ajuda, e essa é uma das destinações centrais do fundo. Os recursos do FGTS têm como destinos prioritários a <mark class='cv-hl is-blue'>habitação popular</mark> e o saneamento. É por isso que a Caixa, como Agente Operador do FGTS, tem papel central no financiamento habitacional popular, como o Minha Casa, Minha Vida."
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "A banca oferece emissão de papel-moeda e guarda das reservas em ouro como exclusividades da Caixa. As exclusividades verdadeiras são <mark class='cv-hl is-green'>Loterias Federais e penhor civil</mark>, além do papel de Agente Operador do FGTS."
+     }
+    ],
+    "title": "Da conta vinculada à casa própria"
+   }
+  ],
+  "id": "bank-cef-fgts-habitacao",
+  "matchKeywords": [
+   "fgts",
+   "caixa econômica",
+   "habitação",
+   "minha casa minha vida",
+   "penhor"
+  ],
+  "schema": {
+   "items": [
+    {
+     "body": "A Caixa Econômica Federal é o Agente Operador do FGTS. Ela centraliza os recursos, mantém e controla as contas vinculadas e opera os repasses do fundo.",
+     "head": "AGENTE OPERADOR",
+     "num": 1
+    },
+    {
+     "body": "O Conselho Curador do FGTS é o órgão colegiado gestor que define normas, diretrizes e orçamento. A Caixa executa sob essas diretrizes.",
+     "head": "CONSELHO CURADOR",
+     "num": 2
+    },
+    {
+     "body": "O empregador deposita 8% da remuneração do trabalhador todo mês, ou 2% no contrato de aprendizagem. O depósito é encargo do empregador e não é descontado do salário.",
+     "head": "DEPÓSITO MENSAL",
+     "num": 3
+    },
+    {
+     "body": "Habitação popular e saneamento são destinações prioritárias dos recursos do FGTS, o que sustenta o papel central da Caixa no financiamento habitacional popular.",
+     "head": "DESTINAÇÕES",
+     "num": 4
+    },
+    {
+     "body": "A Caixa detém com exclusividade a operação das Loterias Federais e o monopólio do penhor civil de joias e objetos preciosos.",
+     "head": "EXCLUSIVIDADES DA CAIXA",
+     "num": 5
+    }
+   ],
+   "subtitle": "Quem opera, quanto deposita e para onde o dinheiro vai.",
+   "title": "FGTS e Caixa sem trocar os papéis"
+  },
+  "subject": "Conhecimentos Bancários",
+  "topicId": "bank-cef-fgts-habitacao",
+  "topicTitle": "FGTS, PIS, Habitação e Programas Sociais (Caixa)"
+ },
+ {
+  "explanations": [
+   {
+    "parts": [
+     {
+      "scene": "balcao_atendimento",
+      "sceneText": "Crédito com condição",
+      "speaker": "Dona Marta",
+      "speech": "Vim pedir um empréstimo pessoal, mas o atendente disse que só aprova se eu contratar um título de capitalização e um seguro. Isso pode?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>CONDICIONAR:</b> exigir seguro ou título para liberar o crédito é <mark class='cv-hl'>venda casada</mark>.",
+       "<span class='cv-schema-badge'>2</span> <b>OFERECER:</b> apresentar o seguro como opção, sem travar o crédito, é <mark class='cv-hl is-green'>lícito</mark>.",
+       "<span class='cv-schema-badge'>3</span> <b>BASE LEGAL:</b> artigo 39, inciso I, do CDC, aplicável aos bancos pela Súmula 297 do STJ."
+      ],
+      "text": "Não pode. O Código de Defesa do Consumidor vale para os bancos, conforme a <mark class='cv-hl is-blue'>Súmula 297 do STJ</mark>, e o artigo 39, inciso I, proíbe condicionar um produto à compra de outro."
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "A Cesgranrio troca o verbo para te pegar: <mark class='cv-hl is-green'>oferecer</mark> de forma opcional é venda consultiva legítima; <mark class='cv-hl'>condicionar</mark> a aprovação à contratação é venda casada ilícita. O problema não é o seguro, é a imposição."
+     }
+    ],
+    "title": "Só libera se comprar o seguro?"
+   },
+   {
+    "parts": [
+     {
+      "scene": "balcao_atendimento",
+      "sceneText": "Oferta complementar",
+      "speaker": "Caio",
+      "speech": "Abri minha conta digital e o gerente me ofereceu um seguro de vida para a família, sem obrigar nada. Que estratégia é essa?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>CROSS-SELLING:</b> produto <mark class='cv-hl is-green'>complementar</mark>, diferente do principal.",
+       "<span class='cv-schema-badge'>2</span> <b>UP-SELLING:</b> versão <mark class='cv-hl is-green'>superior</mark> do mesmo produto, como um cartão mais completo.",
+       "<span class='cv-schema-badge'>3</span> <b>REGRA DE OURO:</b> nos dois casos a oferta é opcional, sem imposição abusiva."
+      ],
+      "text": "Isso é <mark class='cv-hl is-blue'>cross-selling</mark>, a venda cruzada: ofertar um produto complementar ao que o cliente já está contratando, como conta mais seguro ou conta mais cartão."
+     },
+     {
+      "calloutTag": "MACETE",
+      "calloutText": "Guarde o par: <mark class='cv-hl'>cross</mark> cruza para outro produto, <mark class='cv-hl'>up</mark> sobe de nível no mesmo produto. Se a questão falar em conta mais seguro opcional, marque cross-selling sem medo."
+     }
+    ],
+    "title": "Conta nova, seguro junto"
+   },
+   {
+    "parts": [
+     {
+      "scene": "balcao_atendimento",
+      "sceneText": "Perguntas SPIN",
+      "speaker": "Gerente Lúcia",
+      "speech": "Antes de indicar a solução, eu pergunto ao cliente quanto ele já pagou de juros no rotativo este ano. Essa pergunta tem nome."
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>SITUAÇÃO:</b> entender o contexto atual do cliente.",
+       "<span class='cv-schema-badge'>2</span> <b>PROBLEMA:</b> identificar a dor ou a necessidade.",
+       "<span class='cv-schema-badge'>3</span> <b>IMPLICAÇÃO:</b> mostrar a <mark class='cv-hl'>consequência</mark> de manter o problema.",
+       "<span class='cv-schema-badge'>4</span> <b>NECESSIDADE DE SOLUÇÃO:</b> levar o cliente a enxergar o valor da solução."
+      ],
+      "text": "Tem: é a pergunta de <mark class='cv-hl is-blue'>Implicação</mark> do método SPIN Selling, que faz o cliente perceber o custo de continuar com o problema sem resolver."
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "Não confunda Implicação com Problema: o Problema aponta a dor, como pagar juros altos no rotativo; a <mark class='cv-hl is-green'>Implicação</mark> mostra o tamanho do prejuízo acumulado se nada mudar. É essa consequência que gera senso de valor na venda consultiva."
+     }
+    ],
+    "title": "SPIN: a pergunta que mostra o custo"
+   }
+  ],
+  "id": "bank-vendas-atendimento",
+  "matchKeywords": [
+   "venda casada",
+   "cross-selling",
+   "up-selling",
+   "spin selling",
+   "código de defesa do consumidor"
+  ],
+  "schema": {
+   "items": [
+    {
+     "body": "O Código de Defesa do Consumidor aplica-se plenamente às instituições financeiras. O cliente bancário é consumidor protegido pelo CDC.",
+     "head": "CDC VALE PARA BANCO (SÚMULA 297 DO STJ)",
+     "num": 1
+    },
+    {
+     "body": "É prática abusiva condicionar o crédito à contratação de seguro, título de capitalização ou outro produto. A imposição é ilícita; a oferta opcional é lícita.",
+     "head": "VENDA CASADA (ART. 39, I, DO CDC)",
+     "num": 2
+    },
+    {
+     "body": "Venda cruzada: ofertar produto complementar ao já contratado, como conta corrente mais seguro de vida, sempre de forma opcional e consultiva.",
+     "head": "CROSS-SELLING",
+     "num": 3
+    },
+    {
+     "body": "Ofertar uma versão superior ou mais completa do mesmo produto que o cliente já usa ou está contratando, sem imposição.",
+     "head": "UP-SELLING",
+     "num": 4
+    },
+    {
+     "body": "Situação entende o contexto, Problema identifica a dor, Implicação mostra o custo de não resolver e Necessidade de Solução apresenta o valor da proposta.",
+     "head": "MÉTODO SPIN",
+     "num": 5
+    }
+   ],
+   "subtitle": "Oferecer é lícito; condicionar é venda casada.",
+   "title": "CDC bancário e venda consultiva"
+  },
+  "subject": "Atendimento, Vendas e Ética Bancária",
+  "topicId": "bank-vendas-atendimento",
+  "topicTitle": "Vendas Consultivas, Atendimento Bancário, CDC e Ética"
+ },
+ {
+  "explanations": [
+   {
+    "parts": [
+     {
+      "scene": "crase_placas",
+      "sceneText": "Comunicado da agência",
+      "speaker": "Beto",
+      "speech": "No comunicado da agência está escrito: dirigir-se à gerência, a partir de segunda e filas à toa. Por que só duas levam crase?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>À GERÊNCIA:</b> quem se dirige, dirige-se <mark class='cv-hl is-green'>a</mark> algum lugar, e gerência aceita o artigo a. Resultado: crase.",
+       "<span class='cv-schema-badge'>2</span> <b>A PARTIR:</b> antes de verbo no infinitivo, <mark class='cv-hl'>nunca</mark> há crase.",
+       "<span class='cv-schema-badge'>3</span> <b>À TOA:</b> locução adverbial feminina de modo, que significa sem motivo, leva crase."
+      ],
+      "text": "Porque a crase é a fusão da preposição <mark class='cv-hl is-blue'>a</mark> com o artigo feminino <mark class='cv-hl is-blue'>a</mark>, e ela só aparece quando os dois estão presentes."
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "Crase é proibida antes de <mark class='cv-hl'>verbo</mark>, de palavra <mark class='cv-hl'>masculina</mark> e em expressões com palavras repetidas, como cara a cara. A Cesgranrio adora misturar uma locução feminina com crase e um verbo sem crase na mesma frase."
+     }
+    ],
+    "title": "Três lacunas, três regras de crase"
+   },
+   {
+    "parts": [
+     {
+      "scene": "concordancia_ponte",
+      "sceneText": "Concordância verbal",
+      "speaker": "Dona Rosa",
+      "speech": "Na prova apareceu: fazem cinco anos, devem haver soluções, contrataram-se analistas. Qual dessas está certa?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>FAZ CINCO ANOS:</b> fazer de tempo é impessoal, sempre no singular.",
+       "<span class='cv-schema-badge'>2</span> <b>DEVE HAVER:</b> o auxiliar acompanha o haver impessoal, também no singular.",
+       "<span class='cv-schema-badge'>3</span> <b>CONTRATARAM-SE:</b> o se é partícula apassivadora e o verbo concorda com o sujeito paciente, novos analistas, no plural."
+      ],
+      "text": "Só <mark class='cv-hl is-green'>contrataram-se novos analistas</mark>. Os verbos haver, no sentido de existir, e fazer, indicando tempo decorrido, são impessoais e ficam sempre no singular."
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "Com verbo transitivo direto mais se, o verbo concorda com o sujeito: <mark class='cv-hl is-green'>alugam-se salas</mark>, no plural. Já houveram muitos pedidos está errado, porque haver de existir não vai para o plural."
+     }
+    ],
+    "title": "Haver e fazer não têm sujeito"
+   },
+   {
+    "parts": [
+     {
+      "scene": "texto_lupa",
+      "sceneText": "Reescrita de conectivo",
+      "speaker": "Caio",
+      "speech": "Embora o cenário estivesse desafiador, o banco ampliou o crédito. Se eu trocar embora por porque, o sentido continua o mesmo?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>CONCESSÃO:</b> embora, conquanto, ainda que, posto que e apesar de.",
+       "<span class='cv-schema-badge'>2</span> <b>CAUSA:</b> porque e já que explicam o motivo, não a oposição.",
+       "<span class='cv-schema-badge'>3</span> <b>CONDIÇÃO:</b> caso e se apresentam hipótese, não fato concessivo."
+      ],
+      "text": "Não continua. <mark class='cv-hl is-blue'>Embora</mark> exprime concessão: uma oposição que não impede a ação principal. Quem mantém esse sentido é <mark class='cv-hl is-green'>conquanto</mark>."
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "Na reescrita da Cesgranrio, trocar o <mark class='cv-hl'>nexo lógico</mark> invalida a alternativa, mesmo com a frase gramaticalmente perfeita. Confira primeiro a relação: concessão, causa, condição, conclusão ou proporção. Só depois olhe a gramática."
+     }
+    ],
+    "title": "Embora vira conquanto, não porque"
+   }
+  ],
+  "id": "bank-pt-cesgranrio",
+  "matchKeywords": [
+   "crase",
+   "concordância verbal",
+   "colocação pronominal",
+   "reescrita",
+   "concessão"
+  ],
+  "schema": {
+   "items": [
+    {
+     "body": "Crase é preposição a mais artigo feminino a. Aparece em dirigir-se à gerência e em locuções adverbiais femininas, como à toa.",
+     "head": "CRASE: QUANDO APARECE",
+     "num": 1
+    },
+    {
+     "body": "Nunca há crase antes de verbo, como em a partir, antes de palavra masculina e em expressões com palavras repetidas, como cara a cara.",
+     "head": "CRASE PROIBIDA",
+     "num": 2
+    },
+    {
+     "body": "Haver no sentido de existir e fazer indicando tempo decorrido ficam no singular: faz cinco anos, deve haver soluções, houve pedidos.",
+     "head": "HAVER E FAZER IMPESSOAIS",
+     "num": 3
+    },
+    {
+     "body": "Com verbo transitivo direto e se apassivador, o verbo concorda com o sujeito paciente: contrataram-se novos analistas, alugam-se salas.",
+     "head": "VERBO MAIS SE",
+     "num": 4
+    },
+    {
+     "body": "Palavras negativas, pronomes relativos e indefinidos e conjunções subordinativas atraem o pronome para antes do verbo. Na reescrita, preserve o nexo lógico: embora equivale a conquanto, nunca a porque.",
+     "head": "PRÓCLISE E REESCRITA",
+     "num": 5
+    }
+   ],
+   "subtitle": "Crase, concordância, pronome e reescrita sem trocar o sentido.",
+   "title": "Português padrão Cesgranrio"
+  },
+  "subject": "Língua Portuguesa",
+  "topicId": "bank-pt-cesgranrio",
+  "topicTitle": "Português Padrão Cesgranrio (Interpretação, Crase, Concordância)"
+ },
+ {
+  "explanations": [
+   {
+    "parts": [
+     {
+      "scene": "juros_curva",
+      "sceneText": "Juros sobre juros",
+      "speaker": "Seu Jorge",
+      "speech": "Apliquei dez mil reais a dez por cento ao ano por dois anos. No simples eu ganharia dois mil. Nos compostos, ganho mais?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>ANO 1:</b> 10.000 × 1,10 = <mark class='cv-hl is-green'>11.000</mark>, rendimento de 1.000.",
+       "<span class='cv-schema-badge'>2</span> <b>ANO 2:</b> 11.000 × 1,10 = <mark class='cv-hl is-green'>12.100</mark>, rendimento de 1.100 sobre os 11.000.",
+       "<span class='cv-schema-badge'>3</span> <b>CONTA DIRETA:</b> 10.000 × (1,10)^2 = 10.000 × 1,21 = <mark class='cv-hl is-green'>R$ 12.100,00</mark>."
+      ],
+      "text": "Ganha mais, porque nos juros compostos o rendimento de cada ano entra na base do ano seguinte. O montante é <mark class='cv-hl is-blue'>M = C × (1 + i)^t</mark>."
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "Em 1 período, simples e compostos empatam. Acima de 1 período, os compostos vencem: 12.100 contra 12.000 do simples. Mas em <mark class='cv-hl'>menos de 1 período</mark>, como meio ano, o simples rende mais: 10.500 contra cerca de 10.488 dos compostos."
+     }
+    ],
+    "title": "Dez por cento duas vezes não é vinte"
+   },
+   {
+    "parts": [
+     {
+      "scene": "porcentagem_barra",
+      "sceneText": "SAC contra Price",
+      "speaker": "Dona Marta",
+      "speech": "Vou financiar cento e vinte mil em doze meses. No SAC a prestação cai e na Price fica igual. Por quê?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>SAC:</b> amortização de 120.000 ÷ 12 = <mark class='cv-hl is-green'>10.000</mark> por mês, sempre igual.",
+       "<span class='cv-schema-badge'>2</span> <b>SAC, MÊS 1:</b> juros de 1% sobre 120.000 = 1.200, prestação de <mark class='cv-hl is-green'>11.200</mark>.",
+       "<span class='cv-schema-badge'>3</span> <b>SAC, MÊS 2:</b> saldo de 110.000, juros de 1.100, prestação de <mark class='cv-hl is-green'>11.100</mark>. A prestação cai.",
+       "<span class='cv-schema-badge'>4</span> <b>PRICE:</b> prestação fixa de cerca de <mark class='cv-hl is-green'>10.661,85</mark>; no mês 1, amortiza 9.461,85, menos que os 10.000 do SAC."
+      ],
+      "text": "Porque no <mark class='cv-hl is-blue'>SAC</mark> a amortização é constante e os juros incidem sobre um saldo que diminui. Na <mark class='cv-hl is-blue'>Price</mark>, a prestação é constante e a amortização cresce."
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "A banca troca os nomes para te pegar: no SAC, quem é constante é a <mark class='cv-hl'>amortização</mark>, não a prestação. Na Price, quem é constante é a <mark class='cv-hl'>prestação</mark>. Nos dois sistemas, os juros mensais diminuem com o saldo devedor."
+     }
+    ],
+    "title": "SAC cai, Price fica"
+   },
+   {
+    "parts": [
+     {
+      "scene": "taxi_funcao",
+      "sceneText": "Desconto comercial",
+      "speaker": "Beto",
+      "speech": "Tenho um título de vinte mil que vence em três meses. O banco desconta a dois por cento ao mês. Quanto recebo hoje?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>DESCONTO:</b> 20.000 × 0,02 × 3 = <mark class='cv-hl is-green'>R$ 1.200,00</mark>.",
+       "<span class='cv-schema-badge'>2</span> <b>VALOR LÍQUIDO:</b> 20.000 − 1.200 = <mark class='cv-hl is-green'>R$ 18.800,00</mark>.",
+       "<span class='cv-schema-badge'>3</span> <b>RACIONAL:</b> no desconto racional simples, o valor seria 20.000 ÷ 1,06 = <mark class='cv-hl is-green'>R$ 18.867,92</mark>, um pouco maior."
+      ],
+      "text": "No desconto comercial simples, o desconto incide direto sobre o valor nominal: <mark class='cv-hl is-blue'>D = N × i × t</mark>, e o valor líquido é o nominal menos o desconto."
+     },
+     {
+      "calloutTag": "MACETE",
+      "calloutText": "Comercial é <mark class='cv-hl'>por fora</mark>: multiplica direto no nominal e o desconto sai maior. Racional é <mark class='cv-hl'>por dentro</mark>: divide por (1 + i × t) e o cliente recebe um pouco mais. E taxa equivalente não é multiplicar por 12: 1% ao mês vira cerca de 12,68% ao ano, pois (1,01)^12 − 1 = 0,1268."
+     }
+    ],
+    "title": "Desconto por fora morde o nominal"
+   }
+  ],
+  "id": "bank-matfin-juros-sistemas",
+  "legacyIds": [
+   "bancarios-selic-mat"
+  ],
+  "matchKeywords": [
+   "juros compostos",
+   "taxa equivalente",
+   "desconto comercial",
+   "tabela price",
+   "amortização sac"
+  ],
+  "schema": {
+   "items": [
+    {
+     "body": "Dez mil a 10% ao ano por 2 anos: 10.000 × 1,21 = R$ 12.100,00. Em 1 período, simples e compostos empatam; acima de 1, compostos vencem; abaixo de 1, o simples rende mais.",
+     "head": "JUROS COMPOSTOS: M = C × (1 + i)^t",
+     "num": 1
+    },
+    {
+     "body": "A equivalência composta usa potência: (1 + i anual) = (1 + i mensal)^12. Assim, 1% ao mês equivale a cerca de 12,68% ao ano, e não a 12%.",
+     "head": "TAXA EQUIVALENTE NÃO É MULTIPLICAR POR 12",
+     "num": 2
+    },
+    {
+     "body": "Divide-se o saldo pelo número de parcelas. Os juros incidem sobre o saldo decrescente, então as prestações caem mês a mês.",
+     "head": "SAC: AMORTIZAÇÃO CONSTANTE",
+     "num": 3
+    },
+    {
+     "body": "As prestações são iguais do início ao fim. Como os juros diminuem, a cota de amortização cresce a cada mês.",
+     "head": "PRICE: PRESTAÇÃO CONSTANTE",
+     "num": 4
+    },
+    {
+     "body": "Por fora, D = N × i × t e o líquido é A = N − D. Título de 20.000 a 2% ao mês por 3 meses: desconto de 1.200 e líquido de R$ 18.800,00.",
+     "head": "DESCONTO COMERCIAL SIMPLES",
+     "num": 5
+    }
+   ],
+   "subtitle": "Composto multiplica, equivalente eleva, SAC amortiza igual e Price paga igual.",
+   "title": "Juros, desconto e amortização"
+  },
+  "subject": "Matemática Financeira e RLM",
+  "topicId": "bank-matfin-juros-sistemas",
+  "topicTitle": "Juros, Taxas Equivalentes, Desconto, SAC e Price"
+ },
+ {
+  "explanations": [
+   {
+    "parts": [
+     {
+      "scene": "tic_rede_cadeado",
+      "sceneText": "SMS falso do banco",
+      "speaker": "Dona Rita",
+      "speech": "Chegou um SMS dizendo que minha conta será bloqueada em 2 horas se eu não confirmar a senha e o token. Clico no link?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>URGÊNCIA FALSA:</b> prazo curto e ameaça de bloqueio para você agir sem pensar.",
+       "<span class='cv-schema-badge'>2</span> <b>LINK FALSO:</b> a página imita a do banco, mas entrega seus dados ao golpista.",
+       "<span class='cv-schema-badge'>3</span> <b>2FA AJUDA:</b> a autenticação em dois fatores combina fatores distintos, como algo que você sabe e algo que você tem."
+      ],
+      "text": "Não clique. Isso é <mark class='cv-hl'>phishing</mark>: golpe de engenharia social que usa mensagem falsa com senso de urgência, imitando o banco, para capturar senha e token. A defesa é reconhecer o padrão:"
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "A Cesgranrio troca os nomes das variantes: por SMS é <mark class='cv-hl is-green'>smishing</mark> e por ligação de voz é <mark class='cv-hl is-green'>vishing</mark>. E atenção: o cadeado HTTPS garante criptografia em trânsito, mas <mark class='cv-hl is-blue'>não garante que o site seja honesto</mark>."
+     }
+    ],
+    "title": "O SMS que pesca a sua senha"
+   },
+   {
+    "parts": [
+     {
+      "scene": "nuvem_dados",
+      "sceneText": "Arquivos sequestrados",
+      "speaker": "Seu Carlos",
+      "speech": "Os arquivos da agência amanheceram travados e apareceu um pedido de pagamento para liberar tudo. O que aconteceu?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>BACKUP REGULAR:</b> cópias frequentes dos dados importantes.",
+       "<span class='cv-schema-badge'>2</span> <b>DESCONECTADO OU IMUTÁVEL:</b> cópia fora do alcance do ataque, na regra 3-2-1.",
+       "<span class='cv-schema-badge'>3</span> <b>SEM PAGAR RESGATE:</b> com backup íntegro, o banco restaura os dados sem depender do criminoso."
+      ],
+      "text": "Isso é <mark class='cv-hl'>ransomware</mark>: o código malicioso criptografa os arquivos da vítima, torna tudo inacessível e exige resgate, geralmente em criptoativos, para liberar a chave. A proteção de verdade é o backup:"
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "Não confunda os malwares: <mark class='cv-hl is-green'>ransomware sequestra</mark> por criptografia e pede resgate. Quem só observa e rouba dados em silêncio é outro tipo de código malicioso, sem pedido de pagamento."
+     }
+    ],
+    "title": "O sequestro dos arquivos"
+   },
+   {
+    "parts": [
+     {
+      "scene": "nuvem_dados",
+      "sceneText": "Três andares da nuvem",
+      "speaker": "Caio",
+      "speech": "O banco contratou nuvem, mas eu confundo SaaS, PaaS e IaaS. Qual é a diferença?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>SaaS:</b> entrega o <mark class='cv-hl is-blue'>software pronto</mark> para usar, como o e-mail na nuvem.",
+       "<span class='cv-schema-badge'>2</span> <b>PaaS:</b> entrega a <mark class='cv-hl is-blue'>plataforma</mark> para desenvolver e rodar aplicativos.",
+       "<span class='cv-schema-badge'>3</span> <b>IaaS:</b> entrega a <mark class='cv-hl is-blue'>infraestrutura</mark>, como servidores e armazenamento virtuais."
+      ],
+      "text": "Pense em andares de entrega. Quanto mais alto o andar, mais pronto o serviço chega para você:"
+     },
+     {
+      "calloutTag": "MACETE",
+      "calloutText": "Decore pela última letra do serviço: <mark class='cv-hl is-green'>S de software, P de plataforma, I de infraestrutura</mark>. Se a questão falar em aplicativo pronto para o usuário final, a resposta é SaaS."
+     }
+    ],
+    "title": "Nuvem sem mistério"
+   }
+  ],
+  "id": "bank-ti-seguranca-dados",
+  "matchKeywords": [
+   "phishing",
+   "ransomware",
+   "segurança da informação",
+   "nuvem",
+   "lgpd"
+  ],
+  "schema": {
+   "items": [
+    {
+     "body": "Phishing usa mensagem falsa com urgência para pescar senha e token. Por SMS chama-se smishing e por voz, vishing. O cadeado HTTPS protege o trânsito dos dados, mas não prova que o site é honesto.",
+     "head": "PHISHING E VARIANTES",
+     "num": 1
+    },
+    {
+     "body": "Ransomware criptografa os arquivos e exige resgate para liberar a chave. A principal prevenção contra a perda de dados é manter backups regulares desconectados ou imutáveis, na regra 3-2-1.",
+     "head": "RANSOMWARE E BACKUP",
+     "num": 2
+    },
+    {
+     "body": "Confidencialidade protege o sigilo, Integridade protege contra alteração indevida e Disponibilidade mantém o sistema acessível. Um ataque DDoS que tira o aplicativo do ar viola a Disponibilidade.",
+     "head": "PILARES CID",
+     "num": 3
+    },
+    {
+     "body": "A autenticação em dois fatores combina fatores distintos: algo que você sabe, como a senha, algo que você tem, como o celular, e algo que você é, como a biometria. Dois fatores do mesmo tipo não formam 2FA de verdade.",
+     "head": "AUTENTICAÇÃO 2FA",
+     "num": 4
+    },
+    {
+     "body": "SaaS entrega o software pronto para uso. PaaS entrega a plataforma de desenvolvimento. IaaS entrega a infraestrutura virtual. Quanto maior a letra inicial do modelo, mais pronto o serviço chega ao cliente.",
+     "head": "SAAS, PAAS E IAAS",
+     "num": 5
+    }
+   ],
+   "subtitle": "Golpes, pilares da segurança e modelos de nuvem.",
+   "title": "Segurança e nuvem em cinco pontos"
+  },
+  "subject": "Tecnologia da Informação e Comunicação",
+  "topicId": "bank-ti-seguranca-dados",
+  "topicTitle": "Segurança Bancária, Nuvem, Dados e Sistemas (BB/Caixa)"
+ },
+ {
+  "explanations": [
+   {
+    "parts": [
+     {
+      "scene": "grafico_mercado",
+      "sceneText": "Drex: 1 para 1",
+      "speaker": "Marina",
+      "speech": "Ouvi dizer que o Drex é uma criptomoeda do Banco Central. Ele pode valorizar igual ao Bitcoin?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>LASTRO 1 PARA 1:</b> 1 Drex vale exatamente <mark class='cv-hl is-green'>R$ 1,00</mark>, sem oscilar.",
+       "<span class='cv-schema-badge'>2</span> <b>EMISSÃO DO BACEN:</b> é moeda soberana digital, chamada de CBDC.",
+       "<span class='cv-schema-badge'>3</span> <b>TRANSAÇÕES PROGRAMÁVEIS:</b> usa registro distribuído para contratos inteligentes e liquidação tokenizada."
+      ],
+      "text": "Não. O <mark class='cv-hl'>Drex</mark> é a moeda digital oficial brasileira, emitida e regulada pelo Banco Central. Ele mantém paridade total com o real tradicional:"
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "A Cesgranrio adora chamar o Drex de criptomoeda privada. Guarde a diferença: <mark class='cv-hl is-blue'>Drex é moeda oficial regulada</mark> e Bitcoin é criptoativo privado e volátil, sem lastro no real."
+     }
+    ],
+    "title": "O real que virou token"
+   },
+   {
+    "parts": [
+     {
+      "scene": "grafico_mercado",
+      "sceneText": "E, S e G no crédito",
+      "speaker": "Seu Jorge",
+      "speech": "O banco negou crédito para uma empresa falando em ESG. O que essas letras têm a ver com empréstimo?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>E DE AMBIENTAL:</b> emissões, clima, desmatamento e eficiência energética.",
+       "<span class='cv-schema-badge'>2</span> <b>S DE SOCIAL:</b> diversidade, direitos humanos, saúde, segurança e comunidade.",
+       "<span class='cv-schema-badge'>3</span> <b>G DE GOVERNANÇA:</b> <mark class='cv-hl is-green'>ética, transparência, compliance e auditoria</mark> na gestão da empresa."
+      ],
+      "text": "ESG reúne critérios que o banco considera ao conceder crédito, além dos números financeiros. Cada letra cuida de uma frente:"
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "Quando a questão perguntar pela letra G, não marque reflorestamento nem doação de cestas básicas. Governança é <mark class='cv-hl is-blue'>como a empresa é administrada</mark>: conselho, ética, prevenção à corrupção e respeito aos acionistas."
+     }
+    ],
+    "title": "As três letras do crédito"
+   },
+   {
+    "parts": [
+     {
+      "scene": "nuvem_dados",
+      "sceneText": "Pix dentro da loja",
+      "speaker": "Dona Rita",
+      "speech": "Comprei numa loja on-line e paguei o Pix sem abrir o aplicativo do meu banco. Como isso funciona?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>INSTITUIÇÃO AUTORIZADA:</b> o ITP é regulado pelo Banco Central.",
+       "<span class='cv-schema-badge'>2</span> <b>CONSENTIMENTO SEMPRE:</b> o pagamento só começa com a sua autenticação e autorização.",
+       "<span class='cv-schema-badge'>3</span> <b>CHECKOUT FLUIDO:</b> você paga dentro do aplicativo parceiro, sem copiar código Pix."
+      ],
+      "text": "Isso é o trabalho do <mark class='cv-hl'>ITP</mark>, o Iniciador de Transação de Pagamento do Open Finance. Ele conecta a loja ao seu banco com a sua autorização:"
+     },
+     {
+      "calloutTag": "MACETE",
+      "calloutText": "ITP <mark class='cv-hl is-green'>inicia</mark> o pagamento, mas quem guarda o seu dinheiro continua sendo o seu banco. Nenhum iniciador movimenta conta de terceiro sem consentimento do dono."
+     }
+    ],
+    "title": "Pagar sem abrir o banco"
+   }
+  ],
+  "id": "bank-atualidades-mercado",
+  "matchKeywords": [
+   "drex",
+   "open finance",
+   "esg",
+   "fintech",
+   "itp"
+  ],
+  "schema": {
+   "items": [
+    {
+     "body": "O Drex é a moeda digital emitida e regulada pelo Banco Central, com lastro e paridade de 1 para 1 com o real tradicional. Ele viabiliza transações programáveis e liquidação tokenizada com segurança.",
+     "head": "DREX É CBDC",
+     "num": 1
+    },
+    {
+     "body": "Criptoativos privados e voláteis não são moeda de curso forçado nem têm lastro no real. O Drex é moeda soberana digital, com o mesmo valor do real em papel e em conta.",
+     "head": "DREX NÃO É BITCOIN",
+     "num": 2
+    },
+    {
+     "body": "E trata do meio ambiente, como emissões e clima. S trata de pessoas e comunidade. G trata de governança: ética, compliance, auditoria, transparência e independência do conselho.",
+     "head": "A TRÍADE ESG",
+     "num": 3
+    },
+    {
+     "body": "O Iniciador de Transação de Pagamento permite iniciar um Pix de dentro de um aplicativo parceiro, sempre com autenticação e consentimento do cliente, sem abrir manualmente o aplicativo do banco.",
+     "head": "ITP NO OPEN FINANCE",
+     "num": 4
+    },
+    {
+     "body": "As fintechs de crédito, como as SCD e as SEP, ampliam a competição no sistema financeiro sob regulação do CMN e do Banco Central. Inovação no setor bancário anda junto com supervisão oficial.",
+     "head": "FINTECHS REGULADAS",
+     "num": 5
+    }
+   ],
+   "subtitle": "Drex, ESG, Open Finance e fintechs.",
+   "title": "Inovação financeira em cinco pontos"
+  },
+  "subject": "Atualidades do Mercado Financeiro",
+  "topicId": "bank-atualidades-mercado",
+  "topicTitle": "Open Finance, Drex, Fintechs, ESG e Transformação Digital"
+ },
+ {
+  "explanations": [
+   {
+    "parts": [
+     {
+      "scene": "globo_ingles",
+      "sceneText": "Interest rate = juros",
+      "speaker": "Caio",
+      "speech": "Li no relatório que o Banco Central elevou a interest rate para conter a inflação. Interest rate é taxa de quê?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>INTEREST:</b> juros, o preço do dinheiro no tempo.",
+       "<span class='cv-schema-badge'>2</span> <b>RATE:</b> taxa, a medida em percentual.",
+       "<span class='cv-schema-badge'>3</span> <b>BENCHMARK INTEREST RATE:</b> a <mark class='cv-hl is-green'>taxa básica de juros</mark>, como a Selic no Brasil."
+      ],
+      "text": "É a <mark class='cv-hl'>taxa de juros</mark>. Monte a expressão por partes e o vocabulário bancário fica fácil:"
+     },
+     {
+      "calloutTag": "MACETE",
+      "calloutText": "Na mesma frase, <mark class='cv-hl is-blue'>to curb inflation</mark> significa conter ou frear a inflação. Quem reconhece interest rate e inflation resolve a questão sem traduzir o texto inteiro."
+     }
+    ],
+    "title": "A taxa que manda no texto"
+   },
+   {
+    "parts": [
+     {
+      "scene": "texto_lupa",
+      "sceneText": "Actually não é atualmente",
+      "speaker": "Marina",
+      "speech": "A frase diz que a fintech pretended oferecer crédito grátis e que as taxas actually aumentaram o custo. Pretended é pretendeu?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>PRETEND:</b> <mark class='cv-hl is-green'>fingir ou simular</mark>. Pretender de verdade é intend.",
+       "<span class='cv-schema-badge'>2</span> <b>ACTUALLY:</b> <mark class='cv-hl is-green'>na verdade, de fato</mark>. Atualmente é currently.",
+       "<span class='cv-schema-badge'>3</span> <b>REALIZE:</b> perceber ou dar-se conta, e não realizar uma tarefa."
+      ],
+      "text": "Não. Pretend e actually são <mark class='cv-hl'>falsos cognatos</mark>: parecem português, mas significam outra coisa. Traduza pelo sentido real:"
+     },
+     {
+      "calloutTag": "ARMADILHA DA BANCA",
+      "calloutText": "A Cesgranrio coloca a tradução literal nas alternativas para pescar o candidato apressado. Diante de actually e pretend, desconfie da primeira tradução que vem à cabeça e <mark class='cv-hl is-blue'>teste o sentido na frase</mark>."
+     }
+    ],
+    "title": "Os falsos amigos da prova"
+   },
+   {
+    "parts": [
+     {
+      "scene": "globo_ingles",
+      "sceneText": "Default = inadimplência",
+      "speaker": "Seu Carlos",
+      "speech": "No documento de risco de crédito, quem atrasa as parcelas pode go into default. Default é o padrão do sistema?"
+     },
+     {
+      "bullets": [
+       "<span class='cv-schema-badge'>1</span> <b>BORROWER:</b> o tomador do empréstimo, quem deve as parcelas.",
+       "<span class='cv-schema-badge'>2</span> <b>LOAN:</b> empréstimo, o crédito concedido pelo banco.",
+       "<span class='cv-schema-badge'>3</span> <b>FAIL TO PAY:</b> deixar de pagar, a ação que leva ao default."
+      ],
+      "text": "Em finanças, não. <mark class='cv-hl'>Default</mark> significa <mark class='cv-hl is-green'>inadimplência</mark>: deixar de pagar a obrigação no vencimento. Repare nos companheiros da palavra:"
+     },
+     {
+      "calloutTag": "MACETE",
+      "calloutText": "Para ler rápido na prova, use duas técnicas: <mark class='cv-hl is-blue'>skimming</mark> para pegar a ideia geral do texto e <mark class='cv-hl is-blue'>scanning</mark> para caçar o dado específico que a questão pede."
+     }
+    ],
+    "title": "Default não é padrão"
+   }
+  ],
+  "id": "bank-ingles-instrumental",
+  "matchKeywords": [
+   "interest rate",
+   "falsos cognatos",
+   "default",
+   "skimming",
+   "vocabulário bancário"
+  ],
+  "schema": {
+   "items": [
+    {
+     "body": "Interest rate significa taxa de juros. Benchmark interest rate é a taxa básica de juros, como a Selic. To curb inflation significa conter ou frear a inflação.",
+     "head": "INTEREST RATE",
+     "num": 1
+    },
+    {
+     "body": "Loan é empréstimo. Borrower é o tomador do empréstimo, a pessoa ou empresa que recebe o crédito e assume o compromisso de pagar as parcelas.",
+     "head": "LOAN E BORROWER",
+     "num": 2
+    },
+    {
+     "body": "Em textos bancários, default significa inadimplência ou descumprimento de pagamento. Não confunda com o sentido de padrão usado na informática.",
+     "head": "DEFAULT EM FINANÇAS",
+     "num": 3
+    },
+    {
+     "body": "Actually significa na verdade, e não atualmente. Pretend significa fingir, e não pretender. Realize significa perceber ou dar-se conta. Policy é política ou diretriz, e não polícia.",
+     "head": "FALSOS COGNATOS",
+     "num": 4
+    },
+    {
+     "body": "Skimming é a leitura rápida para captar a ideia geral do texto. Scanning é a leitura dirigida para encontrar um dado específico. As duas técnicas aceleram a resolução na prova.",
+     "head": "SKIMMING E SCANNING",
+     "num": 5
+    }
+   ],
+   "subtitle": "Vocabulário financeiro e falsos cognatos.",
+   "title": "Inglês bancário em cinco pontos"
+  },
+  "subject": "Língua Inglesa",
+  "topicId": "bank-ingles-instrumental",
+  "topicTitle": "Inglês Instrumental Financeiro e Corporativo (BB/Caixa)"
+ }
+]

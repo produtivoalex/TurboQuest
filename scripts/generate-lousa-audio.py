@@ -18,7 +18,7 @@ import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA = os.path.join(ROOT, "dist", "data", "lousa-gcm.json")
+DATA_FILES = [os.path.join(ROOT, "dist", "data", f) for f in ("lousa-gcm.json", "lousa-bancarias.json")]
 AUDIO_DIR = os.path.join(ROOT, "dist", "audio", "lousa")
 MANIFEST = os.path.join(ROOT, "dist", "data", "lousa-audio.json")
 VOICE = "avocado_v2:MAI_01"
@@ -83,7 +83,10 @@ async def synth(text: str, dest: str, sem: asyncio.Semaphore) -> bool:
 
 
 async def main() -> int:
-    packs = json.load(open(DATA, encoding="utf-8"))
+    packs = []
+    for data_file in DATA_FILES:
+        if os.path.exists(data_file):
+            packs.extend(json.load(open(data_file, encoding="utf-8")))
     jobs = []  # (pack_id, kind, key, text, dest, rel)
     for pack in packs:
         pid = pack["id"]
