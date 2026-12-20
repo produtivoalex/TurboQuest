@@ -1559,9 +1559,12 @@
       const byTopic = list.find(p => p.topicId && (p.topicId === qOrTopic.topicId || p.topicId === qOrTopic.canonicalTopicId || p.id === qOrTopic.topicId));
       if (byTopic) return byTopic;
     }
+    // Palavras-chave só casam com matéria + tópico, nunca com o enunciado:
+    // um termo genérico no enunciado (ex.: "bancário") não pode puxar a
+    // explicação de outro assunto.
     const txt = typeof qOrTopic === 'string'
       ? qOrTopic.toLowerCase()
-      : `${qOrTopic.subject || ''} ${qOrTopic.topic || ''} ${qOrTopic.statement || ''}`.toLowerCase();
+      : `${qOrTopic.subject || ''} ${qOrTopic.topic || ''}`.toLowerCase();
     const hit = list.find(p => (p.matchKeywords || []).some(k => txt.includes(k)));
     if (hit) return hit;
 
@@ -4135,6 +4138,6 @@
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa2g').then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=2026-12-20-lousa-etapa2h').then(r => r.update()).catch(() => {});
   }
 })();
