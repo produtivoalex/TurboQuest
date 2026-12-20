@@ -1,4 +1,2644 @@
 {
+ "bank-cb-001": {
+  "title": "O maestro que só rege, não toca",
+  "speech": "Quem manda no dinheiro do país sem atender ninguém no balcão?",
+  "scene": "placa",
+  "labels": [
+   "Faz as regras",
+   "CMN"
+  ],
+  "analogy": "Pensa no maestro da orquestra: ele não toca nenhum instrumento, mas decide o ritmo de todos. O CMN faz igual com o dinheiro do país: cria as regras de moeda e crédito. Quem fiscaliza os bancos no dia a dia é o Banco Central.",
+  "bullets": [
+   "CMN cria as regras",
+   "Não fiscaliza banco",
+   "Banco Central executa"
+  ],
+  "trap": "A banca troca os papéis: fiscalizar banco é trabalho do Banco Central, não do CMN."
+ },
+ "bank-cb-002": {
+  "title": "A única gráfica do dinheiro",
+  "speech": "Quem imprime as notas e ainda empresta para os outros bancos?",
+  "scene": "cofre",
+  "labels": [
+   "Emite a moeda",
+   "BACEN"
+  ],
+  "analogy": "Imagina uma gráfica oficial: só ela pode imprimir as notas do país, nenhuma outra. O Banco Central é essa gráfica e ainda funciona como o banco dos bancos, emprestando dinheiro a eles quando aperta. Por isso só ele emite papel-moeda.",
+  "bullets": [
+   "Só o BACEN emite moeda",
+   "É o banco dos bancos",
+   "Fiscaliza os bancos"
+  ],
+  "trap": "A banca oferece a Casa da Moeda, mas quem decide e emite a moeda é o Banco Central."
+ },
+ "bank-cb-003": {
+  "title": "A loja com pelo menos dois balcões",
+  "speech": "Um banco pode fazer de tudo um pouco? Qual é o mínimo para isso?",
+  "scene": "balcao",
+  "labels": [
+   "Duas carteiras",
+   "Banco Múltiplo"
+  ],
+  "analogy": "Pensa numa loja de departamentos: ela só é loja completa se tiver pelo menos duas seções funcionando. O banco múltiplo é assim: precisa de pelo menos duas carteiras, e uma delas tem de ser a comercial ou a de investimento, que são as seções principais.",
+  "bullets": [
+   "Mínimo de 2 carteiras",
+   "Uma comercial ou invest.",
+   "Banco múltiplo"
+  ],
+  "trap": "A banca diz que qualquer carteira serve, mas uma das duas tem de ser comercial ou de investimento."
+ },
+ "bank-cb-004": {
+  "title": "O juiz da bolsa de valores",
+  "speech": "Ação, debênture, fundo: quem apita nesse jogo da bolsa?",
+  "scene": "balanca",
+  "labels": [
+   "Fiscaliza a bolsa",
+   "CVM"
+  ],
+  "analogy": "Num jogo de futebol, o juiz não joga, mas garante que ninguém trapaceie. Na bolsa, quem faz esse papel é a CVM: ela fiscaliza ações, debêntures e fundos de investimento. Banco comum, quem fiscaliza é o Banco Central.",
+  "bullets": [
+   "CVM cuida da bolsa",
+   "Ações e fundos",
+   "Banco é com o BACEN"
+  ],
+  "trap": "A banca mistura os juízes: bolsa e fundos são com a CVM, bancos são com o Banco Central."
+ },
+ "bank-cb-005": {
+  "title": "A mesa com só três cadeiras",
+  "speech": "O conselho que manda no dinheiro tem quantas pessoas sentadas?",
+  "scene": "fila",
+  "labels": [
+   "Só 3 cadeiras",
+   "CMN"
+  ],
+  "analogy": "Imagina uma mesa de reunião bem pequena, com só três cadeiras. Nela sentam o ministro da Fazenda, que comanda a mesa, o ministro do Planejamento e o presidente do Banco Central. É esse trio que forma o CMN.",
+  "bullets": [
+   "Fazenda preside",
+   "Planejamento participa",
+   "Presidente do BC junto"
+  ],
+  "trap": "A banca coloca ministros a mais na mesa, mas o CMN tem só esses três membros."
+ },
+ "bank-cb-006": {
+  "title": "O banco do dia a dia",
+  "speech": "Qual banco guarda meu salário e paga meu Pix na hora?",
+  "scene": "balcao",
+  "labels": [
+   "Conta corrente",
+   "Banco comercial"
+  ],
+  "analogy": "O banco comercial é como a padaria do bairro: você entra todo dia, deixa o dinheiro na conta e movimenta na hora, com Pix e cartão. Ele também empresta por prazos curtos e médios. Já o banco de investimento não tem conta corrente para o público.",
+  "bullets": [
+   "Conta corrente do povo",
+   "Crédito curto e médio",
+   "Banco comercial"
+  ],
+  "trap": "A banca troca com o banco de investimento, mas conta corrente movimentável é do banco comercial."
+ },
+ "bank-cb-007": {
+  "title": "O mutirão que virou banco",
+  "speech": "E se os próprios clientes fossem os donos do banco?",
+  "scene": "fila",
+  "labels": [
+   "Sócios são donos",
+   "Cooperativa"
+  ],
+  "analogy": "Num mutirão de bairro, todo mundo ajuda e ninguém lucra sozinho. A cooperativa de crédito é assim: os associados são os donos, usam conta e empréstimo, e não há fins lucrativos. Mesmo assim, quem autoriza e fiscaliza é o Banco Central.",
+  "bullets": [
+   "Sócios são os donos",
+   "Sem fins lucrativos",
+   "Fiscalizada pelo BACEN"
+  ],
+  "trap": "A banca diz que cooperativa não é instituição financeira, mas ela é, e o Banco Central fiscaliza."
+ },
+ "bank-cb-008": {
+  "title": "Emprestar do bolso ou juntar a turma",
+  "speech": "Fintech que empresta: o dinheiro é dela ou de outras pessoas?",
+  "scene": "balcao",
+  "labels": [
+   "Dinheiro próprio",
+   "Junta pessoas"
+  ],
+  "analogy": "Pensa em dois jeitos de emprestar: no primeiro, a fintech tira do próprio bolso e empresta pelo aplicativo, sem guardar dinheiro do público. No segundo, ela só junta quem quer emprestar com quem precisa. A primeira é a SCD, a segunda é a SEP.",
+  "bullets": [
+   "SCD empresta o dela",
+   "SEP junta as pessoas",
+   "Nenhuma guarda depósito"
+  ],
+  "trap": "A banca inverte: quem empresta dinheiro próprio é a SCD; a SEP só faz a ponte entre pessoas."
+ },
+ "bank-cb-009": {
+  "title": "O guarda-chuva que cobre até o limite",
+  "speech": "Guardei 300 mil no mesmo banco. Se ele quebrar, recebo tudo?",
+  "scene": "cofre",
+  "labels": [
+   "Teto de 250 mil",
+   "FGC"
+  ],
+  "analogy": "O FGC é como um guarda-chuva de tamanho fixo: ele protege até 250 mil por pessoa em cada banco. Se você tem 300 mil no mesmo banco, somando CDB e poupança, o guarda-chuva cobre 250 mil e o resto fica descoberto.",
+  "bullets": [
+   "Soma tudo no banco",
+   "Teto de 250 mil",
+   "FGC paga até o teto"
+  ],
+  "trap": "A banca soma os produtos como se cada um tivesse teto próprio, mas o limite é um só por banco."
+ },
+ "bank-cb-010": {
+  "title": "O que o guarda-chuva não cobre",
+  "speech": "Todo investimento tem aquela proteção se o banco quebrar?",
+  "scene": "cofre",
+  "labels": [
+   "Fora do FGC",
+   "Debênture e fundo"
+  ],
+  "analogy": "O FGC protege o dinheiro que você emprestou ao banco, como CDB e poupança. Debênture é empréstimo para uma empresa, e fundo é uma cesta de investimentos separada do banco. Como não são dívida do banco, ficam fora da proteção.",
+  "bullets": [
+   "CDB e poupança têm FGC",
+   "Debênture é da empresa",
+   "Fundo fica fora"
+  ],
+  "trap": "A banca coloca fundo e debênture na lista do FGC, mas eles não são dívida do banco."
+ },
+ "bank-cb-011": {
+  "title": "O vale que pode passar de mão",
+  "speech": "CDB e RDB parecem iguais. Qual dos dois posso passar para outro?",
+  "scene": "balcao",
+  "labels": [
+   "CDB passa adiante",
+   "RDB fica preso"
+  ],
+  "analogy": "Pensa em dois vales: um você pode entregar para outra pessoa antes do vencimento, o outro só serve para você. O CDB é o vale que passa de mão em mão; o RDB fica preso no seu nome até o fim. Imposto e proteção do FGC são iguais nos dois.",
+  "bullets": [
+   "CDB pode transferir",
+   "RDB não transfere",
+   "IR e FGC iguais"
+  ],
+  "trap": "A banca troca os dois: quem pode ser negociado antes do vencimento é o CDB, não o RDB."
+ },
+ "bank-cb-012": {
+  "title": "Quem espera mais, paga menos imposto",
+  "speech": "Deixei o dinheiro mais de dois anos. O imposto diminui mesmo?",
+  "scene": "balanca",
+  "labels": [
+   "Mais de 720 dias",
+   "IR de 15%"
+  ],
+  "analogy": "O imposto sobre o lucro funciona como um prêmio para quem tem paciência: quanto mais tempo o dinheiro fica aplicado, menor a fatia que o governo leva. Depois de 720 dias, a alíquota cai para 15%, a menor de todas, só sobre o lucro.",
+  "bullets": [
+   "Prazo maior, IR menor",
+   "Acima de 720 dias",
+   "Alíquota de 15%"
+  ],
+  "trap": "A banca oferece 17,5% ou 20%, que são dos prazos menores; acima de 720 dias é 15%."
+ },
+ "bank-cb-013": {
+  "title": "O carro é seu, mas o documento dorme no banco",
+  "speech": "Financiei o carro e uso todo dia. De quem ele é até eu quitar?",
+  "scene": "cruzamento",
+  "labels": [
+   "Você usa o bem",
+   "Banco guarda papel"
+  ],
+  "analogy": "Ao financiar o carro, você dirige todo dia, mas o documento fica em nome do banco até a última parcela. É a alienação fiduciária: o banco fica com a propriedade como garantia e você fica com o uso. Quitou, o bem volta a ser todo seu.",
+  "bullets": [
+   "Você usa o bem",
+   "Papel fica com o banco",
+   "Quitou, volta para você"
+  ],
+  "trap": "A banca diz que o banco fica com o carro, mas quem usa o bem é você; o banco guarda só a garantia."
+ },
+ "bank-cb-014": {
+  "title": "Assinar no papel ou prometer no contrato",
+  "speech": "Aval e fiança são a mesma coisa? Onde cada um assina?",
+  "scene": "livro",
+  "labels": [
+   "Aval: no título",
+   "Fiança: contrato"
+  ],
+  "analogy": "No aval, a pessoa assina direto no título, como um cheque, e responde na hora, sem poder mandar cobrar o outro primeiro. Na fiança, a promessa está num contrato separado, e o fiador pode pedir que cobrem primeiro o devedor. Aval anda com o título; fiança, com o contrato.",
+  "bullets": [
+   "Aval assina no título",
+   "Fiança é contrato",
+   "Aval paga sem rodeio"
+  ],
+  "trap": "A banca inverte: benefício de ordem, ou seja, cobrar o devedor primeiro, é da fiança, não do aval."
+ },
+ "bank-cb-015": {
+  "title": "O investimento com cheiro de roça",
+  "speech": "Quero investir sem pagar imposto e ajudar o campo. Existe?",
+  "scene": "mapa",
+  "labels": [
+   "Sem IR",
+   "LCA"
+  ],
+  "analogy": "A LCA é um papel que o banco vende para financiar o agronegócio, ou seja, o dinheiro ajuda quem planta e colhe. Para pessoa física, o lucro vem sem imposto de renda, e ainda há a proteção do FGC. É o investimento da roça com benefício no bolso.",
+  "bullets": [
+   "Financia o agro",
+   "Isenta de IR",
+   "Tem proteção do FGC"
+  ],
+  "trap": "A banca troca com a LCI, que é do setor imobiliário; a do campo é a LCA."
+ },
+ "bank-cb-016": {
+  "title": "Pagou, saiu da conta na hora",
+  "speech": "Qual cartão tira o dinheiro da conta no mesmo instante?",
+  "scene": "balcao",
+  "labels": [
+   "Débito na hora",
+   "Cartão de débito"
+  ],
+  "analogy": "O cartão de débito é como pagar em dinheiro vivo: passou na maquininha, o valor sai da conta naquele momento. Não existe fatura para o mês que vem nem empréstimo escondido. Se não tem saldo, a compra simplesmente não passa.",
+  "bullets": [
+   "Sai da conta na hora",
+   "Sem fatura depois",
+   "Precisa ter saldo"
+  ],
+  "trap": "A banca confunde com o crédito, que só cobra depois; débito é pagamento à vista."
+ },
+ "bank-cb-017": {
+  "title": "O desconto que já vem do salário",
+  "speech": "Por que o consignado cobra bem menos juros que o empréstimo comum?",
+  "scene": "fila",
+  "labels": [
+   "Sai do salário",
+   "Consignado"
+  ],
+  "analogy": "No consignado, a parcela é descontada do salário ou da aposentadoria antes de o dinheiro chegar na sua mão. Como o banco quase não corre risco de não receber, ele cobra juros bem menores. É como vender fiado para quem paga direto na fonte.",
+  "bullets": [
+   "Parcela sai do salário",
+   "Risco bem menor",
+   "Juros mais baixos"
+  ],
+  "trap": "A banca diz que é porque o prazo é maior, mas o motivo é o desconto direto na folha."
+ },
+ "bank-cb-018": {
+  "title": "A porta que abre e a porta que tranca",
+  "speech": "Num fundo, posso pedir meu dinheiro de volta quando quiser?",
+  "scene": "fila",
+  "labels": [
+   "Aberto resgata",
+   "Fechado vende"
+  ],
+  "analogy": "O fundo aberto é como uma loja de porta aberta: você entra e sai pedindo o resgate quando quiser, seguindo as regras. O fundo fechado tranca a porta depois da captação: para sair antes do fim, você vende sua cota para outro investidor na bolsa.",
+  "bullets": [
+   "Aberto aceita resgate",
+   "Fechado não resgata",
+   "Fechado vende na bolsa"
+  ],
+  "trap": "A banca diz que fundo fechado resgata a qualquer hora, mas nele a saída é vender a cota."
+ },
+ "bank-cb-019": {
+  "title": "Embaralhar as cartas para esconder o jogo",
+  "speech": "O dinheiro sujo já entrou. Como o criminoso esconde de onde veio?",
+  "scene": "mapa",
+  "labels": [
+   "Esconde a origem",
+   "Ocultação"
+  ],
+  "analogy": "Depois de colocar o dinheiro sujo no sistema, o criminoso embaralha tudo: transfere de conta em conta, compra e vende bens, mistura os caminhos. Essa fase de esconder a origem chama-se ocultação. Só depois ele tenta usar o dinheiro como se fosse limpo.",
+  "bullets": [
+   "Muitas transferências",
+   "Quebra o rastro",
+   "Fase da ocultação"
+  ],
+  "trap": "A banca troca com a colocação, que é só a entrada do dinheiro; embaralhar é a ocultação."
+ },
+ "bank-cb-020": {
+  "title": "Avisar a polícia sem o suspeito saber",
+  "speech": "Vi uma operação estranha na agência. Posso contar para o cliente?",
+  "scene": "placa",
+  "labels": [
+   "Avisa o COAF",
+   "Sigilo total"
+  ],
+  "analogy": "Ao ver uma operação suspeita, o banco avisa o COAF, que é o órgão que recebe esses alertas, e guarda segredo absoluto. Contar para o cliente estragaria a investigação e é proibido por lei. Quem avisa de boa-fé fica protegido.",
+  "bullets": [
+   "Comunica ao COAF",
+   "Cliente não fica sabendo",
+   "Sigilo é lei"
+  ],
+  "trap": "A banca sugere avisar o cliente ou esperar ele explicar, mas a lei manda sigilo total."
+ },
+ "bank-cb-021": {
+  "title": "A caixa de arquivos por cinco anos",
+  "speech": "Por quanto tempo o banco precisa guardar meu cadastro antigo?",
+  "scene": "cofre",
+  "labels": [
+   "Mínimo 5 anos",
+   "Tudo guardado"
+  ],
+  "analogy": "Mesmo depois que a conta fecha, o banco guarda o cadastro e o histórico das operações por pelo menos cinco anos. É como uma caixa de arquivos que não pode ser jogada fora antes do prazo. Se a autoridade pedir, o banco mostra tudo.",
+  "bullets": [
+   "Guarda cadastro e histórico",
+   "Mínimo de cinco anos",
+   "Vale após fechar a conta"
+  ],
+  "trap": "A banca oferece prazos menores, como um ou dois anos; o mínimo legal é cinco."
+ },
+ "bank-cb-022": {
+  "title": "Cliente famoso, lupa maior",
+  "speech": "Um político abriu conta aqui. O banco trata igual a todo mundo?",
+  "scene": "balcao",
+  "labels": [
+   "Lupa reforçada",
+   "PEP"
+  ],
+  "analogy": "Pessoa exposta politicamente, como um político, pode abrir conta normalmente, mas o banco usa uma lupa maior: pergunta de onde vem o dinheiro, acompanha de perto e pede aprovação de chefia superior. Não é proibição, é cuidado redobrado.",
+  "bullets": [
+   "PEP pode ter conta",
+   "Origem do dinheiro importa",
+   "Chefia aprova"
+  ],
+  "trap": "A banca diz que PEP é proibida de ter conta, mas a regra é só vigiar com mais cuidado."
+ },
+ "bank-cb-023": {
+  "title": "Conhecer o cliente antes de confiar",
+  "speech": "Por que o banco pergunta tanto da minha vida ao abrir a conta?",
+  "scene": "balcao",
+  "labels": [
+   "Conhecer o cliente",
+   "KYC"
+  ],
+  "analogy": "Antes de entregar a chave da casa, você quer saber quem vai morar nela. O banco faz igual: confirma quem é o cliente, quanto ele ganha e se as movimentações combinam com esse perfil. Esse conjunto de cuidados é o KYC, ou seja, conheça seu cliente.",
+  "bullets": [
+   "Confirma a identidade",
+   "Entende o perfil",
+   "Acompanha os movimentos"
+  ],
+  "trap": "A banca reduz o KYC a só pedir documentos, mas ele inclui entender e acompanhar o cliente."
+ },
+ "bank-cb-024": {
+  "title": "O segredo que a lei pode abrir",
+  "speech": "Meu sigilo bancário é absoluto ou alguém pode olhar?",
+  "scene": "cofre",
+  "labels": [
+   "Sigilo protegido",
+   "Exceções da lei"
+  ],
+  "analogy": "Seu sigilo bancário é como um cofre fechado: ninguém abre por curiosidade. Mas a lei prevê chaves oficiais: avisar o COAF sobre operação suspeita, fiscalizar pelo Banco Central e o acesso do Fisco nos termos legais. Fora dessas exceções, o sigilo continua valendo.",
+  "bullets": [
+   "Sigilo é a regra",
+   "COAF pode receber aviso",
+   "Fisco só nos termos da lei"
+  ],
+  "trap": "A banca diz que qualquer autoridade pode quebrar o sigilo sem regra, mas só nas exceções da lei."
+ },
+ "bank-cb-025": {
+  "title": "Pisar no freio da economia",
+  "speech": "O Banco Central subiu os juros. Isso acelera ou freia o consumo?",
+  "scene": "cruzamento",
+  "labels": [
+   "Juros sobem",
+   "Freia o consumo"
+  ],
+  "analogy": "Subir a Selic é pisar no freio: o empréstimo fica caro, o povo compra menos e a inflação perde força. Essa política de frear a economia chama-se contracionista, ou seja, restritiva. Baixar os juros seria o contrário, pisar no acelerador.",
+  "bullets": [
+   "Selic sobe, crédito encarece",
+   "Consumo diminui",
+   "Inflação perde força"
+  ],
+  "trap": "A banca chama de expansionista, mas juros altos freiam a economia: é política contracionista."
+ },
+ "bank-cb-026": {
+  "title": "Vender papel para recolher o dinheiro",
+  "speech": "Como o Banco Central tira dinheiro de circulação rapidinho?",
+  "scene": "balanca",
+  "labels": [
+   "BC vende títulos",
+   "Reais recolhidos"
+  ],
+  "analogy": "Pensa numa feira de troca: o Banco Central entrega títulos públicos e recebe reais em troca. Com menos dinheiro circulando, a economia esfria. Quando ele quer aquecer, faz o contrário: compra os títulos e devolve reais ao mercado.",
+  "bullets": [
+   "BC vende, recolhe reais",
+   "Menos dinheiro circulando",
+   "Comprar faz o contrário"
+  ],
+  "trap": "A banca inverte: vender título enxuga o dinheiro; comprar título injeta dinheiro."
+ },
+ "bank-cb-027": {
+  "title": "A padaria que nunca fecha",
+  "speech": "Posso mandar dinheiro de madrugada, no domingo e no feriado?",
+  "scene": "balcao",
+  "labels": [
+   "24 horas por dia",
+   "Pix"
+  ],
+  "analogy": "O Pix é como uma padaria aberta dia e noite: funciona 24 horas, todos os dias, inclusive feriado. O dinheiro chega em poucos segundos, mesmo entre bancos diferentes. Nada de esperar o próximo dia útil.",
+  "bullets": [
+   "Funciona 24/7",
+   "Chega em segundos",
+   "Vale entre bancos"
+  ],
+  "trap": "A banca limita o Pix ao horário comercial, mas ele funciona sem parar, o ano inteiro."
+ },
+ "bank-cb-028": {
+  "title": "Meus dados, minha permissão",
+  "speech": "Outro banco pode pegar meu histórico sem eu deixar?",
+  "scene": "placa",
+  "labels": [
+   "Só com permissão",
+   "Open Finance"
+  ],
+  "analogy": "No Open Finance, seus dados são como a chave da sua casa: outro banco só entra se você entregar a chave. A permissão precisa ser prévia, clara e por prazo certo, e você pode tomar a chave de volta quando quiser.",
+  "bullets": [
+   "Dado é do cliente",
+   "Permissão vem antes",
+   "Pode cancelar depois"
+  ],
+  "trap": "A banca diz que os bancos trocam dados entre si livremente, mas sem sua permissão não pode."
+ },
+ "bank-cb-029": {
+  "title": "O dólar mais barato na prateleira",
+  "speech": "O dólar caiu. Fica melhor para importar ou para exportar?",
+  "scene": "mapa",
+  "labels": [
+   "Dólar caiu",
+   "Importar barato"
+  ],
+  "analogy": "Com o dólar mais barato, o produto importado chega à prateleira custando menos reais, e viajar para fora também fica mais leve. Já quem exporta e recebe em dólar troca cada dólar por menos reais. Um lado ganha, o outro sente.",
+  "bullets": [
+   "Importação mais barata",
+   "Viagem mais leve",
+   "Exportador recebe menos"
+  ],
+  "trap": "A banca inverte os efeitos: dólar barato ajuda quem importa e aperta quem exporta."
+ },
+ "bank-cb-030": {
+  "title": "A parte do bolo guardada no cofre central",
+  "speech": "O banco pode emprestar todo o dinheiro que a gente deposita?",
+  "scene": "cofre",
+  "labels": [
+   "Parte fica retida",
+   "Compulsório"
+  ],
+  "analogy": "De cada bolo de depósitos, o banco é obrigado a guardar uma fatia no Banco Central, sem poder emprestar. Essa fatia retida é o depósito compulsório. Se o Banco Central aumenta a fatia, sobra menos para emprestar e o crédito diminui.",
+  "bullets": [
+   "Parte do depósito é retida",
+   "Limita os empréstimos",
+   "BC controla a fatia"
+  ],
+  "trap": "A banca confunde com a poupança do cliente, mas o compulsório é dinheiro do banco retido no BC."
+ },
+ "bank-cb-031": {
+  "title": "O banco das obras grandes",
+  "speech": "Quem financia ponte, fábrica e energia por muitos anos?",
+  "scene": "mapa",
+  "labels": [
+   "Prazo longo",
+   "BNDES"
+  ],
+  "analogy": "Construir uma ponte ou uma fábrica leva anos para dar retorno, e banco comum não espera tanto. O BNDES é o banco público feito para isso: financia projetos grandes e de longo prazo que fazem o país crescer, como infraestrutura e indústria.",
+  "bullets": [
+   "Financia obras grandes",
+   "Prazo de muitos anos",
+   "Banco público de fomento"
+  ],
+  "trap": "A banca troca com a Caixa, que cuida de habitação e programas sociais; obra grande é BNDES."
+ },
+ "bank-cb-032": {
+  "title": "O guarda-chuva antes da chuva",
+  "speech": "O exportador teme o dólar cair. Como ele se protege hoje?",
+  "scene": "balanca",
+  "labels": [
+   "Proteção",
+   "Hedge"
+  ],
+  "analogy": "Hedge é comprar o guarda-chuva antes de sair de casa: você trava hoje o preço do dólar para daqui a meses. Se o dólar cair, você não perde; se subir, também não ganha além do combinado. O objetivo é dormir tranquilo, sem surpresa.",
+  "bullets": [
+   "Trava preço ou câmbio",
+   "Evita prejuízo surpresa",
+   "Protege a margem"
+  ],
+  "trap": "A banca trata hedge como aposta para lucrar, mas ele serve para se proteger do risco."
+ },
+ "bank-cb-033": {
+  "title": "A central que recebe os alertas",
+  "speech": "Para onde vão os avisos de operação suspeita dos bancos?",
+  "scene": "placa",
+  "labels": [
+   "Recebe os alertas",
+   "COAF"
+  ],
+  "analogy": "O COAF funciona como uma central de inteligência: recebe os avisos de operações suspeitas, junta as peças e, havendo indícios fortes, manda o relatório para a polícia e o Ministério Público. Ele não prende ninguém; quem investiga e julga são outros órgãos.",
+  "bullets": [
+   "Recebe avisos dos bancos",
+   "Analisa os indícios",
+   "Manda para a polícia"
+  ],
+  "trap": "A banca diz que o COAF prende e julga, mas ele só analisa e repassa a inteligência."
+ },
+ "bank-cb-034": {
+  "title": "O preço do dólar na feira",
+  "speech": "Quem decide quanto vale o dólar hoje no Brasil?",
+  "scene": "balanca",
+  "labels": [
+   "Oferta e procura",
+   "Câmbio flutuante"
+  ],
+  "analogy": "O dólar funciona como fruta na feira: se muita gente quer comprar e há pouca oferta, o preço sobe; se sobra dólar, o preço cai. Esse sobe e desce livre é o câmbio flutuante. O Banco Central só aparece de vez em quando para acalmar exageros.",
+  "bullets": [
+   "Preço segue oferta e procura",
+   "BC não fixa o preço",
+   "Intervém só no exagero"
+  ],
+  "trap": "A banca diz que o governo fixa o dólar, mas no câmbio flutuante quem manda é o mercado."
+ },
+ "bank-cb-035": {
+  "title": "O empurrão para o Nordeste crescer",
+  "speech": "Para que serve aquele fundo que o Banco do Nordeste opera?",
+  "scene": "mapa",
+  "labels": [
+   "Nordeste cresce",
+   "FNE"
+  ],
+  "analogy": "O FNE é um fundo criado para empurrar o crescimento do Nordeste: ele financia quem produz na região, do campo à indústria, seguindo o plano de desenvolvimento regional. Quem opera esse dinheiro é o Banco do Nordeste.",
+  "bullets": [
+   "Financia quem produz",
+   "Foco no Nordeste",
+   "Operado pelo BNB"
+  ],
+  "trap": "A banca troca o FNE com fundos de outras regiões; o do Nordeste é o FNE, operado pelo BNB."
+ },
+ "bank-cb-036": {
+  "title": "O mapa que passa da fronteira",
+  "speech": "O fundo do Nordeste vale só para os nove estados da região?",
+  "scene": "mapa",
+  "labels": [
+   "9 estados do NE",
+   "Norte de MG e ES"
+  ],
+  "analogy": "O mapa do FNE é um pouco maior que o do Nordeste: além dos nove estados da região, ele alcança o norte de Minas Gerais e o norte do Espírito Santo, que fazem parte da área da SUDENE. É a pegadinha clássica dessa prova.",
+  "bullets": [
+   "9 estados do Nordeste",
+   "Inclui norte de MG",
+   "Inclui norte do ES"
+  ],
+  "trap": "A banca corta o norte de Minas e do Espírito Santo, mas eles fazem parte da área do FNE."
+ },
+ "bank-cb-037": {
+  "title": "Primeiro quem é pequeno e sofre com a seca",
+  "speech": "No fundo do Nordeste, quem tem prioridade para receber?",
+  "scene": "mapa",
+  "labels": [
+   "Pequenos primeiro",
+   "Foco no semiárido"
+  ],
+  "analogy": "O FNE funciona como uma fila de ajuda bem pensada: primeiro vêm os pequenos produtores e as micro e pequenas empresas, com atenção especial para o semiárido, onde a seca aperta. A ideia é fazer o dinheiro chegar a quem mais precisa crescer.",
+  "bullets": [
+   "Pequeno produtor primeiro",
+   "Micro e pequena empresa",
+   "Atenção ao semiárido"
+  ],
+  "trap": "A banca coloca as grandes empresas na frente, mas a lei manda priorizar os pequenos."
+ },
+ "bank-cb-038": {
+  "title": "O crédito da feirante e do camelô",
+  "speech": "Quem empresta pouquinho para quem vende na feira da cidade?",
+  "scene": "balcao",
+  "labels": [
+   "Crédito urbano",
+   "Crediamigo"
+  ],
+  "analogy": "O Crediamigo é o programa do Banco do Nordeste para quem trabalha por conta própria na cidade, como a feirante e o camelô. Ele empresta valores pequenos, com orientação de um agente e grupo de colegas garantindo juntos. No campo, o irmão dele é o Agroamigo.",
+  "bullets": [
+   "Para quem vende na cidade",
+   "Valores pequenos",
+   "Grupo garante junto"
+  ],
+  "trap": "A banca troca com o Agroamigo, que é do campo; o da cidade é o Crediamigo."
+ },
+ "bank-cb-039": {
+  "title": "O crédito de quem planta para viver",
+  "speech": "E o agricultor familiar pobrezinho, quem ajuda ele no campo?",
+  "scene": "mapa",
+  "labels": [
+   "Crédito no campo",
+   "Agroamigo"
+  ],
+  "analogy": "O Agroamigo leva crédito pequeno e orientado para o agricultor familiar de baixa renda, dentro do PRONAF B, que é a faixa dos mais pobres do campo. Um agente acompanha a família para o dinheiro virar plantação e renda.",
+  "bullets": [
+   "Agricultor familiar",
+   "PRONAF B, os mais pobres",
+   "Agente acompanha"
+  ],
+  "trap": "A banca troca com o Crediamigo, que é urbano; no campo, quem atua é o Agroamigo."
+ },
+ "bank-cb-040": {
+  "title": "Uma fatia do imposto vira crédito",
+  "speech": "De onde sai o dinheiro que alimenta o fundo do Nordeste?",
+  "scene": "cofre",
+  "labels": [
+   "Vem de IR e IPI",
+   "1,8% para o FNE"
+  ],
+  "analogy": "Todo ano, uma fatia dos impostos federais sobre renda e produtos industrializados é separada para os fundos regionais. Desses 3% no total, 1,8% vai para o Nordeste abastecer o FNE. É imposto virando empréstimo para quem produz na região.",
+  "bullets": [
+   "Fonte: IR e IPI",
+   "Total de 3% regionais",
+   "1,8% é do FNE"
+  ],
+  "trap": "A banca troca os percentuais das regiões; a maior fatia, 1,8%, é a do Nordeste."
+ },
+ "bank-cb-041": {
+  "title": "A guardiã das contas do FGTS",
+  "speech": "Quem guarda e organiza o dinheiro do FGTS de todo mundo?",
+  "scene": "cofre",
+  "labels": [
+   "Guarda o FGTS",
+   "Caixa"
+  ],
+  "analogy": "A Caixa é a guardiã do FGTS: ela centraliza o dinheiro, mantém a conta de cada trabalhador e organiza os saques e repasses. As regras maiores vêm do Conselho Curador, mas quem opera tudo no dia a dia é a Caixa.",
+  "bullets": [
+   "Caixa opera o FGTS",
+   "Guarda as contas",
+   "Segue o Conselho Curador"
+  ],
+  "trap": "A banca entrega o FGTS ao Banco do Brasil, mas o agente operador é a Caixa."
+ },
+ "bank-cb-042": {
+  "title": "Oito por cento todo mês, sem desconto",
+  "speech": "Quanto a empresa deposita no meu FGTS todo mês?",
+  "scene": "cofre",
+  "labels": [
+   "8% do salário",
+   "Sem desconto seu"
+  ],
+  "analogy": "Todo mês, a empresa deposita 8% do seu salário na sua conta do FGTS, e esse valor não sai do seu bolso: é custo dela. Para quem é aprendiz, o depósito é de 2%. É uma poupança forçada que cresce enquanto você trabalha.",
+  "bullets": [
+   "Empresa deposita 8%",
+   "Não desconta do salário",
+   "Aprendiz: 2%"
+  ],
+  "trap": "A banca diz que o FGTS desconta do salário, mas quem paga é só o empregador."
+ },
+ "bank-cb-043": {
+  "title": "A casa da loteria e do penhor",
+  "speech": "Além de banco, o que só a Caixa pode fazer no Brasil?",
+  "scene": "balcao",
+  "labels": [
+   "Loterias federais",
+   "Penhor de joias"
+  ],
+  "analogy": "A Caixa tem dois trabalhos exclusivos: operar as loterias federais, como a Mega-Sena, e fazer o penhor de joias, emprestando dinheiro deixando a joia como garantia. Nenhum outro banco pode fazer essas duas coisas.",
+  "bullets": [
+   "Só ela opera loterias",
+   "Só ela faz penhor",
+   "Exclusividade por lei"
+  ],
+  "trap": "A banca entrega loteria ou penhor a outros bancos, mas os dois são exclusivos da Caixa."
+ },
+ "bank-cb-044": {
+  "title": "Sacar todo ano tem um preço",
+  "speech": "Escolhi sacar o FGTS no aniversário. Se for demitido, pego tudo?",
+  "scene": "cofre",
+  "labels": [
+   "Saque todo ano",
+   "Só a multa"
+  ],
+  "analogy": "No saque-aniversário, você tira um pedaço do FGTS todo ano, mas troca o direito de sacar tudo na demissão. Se for demitido sem justa causa, recebe só a multa de 40% sobre o saldo. O restante continua guardado para outras situações previstas.",
+  "bullets": [
+   "Saca um pedaço por ano",
+   "Demissão: só a multa",
+   "Saldo fica guardado"
+  ],
+  "trap": "A banca promete o saldo inteiro na demissão, mas quem escolheu o aniversário recebe só a multa."
+ },
+ "bank-pt-001": {
+  "title": "O chapéuzinho que junta duas letras",
+  "speech": "Dirigir-se a gerência, a partir de segunda: onde vai o acento?",
+  "scene": "livro",
+  "labels": [
+   "à gerência",
+   "à toa tem acento"
+  ],
+  "analogy": "A crase é o encontro de dois a: a preposição a mais o artigo a, e o acento marca esse encontro. Em a partir de, não há artigo, porque vem verbo depois. Já à toa é expressão pronta de modo, e leva crase.",
+  "bullets": [
+   "Dois a viram à",
+   "Antes de verbo, sem crase",
+   "À toa leva crase"
+  ],
+  "trap": "A banca coloca crase em a partir de, mas antes de verbo nunca há crase."
+ },
+ "bank-pt-002": {
+  "title": "O verbo combina com quem sofre a ação",
+  "speech": "Contratou-se ou contrataram-se novos analistas? Quem manda?",
+  "scene": "livro",
+  "labels": [
+   "Sujeito no plural",
+   "Verbo no plural"
+  ],
+  "analogy": "Na frase, quem sofre a ação são os novos analistas, no plural, então o verbo também vai para o plural: contrataram-se. É como dizer foram contratados novos analistas. Se o sujeito fosse singular, o verbo ficaria no singular.",
+  "bullets": [
+   "Analistas no plural",
+   "Verbo acompanha",
+   "Contrataram-se"
+  ],
+  "trap": "A banca deixa o verbo no singular, mas o sujeito paciente está no plural."
+ },
+ "bank-pt-003": {
+  "title": "Apesar disso, seguiu em frente",
+  "speech": "Embora o cenário estivesse difícil, que palavra troca sem mudar?",
+  "scene": "livro",
+  "labels": [
+   "Embora é concessão",
+   "Conquanto igual"
+  ],
+  "analogy": "Embora apresenta um obstáculo que não impede a ação: o cenário estava difícil, mas o banco ampliou o crédito. Conquanto faz o mesmo papel de concessão, ou seja, de apesar disso. Por isso é a troca certa.",
+  "bullets": [
+   "Embora é apesar disso",
+   "Conquanto é igual",
+   "Causa é outra ideia"
+  ],
+  "trap": "A banca oferece porque, que é causa; concessão pede embora ou conquanto."
+ },
+ "bank-pt-004": {
+  "title": "O pronome no meio do verbo",
+  "speech": "Começando a frase no futuro, onde o pronome se encaixa?",
+  "scene": "livro",
+  "labels": [
+   "Futuro do presente",
+   "Pronome no meio"
+  ],
+  "analogy": "Quando a frase começa com verbo no futuro e nada puxa o pronome para antes, ele entra no meio do verbo: enviar-lhe-ei. É a mesóclise. Começar frase com me ou lhe solto não vale na norma-padrão.",
+  "bullets": [
+   "Verbo no futuro",
+   "Sem palavra atrativa",
+   "Pronome no meio"
+  ],
+  "trap": "A banca começa a frase com pronome solto, mas no futuro ele vai no meio do verbo."
+ },
+ "bank-pt-005": {
+  "title": "Mirar pede a preposição a",
+  "speech": "Visava o cargo ou visava ao cargo? Qual soa certo na prova?",
+  "scene": "livro",
+  "labels": [
+   "Visar pede o a",
+   "Visava ao cargo"
+  ],
+  "analogy": "Visar, no sentido de mirar um objetivo, pede a preposição a: quem mira, mira a alguma coisa. Por isso o certo é visava ao cargo. Sem o a, a frase fica errada na norma-padrão.",
+  "bullets": [
+   "Visar é almejar",
+   "Almejar pede a",
+   "Visava ao cargo"
+  ],
+  "trap": "A banca tira a preposição de visar e de outros verbos que pedem a, como obedecer."
+ },
+ "bank-pt-006": {
+  "title": "A pausa que entra e sai",
+  "speech": "Onde entram as vírgulas quando a frase tem um desvio no meio?",
+  "scene": "livro",
+  "labels": [
+   "Desvio no meio",
+   "Duas vírgulas"
+  ],
+  "analogy": "Quando um trecho de tempo entra no meio da frase, entre quem faz e o que faz, ele fica cercado por duas vírgulas: uma abre a pausa, a outra fecha. Uma vírgula sozinha separando sujeito e verbo é erro clássico.",
+  "bullets": [
+   "Trecho intercalado",
+   "Abre e fecha a pausa",
+   "Sujeito e verbo juntos"
+  ],
+  "trap": "A banca usa uma vírgula só entre sujeito e verbo, mas o desvio pede duas."
+ },
+ "bank-pt-007": {
+  "title": "A virada de rumo da frase",
+  "speech": "Contudo: essa palavra continua a ideia ou vira o rumo?",
+  "scene": "livro",
+  "labels": [
+   "Contudo é oposição",
+   "No entanto troca"
+  ],
+  "analogy": "Contudo faz a frase virar de rumo: apresenta um contraste, como um mas elegante. Por isso pode ser trocado por no entanto, porém ou todavia. Palavras como portanto concluem, e não contrastam.",
+  "bullets": [
+   "Contudo é contraste",
+   "Vale como mas",
+   "No entanto é igual"
+  ],
+  "trap": "A banca oferece portanto, que conclui; contudo pede ideia de oposição."
+ },
+ "bank-pt-008": {
+  "title": "O acento que ficou e o que saiu",
+  "speech": "Ideia e assembleia perderam o acento? E herói, manteve?",
+  "scene": "livro",
+  "labels": [
+   "Herói mantém",
+   "Ideia perdeu"
+  ],
+  "analogy": "Pelo acordo ortográfico, ideia e assembleia perderam o acento, e voo também ficou sem. Herói mantém, porque o acento está na sílaba forte final. Bônus continua acentuado por terminar em us com sílaba forte antes.",
+  "bullets": [
+   "Herói com acento",
+   "Ideia e voo sem",
+   "Bônus com acento"
+  ],
+  "trap": "A banca acentua ideia e voo no estilo antigo, mas o acordo tirou esses acentos."
+ },
+ "bank-pt-009": {
+  "title": "A palavra que mostra posse",
+  "speech": "A transparência, a importância dela: qual palavra liga as duas?",
+  "scene": "livro",
+  "labels": [
+   "Posse entre nomes",
+   "Cuja"
+  ],
+  "analogy": "Quando uma coisa pertence a outra, usamos cuja: a importância da transparência vira cuja importância. Ela combina com a palavra seguinte, importância, no feminino. E depois de cuja nunca entra artigo.",
+  "bullets": [
+   "Cujo mostra posse",
+   "Combina com o nome seguinte",
+   "Sem artigo depois"
+  ],
+  "trap": "A banca coloca artigo depois de cuja ou troca por que a, mas posse pede cuja."
+ },
+ "bank-pt-010": {
+  "title": "Responder só o que o texto diz",
+  "speech": "A alternativa parece verdade na vida real. Posso marcar?",
+  "scene": "livro",
+  "labels": [
+   "Só vale o texto",
+   "Nada de extrapolar"
+  ],
+  "analogy": "Na prova de interpretação, não basta a frase ser verdade no mundo: ela precisa estar apoiada no texto. Marcar algo que o texto não disse nem deixou inferir é extrapolar, e é o erro que a banca mais explora.",
+  "bullets": [
+   "Verdade não basta",
+   "Precisa estar no texto",
+   "Extrapolar é o erro"
+  ],
+  "trap": "A banca oferece uma frase verdadeira fora do texto para fisgar quem não volta à leitura."
+ },
+ "bank-pt-011": {
+  "title": "Bem ou mal, finalidade ou parecido",
+  "speech": "Funcionou mau ou mal? E a fim de junto ou separado?",
+  "scene": "livro",
+  "labels": [
+   "Mal opõe bem",
+   "A fim de é para"
+  ],
+  "analogy": "Mal é o contrário de bem: o sistema funcionou mal. Mau é o contrário de bom, como mau humor. E a fim de, separado, significa para; afim junto significa parecido. Na frase, os dois usos certos são mal e a fim de.",
+  "bullets": [
+   "Mal opõe bem",
+   "Mau opõe bom",
+   "A fim de é para"
+  ],
+  "trap": "A banca troca mal por mau e junta a fim de, mas finalidade se escreve separado."
+ },
+ "bank-pt-012": {
+  "title": "Virar a frase sem mudar o tempo",
+  "speech": "O Banco Central aprovou. Como fica com a norma na frente?",
+  "scene": "livro",
+  "labels": [
+   "Aprovou é passado",
+   "Foi aprovada"
+  ],
+  "analogy": "Para virar a frase, quem sofria a ação vai para a frente e o verbo ser entra no mesmo tempo do original. Aprovou está no passado, então vira foi aprovada. Mudar o tempo do ser mudaria o sentido da frase.",
+  "bullets": [
+   "Quem sofre vai à frente",
+   "Ser no mesmo tempo",
+   "Foi aprovada"
+  ],
+  "trap": "A banca troca o tempo do verbo ser, mas ele precisa acompanhar o aprovou original."
+ },
+ "bank-mf-001": {
+  "title": "O juro que rende sobre o juro",
+  "speech": "Dez mil a 10% ao ano por dois anos: rende mil mais mil?",
+  "scene": "balanca",
+  "labels": [
+   "Juro sobre juro",
+   "R$ 12.100"
+  ],
+  "analogy": "Nos juros compostos, o segundo ano rende sobre o bolo já crescido: 10 mil viram 11 mil no primeiro ano, e 10% de 11 mil são 1.100 no segundo. No fim, são 12.100 reais. É a bola de neve do dinheiro.",
+  "bullets": [
+   "Ano 1: vira 11 mil",
+   "Ano 2: rende 1.100",
+   "Total de 12.100"
+  ],
+  "trap": "A banca soma 1.000 mais 1.000 como juros simples, mas composto rende sobre o montante."
+ },
+ "bank-mf-002": {
+  "title": "Parcela que cai ou parcela igual",
+  "speech": "No SAC e na Price, o que fica igual todo mês em cada um?",
+  "scene": "balanca",
+  "labels": [
+   "SAC: parcela cai",
+   "Price: igual"
+  ],
+  "analogy": "No SAC, você paga sempre o mesmo pedaço da dívida, e como os juros diminuem, a parcela cai mês a mês. Na Price, a parcela é sempre igual: no começo ela é quase só juros, e o pedaço da dívida cresce com o tempo.",
+  "bullets": [
+   "SAC paga pedaço fixo",
+   "Parcela do SAC cai",
+   "Price mantém a parcela"
+  ],
+  "trap": "A banca inverte: parcela fixa é da Price; no SAC, fixa é a parte que abate a dívida."
+ },
+ "bank-mf-003": {
+  "title": "O desconto calculado sobre o valor cheio",
+  "speech": "Título de 20 mil, desconto de 2% ao mês por 3 meses. Recebo quanto?",
+  "scene": "balanca",
+  "labels": [
+   "Desconto de 1.200",
+   "Recebe 18.800"
+  ],
+  "analogy": "No desconto comercial, o banco calcula sobre o valor cheio do título: 2% de 20 mil são 400 por mês, vezes 3 meses, desconto de 1.200. Você recebe 20 mil menos 1.200, ou seja, 18.800 reais.",
+  "bullets": [
+   "2% de 20 mil: 400",
+   "Vezes 3 meses: 1.200",
+   "Recebe 18.800"
+  ],
+  "trap": "A banca calcula o desconto sobre o valor recebido, mas no comercial é sobre o valor cheio."
+ },
+ "bank-mf-004": {
+  "title": "O ano que rende mais que o anúncio",
+  "speech": "24% ao ano com juros todo mês vira quanto de verdade?",
+  "scene": "balanca",
+  "labels": [
+   "2% ao mês",
+   "Ano rende 26,82%"
+  ],
+  "analogy": "A taxa de 24% ao ano é só o anúncio: dividindo por 12 meses, são 2% ao mês. Como cada mês rende sobre o anterior, o ano fecha em cerca de 26,82%, mais que os 24% anunciados. É o juro composto trabalhando mês a mês.",
+  "bullets": [
+   "24 dividido por 12",
+   "2% ao mês",
+   "Ano fecha em 26,82%"
+  ],
+  "trap": "A banca trata 24% como ganho real do ano, mas com capitalização mensal ele passa disso."
+ },
+ "bank-mf-005": {
+  "title": "A primeira parcela é a maior",
+  "speech": "60 mil no SAC em 12 meses a 1%: quanto é a primeira parcela?",
+  "scene": "balanca",
+  "labels": [
+   "Abate 5 mil",
+   "Primeira: 5.600"
+  ],
+  "analogy": "No SAC, a dívida é fatiada em pedaços iguais: 60 mil em 12 meses são 5 mil por mês. No primeiro mês, os juros são 1% de 60 mil, ou seja, 600. Somando, a primeira parcela é 5.600 reais, a maior de todas.",
+  "bullets": [
+   "60 mil em 12 fatias",
+   "Juros do mês: 600",
+   "Primeira parcela: 5.600"
+  ],
+  "trap": "A banca esquece os juros do primeiro mês ou calcula sobre o saldo já abatido."
+ },
+ "bank-mf-006": {
+  "title": "A parcela que desce de degrau em degrau",
+  "speech": "Se a primeira parcela do SAC é 5.600, quanto cai a cada mês?",
+  "scene": "balanca",
+  "labels": [
+   "Cai 50 por mês",
+   "Segunda: 5.550"
+  ],
+  "analogy": "Todo mês a dívida diminui 5 mil, então os juros caem 1% de 5 mil, ou seja, 50 reais. A parcela desce de degrau em degrau: a segunda já é 5.550. É a escadinha do SAC.",
+  "bullets": [
+   "Dívida cai 5 mil",
+   "Juros caem 50",
+   "Segunda parcela: 5.550"
+  ],
+  "trap": "A banca faz a parcela cair 500 ou ficar igual, mas a queda é só dos juros: 50 por mês."
+ },
+ "bank-mf-007": {
+  "title": "Descontar a inflação do ganho",
+  "speech": "Ganhei 15,5% e a inflação foi 5%. Meu ganho real é 10,5%?",
+  "scene": "balanca",
+  "labels": [
+   "Ganho real: 10%",
+   "Não é só subtrair"
+  ],
+  "analogy": "Para saber o ganho de verdade, não basta subtrair: é preciso dividir o que você ganhou pelo que os preços subiram. 1,155 dividido por 1,05 dá 1,10, ou seja, ganho real de 10%. Subtrair direto daria 10,5%, que está errado.",
+  "bullets": [
+   "Divida, não subtraia",
+   "1,155 por 1,05",
+   "Ganho real de 10%"
+  ],
+  "trap": "A banca espera você subtrair 15,5 menos 5, mas o certo é dividir os fatores."
+ },
+ "bank-mf-008": {
+  "title": "No simples, é só multiplicar",
+  "speech": "3% ao mês em juros simples vira quanto em um ano?",
+  "scene": "balanca",
+  "labels": [
+   "3% vezes 12",
+   "36% ao ano"
+  ],
+  "analogy": "Nos juros simples, o rendimento não rende sobre si mesmo, então é só multiplicar: 3% ao mês vezes 12 meses são 36% ao ano. Nos compostos seria mais, porque o juro renderia sobre o juro.",
+  "bullets": [
+   "Simples é proporcional",
+   "3 vezes 12",
+   "36% ao ano"
+  ],
+  "trap": "A banca usa a conta dos compostos, mas em juros simples basta multiplicar."
+ },
+ "bank-mf-009": {
+  "title": "Virar a frase do avesso",
+  "speech": "Se o crédito não foi aprovado, o que dá para concluir do score?",
+  "scene": "livro",
+  "labels": [
+   "Nega e inverte",
+   "Mesma verdade"
+  ],
+  "analogy": "A frase se o score for alto, o crédito é aprovado pode ser virada do avesso sem perder a verdade: se o crédito não foi aprovado, o score não era alto. Negar os dois lados e inverter a ordem mantém o mesmo sentido.",
+  "bullets": [
+   "Inverte a ordem",
+   "Nega os dois lados",
+   "Sentido se mantém"
+  ],
+  "trap": "A banca inverte sem negar, ou nega sem inverter; a equivalência pede os dois juntos."
+ },
+ "bank-mf-010": {
+  "title": "Quem contou duas vezes sai da conta",
+  "speech": "60 com cartão, 50 com seguro, 20 com os dois. Quantas pessoas são?",
+  "scene": "fila",
+  "labels": [
+   "Tira o repetido",
+   "90 clientes"
+  ],
+  "analogy": "Somando 60 e 50, quem tem cartão e seguro foi contado duas vezes. Tirando os 20 repetidos, sobram 90 clientes diferentes. É como contar a turma da sala sem contar ninguém em dobro.",
+  "bullets": [
+   "60 mais 50: 110",
+   "Tira os 20 repetidos",
+   "Total de 90 clientes"
+  ],
+  "trap": "A banca espera a soma direta de 110, mas quem tem os dois produtos conta uma vez só."
+ },
+ "bank-mf-011": {
+  "title": "A corrida entre a reta e a curva",
+  "speech": "Juros simples ou compostos: quem ganha em cada prazo?",
+  "scene": "balanca",
+  "labels": [
+   "Meio período",
+   "Depois: composto"
+  ],
+  "analogy": "Pensa numa corrida: em meio período, a reta dos juros simples está um pouquinho na frente da curva dos compostos. Em um período, empatam. Depois disso, a curva dispara e os compostos vencem com folga.",
+  "bullets": [
+   "Meio período: simples na frente",
+   "Um período: empate",
+   "Depois: composto dispara"
+  ],
+  "trap": "A banca diz que composto sempre ganha, mas antes de um período o simples fica na frente."
+ },
+ "bank-mf-012": {
+  "title": "Subir a ladeira é mais difícil",
+  "speech": "Caiu 20%. Subir 20% de volta resolve e volta ao início?",
+  "scene": "balanca",
+  "labels": [
+   "Caiu para 80",
+   "Precisa subir 25%"
+  ],
+  "analogy": "Se você tinha 100 e caiu 20%, ficou com 80. Para voltar aos 100, faltam 20 sobre uma base menor, de 80: 20 dividido por 80 é 25%. Cair é fácil; recuperar exige um empurrão maior.",
+  "bullets": [
+   "100 vira 80",
+   "Faltam 20 sobre 80",
+   "Alta necessária: 25%"
+  ],
+  "trap": "A banca oferece 20% de alta, mas sobre a base menor de 80 o necessário é 25%."
+ },
+ "bank-vd-001": {
+  "title": "Só empresto se você levar o outro",
+  "speech": "O crédito só sai se eu contratar outro produto junto. Pode isso?",
+  "scene": "balcao",
+  "labels": [
+   "Venda casada",
+   "Proibido por lei"
+  ],
+  "analogy": "Condicionar o empréstimo à compra de outro produto é venda casada, como a loja que só vende o celular se você levar a capinha cara junto. O Código de Defesa do Consumidor proíbe essa imposição. Oferecer é permitido; obrigar, não.",
+  "bullets": [
+   "Obrigou a levar outro",
+   "É venda casada",
+   "CDC proíbe"
+  ],
+  "trap": "A banca trata como oferta normal, mas condicionar a aprovação a outro produto é proibido."
+ },
+ "bank-vd-002": {
+  "title": "O acompanhamento que combina",
+  "speech": "Abri a conta e ofereceram um seguro junto, sem obrigar. Que nome tem?",
+  "scene": "balcao",
+  "labels": [
+   "Produto combina",
+   "Venda cruzada"
+  ],
+  "analogy": "Oferecer um seguro para quem acabou de abrir a conta é como sugerir a sobremesa depois do prato principal: combina com o que a pessoa já pegou. Isso é venda cruzada, ou cross-selling, e é permitido quando não há obrigação.",
+  "bullets": [
+   "Produto complementar",
+   "Oferta sem obrigação",
+   "Venda cruzada"
+  ],
+  "trap": "A banca confunde com venda casada, mas aqui a oferta é opcional, sem imposição."
+ },
+ "bank-vd-003": {
+  "title": "Mostrar o tamanho do problema",
+  "speech": "No método de perguntas, para que serve apertar a consequência?",
+  "scene": "balcao",
+  "labels": [
+   "Mostra o estrago",
+   "Implicação"
+  ],
+  "analogy": "A pergunta de implicação faz o cliente enxergar o custo de continuar como está, como somar quanto ele já perdeu pagando juros altos no rotativo. Quando o problema pesa de verdade, a solução ganha valor aos olhos dele.",
+  "bullets": [
+   "Mostra o custo do problema",
+   "Cliente sente o impacto",
+   "Solução ganha valor"
+  ],
+  "trap": "A banca troca com a pergunta de situação, que só levanta dados; implicação mostra o estrago."
+ },
+ "bank-vd-004": {
+  "title": "Banco também segue o código do consumidor",
+  "speech": "Banco é empresa comum: o código do consumidor vale para ele?",
+  "scene": "livro",
+  "labels": [
+   "CDC vale no banco",
+   "Súmula 297"
+  ],
+  "analogy": "O Superior Tribunal de Justiça já decidiu: o Código de Defesa do Consumidor vale para os bancos também. Isso garante informação clara sobre taxas e proíbe cláusulas abusivas e venda casada. Cliente de banco é consumidor como qualquer outro.",
+  "bullets": [
+   "CDC alcança os bancos",
+   "Decisão do STJ",
+   "Cliente protegido"
+  ],
+  "trap": "A banca diz que banco tem regra própria e foge do CDC, mas a súmula manda aplicar."
+ },
+ "bank-vd-005": {
+  "title": "Começar no app, terminar na agência",
+  "speech": "Comecei no celular e fui à agência. Preciso contar tudo de novo?",
+  "scene": "balcao",
+  "labels": [
+   "Canais ligados",
+   "Histórico único"
+  ],
+  "analogy": "No atendimento omnichannel, todos os canais conversam entre si: você começa a simulação no aplicativo e termina na agência sem repetir nada, porque o histórico acompanha você. É uma conversa só, em várias telas.",
+  "bullets": [
+   "App, site e agência ligados",
+   "Histórico acompanha",
+   "Sem começar do zero"
+  ],
+  "trap": "A banca confunde com ter vários canais soltos; omnichannel é os canais integrados."
+ },
+ "bank-vd-006": {
+  "title": "Quem passa na frente por lei",
+  "speech": "Na fila do banco, quem tem direito de ser atendido primeiro?",
+  "scene": "fila",
+  "labels": [
+   "Prioridade por lei",
+   "Fila preferencial"
+  ],
+  "analogy": "A lei garante atendimento prioritário para pessoas com deficiência, autistas, idosos, gestantes, lactantes, pessoas com criança de colo, obesos e doadores de sangue. Não depende de renda nem de ser cliente antigo: é direito de quem está na lista.",
+  "bullets": [
+   "Idosos e gestantes",
+   "Deficiência e autismo",
+   "Direito garantido por lei"
+  ],
+  "trap": "A banca coloca cliente rico na lista, mas a prioridade é por condição da pessoa, não por renda."
+ },
+ "bank-vd-007": {
+  "title": "Você indicaria para um amigo?",
+  "speech": "Aquela nota de 0 a 10 que o banco pede mede o quê?",
+  "scene": "balcao",
+  "labels": [
+   "Nota de 0 a 10",
+   "NPS"
+  ],
+  "analogy": "O NPS pergunta se você indicaria o banco para um amigo, de 0 a 10. Quem dá 9 ou 10 é promotor, quem dá até 6 é detrator. A nota final mostra a lealdade dos clientes, não só se eles estão satisfeitos hoje.",
+  "bullets": [
+   "Pergunta da indicação",
+   "9 e 10 são promotores",
+   "Mede lealdade"
+  ],
+  "trap": "A banca trata o NPS como pesquisa de satisfação comum, mas ele mede a vontade de recomendar."
+ },
+ "bank-vd-008": {
+  "title": "Ouvir antes de responder",
+  "speech": "O cliente achou a taxa alta. Qual é a melhor resposta?",
+  "scene": "balcao",
+  "labels": [
+   "Escuta primeiro",
+   "Custo total"
+  ],
+  "analogy": "Diante da objeção, o bom atendente ouve com calma, reconhece a preocupação e compara o custo total da operação, não só a taxa anunciada. Sem falar mal do concorrente. É assim que a confiança se constrói na venda consultiva.",
+  "bullets": [
+   "Escuta ativa primeiro",
+   "Compara o custo total",
+   "Sem denegrir o outro"
+  ],
+  "trap": "A banca sugere rebater na hora ou atacar o concorrente, mas o certo é ouvir e mostrar o CET."
+ },
+ "bank-vd-009": {
+  "title": "O preço inteiro, sem letra miúda",
+  "speech": "A taxa do empréstimo é o custo todo ou tem mais coisa escondida?",
+  "scene": "balanca",
+  "labels": [
+   "Custos juntos",
+   "CET"
+  ],
+  "analogy": "O CET é o preço inteiro do empréstimo: soma juros, imposto, tarifas e seguros numa taxa anual só. É como o preço final da compra com frete e impostos incluídos. Com ele, dá para comparar bancos sem cair em letra miúda.",
+  "bullets": [
+   "Juros mais impostos",
+   "Tarifas e seguros juntos",
+   "Uma taxa para comparar"
+  ],
+  "trap": "A banca reduz o CET à taxa de juros, mas ele inclui todos os encargos da operação."
+ },
+ "bank-vd-010": {
+  "title": "Quitar antes, pagar menos juros",
+  "speech": "Se eu quitar o financiamento antes, pago os juros do futuro?",
+  "scene": "balanca",
+  "labels": [
+   "Quita antes",
+   "Juros caem junto"
+  ],
+  "analogy": "Quem quita antes não paga juros pelo tempo que não usou: a lei manda reduzir os juros na proporção do período antecipado. É como devolver o carro alugado antes e pagar só pelos dias usados.",
+  "bullets": [
+   "Quitação antecipada",
+   "Juros do futuro saem",
+   "Redução proporcional"
+  ],
+  "trap": "A banca cobra os juros até o fim do contrato, mas o CDC manda abater o período antecipado."
+ },
+ "bank-vd-011": {
+  "title": "Presente caro compra decisão",
+  "speech": "Cliente ofereceu uma viagem ao gerente que aprova crédito. Pode?",
+  "scene": "balcao",
+  "labels": [
+   "Presente caro",
+   "Infração ética"
+  ],
+  "analogy": "Aceitar presente caro, comissão ou viagem de cliente ou fornecedor mistura o bolso do funcionário com a decisão do banco. Quem recebe favor perde a imparcialidade para aprovar crédito ou licitação. Por isso os códigos de ética tratam isso como infração grave.",
+  "bullets": [
+   "Favor de cliente ou fornecedor",
+   "Perde a imparcialidade",
+   "Infração ética grave"
+  ],
+  "trap": "A banca trata como gentileza comum, mas vantagem pessoal ligada à decisão é proibida."
+ },
+ "bank-vd-012": {
+  "title": "O sapato certo para cada pé",
+  "speech": "Por que o banco pergunta meu perfil antes de indicar investimento?",
+  "scene": "balcao",
+  "labels": [
+   "Perfil do cliente",
+   "Produto adequado"
+  ],
+  "analogy": "A análise de perfil é como provar o sapato antes de comprar: o banco verifica seu objetivo, seu prazo e quanto risco você aguenta. Só então indica produtos que combinam com você. Vender investimento arriscado para quem é conservador é proibido.",
+  "bullets": [
+   "Objetivo e prazo",
+   "Quanto risco aguenta",
+   "Produto que combina"
+  ],
+  "trap": "A banca reduz a análise a saber a renda, mas ela mede objetivo, prazo e tolerância a risco."
+ },
+ "bank-vd-013": {
+  "title": "Cada cliente, uma conversa",
+  "speech": "Por que o banco não oferece o mesmo pacote para todo mundo?",
+  "scene": "fila",
+  "labels": [
+   "Perfil e ciclo",
+   "Oferta sob medida"
+  ],
+  "analogy": "Um universitário, um produtor rural e um aposentado vivem momentos bem diferentes, então o banco separa os clientes por perfil e ciclo de vida. Assim, cada um recebe oferta que faz sentido para sua realidade, em vez de um pacote igual para todos.",
+  "bullets": [
+   "Separa por perfil",
+   "Olha o ciclo de vida",
+   "Oferta personalizada"
+  ],
+  "trap": "A banca segmenta só por renda, mas o critério certo combina comportamento e momento de vida."
+ },
+ "bank-vd-014": {
+  "title": "Sete dias para mudar de ideia",
+  "speech": "Contratei pelo aplicativo e me arrependi. Posso desistir?",
+  "scene": "balcao",
+  "labels": [
+   "Contratou de longe",
+   "7 dias p/ desistir"
+  ],
+  "analogy": "Quem contrata fora da agência, pelo aplicativo ou telefone, tem 7 dias para mudar de ideia e desistir, recebendo de volta o que pagou. É o direito de arrependimento, pensado para compras feitas sem ver o vendedor na frente.",
+  "bullets": [
+   "Compra fora da agência",
+   "7 dias para desistir",
+   "Dinheiro de volta"
+  ],
+  "trap": "A banca limita o arrependimento à compra presencial, mas ele vale justamente para a distância."
+ },
+ "bank-vd-015": {
+  "title": "A última porta dentro do banco",
+  "speech": "O SAC não resolveu meu problema. Para onde eu vou agora?",
+  "scene": "fila",
+  "labels": [
+   "Depois do SAC",
+   "Ouvidoria"
+  ],
+  "analogy": "A ouvidoria é a última porta dentro do banco: ela recebe os casos que o SAC e a agência não resolveram, com independência para rever a decisão. Primeiro tenta-se o atendimento comum; só depois entra a ouvidoria.",
+  "bullets": [
+   "SAC não resolveu",
+   "Ouvidoria revê o caso",
+   "Última instância interna"
+  ],
+  "trap": "A banca coloca a ouvidoria como primeiro canal, mas ela é a última instância do banco."
+ },
+ "bank-vd-016": {
+  "title": "Cuidar depois da venda",
+  "speech": "Vendi o produto. O trabalho acabou ou está só começando?",
+  "scene": "balcao",
+  "labels": [
+   "Acompanha o uso",
+   "Cliente fica"
+  ],
+  "analogy": "Depois da venda, acompanhar se o cliente ativou o aplicativo e entendeu os benefícios evita arrependimento e cancelamento. Cliente bem cuidado fica, indica o banco e volta para novas compras. Pós-venda é o que transforma venda em relacionamento.",
+  "bullets": [
+   "Ajuda a usar o produto",
+   "Evita cancelamento",
+   "Gera confiança e indicação"
+  ],
+  "trap": "A banca trata pós-venda como custo inútil, mas ele é o que segura o cliente no banco."
+ },
+ "bank-ti-001": {
+  "title": "A isca com cheiro de banco",
+  "speech": "Chegou um aviso de conta bloqueada pedindo minha senha. É verdade?",
+  "scene": "placa",
+  "labels": [
+   "Mensagem falsa",
+   "Phishing"
+  ],
+  "analogy": "O golpe de phishing joga uma isca: mensagem com cara de banco, urgência para clicar e pedido de senha ou token. Banco de verdade nunca pede senha por link. A pressa é o sinal mais claro da armadilha.",
+  "bullets": [
+   "Mensagem com cara de banco",
+   "Pressa para clicar",
+   "Rouba senha e token"
+  ],
+  "trap": "A banca chama de vírus, mas o golpe aqui é enganar a pessoa com mensagem falsa."
+ },
+ "bank-ti-002": {
+  "title": "O sequestrador de arquivos",
+  "speech": "Meus arquivos travaram e pedem resgate. Que golpe é esse?",
+  "scene": "cofre",
+  "labels": [
+   "Arquivos travados",
+   "Ransomware"
+  ],
+  "analogy": "O ransomware é um sequestrador digital: ele tranca seus arquivos com criptografia e exige pagamento para devolver o acesso. A melhor defesa é ter cópias de segurança guardadas separadas, para restaurar tudo sem pagar resgate.",
+  "bullets": [
+   "Tranca os arquivos",
+   "Pede resgate",
+   "Cópia de segurança salva"
+  ],
+  "trap": "A banca confunde com vírus comum, mas ransomware é o que sequestra e pede resgate."
+ },
+ "bank-ti-003": {
+  "title": "A multidão que trava a porta",
+  "speech": "O aplicativo caiu com um ataque de acessos. Qual pilar foi atingido?",
+  "scene": "fila",
+  "labels": [
+   "Sistema fora do ar",
+   "Disponibilidade"
+  ],
+  "analogy": "O ataque DDoS manda uma multidão de acessos falsos ao mesmo tempo, como milhares de pessoas travando a porta da loja. Ninguém legítimo consegue entrar. O pilar atingido é a disponibilidade, ou seja, o sistema estar acessível quando você precisa.",
+  "bullets": [
+   "Acessos falsos em massa",
+   "Sistema sai do ar",
+   "Pilar da disponibilidade"
+  ],
+  "trap": "A banca troca com confidencialidade, mas sistema fora do ar é problema de disponibilidade."
+ },
+ "bank-ti-004": {
+  "title": "Senha na cabeça, dedo na mão",
+  "speech": "Senha mais digital: por que essa dupla protege tanto?",
+  "scene": "cofre",
+  "labels": [
+   "Algo que você sabe",
+   "Algo que você é"
+  ],
+  "analogy": "A autenticação forte junta coisas diferentes: a senha, que é algo que você sabe, e a digital, que é algo que você é. Roubar um deles não basta para entrar. Com o celular cadastrado, entra também algo que você tem.",
+  "bullets": [
+   "Senha: você sabe",
+   "Digital: você é",
+   "Celular: você tem"
+  ],
+  "trap": "A banca coloca senha e PIN como dois fatores, mas os dois são conhecimento; fator precisa mudar de tipo."
+ },
+ "bank-ti-005": {
+  "title": "Os dados que pedem cuidado dobrado",
+  "speech": "Biometria e religião são dados comuns ou têm proteção maior?",
+  "scene": "livro",
+  "labels": [
+   "Cuidado dobrado",
+   "Dado sensível"
+  ],
+  "analogy": "Alguns dados podem gerar preconceito se vazarem, como origem racial, religião, opinião política, saúde e biometria. A LGPD chama esses de dados sensíveis e exige cuidado reforçado para tratá-los. Nome e endereço são dados pessoais comuns.",
+  "bullets": [
+   "Saúde, crença, biometria",
+   "Risco de discriminação",
+   "Proteção reforçada"
+  ],
+  "trap": "A banca trata biometria como dado comum, mas ela é dado sensível pela LGPD."
+ },
+ "bank-ti-006": {
+  "title": "Cofre em casa, depósito na rua",
+  "speech": "Banco pode guardar o crítico em casa e o resto na nuvem pública?",
+  "scene": "cofre",
+  "labels": [
+   "Privada e pública",
+   "Nuvem híbrida"
+  ],
+  "analogy": "Na nuvem híbrida, o banco guarda os dados críticos no seu cofre privado e usa a nuvem pública para crescer quando precisa de espaço. É como ter o cofre em casa e um depósito alugado para o excesso. Os dois ambientes trabalham ligados.",
+  "bullets": [
+   "Crítico fica privado",
+   "Excesso vai ao público",
+   "Dois ambientes ligados"
+  ],
+  "trap": "A banca chama de nuvem pública qualquer uso externo, mas misturar os dois é híbrida."
+ },
+ "bank-ti-007": {
+  "title": "Pedir a lista e identificar cada um",
+  "speech": "Como consulto clientes numa tabela e identifico cada registro?",
+  "scene": "livro",
+  "labels": [
+   "Consulta SELECT",
+   "Chave única"
+  ],
+  "analogy": "Para consultar registros, o comando é o SELECT, como pedir a lista de clientes ao arquivo. A chave primária é o número único de cada registro, como o CPF: ninguém repete e ninguém fica sem. É ela que identifica cada linha.",
+  "bullets": [
+   "SELECT consulta",
+   "Chave primária identifica",
+   "Única e obrigatória"
+  ],
+  "trap": "A banca troca SELECT por comandos de apagar ou criar, mas consultar é SELECT."
+ },
+ "bank-ti-008": {
+  "title": "Três bichos, três jeitos de entrar",
+  "speech": "Vírus, verme e cavalo de Troia: qual se espalha sozinho?",
+  "scene": "placa",
+  "labels": [
+   "Worm anda sozinho",
+   "Trojan se disfarça"
+  ],
+  "analogy": "O vírus precisa de um arquivo hospedeiro para viajar, como carona. O worm anda sozinho pela rede, explorando falhas sem ajuda. O cavalo de Troia chega disfarçado de programa bonzinho. Cada um entra de um jeito.",
+  "bullets": [
+   "Vírus pega carona",
+   "Worm se espalha sozinho",
+   "Trojan vem disfarçado"
+  ],
+  "trap": "A banca diz que vírus se espalha sozinho, mas quem faz isso é o worm."
+ },
+ "bank-ti-009": {
+  "title": "A média que ignora a palavra",
+  "speech": "100, 200, a palavra Isento e 300: qual é a média?",
+  "scene": "balanca",
+  "labels": [
+   "Só números contam",
+   "Média de 200"
+  ],
+  "analogy": "A função MÉDIA só enxerga números: a palavra Isento é ignorada, como se não estivesse ali. Somando 100, 200 e 300, são 600 divididos por 3 números, média de 200. Texto não entra na conta nem como zero.",
+  "bullets": [
+   "Texto fica de fora",
+   "600 dividido por 3",
+   "Média de 200"
+  ],
+  "trap": "A banca conta o texto como zero e divide por 4, mas a MÉDIA ignora texto."
+ },
+ "bank-ti-010": {
+  "title": "Assinar com a chave só sua",
+  "speech": "Na assinatura digital, qual chave eu uso para assinar?",
+  "scene": "livro",
+  "labels": [
+   "Assina: privada",
+   "Confere: pública"
+  ],
+  "analogy": "Você assina com sua chave privada, que só você guarda, como a assinatura da sua mão. Qualquer pessoa confere a assinatura usando sua chave pública, que é aberta. Se assinar com a pública, qualquer um poderia falsificar.",
+  "bullets": [
+   "Privada assina",
+   "Pública confere",
+   "Só você tem a privada"
+  ],
+  "trap": "A banca inverte as chaves: assinar é com a privada; a pública só confere."
+ },
+ "bank-ti-011": {
+  "title": "O cadeado protege o caminho",
+  "speech": "O cadeado no navegador garante que o site é do meu banco?",
+  "scene": "placa",
+  "labels": [
+   "Caminho protegido",
+   "Confira o endereço"
+  ],
+  "analogy": "O cadeado do HTTPS protege o caminho entre você e o site, embaralhando os dados para ninguém espiar no meio. Mas ele não garante que o site é o banco verdadeiro: golpista também pode ter cadeado em endereço parecido. Confira sempre o endereço exato.",
+  "bullets": [
+   "Dados embaralhados",
+   "Protege o caminho",
+   "Confira o endereço"
+  ],
+  "trap": "A banca diz que cadeado prova site verdadeiro, mas ele só protege a conexão."
+ },
+ "bank-ti-012": {
+  "title": "O carteiro que entrega e o que organiza",
+  "speech": "Qual protocolo envia e-mail e qual mantém tudo sincronizado?",
+  "scene": "fila",
+  "labels": [
+   "SMTP envia",
+   "IMAP sincroniza"
+  ],
+  "analogy": "O SMTP é o carteiro que leva sua carta embora: ele envia o e-mail. O IMAP é o organizador que mantém as pastas iguais no celular e no computador, guardadas no servidor. Enviar é SMTP; sincronizar é IMAP.",
+  "bullets": [
+   "SMTP envia o e-mail",
+   "IMAP mantém sincronizado",
+   "Pastas iguais em tudo"
+  ],
+  "trap": "A banca troca os dois: quem envia é o SMTP; o IMAP cuida do recebimento sincronizado."
+ },
+ "bank-ti-013": {
+  "title": "Muito, rápido e de todo tipo",
+  "speech": "Quais são os três Vs que definem os dados gigantes?",
+  "scene": "mapa",
+  "labels": [
+   "Volume, velocidade",
+   "Variedade"
+  ],
+  "analogy": "Big Data é dado em quantidade enorme, chegando muito rápido e de todo tipo: tabelas, textos, áudios e registros. Esses são os três Vs: volume, velocidade e variedade. É como um rio largo, veloz e cheio de coisas diferentes.",
+  "bullets": [
+   "Volume: quantidade enorme",
+   "Velocidade: tempo real",
+   "Variedade: todo tipo"
+  ],
+  "trap": "A banca troca variedade por verdade ou valor, mas os Vs clássicos são volume, velocidade e variedade."
+ },
+ "bank-ti-014": {
+  "title": "Quem decide o que vem primeiro",
+  "speech": "No time ágil, quem organiza a fila de tarefas do produto?",
+  "scene": "fila",
+  "labels": [
+   "Prioriza a fila",
+   "Product Owner"
+  ],
+  "analogy": "O Product Owner é quem cuida da fila de tarefas do produto, decidindo o que vem primeiro para entregar mais valor ao cliente. O Scrum Master ajuda o time a trabalhar bem, mas quem prioriza a lista é o Product Owner.",
+  "bullets": [
+   "Organiza a lista",
+   "Prioriza pelo valor",
+   "Product Owner"
+  ],
+  "trap": "A banca entrega a lista ao Scrum Master, mas priorizar o produto é papel do Product Owner."
+ },
+ "bank-ti-015": {
+  "title": "A cópia desde a última cópia inteira",
+  "speech": "Qual cópia guarda tudo que mudou desde a cópia completa?",
+  "scene": "cofre",
+  "labels": [
+   "Desde a cheia",
+   "Diferencial"
+  ],
+  "analogy": "O backup diferencial copia tudo o que mudou desde a última cópia completa, sem apagar a marca dos arquivos alterados. Para restaurar, bastam a cópia completa e a diferencial mais recente. O incremental copia só desde a última cópia qualquer.",
+  "bullets": [
+   "Mudou desde a completa",
+   "Não apaga a marca",
+   "Diferencial"
+  ],
+  "trap": "A banca confunde com o incremental, que copia desde a última cópia de qualquer tipo."
+ },
+ "bank-ti-016": {
+  "title": "A ponte entre dois sistemas",
+  "speech": "Como o aplicativo de um banco conversa com o de outro?",
+  "scene": "mapa",
+  "labels": [
+   "Ponte de sistemas",
+   "API"
+  ],
+  "analogy": "A API é uma ponte com regras claras: dois sistemas diferentes trocam dados por ela, de forma padronizada e segura. É por essa ponte que o Open Finance e o Pix conversam entre bancos. Sem API, cada sistema falaria uma língua.",
+  "bullets": [
+   "Liga sistemas diferentes",
+   "Troca com regras claras",
+   "Base do Open Finance"
+  ],
+  "trap": "A banca trata API como aplicativo visual, mas ela é a ponte de comunicação entre sistemas."
+ },
+ "bank-at-001": {
+  "title": "O real que virou arquivo",
+  "speech": "O Drex é uma criptomoeda comum ou dinheiro oficial digital?",
+  "scene": "cofre",
+  "labels": [
+   "Moeda oficial",
+   "1 Drex vale 1 real"
+  ],
+  "analogy": "O Drex é o real em versão digital, emitido pelo próprio Banco Central e valendo exatamente o mesmo: 1 Drex é 1 real. Ele serve para pagamentos programáveis e liquidações seguras, não é criptomoeda de mercado.",
+  "bullets": [
+   "Emitido pelo BC",
+   "Vale o mesmo que o real",
+   "Pagamentos programáveis"
+  ],
+  "trap": "A banca trata o Drex como criptomoeda comum, mas ele é moeda oficial do Banco Central."
+ },
+ "bank-at-002": {
+  "title": "A letra que cuida da honestidade",
+  "speech": "No ESG, o que a letra G vigia dentro da empresa?",
+  "scene": "placa",
+  "labels": [
+   "G de governança",
+   "Ética"
+  ],
+  "analogy": "A letra G cuida de como a empresa é comandada: ética, transparência, conselho independente e combate à corrupção. É a parte da honestidade e das regras internas. O E cuida do ambiente e o S, das pessoas.",
+  "bullets": [
+   "G é governança",
+   "Ética e transparência",
+   "Combate à corrupção"
+  ],
+  "trap": "A banca troca o G com o social, mas governança é comando, ética e transparência."
+ },
+ "bank-at-003": {
+  "title": "Pagar sem sair da loja",
+  "speech": "Posso pagar com Pix dentro do aplicativo da loja mesmo?",
+  "scene": "balcao",
+  "labels": [
+   "Paga no app",
+   "Iniciador"
+  ],
+  "analogy": "O iniciador de pagamento permite pagar com Pix dentro do aplicativo da loja, sem copiar código nem abrir o aplicativo do banco. Você autoriza, e ele ordena o pagamento na sua conta. Tudo com sua permissão e autenticação.",
+  "bullets": [
+   "Pix dentro da loja",
+   "Sem copiar código",
+   "Com sua autorização"
+  ],
+  "trap": "A banca diz que o iniciador guarda seu dinheiro, mas ele só ordena o pagamento autorizado."
+ },
+ "bank-at-004": {
+  "title": "A lotérica que atende pelo banco",
+  "speech": "A lotérica que recebe minha conta responde por si ou pelo banco?",
+  "scene": "balcao",
+  "labels": [
+   "Atende pelo banco",
+   "Banco responde"
+  ],
+  "analogy": "A lotérica e outros correspondentes atendem em nome do banco: recebem contas e encaminham serviços para quem está longe de uma agência. Se algo der errado, quem responde é o banco contratante, não a lotérica sozinha.",
+  "bullets": [
+   "Atua em nome do banco",
+   "Banco responde por tudo",
+   "Leva banco a todo lugar"
+  ],
+  "trap": "A banca joga a responsabilidade no correspondente, mas ela é integral do banco."
+ },
+ "bank-at-005": {
+  "title": "O crédito fora do radar dos bancos",
+  "speech": "Quem empresta dinheiro fora das regras completas dos bancos?",
+  "scene": "mapa",
+  "labels": [
+   "Fora do banco",
+   "Regra mais leve"
+  ],
+  "analogy": "O shadow banking é o crédito feito por entidades que não são bancos, como certos fundos e plataformas, fora das exigências completas de capital e reserva dos bancos. Funciona na sombra da regulação bancária tradicional, por isso o nome.",
+  "bullets": [
+   "Não são bancos",
+   "Emprestam crédito",
+   "Regra bancária incompleta"
+  ],
+  "trap": "A banca chama de crime qualquer shadow banking, mas ele é atividade fora da regulação completa."
+ },
+ "bank-at-006": {
+  "title": "Atender mais, gastando menos",
+  "speech": "Por que banco tradicional investe tanto em tecnologia?",
+  "scene": "balcao",
+  "labels": [
+   "Custo menor",
+   "Mais rapidez"
+  ],
+  "analogy": "Com tecnologia, o banco atende muito mais gente gastando menos por operação, analisa crédito em segundos e oferece produtos sob medida. É a resposta à concorrência das fintechs: escala, rapidez e experiência melhor para segurar o cliente.",
+  "bullets": [
+   "Custo por operação cai",
+   "Crédito em tempo real",
+   "Oferta personalizada"
+  ],
+  "trap": "A banca reduz o ganho a fechar agência, mas o objetivo é escala, rapidez e retenção."
+ },
+ "bank-in-001": {
+  "title": "O preço de usar dinheiro emprestado",
+  "speech": "Na frase do relatório, o que significa aquela expressão dos juros?",
+  "scene": "livro",
+  "labels": [
+   "Taxa de juros",
+   "Preço do crédito"
+  ],
+  "analogy": "A expressão em inglês junta duas ideias: juros e taxa. Juntas, significam taxa de juros, que é o preço de usar dinheiro emprestado. Na frase, o banco central decidiu subir essa taxa para frear a inflação.",
+  "bullets": [
+   "Juros mais taxa",
+   "Taxa de juros",
+   "Sobe para frear preços"
+  ],
+  "trap": "A banca traduz palavra por palavra e oferece taxa de interesse, mas o termo certo é taxa de juros."
+ },
+ "bank-in-002": {
+  "title": "As palavras que enganam o brasileiro",
+  "speech": "Pretend é pretender e actually é atualmente? Parece, mas é?",
+  "scene": "livro",
+  "labels": [
+   "Fingiu",
+   "Na verdade"
+  ],
+  "analogy": "Essas duas palavras são falsos amigos: parecem português, mas significam outra coisa. Pretend quer dizer fingir, e actually quer dizer na verdade. Na frase, a fintech fingiu oferecer crédito grátis, mas as taxas escondidas aumentaram o custo.",
+  "bullets": [
+   "Pretend é fingir",
+   "Actually é na verdade",
+   "Falsos amigos"
+  ],
+  "trap": "A banca aposta na semelhança com o português, mas os dois termos são falsos cognatos."
+ },
+ "bank-in-003": {
+  "title": "Quem não paga entra no vermelho",
+  "speech": "No documento de crédito, o que acontece com quem atrasa a parcela?",
+  "scene": "livro",
+  "labels": [
+   "Não pagou no prazo",
+   "Inadimplência"
+  ],
+  "analogy": "No inglês dos bancos, default é o calote: a pessoa não paga a parcela no vencimento e entra em inadimplência. Quem pegou o empréstimo é o tomador. Atrasar e não honrar o compromisso é cair em default.",
+  "bullets": [
+   "Parcela não paga",
+   "Vencimento passou",
+   "Inadimplência"
+  ],
+  "trap": "A banca traduz default como padrão, mas em crédito ele significa inadimplência."
+ },
+ "bank-in-004": {
+  "title": "Se não fizer, vem a consequência",
+  "speech": "Aquela palavra no meio da frase indica o quê: causa ou alerta?",
+  "scene": "livro",
+  "labels": [
+   "Caso contrário",
+   "Consequência"
+  ],
+  "analogy": "Otherwise funciona como um aviso: faça isso, senão acontece aquilo. Na frase, os bancos precisam reforçar a segurança; caso contrário, a confiança dos clientes cai. É a consequência negativa de não agir.",
+  "bullets": [
+   "Otherwise é senão",
+   "Mostra a consequência",
+   "Alerta de risco"
+  ],
+  "trap": "A banca lê otherwise como portanto, mas ele introduz o que acontece se não agir."
+ },
+ "bank-in-005": {
+  "title": "O que a empresa tem e o que ela deve",
+  "speech": "No balanço, quais palavras mostram bens e dívidas?",
+  "scene": "balanca",
+  "labels": [
+   "Ativos: o que tem",
+   "Passivos: dívidas"
+  ],
+  "analogy": "Assets são os ativos: bens e direitos da empresa, como dinheiro e imóveis. Liabilities são os passivos: as obrigações e dívidas que ela precisa pagar. Um lado mostra o que ela tem; o outro, o que ela deve.",
+  "bullets": [
+   "Assets são ativos",
+   "Liabilities são passivos",
+   "Bens contra dívidas"
+  ],
+  "trap": "A banca inverte os lados do balanço, mas ativos são bens e passivos são dívidas."
+ },
+ "bank-in-006": {
+  "title": "Cresceu como foguete",
+  "speech": "O uso do banco digital surged: surgiu ou disparou?",
+  "scene": "mapa",
+  "labels": [
+   "Cresceu rápido",
+   "Disparou"
+  ],
+  "analogy": "O verbo surge, em inglês econômico, não é só aparecer: é crescer rápido, disparar. Na manchete, o uso do banco digital disparou entre pequenos empresários. É alta forte, não apenas surgimento.",
+  "bullets": [
+   "Surge é disparar",
+   "Alta forte e rápida",
+   "Não é só aparecer"
+  ],
+  "trap": "A banca traduz como surgiu, parecido com o português, mas o sentido é cresceu muito."
+ },
+ "bank-exp-001": {
+  "title": "O trio que decide o rumo do dinheiro",
+  "speech": "Quem senta na mesa do conselho monetário hoje?",
+  "scene": "fila",
+  "labels": [
+   "Três autoridades",
+   "CMN"
+  ],
+  "analogy": "O CMN funciona como um trio de comando: o ministro da Fazenda preside, o ministro do Planejamento participa e o presidente do Banco Central completa a mesa. São só três autoridades decidindo as regras do dinheiro do país.",
+  "bullets": [
+   "Fazenda comanda a mesa",
+   "Planejamento participa",
+   "BC fecha o trio"
+  ],
+  "trap": "A banca troca o ministro do Planejamento por outro ministro, mas a mesa tem só esses três."
+ },
+ "bank-exp-002": {
+  "title": "A fiscal da feira de investimentos",
+  "speech": "Quem fiscaliza companhia aberta, fundo e bolsa de valores?",
+  "scene": "balanca",
+  "labels": [
+   "Fiscaliza a bolsa",
+   "CVM"
+  ],
+  "analogy": "Pensa numa feira grande de investimentos: a CVM é a fiscal que confere se as barracas, ou seja, companhias abertas, fundos e bolsas, seguem as regras e não enganam o comprador. Banco comum é fiscalizado pelo Banco Central.",
+  "bullets": [
+   "Companhias abertas",
+   "Fundos e bolsas",
+   "CVM fiscaliza"
+  ],
+  "trap": "A banca entrega a bolsa ao Banco Central, mas valores mobiliários são com a CVM."
+ },
+ "bank-exp-003": {
+  "title": "Dois potes, um teto só",
+  "speech": "Tenho CDB e LCI no mesmo banco, 500 mil no total. Quanto volta?",
+  "scene": "cofre",
+  "labels": [
+   "Soma os dois potes",
+   "Teto de 250 mil"
+  ],
+  "analogy": "O FGC olha o total que você tem no mesmo banco, não cada produto separado. Somando 300 mil de CDB com 200 mil de LCI, são 500 mil, mas a proteção para em 250 mil por pessoa naquele banco.",
+  "bullets": [
+   "CDB mais LCI somam",
+   "Mesmo banco, um teto",
+   "Proteção de 250 mil"
+  ],
+  "trap": "A banca dá um teto para cada produto, mas o limite é único por banco e por pessoa."
+ },
+ "bank-exp-004": {
+  "title": "Quem assina junto e quem só promete",
+  "speech": "Aval e fiança: quem pode mandar cobrar o devedor primeiro?",
+  "scene": "livro",
+  "labels": [
+   "Aval: na hora",
+   "Fiança: espera"
+  ],
+  "analogy": "No aval, a pessoa assina no próprio título e responde junto, na hora, sem mandar cobrar o devedor antes. Na fiança, o fiador promete num contrato e, em regra, pode pedir que cobrem primeiro quem deve. Essa é a diferença central.",
+  "bullets": [
+   "Aval: título e resposta direta",
+   "Fiança: contrato acessório",
+   "Fiança tem benefício de ordem"
+  ],
+  "trap": "A banca dá benefício de ordem ao aval, mas ele pertence à fiança."
+ },
+ "bank-exp-005": {
+  "title": "Avisar em um dia, sem fazer barulho",
+  "speech": "Operação suspeita na agência: em quanto tempo aviso e conto a quem?",
+  "scene": "placa",
+  "labels": [
+   "Prazo de 24 horas",
+   "Sigilo total"
+  ],
+  "analogy": "Ao identificar operação com indícios fortes de crime, o banco comunica o COAF em até 24 horas e guarda segredo absoluto. Avisar o cliente é proibido, porque estragaria a investigação. Rapidez e silêncio andam juntos.",
+  "bullets": [
+   "Comunica em 24 horas",
+   "Sigilo absoluto",
+   "Cliente não é avisado"
+  ],
+  "trap": "A banca alonga o prazo ou manda avisar o cliente, mas a lei pede 24 horas e sigilo."
+ },
+ "bank-exp-006": {
+  "title": "Trocar de sacola até perder o rastro",
+  "speech": "Como o criminoso faz o dinheiro sujo perder o caminho de volta?",
+  "scene": "mapa",
+  "labels": [
+   "Muitas trocas",
+   "Ocultação"
+  ],
+  "analogy": "Na ocultação, o criminoso troca o dinheiro de sacola em sacola: transfere, compra, vende e mistura tudo para ninguém seguir o rastro até a origem. É a fase do embaralhamento, entre a entrada do dinheiro e o uso como se fosse limpo.",
+  "bullets": [
+   "Transfere sem parar",
+   "Mistura os caminhos",
+   "Esconde a origem"
+  ],
+  "trap": "A banca chama de integração, mas integração é a fase final; embaralhar é ocultação."
+ },
+ "bank-exp-007": {
+  "title": "Três freios ao mesmo tempo",
+  "speech": "Para esfriar a inflação, quais medidas o Banco Central combina?",
+  "scene": "cruzamento",
+  "labels": [
+   "Juros sobem",
+   "Vende títulos"
+  ],
+  "analogy": "Para frear a inflação, o Banco Central pisa em três freios juntos: sobe a Selic, aumenta a fatia retida dos depósitos e vende títulos recolhendo reais. Tudo isso tira dinheiro de circulação e encarece o crédito.",
+  "bullets": [
+   "Selic mais alta",
+   "Compulsório maior",
+   "Venda de títulos"
+  ],
+  "trap": "A banca mistura medida de acelerar, como baixar juros, mas o pacote certo é só de freios."
+ },
+ "bank-exp-008": {
+  "title": "Dólar sobrando fica mais barato",
+  "speech": "Entrou muito dólar de investimento estrangeiro. O real sobe ou cai?",
+  "scene": "balanca",
+  "labels": [
+   "Dólar sobrando",
+   "Real se valoriza"
+  ],
+  "analogy": "Quando entra muito dólar no país, a moeda americana fica sobrando no mercado e seu preço em reais cai. Dólar mais barato significa real mais valorizado. É a lei da oferta e da procura funcionando no câmbio.",
+  "bullets": [
+   "Oferta de dólar sobe",
+   "Preço do dólar cai",
+   "Real se aprecia"
+  ],
+  "trap": "A banca inverte: mais dólar entrando valoriza o real, não desvaloriza."
+ },
+ "bank-exp-009": {
+  "title": "O fundo que rega a área inteira da SUDENE",
+  "speech": "O FNE financia só o Nordeste ou a área da SUDENE toda?",
+  "scene": "mapa",
+  "labels": [
+   "Área da SUDENE",
+   "FNE"
+  ],
+  "analogy": "O FNE rega a área inteira da SUDENE: os nove estados do Nordeste mais o norte de Minas e do Espírito Santo, financiando quem produz nesses lugares. O dinheiro vem dos impostos federais e quem opera é o Banco do Nordeste.",
+  "bullets": [
+   "Nordeste inteiro",
+   "Norte de MG e ES",
+   "Financia quem produz"
+  ],
+  "trap": "A banca limita o FNE aos nove estados, mas a área legal é a da SUDENE."
+ },
+ "bank-exp-010": {
+  "title": "O grupo que garante junto",
+  "speech": "Sem bem para dar em garantia, como o pequeno consegue o crédito?",
+  "scene": "fila",
+  "labels": [
+   "Grupo garante",
+   "Aval solidário"
+  ],
+  "analogy": "No microcrédito do Banco do Nordeste, quem não tem bem para garantir forma um grupo com outros empreendedores: todos garantem o empréstimo de todos. Esse aval solidário, com o agente acompanhando de perto, substitui a garantia tradicional.",
+  "bullets": [
+   "Grupo de empreendedores",
+   "Todos garantem todos",
+   "Agente acompanha"
+  ],
+  "trap": "A banca exige garantia de imóvel, mas a metodologia usa o aval solidário do grupo."
+ },
+ "bank-exp-011": {
+  "title": "A porteira do cofre dos trabalhadores",
+  "speech": "Quem cuida das contas do FGTS e organiza os saques?",
+  "scene": "cofre",
+  "labels": [
+   "Opera o FGTS",
+   "Caixa"
+  ],
+  "analogy": "A Caixa é a porteira do cofre do FGTS: centraliza o dinheiro, mantém a conta de cada trabalhador e organiza saques e repasses. As diretrizes vêm do Conselho Curador, mas a operação diária é toda dela.",
+  "bullets": [
+   "Centraliza os recursos",
+   "Mantém as contas",
+   "Organiza os saques"
+  ],
+  "trap": "A banca entrega a operação ao Conselho Curador, mas ele só dá as diretrizes; quem opera é a Caixa."
+ },
+ "bank-exp-012": {
+  "title": "A pagadora dos programas sociais",
+  "speech": "Quem paga Bolsa Família, abono e seguro-desemprego no balcão?",
+  "scene": "balcao",
+  "labels": [
+   "Paga benefícios",
+   "Caixa"
+  ],
+  "analogy": "A Caixa é o braço pagador do governo: é ela que entrega o Bolsa Família, o abono salarial e o seguro-desemprego a milhões de brasileiros. Por isso ela é conhecida como o banco social do país.",
+  "bullets": [
+   "Bolsa Família",
+   "Abono e seguro-desemprego",
+   "Caixa paga"
+  ],
+  "trap": "A banca entrega os pagamentos sociais ao Banco do Brasil, mas o agente pagador é a Caixa."
+ },
+ "bank-exp-013": {
+  "title": "Morar na casa que ainda é garantia",
+  "speech": "Comprei a casa financiada. Quem fica com a chave e quem com o papel?",
+  "scene": "balcao",
+  "labels": [
+   "Você mora na casa",
+   "Banco: garantia"
+  ],
+  "analogy": "No financiamento com alienação fiduciária, você mora na casa desde o primeiro dia, com a posse direta. O banco fica com a propriedade como garantia até a quitação. Pagou tudo, a casa vira definitivamente sua.",
+  "bullets": [
+   "Posse direta é sua",
+   "Propriedade é garantia",
+   "Quitou, casa é sua"
+  ],
+  "trap": "A banca diz que o banco fica com a posse da casa, mas quem mora e usa é o comprador."
+ },
+ "bank-exp-014": {
+  "title": "Abrir a porta só para quem você deixa",
+  "speech": "No Open Finance, outro banco entra nos meus dados sem permissão?",
+  "scene": "placa",
+  "labels": [
+   "Com consentimento",
+   "Pode revogar"
+  ],
+  "analogy": "Seus dados financeiros são sua casa: no Open Finance, outro banco só entra se você abrir a porta com consentimento claro e por prazo certo. Mudou de ideia, você fecha a porta e revoga a permissão sem custo.",
+  "bullets": [
+   "Consentimento vem antes",
+   "Prazo e finalidade claros",
+   "Revoga quando quiser"
+  ],
+  "trap": "A banca trata o compartilhamento como automático entre bancos, mas ele depende da sua permissão."
+ },
+ "bank-exp-015": {
+  "title": "O encontro do a com aquela",
+  "speech": "Destina-se a aquela cliente: o a vira à ou fica a?",
+  "scene": "livro",
+  "labels": [
+   "A mais aquela",
+   "Crase em àquela"
+  ],
+  "analogy": "Destinar-se pede a preposição a, e aquela começa com a: os dois se encontram e nasce a crase em àquela. É o mesmo encontro que acontece em à gerência. Sem preposição pedida, não há crase.",
+  "bullets": [
+   "Verbo pede a",
+   "Aquela começa com a",
+   "Forma àquela"
+  ],
+  "trap": "A banca coloca crase antes de verbo ou de palavra masculina, onde não há encontro de a com a."
+ },
+ "bank-exp-016": {
+  "title": "O tempo não tem sujeito",
+  "speech": "Faz ou fazem dois anos que a cooperativa cresceu?",
+  "scene": "livro",
+  "labels": [
+   "Tempo decorrido",
+   "Faz, no singular"
+  ],
+  "analogy": "Quando o verbo fazer indica tempo que passou, ele fica sozinho no singular: faz dois anos. O tempo não é sujeito de ninguém, então o verbo não combina com os anos. É regra fixa da norma-padrão.",
+  "bullets": [
+   "Fazer de tempo é impessoal",
+   "Sempre no singular",
+   "Faz dois anos"
+  ],
+  "trap": "A banca coloca fazem concordando com anos, mas fazer de tempo é impessoal."
+ },
+ "bank-exp-017": {
+  "title": "O mas de roupa elegante",
+  "speech": "Contudo na frase: ele soma, conclui ou faz contraste?",
+  "scene": "livro",
+  "labels": [
+   "Contraste",
+   "Vale como mas"
+  ],
+  "analogy": "Contudo é um mas de roupa elegante: ele traz um contraste, uma ressalva ao que veio antes. O banco reduziu tarifas, mas exigiu atualização cadastral. Quem conclui é portanto; contudo faz oposição.",
+  "bullets": [
+   "Contudo faz oposição",
+   "Equivale a mas",
+   "Portanto conclui"
+  ],
+  "trap": "A banca lê contudo como conclusão, mas ele marca contraste entre as ideias."
+ },
+ "bank-exp-018": {
+  "title": "O não puxa o pronome para perto",
+  "speech": "Não esqueça-se ou não se esqueça: onde o pronome fica?",
+  "scene": "livro",
+  "labels": [
+   "Não atrai pronome",
+   "Não se esqueça"
+  ],
+  "analogy": "Palavras negativas como não funcionam como ímã: puxam o pronome para antes do verbo. Por isso o certo é não se esqueça. Começar frase com pronome solto também não vale na norma-padrão.",
+  "bullets": [
+   "Não é palavra atrativa",
+   "Pronome vem antes",
+   "Não se esqueça"
+  ],
+  "trap": "A banca coloca o pronome depois do verbo mesmo com o não, mas o não atrai a próclise."
+ },
+ "bank-exp-019": {
+  "title": "O recheio entre duas vírgulas",
+  "speech": "Após longa reunião no meio da frase: quantas vírgulas cercam?",
+  "scene": "livro",
+  "labels": [
+   "Recheio cercado",
+   "Duas vírgulas"
+  ],
+  "analogy": "O trecho após longa reunião é o recheio do sanduíche: fica entre o sujeito e o verbo, cercado por duas vírgulas. Uma vírgula só, separando sujeito de verbo, quebraria a frase. Recheio pede as duas fatias.",
+  "bullets": [
+   "Trecho no meio da frase",
+   "Duas vírgulas cercam",
+   "Sujeito e verbo ligados"
+  ],
+  "trap": "A banca usa uma vírgula só ou separa verbo de complemento, mas o intercalado pede duas."
+ },
+ "bank-exp-020": {
+  "title": "A flecha precisa do alvo com a",
+  "speech": "Visava o financiamento ou visava ao financiamento?",
+  "scene": "livro",
+  "labels": [
+   "Visar é mirar",
+   "Visava ao alvo"
+  ],
+  "analogy": "Visar é como mirar uma flecha: você mira a um alvo, com a preposição a no meio. Quem almeja o financiamento visava ao financiamento. Sem o a, a flecha fica sem alvo e a frase erra.",
+  "bullets": [
+   "Visar significa almejar",
+   "Almejar pede a",
+   "Visava ao financiamento"
+  ],
+  "trap": "A banca tira o a de visar e de verbos como obedecer, mas eles pedem a preposição."
+ },
+ "bank-exp-021": {
+  "title": "O porquê com chapéu é substantivo",
+  "speech": "Não entendi o por que da demora: junto, separado, com acento?",
+  "scene": "livro",
+  "labels": [
+   "O porquê",
+   "Junto e com acento"
+  ],
+  "analogy": "Quando vem artigo antes, como em o porquê, a palavra vira substantivo, o motivo da coisa, e se escreve junto e com acento circunflexo. Escrever o por que separado é o erro da alternativa.",
+  "bullets": [
+   "Artigo antes: substantivo",
+   "Junto e com acento",
+   "O porquê da demora"
+  ],
+  "trap": "A banca separa o porquê mesmo com artigo antes, mas substantivado ele é junto e acentuado."
+ },
+ "bank-exp-022": {
+  "title": "O pronome que olha para trás",
+  "speech": "Eles permanecem protegidos: esse eles aponta para onde?",
+  "scene": "livro",
+  "labels": [
+   "Retoma o já dito",
+   "Anáfora"
+  ],
+  "analogy": "O pronome eles olha para trás e retoma os dados bancários, que já foram citados na frase. Essa retomada do que já apareceu chama-se anáfora. Se apontasse para algo ainda não dito, seria catáfora.",
+  "bullets": [
+   "Eles retoma dados",
+   "Olha para trás",
+   "Anáfora"
+  ],
+  "trap": "A banca troca com catáfora, que aponta para frente; retomar o já dito é anáfora."
+ },
+ "bank-exp-023": {
+  "title": "O fermento que faz o bolo crescer",
+  "speech": "10 mil a 10% ao mês por 2 meses: vira 12 mil ou 12.100?",
+  "scene": "balanca",
+  "labels": [
+   "Rende sobre tudo",
+   "12.100"
+  ],
+  "analogy": "Nos juros compostos, o rendimento funciona como fermento: no primeiro mês, 10 mil viram 11 mil; no segundo, os 10% incidem sobre 11 mil e somam 1.100. Resultado: 12.100 reais. Somar 1.000 mais 1.000 seria juros simples.",
+  "bullets": [
+   "Mês 1: 11 mil",
+   "Mês 2: mais 1.100",
+   "Total de 12.100"
+  ],
+  "trap": "A banca entrega 12.000 de juros simples, mas composto rende sobre o montante."
+ },
+ "bank-exp-024": {
+  "title": "Fatiar a pizza do ano em meses",
+  "speech": "Taxa de 24% ao ano com capitalização mensal: quanto dá por mês?",
+  "scene": "balanca",
+  "labels": [
+   "24 dividido por 12",
+   "2% ao mês"
+  ],
+  "analogy": "A taxa nominal anual é a pizza inteira: para achar a fatia mensal, divide-se por 12 meses. 24% dividido por 12 dá 2% ao mês, que é a taxa efetiva de cada mês. Simples assim na conversão.",
+  "bullets": [
+   "Taxa nominal anual",
+   "Divide por 12 meses",
+   "2% ao mês"
+  ],
+  "trap": "A banca usa raiz ou capitaliza de uma vez, mas a fatia mensal da nominal é divisão simples."
+ },
+ "bank-exp-025": {
+  "title": "O desconto sobre o preço da etiqueta",
+  "speech": "Título de 5 mil, desconto de 2% ao mês por 3 meses. Recebo quanto?",
+  "scene": "balanca",
+  "labels": [
+   "Desconto de 300",
+   "Recebe 4.700"
+  ],
+  "analogy": "No desconto comercial, a conta é sobre o preço da etiqueta, os 5 mil cheios: 2% ao mês por 3 meses são 6%, ou seja, 300 de desconto. Você recebe 5 mil menos 300: 4.700 reais.",
+  "bullets": [
+   "2% vezes 3 meses: 6%",
+   "6% de 5 mil: 300",
+   "Recebe 4.700"
+  ],
+  "trap": "A banca calcula sobre o valor recebido, mas desconto comercial é sobre o valor nominal."
+ },
+ "bank-exp-026": {
+  "title": "Duas escadas para pagar a dívida",
+  "speech": "SAC e Price: em qual a parcela muda e em qual fica igual?",
+  "scene": "balanca",
+  "labels": [
+   "SAC: parcela desce",
+   "Price: igual"
+  ],
+  "analogy": "O SAC é uma escada que desce: você abate sempre o mesmo pedaço da dívida e a parcela diminui. A Price é um degrau sempre da mesma altura: a parcela não muda, mas o pedaço que abate a dívida cresce mês a mês.",
+  "bullets": [
+   "SAC abate pedaço fixo",
+   "Parcela do SAC desce",
+   "Price mantém a parcela"
+  ],
+  "trap": "A banca inverte as escadas: parcela fixa é da Price; no SAC, fixo é o abatimento."
+ },
+ "bank-exp-027": {
+  "title": "Fatiar 120 mil em 60 pedaços",
+  "speech": "120 mil no SAC em 60 meses a 1%: quanto é a primeira parcela?",
+  "scene": "balanca",
+  "labels": [
+   "Fatia de 2 mil",
+   "Primeira: 3.200"
+  ],
+  "analogy": "No SAC, a dívida de 120 mil é fatiada em 60 pedaços iguais de 2 mil. No primeiro mês, os juros são 1% de 120 mil, ou seja, 1.200. Somando fatia e juros, a primeira parcela é 3.200 reais.",
+  "bullets": [
+   "120 mil em 60 fatias",
+   "Juros do mês: 1.200",
+   "Primeira parcela: 3.200"
+  ],
+  "trap": "A banca calcula os juros sobre o saldo depois da primeira fatia, mas no mês 1 é sobre o total."
+ },
+ "bank-exp-028": {
+  "title": "Dois aumentos não somam 20%",
+  "speech": "200 reais com dois aumentos de 10%: vira 240 ou 242?",
+  "scene": "balanca",
+  "labels": [
+   "200 vira 220",
+   "Depois vira 242"
+  ],
+  "analogy": "O primeiro aumento leva 200 para 220. O segundo aumento de 10% incide sobre 220, não sobre 200, e leva a 242. Aumentos seguidos se multiplicam, não se somam: o total é 21%, não 20%.",
+  "bullets": [
+   "Primeiro: 200 para 220",
+   "Segundo: 10% de 220",
+   "Total de 242"
+  ],
+  "trap": "A banca soma 10 mais 10 e entrega 240, mas aumento sobre aumento dá 242."
+ },
+ "bank-exp-029": {
+  "title": "Render mais que o mínimo exigido",
+  "speech": "O projeto rende mais que a taxa mínima. Vale a pena investir?",
+  "scene": "balanca",
+  "labels": [
+   "Acima do mínimo",
+   "Projeto viável"
+  ],
+  "analogy": "A TIR é o retorno do projeto, e a TMA é o mínimo que você exige para investir. Se o retorno passa do mínimo, o projeto cria valor e o VPL fica positivo. É como vender por mais do que custou produzir.",
+  "bullets": [
+   "TIR é o retorno",
+   "TMA é o mínimo exigido",
+   "Retorno maior: viável"
+  ],
+  "trap": "A banca inverte a comparação: projeto bom é retorno acima do mínimo, não abaixo."
+ },
+ "bank-exp-030": {
+  "title": "Descobrir a taxa pelo caminho inverso",
+  "speech": "4 mil viraram 4.600 em 5 meses simples. Qual foi a taxa?",
+  "scene": "balanca",
+  "labels": [
+   "Rendeu 600",
+   "Taxa de 3% ao mês"
+  ],
+  "analogy": "O ganho foi de 600 reais em 5 meses, ou seja, 120 por mês. Esses 120 sobre os 4 mil iniciais são 3% ao mês. Em juros simples, basta dividir o ganho total pelo tempo e pelo capital.",
+  "bullets": [
+   "Ganho de 600",
+   "120 por mês",
+   "3% ao mês"
+  ],
+  "trap": "A banca divide o ganho pelo montante final, mas a taxa simples incide sobre o capital inicial."
+ },
+ "bank-exp-031": {
+  "title": "Casamento forçado não vale",
+  "speech": "A casa só sai se eu levar seguro e título junto. Isso pode?",
+  "scene": "balcao",
+  "labels": [
+   "Condição imposta",
+   "Venda casada"
+  ],
+  "analogy": "Obrigar o cliente a levar seguro e título de capitalização para liberar a casa é como casamento forçado: a lei não aceita. O Código de Defesa do Consumidor proíbe condicionar um produto a outro. Oferecer pode; impor, não.",
+  "bullets": [
+   "Casa condicionada a extras",
+   "Imposição proibida",
+   "Venda casada"
+  ],
+  "trap": "A banca trata como pacote promocional, mas condicionar a aprovação é venda casada."
+ },
+ "bank-exp-032": {
+  "title": "Perguntar antes de oferecer",
+  "speech": "Antes de mostrar produto, o que o bom vendedor faz primeiro?",
+  "scene": "balcao",
+  "labels": [
+   "Escuta e pergunta",
+   "Sondagem"
+  ],
+  "analogy": "A venda consultiva começa como uma consulta médica: primeiro o diagnóstico, depois o remédio. A sondagem levanta necessidades, objetivos e perfil do cliente para só então oferecer a solução certa. Oferecer antes de entender é empurrar produto.",
+  "bullets": [
+   "Entende a necessidade",
+   "Conhece o perfil",
+   "Depois oferece"
+  ],
+  "trap": "A banca começa pela apresentação do produto, mas a etapa fundamental é a sondagem."
+ },
+ "bank-exp-033": {
+  "title": "A conta inteira antes de assinar",
+  "speech": "Antes de eu assinar o empréstimo, o que o banco deve me mostrar?",
+  "scene": "livro",
+  "labels": [
+   "Tudo informado",
+   "Antes de assinar"
+  ],
+  "analogy": "Antes de assinar o crédito, o banco deve mostrar a conta inteira: preço, juros, taxa anual, acréscimos, número de parcelas e total a pagar. É o cardápio com preço antes do pedido, para ninguém assinar no escuro.",
+  "bullets": [
+   "Preço e juros claros",
+   "Parcelas e total",
+   "Tudo antes de assinar"
+  ],
+  "trap": "A banca mostra só a parcela mensal, mas a lei exige o custo completo e o total a pagar."
+ },
+ "bank-exp-034": {
+  "title": "Curiosidade não é motivo de trabalho",
+  "speech": "Posso abrir o cadastro de um cliente famoso só para espiar?",
+  "scene": "cofre",
+  "labels": [
+   "Sem motivo",
+   "Violação da LGPD"
+  ],
+  "analogy": "Acessar dados de cliente só por curiosidade é como abrir a gaveta alheia no escritório: não há finalidade de trabalho que justifique. A LGPD e a ética bancária punem esse acesso, mesmo que nada seja vazado.",
+  "bullets": [
+   "Acesso sem finalidade",
+   "Curiosidade não justifica",
+   "Punição ética e legal"
+  ],
+  "trap": "A banca diz que só olhar não faz mal, mas acesso sem finalidade já viola a LGPD."
+ },
+ "bank-exp-035": {
+  "title": "O juiz de apelação do banco",
+  "speech": "Reclamei no SAC e nada. Quem revê meu caso dentro do banco?",
+  "scene": "fila",
+  "labels": [
+   "Revisão do caso",
+   "Ouvidoria"
+  ],
+  "analogy": "A ouvidoria funciona como juiz de apelação: ela revê, com independência, os casos que o SAC e a agência não resolveram. É a última instância dentro do banco antes de o cliente procurar órgãos de fora.",
+  "bullets": [
+   "SAC não resolveu",
+   "Ouvidoria revê",
+   "Última instância interna"
+  ],
+  "trap": "A banca coloca a ouvidoria antes do SAC, mas ela só entra depois dos canais comuns."
+ },
+ "bank-exp-036": {
+  "title": "Atender só pelo número oficial",
+  "speech": "Posso atender cliente pelo meu WhatsApp pessoal do banco?",
+  "scene": "balcao",
+  "labels": [
+   "Canal oficial",
+   "Nunca pede senha"
+  ],
+  "analogy": "Atendimento pelo WhatsApp deve ser só no canal oficial e verificado do banco, com linguagem clara e cordial. E nunca se pede senha ou código de token por mensagem. Canal pessoal mistura vida privada com dados do cliente e quebra a segurança.",
+  "bullets": [
+   "Só canal oficial",
+   "Linguagem clara",
+   "Senha nunca se pede"
+  ],
+  "trap": "A banca aceita o número pessoal por ser prático, mas o atendimento exige canal oficial."
+ },
+ "bank-exp-037": {
+  "title": "A isca que chega por SMS",
+  "speech": "SMS de compra suspeita pedindo clique: que golpe é esse?",
+  "scene": "placa",
+  "labels": [
+   "Golpe por SMS",
+   "Smishing"
+  ],
+  "analogy": "Quando a isca de phishing chega por SMS, o golpe ganha nome próprio: smishing. A mensagem finge ser do banco, cria urgência e pede clique para cancelar a compra. O caminho seguro é abrir o aplicativo oficial, nunca o link.",
+  "bullets": [
+   "Phishing por SMS",
+   "Urgência falsa",
+   "Smishing"
+  ],
+  "trap": "A banca chama de vishing, mas vishing é por ligação de voz; por SMS é smishing."
+ },
+ "bank-exp-038": {
+  "title": "Três cadeados da informação",
+  "speech": "Confidencialidade, integridade e disponibilidade protegem o quê?",
+  "scene": "cofre",
+  "labels": [
+   "Acesso controlado",
+   "Íntegro e no ar"
+  ],
+  "analogy": "A tríade CID são três cadeados: confidencialidade deixa só pessoas autorizadas acessarem, integridade impede alterações indevidas e disponibilidade mantém o sistema no ar quando você precisa. Juntos, protegem a informação do banco.",
+  "bullets": [
+   "Só autorizados acessam",
+   "Nada é alterado à toa",
+   "Sistema sempre no ar"
+  ],
+  "trap": "A banca troca os papéis dos pilares, mas acesso, exatidão e prontidão são C, I e D nessa ordem."
+ },
+ "bank-exp-039": {
+  "title": "Alugar o terreno e construir a casa",
+  "speech": "Aluguei servidor e rede na nuvem, mas o sistema é meu. Que modelo é?",
+  "scene": "mapa",
+  "labels": [
+   "Infra alugada",
+   "IaaS"
+  ],
+  "analogy": "No IaaS, você aluga o terreno e a estrutura: servidores, armazenamento e rede vêm do provedor, mas o sistema operacional e os programas são seus. É diferente de alugar a casa pronta, que seria o software como serviço.",
+  "bullets": [
+   "Servidor e rede alugados",
+   "Sistema é seu",
+   "IaaS"
+  ],
+  "trap": "A banca troca com o modelo de software pronto, mas alugar só a infraestrutura é IaaS."
+ },
+ "bank-exp-040": {
+  "title": "O comando de pedir a lista",
+  "speech": "Para consultar registros numa tabela, qual comando eu uso?",
+  "scene": "livro",
+  "labels": [
+   "Consulta registros",
+   "SELECT"
+  ],
+  "analogy": "O SELECT é o comando de pedir a lista: ele consulta e mostra os registros da tabela sem alterar nada. Criar ou apagar tabela são comandos de estrutura, de outra família. Consultar é SELECT.",
+  "bullets": [
+   "SELECT consulta",
+   "Não altera a tabela",
+   "Família de manipulação"
+  ],
+  "trap": "A banca oferece comandos de criar ou apagar tabela, mas consulta é SELECT."
+ },
+ "bank-exp-041": {
+  "title": "A nota de papel em versão digital",
+  "speech": "O Drex vale o mesmo que o real de papel ou é outra moeda?",
+  "scene": "cofre",
+  "labels": [
+   "Vale 1 real",
+   "Drex"
+  ],
+  "analogy": "O Drex é a nota de papel em versão digital: emitido pelo Banco Central, vale exatamente 1 real e serve para liquidações e ativos digitais com segurança. Não é criptomoeda solta no mercado; é moeda oficial.",
+  "bullets": [
+   "Emitido pelo BC",
+   "Um para um com o real",
+   "Liquidação digital segura"
+  ],
+  "trap": "A banca trata o Drex como criptomoeda comum, mas ele é moeda oficial do Banco Central."
+ },
+ "bank-exp-042": {
+  "title": "Três letras, três cuidados",
+  "speech": "No ESG, o que cada letra manda a empresa cuidar?",
+  "scene": "placa",
+  "labels": [
+   "Ambiente e pessoas",
+   "Governança"
+  ],
+  "analogy": "O ESG junta três cuidados: o E olha o ambiente, como emissões e energia; o S olha as pessoas, como direitos e comunidade; o G olha a governança, ou seja, ética e transparência no comando. Banco usa isso para decidir crédito.",
+  "bullets": [
+   "E: ambiente",
+   "S: pessoas",
+   "G: governança"
+  ],
+  "trap": "A banca embaralha as letras, mas a ordem é ambiente, social e governança."
+ },
+ "bank-exp-043": {
+  "title": "A conta que se paga sozinha",
+  "speech": "Conta de luz e assinatura no Pix todo mês: qual função é essa?",
+  "scene": "balcao",
+  "labels": [
+   "Débito recorrente",
+   "Pix Automático"
+  ],
+  "analogy": "O Pix Automático é a conta que se paga sozinha: você autoriza uma vez, e os débitos recorrentes, como luz e assinaturas, acontecem todo mês sem você lembrar. É o débito automático em versão Pix.",
+  "bullets": [
+   "Autoriza uma vez",
+   "Paga todo mês",
+   "Pix Automático"
+  ],
+  "trap": "A banca confunde com Pix agendado comum, mas recorrência autorizada é Pix Automático."
+ },
+ "bank-exp-044": {
+  "title": "Emprestar do próprio cofre pelo celular",
+  "speech": "A SCD empresta dinheiro de quem: dela ou dos clientes?",
+  "scene": "balcao",
+  "labels": [
+   "Dinheiro próprio",
+   "SCD"
+  ],
+  "analogy": "A SCD é a fintech que empresta do próprio cofre, só pelo aplicativo, sem guardar dinheiro do público. Quem junta quem empresta com quem precisa é a SEP. A SCD usa capital dela mesma em cada empréstimo.",
+  "bullets": [
+   "Empresta capital próprio",
+   "Só pela plataforma",
+   "Não capta depósito"
+  ],
+  "trap": "A banca troca com a SEP, mas quem empresta dinheiro próprio é a SCD."
+ },
+ "bank-exp-045": {
+  "title": "Subir os juros para segurar os preços",
+  "speech": "Na frase em inglês, o banco central decidiu fazer o quê?",
+  "scene": "livro",
+  "labels": [
+   "Subir os juros",
+   "Conter a inflação"
+  ],
+  "analogy": "Na frase, raise significa subir e curb significa segurar ou frear. Juntando: o banco central decidiu subir a taxa básica de juros para conter a inflação. É a mesma política de freio que o Banco Central usa por aqui.",
+  "bullets": [
+   "Raise é subir",
+   "Curb é frear",
+   "Juros sobem, inflação cai"
+  ],
+  "trap": "A banca traduz curb como acelerar, mas ele significa conter, frear."
+ },
+ "bank-exp-046": {
+  "title": "O embora disfarçado em inglês",
+  "speech": "Although no começo da frase: ele soma ou faz contraste?",
+  "scene": "livro",
+  "labels": [
+   "Embora em inglês",
+   "Contraste"
+  ],
+  "analogy": "Although é o embora em inglês: ele apresenta um contraste, algo que acontece apesar de outra coisa. As transações digitais dispararam, mas as visitas às agências continuaram estáveis. É concessão, igual ao embora do português.",
+  "bullets": [
+   "Although é embora",
+   "Marca contraste",
+   "Concessão"
+  ],
+  "trap": "A banca lê although como porque, mas ele é concessão: apesar disso."
+ },
+ "bank-exp-047": {
+  "title": "O que tem, o que deve, o que sobra",
+  "speech": "Assets, liabilities e equity: o que cada um mostra no balanço?",
+  "scene": "balanca",
+  "labels": [
+   "Ativos e passivos",
+   "Patrimônio líquido"
+  ],
+  "analogy": "No balanço em inglês, assets são os ativos, o que a empresa tem; liabilities são os passivos, o que ela deve; e equity é o patrimônio líquido, o que sobra para os donos depois das dívidas. Tem, deve, sobra.",
+  "bullets": [
+   "Assets: o que tem",
+   "Liabilities: o que deve",
+   "Equity: o que sobra"
+  ],
+  "trap": "A banca troca equity com lucro, mas ele é o patrimônio líquido, o que sobra dos donos."
+ },
+ "bank-exp-048": {
+  "title": "Não importa o valor, avisa",
+  "speech": "Transação suspeita de qualquer valor: a regra manda avisar?",
+  "scene": "livro",
+  "labels": [
+   "Qualquer valor",
+   "Avisa sempre"
+  ],
+  "analogy": "A expressão regardless of significa independentemente de, ou seja, não importa. Na regra do banco, qualquer transação suspeita deve ser comunicada, seja de 10 reais ou de 1 milhão. O valor não muda a obrigação.",
+  "bullets": [
+   "Regardless of: não importa",
+   "Vale para qualquer valor",
+   "Comunica sempre"
+  ],
+  "trap": "A banca lê a expressão como dependendo do valor, mas ela significa o contrário."
+ },
+ "bank-exp2-001": {
+  "title": "Cada reino com seu fazedor de regras",
+  "speech": "Seguros e previdência fechada têm seus próprios conselhos de regras?",
+  "scene": "placa",
+  "labels": [
+   "Regras dos seguros",
+   "Regras previdência"
+  ],
+  "analogy": "O sistema financeiro tem três reinos, cada um com seu fazedor de regras: o CMN cuida do dinheiro e do crédito, o CNSP cuida dos seguros e da previdência aberta, e o CNPC cuida da previdência fechada. Todos são órgãos normativos, ou seja, fazem as regras.",
+  "bullets": [
+   "CMN: dinheiro e crédito",
+   "CNSP: seguros",
+   "CNPC: previdência fechada"
+  ],
+  "trap": "A banca coloca CNSP e CNPC como fiscalizadores, mas eles fazem as regras dos seus setores."
+ },
+ "bank-exp2-002": {
+  "title": "O mandato que não anda com o presidente",
+  "speech": "O presidente do Banco Central muda junto com o presidente do país?",
+  "scene": "placa",
+  "labels": [
+   "Mandato de 4 anos",
+   "Não coincide"
+  ],
+  "analogy": "Pela lei de autonomia, o presidente e os diretores do Banco Central têm mandato fixo de 4 anos, que não coincide com o do presidente da República. Assim, o comando do banco não troca a cada eleição, e cabe uma recondução.",
+  "bullets": [
+   "Mandato de 4 anos",
+   "Fora do ciclo eleitoral",
+   "Uma recondução"
+  ],
+  "trap": "A banca faz o mandato coincidir com o presidencial, mas a lei manda desencontrar os dois."
+ },
+ "bank-exp2-003": {
+  "title": "O restaurante com pelo menos dois cardápios",
+  "speech": "Banco múltiplo precisa de quantas carteiras, no mínimo?",
+  "scene": "balcao",
+  "labels": [
+   "Mínimo de duas",
+   "Banco múltiplo"
+  ],
+  "analogy": "O banco múltiplo é como um restaurante com pelo menos dois cardápios funcionando ao mesmo tempo: precisa de duas carteiras ou mais. E um dos cardápios tem de ser o comercial ou o de investimento, que são os principais.",
+  "bullets": [
+   "Duas carteiras ou mais",
+   "Uma comercial ou investimento",
+   "Banco múltiplo"
+  ],
+  "trap": "A banca aceita qualquer combinação, mas uma carteira precisa ser comercial ou de investimento."
+ },
+ "bank-exp2-004": {
+  "title": "Quem empresta para a ponte sair do papel",
+  "speech": "Projeto de infraestrutura de longo prazo: qual banco financia?",
+  "scene": "mapa",
+  "labels": [
+   "Longo prazo",
+   "BNDES"
+  ],
+  "analogy": "Ponte, rodovia e fábrica demoram anos para se pagar, e é o BNDES que empresta esse dinheiro de longo prazo para o país se desenvolver. É o banco público de fomento, feito para investimentos que o banco comum não espera.",
+  "bullets": [
+   "Infraestrutura e indústria",
+   "Prazo longo",
+   "Banco de fomento"
+  ],
+  "trap": "A banca entrega o fomento de longo prazo à Caixa, mas esse papel é do BNDES."
+ },
+ "bank-exp2-005": {
+  "title": "O banco sem conta corrente",
+  "speech": "Banco de investimento tem conta corrente para o público?",
+  "scene": "balcao",
+  "labels": [
+   "Sem conta corrente",
+   "Investimento"
+  ],
+  "analogy": "O banco de investimento não tem conta corrente: ele não guarda o dinheiro do dia a dia do público. Seu trabalho é financiar empresas por prazos maiores e organizar a venda de ações e títulos no mercado. Conta corrente é do banco comercial.",
+  "bullets": [
+   "Não capta depósito à vista",
+   "Financia empresas",
+   "Organiza ofertas públicas"
+  ],
+  "trap": "A banca dá conta corrente ao banco de investimento, mas ele não capta depósito à vista."
+ },
  "bank-exp2-006": {
   "analogy": "Pensa numa feira livre bem organizada: a feira não vende o produto, ela monta as bancas, registra cada venda e garante a entrega. A B3 faz isso com ações e títulos. Ela é uma empresa privada, ou seja, não é do governo, e só organiza o mercado.",
   "bullets": [
@@ -1228,7 +3868,7 @@
   ],
   "scene": "placa",
   "speech": "Se tem renda, aprova. Qual frase diz a mesma coisa?",
-  "title": "Virar a frase do avesso",
+  "title": "A frase de cabeça para baixo",
   "trap": "A banca só nega sem inverter, ou inverte sem negar. A equivalência pede as duas coisas juntas."
  },
  "bank-exp2-083": {
@@ -1340,7 +3980,7 @@
   ],
   "scene": "balcao",
   "speech": "Contratei pelo aplicativo e me arrependi. Posso voltar atrás?",
-  "title": "Sete dias para mudar de ideia",
+  "title": "Uma semana para desistir da compra",
   "trap": "A banca reduz o prazo ou cobra multa. O arrependimento em 7 dias é sem multa e com devolução total."
  },
  "bank-exp2-090": {
@@ -1356,7 +3996,7 @@
   ],
   "scene": "balcao",
   "speech": "O cliente disse que a taxa está alta. O que eu faço?",
-  "title": "Ouvir antes de responder",
+  "title": "Escutar tudo antes de falar",
   "trap": "A banca sugere rebater na hora ou baixar o preço sem ouvir. Objeção se contorna com escuta e clareza."
  },
  "bank-exp2-091": {
@@ -1420,7 +4060,7 @@
   ],
   "scene": "placa",
   "speech": "Qual vírus tranca meus arquivos e pede resgate?",
-  "title": "O sequestrador de arquivos",
+  "title": "O bandido que tranca seus arquivos",
   "trap": "A banca mistura com vírus comum que só apaga arquivos. Sequestro com resgate é a marca do ransomware."
  },
  "bank-exp2-095": {
@@ -4544,7 +7184,7 @@
   "trap": "A banca inventa requiser seguindo querer. Requerer tem conjugação própria: requerer."
  },
  "bank-650-164": {
-  "title": "Virar a frase sem mudar o tempo",
+  "title": "Virar a frase mantendo o relógio",
   "speech": "Revisará vira serão revisados na passiva?",
   "scene": "livro",
   "labels": [
@@ -5808,7 +8448,7 @@
   "trap": "A banca soma os salários e divide por 5. Com o novo colega, a equipe passa a ter 6 pessoas."
  },
  "bank-650-243": {
-  "title": "Mostrar o tamanho do problema",
+  "title": "Medir o tamanho da encrenca",
   "speech": "Se o caixa ficar descoberto, quanto a empresa perde?",
   "scene": "balcao",
   "labels": [
@@ -5888,7 +8528,7 @@
   "trap": "A banca trata como oferta de pacote comum. Pacote opcional pode; pacote obrigatório para liberar o empréstimo, não."
  },
  "bank-650-248": {
-  "title": "Sete dias para mudar de ideia",
+  "title": "Sete dias para voltar atrás",
   "speech": "Comprei pelo aplicativo. Posso desistir em quanto tempo?",
   "scene": "balcao",
   "labels": [
@@ -6640,7 +9280,7 @@
   "trap": "A banca confunde com vírus no computador do usuário. Aqui o ataque entra pelo formulário sem filtro."
  },
  "bank-650-295": {
-  "title": "A multidão que trava a porta",
+  "title": "Todo mundo querendo passar junto",
   "speech": "Milhares de acessos ao mesmo tempo derrubaram o app?",
   "scene": "fila",
   "labels": [
@@ -7328,7 +9968,7 @@
   "trap": "A banca fala em plantar uma árvore por crédito. A medida é uma tonelada de gás evitada ou removida."
  },
  "bank-650-338": {
-  "title": "O crédito que mora fora do banco",
+  "title": "O empréstimo fora do banco",
   "speech": "Quem empresta fora das regras dos bancos é o quê?",
   "scene": "mapa",
   "labels": [
@@ -7820,7 +10460,7 @@
   ],
   "scene": "livro",
   "speech": "Ideia sem acento, herói com acento, qual é a regra?",
-  "title": "O acento que ficou e o que saiu",
+  "title": "O acento que saiu da palavra",
   "trap": "A banca mistura palavra antiga com regra nova. Voo e ideia perderam o acento, herói não."
  },
  "phb-pt-005": {
@@ -14944,7 +17584,7 @@
   "trap": "A banca trata a guarda como polícia militar. Ela é civil e municipal, focada no patrimônio e na prevenção."
  },
  "phb-legmun-010": {
-  "title": "Dois times que viraram um só",
+  "title": "Dois grupos que viraram um",
   "speech": "O que mudou em 2017 com o trânsito e a guarda de Parnaíba?",
   "scene": "cruzamento",
   "labels": [
