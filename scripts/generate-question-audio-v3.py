@@ -21,6 +21,7 @@ BANKS = [
     os.path.join(ROOT, "content", "gcm-parnaiba-2026", "questions.json"),
     os.path.join(ROOT, "content", "carreiras-bancarias-2026", "questions.json"),
     os.path.join(ROOT, "content", "prf-agente-administrativo-2026", "questions.json"),
+    os.path.join(ROOT, "content", "piracuruca-agente-transito-2027", "questions.json"),
 ]
 EXPL = os.path.join(ROOT, "dist", "data", "lousa-questoes.json")
 MANIFEST = os.path.join(ROOT, "dist", "data", "lousa-q3-audio.json")
