@@ -18,7 +18,7 @@ import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA_FILES = [os.path.join(ROOT, "dist", "data", f) for f in ("lousa-gcm.json", "lousa-bancarias.json", "lousa-prf.json")]
+DATA_FILES = [os.path.join(ROOT, "dist", "data", f) for f in ("lousa-gcm.json", "lousa-bancarias.json", "lousa-prf.json", "lousa-piracuruca.json")]
 AUDIO_DIR = os.path.join(ROOT, "dist", "audio", "lousa")
 MANIFEST = os.path.join(ROOT, "dist", "data", "lousa-audio.json")
 VOICE = "avocado_v2:MAI_01"
