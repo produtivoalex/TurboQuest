@@ -1,0 +1,175 @@
+{
+ "id": "piracuruca-agente-transito-2027",
+ "title": "Agente de Trânsito · Piracuruca (PI)",
+ "mode": "pre_edital",
+ "area": "transito_municipal",
+ "status": "published",
+ "catalogAuditDate": "2026-12-20",
+ "saleReadiness": {
+  "status": "ready",
+  "blockers": [],
+  "audioIncluded": false,
+  "note": "Produto pré-edital de estudo publicado em 20/12/2026 a partir dos editais 001/2013 (CONSEP) e 001/2017 (IMA) de Piracuruca e do Pregão Eletrônico 035/2026 (banca do concurso de 2027 em contratação). Página de vendas (Etapa 7) e piloto observado (Etapa 8) pendentes; áudio não anunciado como incluído até revisão."
+ },
+ "ownerOnlyPublishing": true,
+ "productScope": "Concurso de Agente de Trânsito do município de Piracuruca (PI), com edital previsto para 2027 (banca em contratação pelo Pregão Eletrônico 035/2026). Matriz de estudo pré-edital baseada no Edital 001/2017, o mais recente do cargo.",
+ "exam": {
+  "board": "A definir — Pregão Eletrônico 035/2026 (propostas até 24/12/2026); bancas anteriores: CONSEP (2013) e Instituto Machado de Assis (2017)",
+  "category": "concurso_publico",
+  "categoryLabel": "Concurso Público · Prefeitura de Piracuruca (PI) · Agente de Trânsito",
+  "notice": "Pré-edital — matriz de estudo 80/20 a partir do Edital 001/2017 (40 questões: Específicos 20, Português 10, Constitucional 5, Informática 5) e do conteúdo programático do Edital 001/2013; ajustar ao edital de 2027 quando publicado. O app usa 5 alternativas como formato de estudo; o edital de 2017 usou 4.",
+  "consolidatedNoticeDate": "2026-12-20",
+  "totalQuestions": 40,
+  "alternatives": 5,
+  "totalPoints": 100,
+  "minimumTotalPoints": 50,
+  "minimumPerSubjectPoint": 0,
+  "durationHours": 3,
+  "examDate": null,
+  "examTime": null
+ },
+ "roles": [
+  {
+   "id": "piracuruca-agente-transito",
+   "name": "Agente de Trânsito",
+   "vacancies": null,
+   "vacancyBreakdown": "Vagas de 2027 a confirmar no edital (2013 e 2017: 2 vagas cada; quadro preliminar de 2027 indica o cargo entre os de nível médio)",
+   "reserveVacancies": null,
+   "salary": "A confirmar no edital de 2027 (2017: R$ 937,00; LC 084/2026 reajustou vencimentos)",
+   "requirements": "Ensino médio completo + CNH (categorias A e B no edital de 2017); 18 anos mínimos; 40h semanais",
+   "subjects": [
+    {
+     "name": "Legislação de Trânsito",
+     "questions": 20,
+     "points": 50,
+     "pointsPerQuestion": 2.5,
+     "layer": "base"
+    },
+    {
+     "name": "Língua Portuguesa",
+     "questions": 10,
+     "points": 25,
+     "pointsPerQuestion": 2.5,
+     "layer": "base"
+    },
+    {
+     "name": "Direito Constitucional",
+     "questions": 5,
+     "points": 12.5,
+     "pointsPerQuestion": 2.5,
+     "layer": "base"
+    },
+    {
+     "name": "Informática",
+     "questions": 5,
+     "points": 12.5,
+     "pointsPerQuestion": 2.5,
+     "layer": "base"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Edital 001/2017 — Prefeitura de Piracuruca (PI)",
+   "locator": "Edital completo (banca Instituto Machado de Assis)",
+   "url": "https://arquivos.qconcursos.com/regulamento/arquivo/13034/prefeitura_de_piracuruca_pi_2017-edital.pdf"
+  },
+  {
+   "title": "Edital 001/2013 — Prefeitura de Piracuruca (PI)",
+   "locator": "Edital completo (banca CONSEP) com conteúdo programático",
+   "url": "http://jcconcursos.com.br/media/uploads/anexos/2013/pi_piracuruca_pref_edital_ed_1721.pdf"
+  },
+  {
+   "title": "Pregão Eletrônico 035/2026 — contratação da banca do concurso 2027",
+   "locator": "PNCP, Id 06553887000121-1-000071/2026",
+   "url": "https://pncp.gov.br/app/editais?pagina=1&q=Piracuruca%20concurso"
+  },
+  {
+   "title": "Lei 1.682/2012 — Divisão de Trânsito e JARI de Piracuruca",
+   "locator": "Lei municipal",
+   "url": "https://sts-gestao.s3.amazonaws.com/uploads/leis/2b646ce8-d406-4806-96e6-ba40daa0441f.pdf"
+  }
+ ],
+ "qualityGates": {
+  "editorialReview": "Questões autorais no estilo das bancas anteriores (CONSEP/IMA), baseadas no CTB (Lei 9.503/1997) atualizado e no conteúdo programático de 2013; nenhuma questão copiada de prova anterior.",
+  "topicCoverage": "24 tópicos cobrindo as 4 disciplinas da matriz de 2017."
+ },
+ "boardIntelligence": {
+  "boardName": "A definir (Pregão 035/2026); padrão histórico CONSEP/IMA",
+  "analyzedProfile": "Provas municipais de Piracuruca para Agente de Trânsito (2013 e 2017): prova objetiva curta (40 questões), metade de Conhecimentos Específicos de trânsito, com corte eliminatório nos Específicos em 2017 (50%) e TAF apenas para o cargo.",
+  "researchSummary": "O cargo de Agente de Trânsito de Piracuruca teve concursos efetivos em 2013 (CONSEP) e 2017 (IMA), ambos com 2 vagas, nível médio + CNH e 40h. A prova de 2017 teve 40 questões em 3h (Específicos 20, Português 10, Constitucional 5, Informática 5), aprovação com 50% do total + 50% nos Específicos + não zerar disciplina, prova de títulos e TAF só para Agente de Trânsito. O conteúdo específico detalhado consta do edital de 2013 (CTB e anexos, Resoluções CONTRAN, circulação, sinalização, infrações, penalidades, crimes, mecânica básica, direção defensiva, primeiros socorros, cargas perigosas); o anexo de conteúdo de 2017 não foi localizado em cópias públicas. Para 2027, a LC 084/2026 criou cargos/reajustou vencimentos e o Pregão Eletrônico 035/2026 contrata a banca (propostas até 24/12/2026).",
+  "questionStyle": "Questões objetivas diretas de legislação de trânsito (artigos do CTB, valores de multas, prazos, classificações de infrações) e de português instrumental; distratores por troca de valores, prazos e competências.",
+  "scoringLeverage": "Estratégia 80/20: Legislação de Trânsito vale 50% da prova e ainda tem corte próprio de 50% (2017) — dominar infrações, sinalização, circulação, habilitação e crimes garante a aprovação; Português vale 25% e decide a classificação.",
+  "commonTraps": [
+   "Confundir valores de multa e prazos entre naturezas de infração (leve/média/grave/gravíssima).",
+   "Trocar competências dos órgãos do SNT (CONTRAN, DENATRAN/Senatran, DETRAN, órgão municipal).",
+   "Errar o sistema de pontos e os limites para suspensão da CNH.",
+   "Confundir penalidades com medidas administrativas.",
+   "Na sinalização, trocar significados de placas de regulamentação, advertência e indicação."
+  ],
+  "topicIntelligence": "Tópicos core (incidência ≥88): infrações/penalidades, sinalização, circulação, habilitação, crimes, direção defensiva, interpretação de textos, sintaxe, administração pública (art. 37) e direitos fundamentais.",
+  "highYieldTopics": [
+   {
+    "topicId": "pir-ctb-infracoes",
+    "subject": "Legislação de Trânsito",
+    "label": "Infrações, penalidades e medidas administrativas",
+    "incidencePct": 95
+   },
+   {
+    "topicId": "pir-ctb-sinalizacao",
+    "subject": "Legislação de Trânsito",
+    "label": "Sinalização de trânsito",
+    "incidencePct": 92
+   },
+   {
+    "topicId": "pir-ctb-circulacao",
+    "subject": "Legislação de Trânsito",
+    "label": "Normas gerais de circulação e conduta",
+    "incidencePct": 92
+   },
+   {
+    "topicId": "pir-ctb-habilitacao",
+    "subject": "Legislação de Trânsito",
+    "label": "Habilitação e sistema de pontos",
+    "incidencePct": 90
+   },
+   {
+    "topicId": "pir-ctb-crimes",
+    "subject": "Legislação de Trânsito",
+    "label": "Crimes de trânsito",
+    "incidencePct": 88
+   },
+   {
+    "topicId": "pir-defensiva",
+    "subject": "Legislação de Trânsito",
+    "label": "Direção defensiva",
+    "incidencePct": 88
+   },
+   {
+    "topicId": "pir-pt-interpretacao",
+    "subject": "Língua Portuguesa",
+    "label": "Compreensão e interpretação de textos",
+    "incidencePct": 95
+   },
+   {
+    "topicId": "pir-pt-sintaxe",
+    "subject": "Língua Portuguesa",
+    "label": "Sintaxe: concordância, regência e crase",
+    "incidencePct": 88
+   },
+   {
+    "topicId": "pir-const-administracao",
+    "subject": "Direito Constitucional",
+    "label": "Administração pública: princípios e servidores (art. 37)",
+    "incidencePct": 92
+   },
+   {
+    "topicId": "pir-const-direitos",
+    "subject": "Direito Constitucional",
+    "label": "Direitos e garantias fundamentais",
+    "incidencePct": 90
+   }
+  ]
+ }
+}

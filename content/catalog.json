@@ -36,6 +36,18 @@
    "accent": "#dc2626",
    "basePath": "/content/prf-agente-administrativo-2026",
    "bridgeTargets": []
+  },
+  {
+   "id": "piracuruca-agente-transito-2027",
+   "mode": "pre_edital",
+   "area": "transito_municipal",
+   "badge": "Pré-Edital · Trânsito Municipal",
+   "title": "Agente de Trânsito · Piracuruca (PI)",
+   "subtitle": "590 questões · trilha 80/20 · 4 matérias",
+   "boardLabel": "Banca em contratação · Pré-Edital 2027",
+   "accent": "#34d399",
+   "basePath": "/content/piracuruca-agente-transito-2027",
+   "bridgeTargets": []
   }
  ]
 }

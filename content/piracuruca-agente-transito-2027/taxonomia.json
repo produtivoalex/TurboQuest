@@ -1,0 +1,463 @@
+{
+ "version": 1,
+ "productId": "piracuruca-agente-transito-2027",
+ "mode": "pre_edital",
+ "questionTopics": [
+  {
+   "id": "pir-ctb-infracoes",
+   "canonicalTopicId": "pir-ctb-infracoes",
+   "subject": "Legislação de Trânsito",
+   "label": "Infrações, penalidades e medidas administrativas",
+   "incidencePct": 95,
+   "yieldTier": "core",
+   "boardPattern": "Questões diretas de legislação e conceitos, no padrão das bancas municipais anteriores de Piracuruca (CONSEP 2013, IMA 2017): enunciado curto, distratores por troca de valores, prazos e competências.",
+   "classicTrap": "A banca troca os valores de propósito. Grave na memória a escada: <mark class=\"cv-hl is-blue\">3, 4, 5 e 7 pontos</mark>, e a gravíssima sempre custa <mark class=\"cv-hl is-green\">R$ 293,47</mark> antes de qualquer multiplicador.",
+   "summary": "Errar no trânsito tem preço, ponto na carteira e, às vezes, o carro retido.",
+   "keyRules": [
+    "VALORES DAS MULTAS: Leve R$ 88,38, média R$ 130,16, grave R$ 195,23 e gravíssima R$ 293,47, sem contar os multiplicadores previstos para algumas infrações.",
+    "PONTOS NA CARTEIRA: Cada infração soma pontos: leve 3, média 4, grave 5 e gravíssima 7, contados no período de 12 meses.",
+    "SUSPENSÃO POR PONTOS: O direito de dirigir é suspenso ao atingir 40 pontos sem gravíssima, 30 com uma gravíssima ou 20 com duas ou mais gravíssimas.",
+    "PENALIDADES: As penalidades incluem multa, suspensão do direito de dirigir, cassação da carteira e frequência obrigatória em curso de reciclagem.",
+    "MEDIDAS ADMINISTRATIVAS: São providências imediatas do agente, como retenção e remoção do veículo e recolhimento da carteira, para fazer cessar o risco."
+   ],
+   "watchOut": "A banca troca os valores de propósito. Grave na memória a escada: <mark class=\"cv-hl is-blue\">3, 4, 5 e 7 pontos</mark>, e a gravíssima sempre custa <mark class=\"cv-hl is-green\">R$ 293,47</mark> antes de qualquer multiplicador."
+  },
+  {
+   "id": "pir-ctb-sinalizacao",
+   "canonicalTopicId": "pir-ctb-sinalizacao",
+   "subject": "Legislação de Trânsito",
+   "label": "Sinalização de trânsito",
+   "incidencePct": 92,
+   "yieldTier": "core",
+   "boardPattern": "Questões diretas de legislação e conceitos, no padrão das bancas municipais anteriores de Piracuruca (CONSEP 2013, IMA 2017): enunciado curto, distratores por troca de valores, prazos e competências.",
+   "classicTrap": "A banca troca as cores na alternativa. Lembre: <mark class=\"cv-hl is-blue\">vermelho é ordem</mark>, e quem desobedece a uma placa de regulamentação comete <mark class=\"cv-hl is-green\">infração</mark>.",
+   "summary": "As placas conversam com você: umas mandam, outras avisam e outras informam.",
+   "keyRules": [
+    "REGULAMENTAÇÃO: Placas de fundo branco e orla vermelha que impõem obrigações e proibições; desobedecer é infração de trânsito.",
+    "ADVERTÊNCIA: Placas amarelas que alertam sobre condições perigosas da via à frente, como curvas, lombadas e travessias.",
+    "INDICAÇÃO: Placas que informam destinos, distâncias, serviços e pontos de referência, sem impor obrigação ao condutor.",
+    "SINAIS LUMINOSOS: O semáforo organiza a passagem: verde permite, amarelo alerta para parar com segurança e vermelho obriga a parada.",
+    "SINALIZAÇÃO HORIZONTAL: São as marcas pintadas no chão, como faixas de pedestres, linhas de retenção e faixas que separam os sentidos da via."
+   ],
+   "watchOut": "A banca troca as cores na alternativa. Lembre: <mark class=\"cv-hl is-blue\">vermelho é ordem</mark>, e quem desobedece a uma placa de regulamentação comete <mark class=\"cv-hl is-green\">infração</mark>."
+  },
+  {
+   "id": "pir-ctb-circulacao",
+   "canonicalTopicId": "pir-ctb-circulacao",
+   "subject": "Legislação de Trânsito",
+   "label": "Normas gerais de circulação e conduta",
+   "incidencePct": 92,
+   "yieldTier": "core",
+   "boardPattern": "Questões diretas de legislação e conceitos, no padrão das bancas municipais anteriores de Piracuruca (CONSEP 2013, IMA 2017): enunciado curto, distratores por troca de valores, prazos e competências.",
+   "classicTrap": "A banca troca os números entre as vias. Grave a escada da cidade: trânsito rápido 80, arterial 60, coletora 40 e local <mark class=\"cv-hl is-blue\">30</mark>. Estrada de terra, chamada estrada, é <mark class=\"cv-hl is-green\">60 km/h</mark>.",
+   "summary": "As regras de convivência que fazem o trânsito fluir sem batidas.",
+   "keyRules": [
+    "LIMITES DE VELOCIDADE: Sem placa: rodovia 110 km/h para carros e 90 para os demais, estrada 60, trânsito rápido 80, arterial 60, coletora 40 e local 30.",
+    "ULTRAPASSAGEM: Deve ser feita pela esquerda, com segurança; pela direita só quando o veículo da frente sinaliza conversão à esquerda.",
+    "PREFERÊNCIA NO CRUZAMENTO: Sem sinalização, a preferência é do veículo que vem pela direita; veículos de emergência em serviço têm passagem prioritária.",
+    "CONVERSÕES E RETORNOS: Sinalize com antecedência, reduza a velocidade e só faça a manobra onde for permitido e seguro para todos.",
+    "PEDESTRE: O pedestre que atravessa na faixa tem prioridade de passagem, e o condutor deve parar para garantir a travessia segura."
+   ],
+   "watchOut": "A banca troca os números entre as vias. Grave a escada da cidade: trânsito rápido 80, arterial 60, coletora 40 e local <mark class=\"cv-hl is-blue\">30</mark>. Estrada de terra, chamada estrada, é <mark class=\"cv-hl is-green\">60 km/h</mark>."
+  },
+  {
+   "id": "pir-ctb-habilitacao",
+   "canonicalTopicId": "pir-ctb-habilitacao",
+   "subject": "Legislação de Trânsito",
+   "label": "Habilitação e sistema de pontos",
+   "incidencePct": 90,
+   "yieldTier": "core",
+   "boardPattern": "Questões diretas de legislação e conceitos, no padrão das bancas municipais anteriores de Piracuruca (CONSEP 2013, IMA 2017): enunciado curto, distratores por troca de valores, prazos e competências.",
+   "classicTrap": "A banca troca as categorias. Lembre da escada: A moto, B carro, C caminhão, D ônibus e E reboque. Dirigir veículo de categoria diferente da sua é infração <mark class=\"cv-hl is-blue\">gravíssima</mark> e gera <mark class=\"cv-hl is-green\">retenção do veículo</mark>.",
+   "summary": "A carteira é como um crédito: quem cuida bem dela, continua dirigindo.",
+   "keyRules": [
+    "CATEGORIAS: A para motocicletas, B para automóveis, C para veículos de carga, D para transporte de passageiros e E para conjuntos com reboque.",
+    "PERMISSÃO PARA DIRIGIR: Documento provisório válido por 1 ano; infração grave, gravíssima ou reincidência em média faz perder o direito à carteira definitiva.",
+    "PONTOS: Infrações somam 3, 4, 5 ou 7 pontos conforme a gravidade, e cada ponto vale por 12 meses contados da infração.",
+    "SUSPENSÃO: Atingir 40, 30 ou 20 pontos, conforme o número de gravíssimas, suspende o direito de dirigir por período definido em lei.",
+    "CASSAÇÃO: É a perda definitiva da carteira, aplicada em casos graves como dirigir durante a suspensão; exige novo processo após o prazo legal."
+   ],
+   "watchOut": "A banca troca as categorias. Lembre da escada: A moto, B carro, C caminhão, D ônibus e E reboque. Dirigir veículo de categoria diferente da sua é infração <mark class=\"cv-hl is-blue\">gravíssima</mark> e gera <mark class=\"cv-hl is-green\">retenção do veículo</mark>."
+  },
+  {
+   "id": "pir-ctb-crimes",
+   "canonicalTopicId": "pir-ctb-crimes",
+   "subject": "Legislação de Trânsito",
+   "label": "Crimes de trânsito",
+   "incidencePct": 88,
+   "yieldTier": "core",
+   "boardPattern": "Questões diretas de legislação e conceitos, no padrão das bancas municipais anteriores de Piracuruca (CONSEP 2013, IMA 2017): enunciado curto, distratores por troca de valores, prazos e competências.",
+   "classicTrap": "A banca mistura infração e crime. Guarde: qualquer álcool já é infração, mas o crime exige <mark class=\"cv-hl is-blue\">0,3 mg/L no ar</mark> ou 6 dg/L no sangue. Recusar o bafômetro também é infração com a <mark class=\"cv-hl is-green\">mesma multa multiplicada</mark>.",
+   "summary": "Quando o erro passa do limite, deixa de ser multa e vira caso de polícia.",
+   "keyRules": [
+    "ÁLCOOL AO VOLANTE: Infração gravíssima com multa multiplicada por 10 e suspensão de 12 meses; crime a partir de 0,3 mg/L de ar alveolar ou 6 dg/L de sangue.",
+    "HOMICÍDIO CULPOSO: Causar morte no trânsito por imprudência tem pena de 2 a 4 anos de detenção, maior se houver álcool ou fuga do local.",
+    "LESÃO CORPORAL CULPOSA: Causar lesão em outra pessoa dirigindo com imprudência também é crime de trânsito, com pena menor que a do homicídio.",
+    "FUGA DO LOCAL: Afastar-se do local do acidente para fugir da responsabilidade penal ou civil é crime previsto no Código de Trânsito.",
+    "OMISSÃO DE SOCORRO: Deixar de prestar socorro à vítima ou de chamar ajuda, quando é possível fazê-lo, também é crime de trânsito."
+   ],
+   "watchOut": "A banca mistura infração e crime. Guarde: qualquer álcool já é infração, mas o crime exige <mark class=\"cv-hl is-blue\">0,3 mg/L no ar</mark> ou 6 dg/L no sangue. Recusar o bafômetro também é infração com a <mark class=\"cv-hl is-green\">mesma multa multiplicada</mark>."
+  },
+  {
+   "id": "pir-defensiva",
+   "canonicalTopicId": "pir-defensiva",
+   "subject": "Legislação de Trânsito",
+   "label": "Direção defensiva",
+   "incidencePct": 88,
+   "yieldTier": "core",
+   "boardPattern": "Questões diretas de legislação e conceitos, no padrão das bancas municipais anteriores de Piracuruca (CONSEP 2013, IMA 2017): enunciado curto, distratores por troca de valores, prazos e competências.",
+   "classicTrap": "A banca troca o número: a regra é de <mark class=\"cv-hl is-blue\">dois segundos</mark> em pista seca. Em chuva, neblina ou pista escorregadia, a distância deve <mark class=\"cv-hl is-green\">aumentar</mark>, nunca diminuir.",
+   "summary": "Dirigir bem é prever o erro dos outros antes que ele aconteça.",
+   "keyRules": [
+    "DISTÂNCIA DE SEGURANÇA: Mantenha pelo menos dois segundos do veículo da frente, aumentando a distância em chuva, neblina ou pista escorregadia.",
+    "AQUAPLANAGEM: É a perda de contato do pneu com o solo por excesso de água; solte o acelerador, segure o volante e não freie bruscamente.",
+    "PONTO CEGO: Área ao redor do veículo que os espelhos não mostram; confira virando a cabeça antes de mudar de faixa ou fazer conversão.",
+    "VELOCIDADE COMPATÍVEL: A velocidade deve ser ajustada às condições da via, do clima e do tráfego, mesmo abaixo do limite máximo permitido.",
+    "ANTECIPAÇÃO: Direção defensiva é prever situações de risco, como pedestre distraído e veículo saindo de vaga, e agir antes do perigo."
+   ],
+   "watchOut": "A banca troca o número: a regra é de <mark class=\"cv-hl is-blue\">dois segundos</mark> em pista seca. Em chuva, neblina ou pista escorregadia, a distância deve <mark class=\"cv-hl is-green\">aumentar</mark>, nunca diminuir."
+  },
+  {
+   "id": "pir-ctb-snt",
+   "canonicalTopicId": "pir-ctb-snt",
+   "subject": "Legislação de Trânsito",
+   "label": "Sistema Nacional de Trânsito e competências",
+   "incidencePct": 85,
+   "yieldTier": "high",
+   "boardPattern": "Questões diretas de legislação e conceitos, no padrão das bancas municipais anteriores de Piracuruca (CONSEP 2013, IMA 2017): enunciado curto, distratores por troca de valores, prazos e competências.",
+   "classicTrap": "A banca troca os papéis: quem <mark class='cv-hl is-blue'>normatiza</mark> é o CONTRAN, e o órgão <mark class='cv-hl is-green'>máximo executivo</mark> é a Senatran. Se a alternativa inverter os dois, está errada.",
+   "summary": "Um time grande, cada um cuidando de um pedaço da estrada.",
+   "keyRules": [
+    "CONTRAN: É o órgão normativo do Sistema Nacional de Trânsito: cria as regras e resoluções que valem para o país inteiro.",
+    "SENATRAN: É o órgão máximo executivo do trânsito nacional, responsável por comandar a execução das regras. Antes se chamava DENATRAN.",
+    "DETRAN: Executa as regras no estado: cuida de habilitação, registro de veículos e fiscalização nas rodovias estaduais.",
+    "MUNICÍPIO E PRF: O órgão municipal fiscaliza as vias da cidade. A Polícia Rodoviária Federal fiscaliza as rodovias federais.",
+    "JARI: Junta Administrativa de Recursos de Infrações: julga os recursos contra multas, com independência de quem aplicou a penalidade."
+   ],
+   "watchOut": "A banca troca os papéis: quem <mark class='cv-hl is-blue'>normatiza</mark> é o CONTRAN, e o órgão <mark class='cv-hl is-green'>máximo executivo</mark> é a Senatran. Se a alternativa inverter os dois, está errada."
+  },
+  {
+   "id": "pir-ctb-veiculos",
+   "canonicalTopicId": "pir-ctb-veiculos",
+   "subject": "Legislação de Trânsito",
+   "label": "Veículos: registro, licenciamento e equipamentos",
+   "incidencePct": 82,
+   "yieldTier": "high",
+   "boardPattern": "Questões diretas de legislação e conceitos, no padrão das bancas municipais anteriores de Piracuruca (CONSEP 2013, IMA 2017): enunciado curto, distratores por troca de valores, prazos e competências.",
+   "classicTrap": "O <mark class='cv-hl is-blue'>CRLV</mark> é o documento do licenciamento anual. Circular com o licenciamento vencido é infração, mesmo que o carro esteja registrado certinho.",
+   "summary": "A certidão do carro, o alvará do ano e o kit de emergência.",
+   "keyRules": [
+    "REGISTRO: Identifica o veículo e o proprietário. É como a certidão de nascimento do carro, feita no DETRAN.",
+    "LICENCIAMENTO (CRLV): Renovado todo ano. Sem o CRLV em dia, o veículo não pode circular, mesmo estando registrado.",
+    "EQUIPAMENTOS OBRIGATÓRIOS: Cinto de segurança, triângulo, estepe, macaco e chave de roda. Extintor só para veículos de carga e coletivos.",
+    "PNEUS: O sulco do pneu precisa ter no mínimo 1,6 milímetro de profundidade. Abaixo disso, o pneu está careca e é infração.",
+    "TRANSFERÊNCIA: Quem compra um veículo tem 30 dias para transferir o registro para o seu nome."
+   ],
+   "watchOut": "O <mark class='cv-hl is-blue'>CRLV</mark> é o documento do licenciamento anual. Circular com o licenciamento vencido é infração, mesmo que o carro esteja registrado certinho."
+  },
+  {
+   "id": "pir-socorros",
+   "canonicalTopicId": "pir-socorros",
+   "subject": "Legislação de Trânsito",
+   "label": "Primeiros socorros",
+   "incidencePct": 80,
+   "yieldTier": "high",
+   "boardPattern": "Questões diretas de legislação e conceitos, no padrão das bancas municipais anteriores de Piracuruca (CONSEP 2013, IMA 2017): enunciado curto, distratores por troca de valores, prazos e competências.",
+   "classicTrap": "Mover a vítima sem necessidade pode agravar uma lesão na coluna. A regra é <mark class='cv-hl is-green'>não mover</mark>, e a exceção é só o risco imediato, como incêndio ou explosão.",
+   "summary": "Proteger o local, chamar ajuda e não piorar a vítima.",
+   "keyRules": [
+    "SINALIZAR O LOCAL: Use o triângulo e ligue o pisca-alerta para avisar os outros motoristas e evitar um segundo acidente.",
+    "CHAMAR AJUDA: Ligue 192 para o SAMU ou 193 para o Corpo de Bombeiros, informando o local exato e o estado das vítimas.",
+    "NÃO MOVER A VÍTIMA: Mover a vítima pode agravar lesões, principalmente na coluna. Só mova se houver risco imediato, como fogo.",
+    "SANGRAMENTO: Comprima o ferimento com pano limpo e mantenha a pressão. Se encharcar, coloque outro pano por cima.",
+    "VÍTIMA INCONSCIENTE: Nunca dê líquidos ou remédios a quem está inconsciente: ela não consegue engolir e pode sufocar."
+   ],
+   "watchOut": "Mover a vítima sem necessidade pode agravar uma lesão na coluna. A regra é <mark class='cv-hl is-green'>não mover</mark>, e a exceção é só o risco imediato, como incêndio ou explosão."
+  },
+  {
+   "id": "pir-mecanica",
+   "canonicalTopicId": "pir-mecanica",
+   "subject": "Legislação de Trânsito",
+   "label": "Mecânica básica",
+   "incidencePct": 75,
+   "yieldTier": "medium",
+   "boardPattern": "Questões diretas de legislação e conceitos, no padrão das bancas municipais anteriores de Piracuruca (CONSEP 2013, IMA 2017): enunciado curto, distratores por troca de valores, prazos e competências.",
+   "classicTrap": "Freio é item de segurança: circular com o sistema de freios em mau estado é <mark class='cv-hl is-green'>infração</mark>. A banca gosta de testar se você reconhece os sinais de desgaste.",
+   "summary": "Freio, água, óleo, pneu e bateria: o básico que salva.",
+   "keyRules": [
+    "FREIOS: Pedal mole ou baixo, ruídos e o carro puxando para um lado indicam desgaste. Freio em mau estado é infração.",
+    "ARREFECIMENTO: Mantém o motor na temperatura certa. Nunca abra a tampa do radiador com o motor quente: o vapor queima.",
+    "ÓLEO DO MOTOR: Lubrifica as peças do motor. Confira o nível regularmente e troque no prazo indicado pelo fabricante.",
+    "PNEUS: Calibre sempre com o pneu frio, na pressão do fabricante. Pneu murcho ou cheio demais gasta mais e é perigoso.",
+    "BATERIA: Fornece energia para a partida e para os equipamentos elétricos. Bateria fraca faz o carro não pegar."
+   ],
+   "watchOut": "Freio é item de segurança: circular com o sistema de freios em mau estado é <mark class='cv-hl is-green'>infração</mark>. A banca gosta de testar se você reconhece os sinais de desgaste."
+  },
+  {
+   "id": "pir-cargas",
+   "canonicalTopicId": "pir-cargas",
+   "subject": "Legislação de Trânsito",
+   "label": "Transporte de cargas e produtos perigosos",
+   "incidencePct": 72,
+   "yieldTier": "medium",
+   "boardPattern": "Questões diretas de legislação e conceitos, no padrão das bancas municipais anteriores de Piracuruca (CONSEP 2013, IMA 2017): enunciado curto, distratores por troca de valores, prazos e competências.",
+   "classicTrap": "Guarde o número: produto perigoso é o <mark class='cv-hl is-green'>Decreto-Lei 96.044/1988</mark>. A banca adora trocar o ano ou o número do decreto para pegar quem decorou errado.",
+   "summary": "Gasolina e gás não viajam como carga comum.",
+   "keyRules": [
+    "DECRETO-LEI 96.044/1988: É a regra que disciplina o transporte rodoviário de produtos perigosos, com exigências próprias de segurança.",
+    "CURSO MOPP: Curso obrigatório para o motorista que transporta produtos perigosos, além da CNH na categoria adequada.",
+    "NÚMERO ONU: Código mundial que identifica cada produto perigoso, exibido no painel laranja do veículo.",
+    "RÓTULOS DE RISCO: Símbolos que mostram o tipo de perigo do produto, como inflamável, tóxico ou corrosivo.",
+    "FISCALIZAÇÃO: O transporte de produtos perigosos tem fiscalização reforçada e documentos próprios que acompanham a carga."
+   ],
+   "watchOut": "Guarde o número: produto perigoso é o <mark class='cv-hl is-green'>Decreto-Lei 96.044/1988</mark>. A banca adora trocar o ano ou o número do decreto para pegar quem decorou errado."
+  },
+  {
+   "id": "pir-pt-interpretacao",
+   "canonicalTopicId": "pir-pt-interpretacao",
+   "subject": "Língua Portuguesa",
+   "label": "Compreensão e interpretação de textos",
+   "incidencePct": 95,
+   "yieldTier": "core",
+   "boardPattern": "Questões diretas de legislação e conceitos, no padrão das bancas municipais anteriores de Piracuruca (CONSEP 2013, IMA 2017): enunciado curto, distratores por troca de valores, prazos e competências.",
+   "classicTrap": "A banca adora a alternativa <mark class='cv-hl'>verdadeira na vida real</mark>, mas sem apoio no texto. Se você não consegue apontar a linha que sustenta a alternativa, ela está <mark class='cv-hl is-green'>errada</mark> para a questão.",
+   "summary": "Ler o que está escrito, sem inventar o que não está.",
+   "keyRules": [
+    "COMPREENDER E INTERPRETAR: Compreender é captar o que o texto diz de forma direta. Interpretar é concluir a partir das pistas escritas, sem inventar fatos.",
+    "EXTRAPOLAÇÃO: A extrapolação afirma algo plausível, mas ausente do texto. Sem linha que sustente a alternativa, ela deve ser descartada.",
+    "IDEIA PRINCIPAL: É o recado central do texto. Os detalhes servem para sustentar essa ideia e podem ser retirados sem derrubar o sentido.",
+    "EXPLÍCITO E IMPLÍCITO: O explícito está escrito com todas as letras. O implícito é percebido pelas pistas e pelo contexto, nas entrelinhas.",
+    "FINALIDADE DO TEXTO: Um texto pode informar fatos, convencer com uma opinião ou instruir com um passo a passo. Identificar o objetivo orienta a leitura."
+   ],
+   "watchOut": "A banca adora a alternativa <mark class='cv-hl'>verdadeira na vida real</mark>, mas sem apoio no texto. Se você não consegue apontar a linha que sustenta a alternativa, ela está <mark class='cv-hl is-green'>errada</mark> para a questão."
+  },
+  {
+   "id": "pir-pt-sintaxe",
+   "canonicalTopicId": "pir-pt-sintaxe",
+   "subject": "Língua Portuguesa",
+   "label": "Sintaxe: concordância, regência e crase",
+   "incidencePct": 88,
+   "yieldTier": "core",
+   "boardPattern": "Questões diretas de legislação e conceitos, no padrão das bancas municipais anteriores de Piracuruca (CONSEP 2013, IMA 2017): enunciado curto, distratores por troca de valores, prazos e competências.",
+   "classicTrap": "A banca coloca palavras no meio para confundir: em <mark class='cv-hl'>a lista de documentos foi entregue</mark>, o verbo combina com lista, e não com documentos. Ache o sujeito de verdade antes de marcar.",
+   "summary": "O verbo obedece ao sujeito, e cada verbo pede sua preposição.",
+   "keyRules": [
+    "CONCORDÂNCIA VERBAL: O verbo concorda com o sujeito em número e pessoa. Ache quem faz a ação e faça o verbo obedecer a esse sujeito.",
+    "SUJEITO ESCONDIDO: Palavras entre o sujeito e o verbo confundem. Em a lista de documentos foi entregue, o verbo combina com lista.",
+    "REGÊNCIA VERBAL: Cada verbo pede uma preposição certa: assistir a, chegar a, preferir uma coisa a outra e obedecer a.",
+    "CRASE: Crase é o encontro da preposição a com o artigo a, formando à. O teste é trocar a expressão por para a.",
+    "SEM CRASE: Antes de palavra masculina não há crase, como em fui a pé. A crase só aparece diante de palavra feminina com artigo a."
+   ],
+   "watchOut": "A banca coloca palavras no meio para confundir: em <mark class='cv-hl'>a lista de documentos foi entregue</mark>, o verbo combina com lista, e não com documentos. Ache o sujeito de verdade antes de marcar."
+  },
+  {
+   "id": "pir-pt-ortografia",
+   "canonicalTopicId": "pir-pt-ortografia",
+   "subject": "Língua Portuguesa",
+   "label": "Ortografia oficial e acentuação",
+   "incidencePct": 85,
+   "yieldTier": "high",
+   "boardPattern": "Questões diretas de legislação e conceitos, no padrão das bancas municipais anteriores de Piracuruca (CONSEP 2013, IMA 2017): enunciado curto, distratores por troca de valores, prazos e competências.",
+   "classicTrap": "Se der para trocar por <mark class='cv-hl is-blue'>por qual motivo</mark>, escreva por que separado. Se der para trocar por pois, escreva porque junto. Esse teste resolve quase todas as questões.",
+   "summary": "Os porquês, os acentos e as palavras que a gente confunde.",
+   "keyRules": [
+    "POR QUE E PORQUE: Por que, separado, faz a pergunta. Porque, junto, dá a resposta e pode ser trocado por pois.",
+    "POR QUÊ E PORQUÊ: Por quê aparece no fim da frase. O porquê, com artigo, é substantivo e significa o motivo.",
+    "PROPAROXÍTONAS: Palavras com a força na antepenúltima sílaba são sempre acentuadas: trânsito, lâmpada, público.",
+    "OXÍTONAS: Oxítonas terminadas em a, e, o e em levam acento: sofá, café, você, também.",
+    "MAS, MAIS, MAL E MAU: Mas indica oposição e mais indica quantidade. Mau é o contrário de bom e mal é o contrário de bem."
+   ],
+   "watchOut": "Se der para trocar por <mark class='cv-hl is-blue'>por qual motivo</mark>, escreva por que separado. Se der para trocar por pois, escreva porque junto. Esse teste resolve quase todas as questões."
+  },
+  {
+   "id": "pir-pt-morfologia",
+   "canonicalTopicId": "pir-pt-morfologia",
+   "subject": "Língua Portuguesa",
+   "label": "Morfologia e classes de palavras",
+   "incidencePct": 82,
+   "yieldTier": "high",
+   "boardPattern": "Questões diretas de legislação e conceitos, no padrão das bancas municipais anteriores de Piracuruca (CONSEP 2013, IMA 2017): enunciado curto, distratores por troca de valores, prazos e competências.",
+   "classicTrap": "Na dúvida, teste: se a palavra aceita <mark class='cv-hl is-blue'>o ou a</mark> na frente, é substantivo; se pode ser trocada por uma ação no passado, é verbo. A pergunta certa destrava a questão.",
+   "summary": "Cada palavra tem um trabalho na frase: nomear, qualificar ou agir.",
+   "keyRules": [
+    "SUBSTANTIVO: Nomeia pessoas, lugares, coisas e ideias: agente, rua, documento, coragem.",
+    "ADJETIVO: Dá qualidade ao substantivo e concorda com ele: agente atento, rua movimentada.",
+    "VERBO: Indica ação, estado ou fenômeno e muda conforme o tempo: fiscalizou, chegou, choveu.",
+    "PRONOME E ADVÉRBIO: O pronome substitui o nome para evitar repetição. O advérbio diz como, quando ou onde a ação acontece.",
+    "FORMAÇÃO DE PALAVRAS: Prefixos entram no começo e sufixos no fim da palavra, criando sentidos novos: infeliz, refazer, felizmente."
+   ],
+   "watchOut": "Na dúvida, teste: se a palavra aceita <mark class='cv-hl is-blue'>o ou a</mark> na frente, é substantivo; se pode ser trocada por uma ação no passado, é verbo. A pergunta certa destrava a questão."
+  },
+  {
+   "id": "pir-pt-coesao",
+   "canonicalTopicId": "pir-pt-coesao",
+   "subject": "Língua Portuguesa",
+   "label": "Coesão textual e pontuação",
+   "incidencePct": 80,
+   "yieldTier": "high",
+   "boardPattern": "Questões diretas de legislação e conceitos, no padrão das bancas municipais anteriores de Piracuruca (CONSEP 2013, IMA 2017): enunciado curto, distratores por troca de valores, prazos e competências.",
+   "classicTrap": "A banca troca o conectivo e muda o sentido inteiro: <mark class='cv-hl'>estudou muito, portanto passou</mark> é conclusão; com mas, viraria oposição. Leia a ponte antes de ler o resto da frase.",
+   "summary": "As palavras-ponte que ligam as ideias e as pausas que organizam a frase.",
+   "keyRules": [
+    "CONECTIVOS: Palavras que ligam ideias: mas e porém indicam oposição, porque indica causa e portanto indica conclusão.",
+    "COESÃO: É a amarração do texto por palavras que retomam o que já foi dito, mantendo o leitor no rumo certo.",
+    "RETOMADA POR PRONOME: Pronomes como ele, ela e esse apontam para nomes citados antes e evitam a repetição das palavras.",
+    "VÍRGULA NA LISTA: A vírgula separa itens de uma enumeração e também isola o vocativo, a palavra que chama alguém pelo nome.",
+    "VÍRGULA PROIBIDA: Nunca se separa o sujeito do verbo com vírgula. Quem faz a ação e a ação devem ficar juntos na frase."
+   ],
+   "watchOut": "A banca troca o conectivo e muda o sentido inteiro: <mark class='cv-hl'>estudou muito, portanto passou</mark> é conclusão; com mas, viraria oposição. Leia a ponte antes de ler o resto da frase."
+  },
+  {
+   "id": "pir-const-administracao",
+   "canonicalTopicId": "pir-const-administracao",
+   "subject": "Direito Constitucional",
+   "label": "Administração pública: princípios e servidores (art. 37)",
+   "incidencePct": 92,
+   "yieldTier": "core",
+   "boardPattern": "Questões diretas de legislação e conceitos, no padrão das bancas municipais anteriores de Piracuruca (CONSEP 2013, IMA 2017): enunciado curto, distratores por troca de valores, prazos e competências.",
+   "classicTrap": "Contratar parente sem concurso fere a <mark class='cv-hl is-blue'>impessoalidade</mark> e a exigência de concurso. Na prova, qualquer favor pessoal na administração pública está errado.",
+   "summary": "O governo não é dono da coisa pública: é zelador dela.",
+   "keyRules": [
+    "PRINCÍPIOS (LIMPE): Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência: os cinco princípios do artigo 37 da Constituição.",
+    "CONCURSO PÚBLICO: A entrada no serviço público é por concurso, para garantir igualdade de chances e acabar com o favor pessoal.",
+    "VALIDADE DO CONCURSO: Vale por até 2 anos, prorrogável uma única vez por igual período. Dentro do prazo, os aprovados podem ser chamados.",
+    "ESTÁGIO PROBATÓRIO: Período de 3 anos de avaliação do servidor recém-empossado, antes de ele conquistar a estabilidade.",
+    "ESTABILIDADE: Após o probatório aprovado, o servidor estável só perde o cargo em hipóteses graves previstas na Constituição."
+   ],
+   "watchOut": "Contratar parente sem concurso fere a <mark class='cv-hl is-blue'>impessoalidade</mark> e a exigência de concurso. Na prova, qualquer favor pessoal na administração pública está errado."
+  },
+  {
+   "id": "pir-const-direitos",
+   "canonicalTopicId": "pir-const-direitos",
+   "subject": "Direito Constitucional",
+   "label": "Direitos e garantias fundamentais",
+   "incidencePct": 90,
+   "yieldTier": "core",
+   "boardPattern": "Questões diretas de legislação e conceitos, no padrão das bancas municipais anteriores de Piracuruca (CONSEP 2013, IMA 2017): enunciado curto, distratores por troca de valores, prazos e competências.",
+   "classicTrap": "Direito fundamental não é privilégio de quem pode pagar: vale para <mark class='cv-hl is-blue'>todos</mark>, inclusive estrangeiros que vivem no país. Alternativa que limita esses direitos está errada.",
+   "summary": "O escudo que protege todo cidadão, sem exceção.",
+   "keyRules": [
+    "ARTIGO 5º: Reúne os direitos e garantias fundamentais: vida, liberdade, igualdade, segurança e propriedade para todos.",
+    "IGUALDADE: Todos são iguais perante a lei, sem distinção de qualquer natureza. Direito fundamental não é privilégio.",
+    "HABEAS CORPUS: Protege a liberdade de locomoção de quem foi preso ou está ameaçado de prisão ilegal.",
+    "MANDADO DE SEGURANÇA: Protege direito líquido e certo violado por autoridade pública, quando não cabe habeas corpus nem habeas data.",
+    "DEVIDO PROCESSO: Ninguém é punido sem processo justo, com direito à defesa. Vale a presunção de inocência até a condenação definitiva."
+   ],
+   "watchOut": "Direito fundamental não é privilégio de quem pode pagar: vale para <mark class='cv-hl is-blue'>todos</mark>, inclusive estrangeiros que vivem no país. Alternativa que limita esses direitos está errada."
+  },
+  {
+   "id": "pir-const-seguranca",
+   "canonicalTopicId": "pir-const-seguranca",
+   "subject": "Direito Constitucional",
+   "label": "Segurança pública e trânsito na Constituição",
+   "incidencePct": 82,
+   "yieldTier": "high",
+   "boardPattern": "Questões diretas de legislação e conceitos, no padrão das bancas municipais anteriores de Piracuruca (CONSEP 2013, IMA 2017): enunciado curto, distratores por troca de valores, prazos e competências.",
+   "classicTrap": "Segurança pública é o <mark class='cv-hl is-blue'>artigo 144</mark>. A banca troca o número do artigo ou coloca órgão que não está na lista constitucional: fique atento.",
+   "summary": "Quem cuida da segurança e quem faz a lei de trânsito.",
+   "keyRules": [
+    "ARTIGO 144: Trata da segurança pública: dever do Estado, direito e responsabilidade de todos, exercida pelas polícias.",
+    "POLÍCIAS: Polícia Federal, Polícia Rodoviária Federal, polícias civis e militares dos estados, entre outras previstas no artigo 144.",
+    "GUARDAS MUNICIPAIS: Protegem os bens, serviços e instalações do município, apoiando a ordem e o trânsito local.",
+    "COMPETÊNCIA DA UNIÃO: Legislar sobre trânsito e transporte é competência privativa da União, artigo 22, inciso XI, da Constituição.",
+    "PAPEL DO MUNICÍPIO: O município não cria lei de trânsito, mas fiscaliza, sinaliza e organiza as vias da cidade."
+   ],
+   "watchOut": "Segurança pública é o <mark class='cv-hl is-blue'>artigo 144</mark>. A banca troca o número do artigo ou coloca órgão que não está na lista constitucional: fique atento."
+  },
+  {
+   "id": "pir-const-organizacao",
+   "canonicalTopicId": "pir-const-organizacao",
+   "subject": "Direito Constitucional",
+   "label": "Organização do Estado e dos poderes",
+   "incidencePct": 78,
+   "yieldTier": "high",
+   "boardPattern": "Questões diretas de legislação e conceitos, no padrão das bancas municipais anteriores de Piracuruca (CONSEP 2013, IMA 2017): enunciado curto, distratores por troca de valores, prazos e competências.",
+   "classicTrap": "A frase que a banca cobra é <mark class='cv-hl is-blue'>independentes e harmônicos</mark>. Poder que tenta mandar no outro quebra a Constituição: cada um tem seu trabalho e seus limites.",
+   "summary": "Três poderes e três níveis de governo, cada um no seu lugar.",
+   "keyRules": [
+    "TRÊS PODERES: Legislativo, Executivo e Judiciário: independentes e harmônicos entre si, um fiscalizando o outro.",
+    "LEGISLATIVO: Faz as leis e fiscaliza o Executivo. No município, é a câmara de vereadores.",
+    "EXECUTIVO: Administra e põe as leis em prática. No município, é o prefeito e sua equipe.",
+    "JUDICIÁRIO: Julga os conflitos e garante o cumprimento da Constituição e das leis.",
+    "FEDERAÇÃO: União, estados, Distrito Federal e municípios são entes autônomos: nenhum é subordinado ao outro."
+   ],
+   "watchOut": "A frase que a banca cobra é <mark class='cv-hl is-blue'>independentes e harmônicos</mark>. Poder que tenta mandar no outro quebra a Constituição: cada um tem seu trabalho e seus limites."
+  },
+  {
+   "id": "pir-tic-sistema-office",
+   "canonicalTopicId": "pir-tic-sistema-office",
+   "subject": "Informática",
+   "label": "Sistema operacional e editores de texto/planilhas",
+   "incidencePct": 85,
+   "yieldTier": "high",
+   "boardPattern": "Questões diretas de legislação e conceitos, no padrão das bancas municipais anteriores de Piracuruca (CONSEP 2013, IMA 2017): enunciado curto, distratores por troca de valores, prazos e competências.",
+   "classicTrap": "A banca confunde sistema operacional com programa comum. Lembre: <mark class='cv-hl is-blue'>o sistema operacional é a base</mark> que faz o computador funcionar; o editor de texto e o navegador são programas que rodam sobre essa base.",
+   "summary": "O gerente do computador e as ferramentas de escrever e calcular.",
+   "keyRules": [
+    "SISTEMA OPERACIONAL: É o programa-base que gerencia o computador inteiro: Windows, Linux e Android são os exemplos mais conhecidos.",
+    "EDITOR DE TEXTO: Programa para escrever e formatar documentos, com negrito, alinhamento e salvamento de arquivos, como o Word.",
+    "ATALHOS ESSENCIAIS: Ctrl+C copia, Ctrl+V cola, Ctrl+X recorta e Ctrl+Z desfaz a última ação no editor de texto.",
+    "PLANILHA ELETRÔNICA: Grade de linhas numeradas e colunas com letras. Cada caixinha é uma célula com endereço, como B3.",
+    "FÓRMULAS: Toda fórmula começa com o sinal de igual. A função SOMA adiciona valores de um intervalo, como em =SOMA(A1:A5)."
+   ],
+   "watchOut": "A banca confunde sistema operacional com programa comum. Lembre: <mark class='cv-hl is-blue'>o sistema operacional é a base</mark> que faz o computador funcionar; o editor de texto e o navegador são programas que rodam sobre essa base."
+  },
+  {
+   "id": "pir-tic-internet",
+   "canonicalTopicId": "pir-tic-internet",
+   "subject": "Informática",
+   "label": "Internet, navegador e correio eletrônico",
+   "incidencePct": 82,
+   "yieldTier": "high",
+   "boardPattern": "Questões diretas de legislação e conceitos, no padrão das bancas municipais anteriores de Piracuruca (CONSEP 2013, IMA 2017): enunciado curto, distratores por troca de valores, prazos e competências.",
+   "classicTrap": "A banca troca os papéis: diz que o navegador é a rede e a internet é o programa. Guarde a imagem: <mark class='cv-hl is-blue'>internet é a estrada</mark>, navegador é o veículo que você usa para viajar nela.",
+   "summary": "A estrada mundial dos computadores e as cartas que viajam por ela.",
+   "keyRules": [
+    "INTERNET: Rede mundial que liga milhões de computadores e permite trocar informações em segundos.",
+    "NAVEGADOR: Programa usado para acessar e mostrar páginas da internet, como Chrome, Edge e Firefox.",
+    "URL: É o endereço de uma página na internet. Cada site tem o seu, como cada casa tem o seu endereço.",
+    "E-MAIL: CC E CCO: Cc envia cópia visível a outros destinatários. Cco envia cópia oculta, sem revelar os endereços.",
+    "BUSCA E LINKS: Buscadores catalogam páginas e mostram resultados por palavras-chave. Links ligam uma página a outra."
+   ],
+   "watchOut": "A banca troca os papéis: diz que o navegador é a rede e a internet é o programa. Guarde a imagem: <mark class='cv-hl is-blue'>internet é a estrada</mark>, navegador é o veículo que você usa para viajar nela."
+  },
+  {
+   "id": "pir-tic-seguranca",
+   "canonicalTopicId": "pir-tic-seguranca",
+   "subject": "Informática",
+   "label": "Segurança da informação e malwares",
+   "incidencePct": 80,
+   "yieldTier": "high",
+   "boardPattern": "Questões diretas de legislação e conceitos, no padrão das bancas municipais anteriores de Piracuruca (CONSEP 2013, IMA 2017): enunciado curto, distratores por troca de valores, prazos e competências.",
+   "classicTrap": "A banca diferencia os tipos: o vírus precisa de um arquivo para se espalhar, enquanto outros malwares se espalham sozinhos pela rede. Guarde o vírus como o <mark class='cv-hl is-blue'>carona de arquivo</mark>.",
+   "summary": "Os golpes e os programas maldosos, e como se proteger deles.",
+   "keyRules": [
+    "MALWARE: Nome geral dos programas maldosos, criados para roubar dados, espionar ou danificar o computador.",
+    "VÍRUS: Malware que se esconde em arquivos e se espalha quando o arquivo infectado é aberto ou compartilhado.",
+    "PHISHING: Golpe que imita bancos e empresas para pescar senhas e dados por meio de mensagens e páginas falsas.",
+    "SENHA FORTE: Senha longa, com letras, números e símbolos, diferente em cada conta e sem dados pessoais óbvios.",
+    "ANTIVÍRUS E ATUALIZAÇÕES: O antivírus vigia e remove ameaças. As atualizações corrigem falhas que os golpes aproveitam para entrar."
+   ],
+   "watchOut": "A banca diferencia os tipos: o vírus precisa de um arquivo para se espalhar, enquanto outros malwares se espalham sozinhos pela rede. Guarde o vírus como o <mark class='cv-hl is-blue'>carona de arquivo</mark>."
+  },
+  {
+   "id": "pir-tic-hardware-redes",
+   "canonicalTopicId": "pir-tic-hardware-redes",
+   "subject": "Informática",
+   "label": "Hardware e redes de computadores",
+   "incidencePct": 75,
+   "yieldTier": "medium",
+   "boardPattern": "Questões diretas de legislação e conceitos, no padrão das bancas municipais anteriores de Piracuruca (CONSEP 2013, IMA 2017): enunciado curto, distratores por troca de valores, prazos e competências.",
+   "classicTrap": "Teste rápido: se você pode <mark class='cv-hl is-blue'>chutar</mark>, é hardware; se só pode xingar quando trava, é software. A banca adora trocar os dois nas alternativas.",
+   "summary": "O corpo do computador, a mesa de trabalho e as ruas que ligam tudo.",
+   "keyRules": [
+    "HARDWARE: Parte física do computador: tela, teclado, mouse, processador e demais peças que podem ser tocadas.",
+    "SOFTWARE: Parte lógica: programas e aplicativos que rodam no hardware, como o sistema operacional e o editor de texto.",
+    "MEMÓRIA RAM: Memória temporária de trabalho. Guarda o que está em uso e perde o conteúdo quando o computador desliga.",
+    "HD E SSD: Discos de armazenamento permanente. Guardam arquivos e programas mesmo com o computador desligado.",
+    "REDE E ROTEADOR: Rede liga computadores para trocar informações. O roteador distribui a internet, por cabo ou por Wi-Fi."
+   ],
+   "watchOut": "Teste rápido: se você pode <mark class='cv-hl is-blue'>chutar</mark>, é hardware; se só pode xingar quando trava, é software. A banca adora trocar os dois nas alternativas."
+  }
+ ]
+}

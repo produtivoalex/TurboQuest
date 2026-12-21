@@ -383,18 +383,6 @@
       forecast: 'Previsão: 2026/2027',
       subjects: 'Conhecimentos Bancários, Português e Matemática / RLM'
     },
-    'soon-piracuruca': {
-      title: 'Trânsito Piracuruca',
-      badge: 'Em breve',
-      accent: '#34d399',
-      font: "'Oswald', sans-serif",
-      bg: '/assets/bg-piracuruca.jpg',
-      lockupAlign: 'left',
-      lockupHtml: `<span style="font-size:8.5px;font-weight:800;letter-spacing:.14em;color:#34d399">AGENTE DE TRÂNSITO</span><span style="font-family:'Bebas Neue',sans-serif;font-size:26px;letter-spacing:.06em;line-height:.95;color:#fff">PIRACURUCA</span>`,
-      salary: 'R$ 1.800 a R$ 2.600',
-      forecast: 'Previsão: 2026',
-      subjects: 'Código de Trânsito (CTB), Português, RLM, Noções de Direito e Legislação Municipal'
-    },
     'soon-petrobras': {
       title: 'Petrobras',
       badge: 'Em breve',
@@ -415,7 +403,6 @@
     { id: 'soon-bb', title: 'Banco do Brasil · Escriturário', isPre: true },
     { id: 'soon-caixa', title: 'Caixa Econômica Federal', isPre: true },
     { id: 'soon-bnb', title: 'Banco do Nordeste (BNB)', isPre: true },
-    { id: 'soon-piracuruca', title: 'Agente de Trânsito · Piracuruca', isPre: false },
     { id: 'soon-petrobras', title: 'Petrobras · Técnico / Analista', isPre: false }
   ];
 
@@ -430,7 +417,7 @@
     'soon-bb': 'Banco do Brasil · Escriturário (Agente Comercial e TI)',
     'soon-caixa': 'Caixa Econômica Federal · Técnico Bancário Novo',
     'soon-bnb': 'Banco do Nordeste · Analista Bancário I',
-    'soon-piracuruca': 'Agente de Trânsito de Piracuruca · Fiscalização Viária',
+    'piracuruca-agente-transito-2027': 'Agente de Trânsito de Piracuruca · Fiscalização Viária',
     'soon-petrobras': 'Petrobras · Técnico e Analista de Operações'
   };
 
@@ -1559,7 +1546,7 @@
     const covered = new Set();
     // Etapas 2 e 3: pacotes completos da lousa (GCM e Bancárias) têm
     // precedência sobre o piloto da Etapa 1.
-    for (const file of ['./data/lousa-gcm.json', './data/lousa-bancarias.json', './data/lousa-prf.json']) {
+    for (const file of ['./data/lousa-gcm.json', './data/lousa-bancarias.json', './data/lousa-prf.json', './data/lousa-piracuruca.json']) {
       try {
         const res = await fetch(file, { cache: 'no-store' });
         if (res.ok) {
