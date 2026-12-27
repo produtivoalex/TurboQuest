@@ -323,6 +323,18 @@
       forecast: 'Prova oficial: 11/04/2027',
       subjects: 'Trânsito (CTB), Português, RLM, Informática, Regionais, Leg. Municipal, Constitucional e Penal'
     },
+    'bnb-analista-bancario-2027': {
+      title: 'Banco do Nordeste',
+      badge: 'Pré-Edital · FGV',
+      accent: '#fb923c',
+      font: "'Cinzel', serif",
+      bg: '/assets/bg-bnb.jpg',
+      lockupAlign: 'center',
+      lockupHtml: `<span style="font-family:'Dancing Script',cursive;font-size:20px;line-height:1;color:#fdba74">Banco do</span><span style="font-family:'Cinzel',serif;font-weight:900;font-size:19px;letter-spacing:.1em;color:#fff">NORDESTE</span>`,
+      salary: 'R$ 4.381,78 inicial',
+      forecast: 'Edital previsto: 1º semestre de 2027 (FGV)',
+      subjects: 'Conhecimentos Bancários, Português e Matemática / RLM'
+    },
     'soon-inss': {
       title: 'INSS',
       badge: 'Em breve',
@@ -371,18 +383,6 @@
       forecast: 'Previsão: 2026/2027',
       subjects: 'Conhecimentos Bancários, Atendimento, Português, Mat. Financeira, Probabilidade e TI'
     },
-    'soon-bnb': {
-      title: 'Banco do Nordeste',
-      badge: 'Em breve',
-      accent: '#fb923c',
-      font: "'Cinzel', serif",
-      bg: '/assets/bg-bnb.jpg',
-      lockupAlign: 'center',
-      lockupHtml: `<span style="font-family:'Dancing Script',cursive;font-size:20px;line-height:1;color:#fdba74">Banco do</span><span style="font-family:'Cinzel',serif;font-weight:900;font-size:19px;letter-spacing:.1em;color:#fff">NORDESTE</span>`,
-      salary: 'R$ 6.100+ (com benefícios)',
-      forecast: 'Previsão: 2026/2027',
-      subjects: 'Conhecimentos Bancários, Português e Matemática / RLM'
-    },
     'soon-petrobras': {
       title: 'Petrobras',
       badge: 'Em breve',
@@ -402,7 +402,6 @@
     { id: 'soon-prf', title: 'PRF · Policial Rodoviário Federal', isPre: false },
     { id: 'soon-bb', title: 'Banco do Brasil · Escriturário', isPre: true },
     { id: 'soon-caixa', title: 'Caixa Econômica Federal', isPre: true },
-    { id: 'soon-bnb', title: 'Banco do Nordeste (BNB)', isPre: true },
     { id: 'soon-petrobras', title: 'Petrobras · Técnico / Analista', isPre: false }
   ];
 
@@ -416,7 +415,7 @@
     'soon-prf': 'PRF · Policial Rodoviário Federal (Fiscalização e Patrulha)',
     'soon-bb': 'Banco do Brasil · Escriturário (Agente Comercial e TI)',
     'soon-caixa': 'Caixa Econômica Federal · Técnico Bancário Novo',
-    'soon-bnb': 'Banco do Nordeste · Analista Bancário I',
+    'bnb-analista-bancario-2027': 'Banco do Nordeste · Analista Bancário · FGV',
     'piracuruca-agente-transito-2027': 'Agente de Trânsito de Piracuruca · Fiscalização Viária',
     'soon-petrobras': 'Petrobras · Técnico e Analista de Operações'
   };
@@ -1546,7 +1545,7 @@
     const covered = new Set();
     // Etapas 2 e 3: pacotes completos da lousa (GCM e Bancárias) têm
     // precedência sobre o piloto da Etapa 1.
-    for (const file of ['./data/lousa-gcm.json', './data/lousa-bancarias.json', './data/lousa-prf.json', './data/lousa-piracuruca.json']) {
+    for (const file of ['./data/lousa-gcm.json', './data/lousa-bancarias.json', './data/lousa-prf.json', './data/lousa-piracuruca.json', './data/lousa-bnb.json']) {
       try {
         const res = await fetch(file, { cache: 'no-store' });
         if (res.ok) {

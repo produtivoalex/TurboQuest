@@ -48,6 +48,18 @@
    "accent": "#34d399",
    "basePath": "/content/piracuruca-agente-transito-2027",
    "bridgeTargets": []
+  },
+  {
+   "id": "bnb-analista-bancario-2027",
+   "mode": "pre_edital",
+   "area": "carreiras_bancarias",
+   "badge": "Pré-Edital · FGV contratada",
+   "title": "BNB · Analista Bancário",
+   "subtitle": "590 questões · trilha 80/20 FGV · Bancários vale 80 pontos",
+   "boardLabel": "FGV · Pré-Edital 2027",
+   "accent": "#fb923c",
+   "basePath": "/content/bnb-analista-bancario-2027",
+   "bridgeTargets": []
   }
  ]
 }

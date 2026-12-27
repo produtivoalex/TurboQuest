@@ -1,0 +1,109 @@
+{
+ "id": "bnb-analista-bancario-2027",
+ "title": "BNB · Analista Bancário",
+ "mode": "pre_edital",
+ "area": "carreiras_bancarias",
+ "status": "published",
+ "catalogAuditDate": "2026-12-27",
+ "saleReadiness": {
+  "status": "ready",
+  "blockers": [],
+  "audioIncluded": true,
+  "note": "Produto pré-edital publicado em 27/12/2026. Banco do Nordeste contratou a FGV em 23/12/2026 (60 vagas + 180 CR, Analista Bancário nível médio, salário inicial R$ 4.381,78, previsão 1º semestre de 2027). Matriz de estudo baseada no Edital nº 1/2024 do BNB (Cesgranrio), adaptada ao padrão FGV; ajustar quando o edital de 2027 for publicado."
+ },
+ "ownerOnlyPublishing": true,
+ "productScope": "Concurso do Banco do Nordeste (BNB) para Analista Bancário, nível médio, banca FGV contratada em 23/12/2026, edital previsto para o 1º semestre de 2027. Matriz pré-edital a partir do Edital nº 1/2024: Conhecimentos Bancários 40 questões valendo 2 pontos (80), Língua Portuguesa 10 e Matemática/Raciocínio Lógico 10, total 60 questões e 100 pontos em 4 horas, sem redação.",
+ "exam": {
+  "board": "FGV (contratada em 23/12/2026); banca anterior: Cesgranrio (2024)",
+  "category": "concurso_publico",
+  "categoryLabel": "Concurso Público · Banco do Nordeste · Analista Bancário",
+  "notice": "Pré-edital — matriz de estudo 80/20 a partir do Edital nº 1/2024 do BNB (60 questões: Conhecimentos Bancários 40 valendo 2 pontos cada, Português 10, Matemática/RL 10; mínimos de 2024: 50 pontos no total, 40 em Bancários e 10 somando Português e Matemática). A FGV pode ajustar disciplinas e pesos no edital de 2027; o produto será atualizado quando ele sair.",
+  "consolidatedNoticeDate": "2026-12-27",
+  "totalQuestions": 60,
+  "alternatives": 5,
+  "totalPoints": 100,
+  "minimumTotalPoints": 50,
+  "minimumPerSubjectPoint": 0,
+  "durationHours": 4,
+  "examDate": null,
+  "examTime": null
+ },
+ "roles": [
+  {
+   "id": "bnb-analista",
+   "name": "Analista Bancário",
+   "vacancies": 60,
+   "vacancyBreakdown": "60 vagas imediatas + 180 de cadastro de reserva (anúncio oficial do BNB, 23/12/2026)",
+   "reserveVacancies": 180,
+   "salary": "R$ 4.381,78 inicial (mais benefícios)",
+   "requirements": "Ensino médio completo; lotação nas agências do BNB na área de atuação do banco",
+   "subjects": [
+    {
+     "name": "Conhecimentos Bancários",
+     "questions": 40,
+     "points": 80,
+     "pointsPerQuestion": 2,
+     "layer": "base"
+    },
+    {
+     "name": "Língua Portuguesa",
+     "questions": 10,
+     "points": 10,
+     "pointsPerQuestion": 1,
+     "layer": "base"
+    },
+    {
+     "name": "Matemática e Raciocínio Lógico",
+     "questions": 10,
+     "points": 10,
+     "pointsPerQuestion": 1,
+     "layer": "base"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Banco do Nordeste anuncia concurso público para provimento de vagas de níveis médio e superior",
+   "locator": "Notícia oficial do BNB, 23/12/2026 (FGV contratada, 60 vagas + 180 CR, R$ 4.381,78)",
+   "url": "https://www.bnb.gov.br/imprensa/noticias/-/asset_publisher/QGdgGhxvRtMv/content/banco-do-nordeste-anuncia-concurso-p%C3%BAblico-para-provimento-de-vagas-de-n%C3%ADveis-m%C3%A9dio-e-superior/44540"
+  },
+  {
+   "title": "Edital nº 1/2024 — Banco do Nordeste, Analista Bancário (Cesgranrio)",
+   "locator": "Matriz da prova e conteúdo programático usados como base pré-edital",
+   "url": "https://ajustiva.com.br/blog/o-que-cai-na-prova-do-banco-do-nordeste"
+  },
+  {
+   "title": "Lei nº 4.595/1964 — Sistema Financeiro Nacional",
+   "locator": "CMN e Banco Central",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l4595.htm"
+  }
+ ],
+ "qualityGates": {
+  "editorialReview": "Questões 100% autorais no padrão FGV (cenário prático, distratores por troca de conceitos), baseadas no conteúdo programático do Edital BNB 1/2024; nenhuma questão copiada de prova anterior. Parte do banco reaproveita questões autorais do produto Carreiras Bancárias já revisadas.",
+  "topicCoverage": "Tópicos cobrindo os 9 temas de Conhecimentos Bancários do edital de 2024, mais Português e Matemática/RL."
+ },
+ "boardIntelligence": {
+  "boardName": "FGV (contratada em 23/12/2026); referência de conteúdo: Cesgranrio 2024",
+  "analyzedProfile": "A prova de 2024 do BNB teve 60 questões em 4h: Conhecimentos Bancários 40 questões valendo 2 pontos (80% da nota), Português 10 e Matemática/RL 10, sem redação, com mínimos eliminatórios por bloco. A FGV, nova banca, costuma cobrar cenário prático e interpretação, com distratores que trocam conceitos vizinhos.",
+  "researchSummary": "Em 23/12/2026 o Banco do Nordeste anunciou a contratação da FGV para concurso de Analista Bancário (nível médio), 60 vagas + 180 CR, salário inicial de R$ 4.381,78, previsão para o 1º semestre de 2027. O último edital (nº 1/2024, Cesgranrio) teve prova de 60 questões: Conhecimentos Bancários 40 (2 pontos cada, 80 no total), Língua Portuguesa 10 e Matemática/Raciocínio Lógico e Quantitativo 10, em 4 horas, sem redação. O conteúdo de Bancários tinha 9 temas: Sistema Financeiro Nacional; Operações de Crédito; Operações de Crédito Especializado (rural, Pronaf, FNE, microcrédito); Aspectos Jurídicos e garantias; O Banco do Nordeste; Ética; PRSAC; Estratégia ASG; Atualidades do Mercado Financeiro (era digital, Pix, Open Finance, LGPD). Não houve Informática nem Inglês como disciplinas separadas.",
+  "questionStyle": "Questões de cenário prático no padrão FGV: enunciado com situação de agência/cliente, alternativas que trocam conceitos próximos (riscos entre si, fiança x aval, Crediamigo x Agroamigo, CMN x BACEN).",
+  "scoringLeverage": "Estratégia 80/20: Conhecimentos Bancários vale 80 dos 100 pontos e tinha mínimo próprio de 40 em 2024 — é a matéria que aprova. Português e Matemática somam 20 pontos e decidem a classificação entre os aprovados em Bancários.",
+  "commonTraps": [
+   "Trocar os cinco riscos bancários entre si (crédito, mercado, operacional, liquidez, sistêmico).",
+   "Confundir fiança (benefício de ordem) com aval (solidariedade).",
+   "Inverter Crediamigo (urbano) e Agroamigo (rural).",
+   "Atribuir fiscalização de bancos ao CMN em vez do Banco Central.",
+   "Tratar o BNB como banco comercial comum e esquecer o norte de MG e ES na área de atuação.",
+   "Porcentagem sobre a base errada em aumento seguido de desconto."
+  ],
+  "topicIntelligence": [],
+  "highYieldTopics": [
+   "bnb-credito-riscos",
+   "bank-bnb-fne-microcredito",
+   "bnb-banco-nordeste",
+   "bank-sfn-estrutura",
+   "bank-produtos-garantias"
+  ]
+ }
+}

@@ -22278,5 +22278,1205 @@
    0.2185,
    0.7568
   ]
+ },
+ "bnb-bn-001": {
+  "src": "audio/lousa-q3/bnb-bn-001.mp3",
+  "dur": 23.5,
+  "seg": [
+   0.1037,
+   0.6222
+  ]
+ },
+ "bnb-bn-002": {
+  "src": "audio/lousa-q3/bnb-bn-002.mp3",
+  "dur": 22.15,
+  "seg": [
+   0.1527,
+   0.7061
+  ]
+ },
+ "bnb-bn-003": {
+  "src": "audio/lousa-q3/bnb-bn-003.mp3",
+  "dur": 27.69,
+  "seg": [
+   0.1216,
+   0.6149
+  ]
+ },
+ "bnb-bn-004": {
+  "src": "audio/lousa-q3/bnb-bn-004.mp3",
+  "dur": 20.97,
+  "seg": [
+   0.1536,
+   0.6981
+  ]
+ },
+ "bnb-bn-005": {
+  "src": "audio/lousa-q3/bnb-bn-005.mp3",
+  "dur": 21.13,
+  "seg": [
+   0.1586,
+   0.6931
+  ]
+ },
+ "bnb-bn-006": {
+  "src": "audio/lousa-q3/bnb-bn-006.mp3",
+  "dur": 23.85,
+  "seg": [
+   0.125,
+   0.5564
+  ]
+ },
+ "bnb-bn-007": {
+  "src": "audio/lousa-q3/bnb-bn-007.mp3",
+  "dur": 25.8,
+  "seg": [
+   0.1259,
+   0.6156
+  ]
+ },
+ "bnb-bn-008": {
+  "src": "audio/lousa-q3/bnb-bn-008.mp3",
+  "dur": 25.64,
+  "seg": [
+   0.1344,
+   0.5661
+  ]
+ },
+ "bnb-bn-009": {
+  "src": "audio/lousa-q3/bnb-bn-009.mp3",
+  "dur": 21.9,
+  "seg": [
+   0.1585,
+   0.5656
+  ]
+ },
+ "bnb-bn-010": {
+  "src": "audio/lousa-q3/bnb-bn-010.mp3",
+  "dur": 21.8,
+  "seg": [
+   0.1451,
+   0.6544
+  ]
+ },
+ "bnb-bn-011": {
+  "src": "audio/lousa-q3/bnb-bn-011.mp3",
+  "dur": 22.92,
+  "seg": [
+   0.146,
+   0.6238
+  ]
+ },
+ "bnb-bn-012": {
+  "src": "audio/lousa-q3/bnb-bn-012.mp3",
+  "dur": 22.12,
+  "seg": [
+   0.1456,
+   0.5445
+  ]
+ },
+ "bnb-bn-013": {
+  "src": "audio/lousa-q3/bnb-bn-013.mp3",
+  "dur": 19.46,
+  "seg": [
+   0.1603,
+   0.6851
+  ]
+ },
+ "bnb-bn-014": {
+  "src": "audio/lousa-q3/bnb-bn-014.mp3",
+  "dur": 23.91,
+  "seg": [
+   0.1425,
+   0.6314
+  ]
+ },
+ "bnb-bn-015": {
+  "src": "audio/lousa-q3/bnb-bn-015.mp3",
+  "dur": 19.37,
+  "seg": [
+   0.1717,
+   0.6807
+  ]
+ },
+ "bnb-bn-016": {
+  "src": "audio/lousa-q3/bnb-bn-016.mp3",
+  "dur": 25.22,
+  "seg": [
+   0.1691,
+   0.5725
+  ]
+ },
+ "bnb-bn-017": {
+  "src": "audio/lousa-q3/bnb-bn-017.mp3",
+  "dur": 22.12,
+  "seg": [
+   0.1549,
+   0.6332
+  ]
+ },
+ "bnb-bn-018": {
+  "src": "audio/lousa-q3/bnb-bn-018.mp3",
+  "dur": 20.17,
+  "seg": [
+   0.1478,
+   0.6609
+  ]
+ },
+ "bnb-bn-019": {
+  "src": "audio/lousa-q3/bnb-bn-019.mp3",
+  "dur": 20.14,
+  "seg": [
+   0.1187,
+   0.6113
+  ]
+ },
+ "bnb-bn-020": {
+  "src": "audio/lousa-q3/bnb-bn-020.mp3",
+  "dur": 24.65,
+  "seg": [
+   0.1366,
+   0.6157
+  ]
+ },
+ "bnb-bn-021": {
+  "src": "audio/lousa-q3/bnb-bn-021.mp3",
+  "dur": 22.02,
+  "seg": [
+   0.1467,
+   0.6332
+  ]
+ },
+ "bnb-bn-022": {
+  "src": "audio/lousa-q3/bnb-bn-022.mp3",
+  "dur": 22.34,
+  "seg": [
+   0.1306,
+   0.6639
+  ]
+ },
+ "bnb-bn-023": {
+  "src": "audio/lousa-q3/bnb-bn-023.mp3",
+  "dur": 24.42,
+  "seg": [
+   0.138,
+   0.5956
+  ]
+ },
+ "bnb-bn-024": {
+  "src": "audio/lousa-q3/bnb-bn-024.mp3",
+  "dur": 24.01,
+  "seg": [
+   0.1321,
+   0.6156
+  ]
+ },
+ "bnb-bn-025": {
+  "src": "audio/lousa-q3/bnb-bn-025.mp3",
+  "dur": 27.59,
+  "seg": [
+   0.1242,
+   0.5418
+  ]
+ },
+ "bnb-ce-001": {
+  "src": "audio/lousa-q3/bnb-ce-001.mp3",
+  "dur": 19.02,
+  "seg": [
+   0.2147,
+   0.8013
+  ]
+ },
+ "bnb-ce-002": {
+  "src": "audio/lousa-q3/bnb-ce-002.mp3",
+  "dur": 19.24,
+  "seg": [
+   0.2226,
+   0.7837
+  ]
+ },
+ "bnb-ce-003": {
+  "src": "audio/lousa-q3/bnb-ce-003.mp3",
+  "dur": 17.7,
+  "seg": [
+   0.219,
+   0.7484
+  ]
+ },
+ "bnb-ce-004": {
+  "src": "audio/lousa-q3/bnb-ce-004.mp3",
+  "dur": 22.31,
+  "seg": [
+   0.1769,
+   0.6978
+  ]
+ },
+ "bnb-ce-005": {
+  "src": "audio/lousa-q3/bnb-ce-005.mp3",
+  "dur": 20.3,
+  "seg": [
+   0.1983,
+   0.662
+  ]
+ },
+ "bnb-ce-006": {
+  "src": "audio/lousa-q3/bnb-ce-006.mp3",
+  "dur": 17.9,
+  "seg": [
+   0.2305,
+   0.7066
+  ]
+ },
+ "bnb-ce-007": {
+  "src": "audio/lousa-q3/bnb-ce-007.mp3",
+  "dur": 20.84,
+  "seg": [
+   0.2266,
+   0.7613
+  ]
+ },
+ "bnb-ce-008": {
+  "src": "audio/lousa-q3/bnb-ce-008.mp3",
+  "dur": 19.88,
+  "seg": [
+   0.2264,
+   0.7106
+  ]
+ },
+ "bnb-ce-009": {
+  "src": "audio/lousa-q3/bnb-ce-009.mp3",
+  "dur": 20.71,
+  "seg": [
+   0.1984,
+   0.6821
+  ]
+ },
+ "bnb-ce-010": {
+  "src": "audio/lousa-q3/bnb-ce-010.mp3",
+  "dur": 22.09,
+  "seg": [
+   0.1857,
+   0.6499
+  ]
+ },
+ "bnb-ce-011": {
+  "src": "audio/lousa-q3/bnb-ce-011.mp3",
+  "dur": 23.08,
+  "seg": [
+   0.1944,
+   0.6957
+  ]
+ },
+ "bnb-ce-012": {
+  "src": "audio/lousa-q3/bnb-ce-012.mp3",
+  "dur": 20.49,
+  "seg": [
+   0.2005,
+   0.6731
+  ]
+ },
+ "bnb-ce-013": {
+  "src": "audio/lousa-q3/bnb-ce-013.mp3",
+  "dur": 21.16,
+  "seg": [
+   0.1914,
+   0.7035
+  ]
+ },
+ "bnb-ce-014": {
+  "src": "audio/lousa-q3/bnb-ce-014.mp3",
+  "dur": 20.17,
+  "seg": [
+   0.2073,
+   0.6835
+  ]
+ },
+ "bnb-ce-015": {
+  "src": "audio/lousa-q3/bnb-ce-015.mp3",
+  "dur": 22.12,
+  "seg": [
+   0.1934,
+   0.6794
+  ]
+ },
+ "bnb-ce-016": {
+  "src": "audio/lousa-q3/bnb-ce-016.mp3",
+  "dur": 20.52,
+  "seg": [
+   0.1833,
+   0.69
+  ]
+ },
+ "bnb-ce-017": {
+  "src": "audio/lousa-q3/bnb-ce-017.mp3",
+  "dur": 17.19,
+  "seg": [
+   0.2442,
+   0.8152
+  ]
+ },
+ "bnb-ce-018": {
+  "src": "audio/lousa-q3/bnb-ce-018.mp3",
+  "dur": 20.36,
+  "seg": [
+   0.2094,
+   0.6915
+  ]
+ },
+ "bnb-ce-019": {
+  "src": "audio/lousa-q3/bnb-ce-019.mp3",
+  "dur": 21.58,
+  "seg": [
+   0.1859,
+   0.6859
+  ]
+ },
+ "bnb-ce-020": {
+  "src": "audio/lousa-q3/bnb-ce-020.mp3",
+  "dur": 25.48,
+  "seg": [
+   0.1864,
+   0.6773
+  ]
+ },
+ "bnb-cr-001": {
+  "src": "audio/lousa-q3/bnb-cr-001.mp3",
+  "dur": 25.7,
+  "seg": [
+   0.1473,
+   0.6747
+  ]
+ },
+ "bnb-cr-002": {
+  "src": "audio/lousa-q3/bnb-cr-002.mp3",
+  "dur": 23.3,
+  "seg": [
+   0.1646,
+   0.6582
+  ]
+ },
+ "bnb-cr-003": {
+  "src": "audio/lousa-q3/bnb-cr-003.mp3",
+  "dur": 18.38,
+  "seg": [
+   0.2107,
+   0.7704
+  ]
+ },
+ "bnb-cr-004": {
+  "src": "audio/lousa-q3/bnb-cr-004.mp3",
+  "dur": 21.13,
+  "seg": [
+   0.2012,
+   0.7872
+  ]
+ },
+ "bnb-cr-005": {
+  "src": "audio/lousa-q3/bnb-cr-005.mp3",
+  "dur": 25.06,
+  "seg": [
+   0.1619,
+   0.6452
+  ]
+ },
+ "bnb-cr-006": {
+  "src": "audio/lousa-q3/bnb-cr-006.mp3",
+  "dur": 16.68,
+  "seg": [
+   0.2297,
+   0.7635
+  ]
+ },
+ "bnb-cr-007": {
+  "src": "audio/lousa-q3/bnb-cr-007.mp3",
+  "dur": 17.7,
+  "seg": [
+   0.2305,
+   0.7525
+  ]
+ },
+ "bnb-cr-008": {
+  "src": "audio/lousa-q3/bnb-cr-008.mp3",
+  "dur": 17.96,
+  "seg": [
+   0.1974,
+   0.767
+  ]
+ },
+ "bnb-cr-009": {
+  "src": "audio/lousa-q3/bnb-cr-009.mp3",
+  "dur": 18.5,
+  "seg": [
+   0.2157,
+   0.7941
+  ]
+ },
+ "bnb-cr-010": {
+  "src": "audio/lousa-q3/bnb-cr-010.mp3",
+  "dur": 18.15,
+  "seg": [
+   0.2378,
+   0.7622
+  ]
+ },
+ "bnb-cr-011": {
+  "src": "audio/lousa-q3/bnb-cr-011.mp3",
+  "dur": 21.7,
+  "seg": [
+   0.1864,
+   0.6824
+  ]
+ },
+ "bnb-cr-012": {
+  "src": "audio/lousa-q3/bnb-cr-012.mp3",
+  "dur": 18.57,
+  "seg": [
+   0.2177,
+   0.7539
+  ]
+ },
+ "bnb-cr-013": {
+  "src": "audio/lousa-q3/bnb-cr-013.mp3",
+  "dur": 19.08,
+  "seg": [
+   0.2006,
+   0.7238
+  ]
+ },
+ "bnb-cr-014": {
+  "src": "audio/lousa-q3/bnb-cr-014.mp3",
+  "dur": 20.58,
+  "seg": [
+   0.2006,
+   0.705
+  ]
+ },
+ "bnb-cr-015": {
+  "src": "audio/lousa-q3/bnb-cr-015.mp3",
+  "dur": 20.68,
+  "seg": [
+   0.2052,
+   0.737
+  ]
+ },
+ "bnb-cr-016": {
+  "src": "audio/lousa-q3/bnb-cr-016.mp3",
+  "dur": 17.61,
+  "seg": [
+   0.2372,
+   0.7564
+  ]
+ },
+ "bnb-cr-017": {
+  "src": "audio/lousa-q3/bnb-cr-017.mp3",
+  "dur": 21.61,
+  "seg": [
+   0.2023,
+   0.6705
+  ]
+ },
+ "bnb-cr-018": {
+  "src": "audio/lousa-q3/bnb-cr-018.mp3",
+  "dur": 21.35,
+  "seg": [
+   0.204,
+   0.6897
+  ]
+ },
+ "bnb-cr-019": {
+  "src": "audio/lousa-q3/bnb-cr-019.mp3",
+  "dur": 19.78,
+  "seg": [
+   0.2042,
+   0.6967
+  ]
+ },
+ "bnb-cr-020": {
+  "src": "audio/lousa-q3/bnb-cr-020.mp3",
+  "dur": 20.71,
+  "seg": [
+   0.1858,
+   0.735
+  ]
+ },
+ "bnb-cr-021": {
+  "src": "audio/lousa-q3/bnb-cr-021.mp3",
+  "dur": 17.93,
+  "seg": [
+   0.2302,
+   0.7766
+  ]
+ },
+ "bnb-cr-022": {
+  "src": "audio/lousa-q3/bnb-cr-022.mp3",
+  "dur": 17.96,
+  "seg": [
+   0.2381,
+   0.7587
+  ]
+ },
+ "bnb-cr-023": {
+  "src": "audio/lousa-q3/bnb-cr-023.mp3",
+  "dur": 19.75,
+  "seg": [
+   0.2099,
+   0.7253
+  ]
+ },
+ "bnb-cr-024": {
+  "src": "audio/lousa-q3/bnb-cr-024.mp3",
+  "dur": 22.89,
+  "seg": [
+   0.1818,
+   0.6578
+  ]
+ },
+ "bnb-cr-025": {
+  "src": "audio/lousa-q3/bnb-cr-025.mp3",
+  "dur": 21.96,
+  "seg": [
+   0.1956,
+   0.7163
+  ]
+ },
+ "bnb-cr-026": {
+  "src": "audio/lousa-q3/bnb-cr-026.mp3",
+  "dur": 25.48,
+  "seg": [
+   0.2005,
+   0.6992
+  ]
+ },
+ "bnb-cr-027": {
+  "src": "audio/lousa-q3/bnb-cr-027.mp3",
+  "dur": 19.82,
+  "seg": [
+   0.2029,
+   0.6841
+  ]
+ },
+ "bnb-cr-028": {
+  "src": "audio/lousa-q3/bnb-cr-028.mp3",
+  "dur": 23.05,
+  "seg": [
+   0.2011,
+   0.6984
+  ]
+ },
+ "bnb-cr-029": {
+  "src": "audio/lousa-q3/bnb-cr-029.mp3",
+  "dur": 21.77,
+  "seg": [
+   0.1984,
+   0.6561
+  ]
+ },
+ "bnb-cr-030": {
+  "src": "audio/lousa-q3/bnb-cr-030.mp3",
+  "dur": 18.82,
+  "seg": [
+   0.2209,
+   0.7147
+  ]
+ },
+ "bnb-et-001": {
+  "src": "audio/lousa-q3/bnb-et-001.mp3",
+  "dur": 27.11,
+  "seg": [
+   0.1396,
+   0.6792
+  ]
+ },
+ "bnb-et-002": {
+  "src": "audio/lousa-q3/bnb-et-002.mp3",
+  "dur": 24.39,
+  "seg": [
+   0.1622,
+   0.6877
+  ]
+ },
+ "bnb-et-003": {
+  "src": "audio/lousa-q3/bnb-et-003.mp3",
+  "dur": 28.04,
+  "seg": [
+   0.1462,
+   0.6288
+  ]
+ },
+ "bnb-et-004": {
+  "src": "audio/lousa-q3/bnb-et-004.mp3",
+  "dur": 22.98,
+  "seg": [
+   0.16,
+   0.6747
+  ]
+ },
+ "bnb-et-005": {
+  "src": "audio/lousa-q3/bnb-et-005.mp3",
+  "dur": 23.53,
+  "seg": [
+   0.1546,
+   0.6667
+  ]
+ },
+ "bnb-et-006": {
+  "src": "audio/lousa-q3/bnb-et-006.mp3",
+  "dur": 22.76,
+  "seg": [
+   0.1704,
+   0.6716
+  ]
+ },
+ "bnb-et-007": {
+  "src": "audio/lousa-q3/bnb-et-007.mp3",
+  "dur": 24.33,
+  "seg": [
+   0.1606,
+   0.674
+  ]
+ },
+ "bnb-et-008": {
+  "src": "audio/lousa-q3/bnb-et-008.mp3",
+  "dur": 24.23,
+  "seg": [
+   0.1477,
+   0.6392
+  ]
+ },
+ "bnb-et-009": {
+  "src": "audio/lousa-q3/bnb-et-009.mp3",
+  "dur": 22.57,
+  "seg": [
+   0.1634,
+   0.6881
+  ]
+ },
+ "bnb-et-010": {
+  "src": "audio/lousa-q3/bnb-et-010.mp3",
+  "dur": 22.09,
+  "seg": [
+   0.1505,
+   0.6276
+  ]
+ },
+ "bnb-et-011": {
+  "src": "audio/lousa-q3/bnb-et-011.mp3",
+  "dur": 23.53,
+  "seg": [
+   0.1477,
+   0.6659
+  ]
+ },
+ "bnb-et-012": {
+  "src": "audio/lousa-q3/bnb-et-012.mp3",
+  "dur": 20.3,
+  "seg": [
+   0.2018,
+   0.7596
+  ]
+ },
+ "bnb-et-013": {
+  "src": "audio/lousa-q3/bnb-et-013.mp3",
+  "dur": 22.5,
+  "seg": [
+   0.1692,
+   0.694
+  ]
+ },
+ "bnb-et-014": {
+  "src": "audio/lousa-q3/bnb-et-014.mp3",
+  "dur": 22.02,
+  "seg": [
+   0.1792,
+   0.6571
+  ]
+ },
+ "bnb-et-015": {
+  "src": "audio/lousa-q3/bnb-et-015.mp3",
+  "dur": 25.26,
+  "seg": [
+   0.1667,
+   0.6479
+  ]
+ },
+ "bnb-et-016": {
+  "src": "audio/lousa-q3/bnb-et-016.mp3",
+  "dur": 24.17,
+  "seg": [
+   0.1658,
+   0.658
+  ]
+ },
+ "bnb-et-017": {
+  "src": "audio/lousa-q3/bnb-et-017.mp3",
+  "dur": 24.42,
+  "seg": [
+   0.1563,
+   0.6303
+  ]
+ },
+ "bnb-et-018": {
+  "src": "audio/lousa-q3/bnb-et-018.mp3",
+  "dur": 23.37,
+  "seg": [
+   0.1696,
+   0.6405
+  ]
+ },
+ "bnb-et-019": {
+  "src": "audio/lousa-q3/bnb-et-019.mp3",
+  "dur": 21.67,
+  "seg": [
+   0.161,
+   0.6753
+  ]
+ },
+ "bnb-et-020": {
+  "src": "audio/lousa-q3/bnb-et-020.mp3",
+  "dur": 21.93,
+  "seg": [
+   0.1867,
+   0.68
+  ]
+ },
+ "bnb-et-021": {
+  "src": "audio/lousa-q3/bnb-et-021.mp3",
+  "dur": 23.53,
+  "seg": [
+   0.1799,
+   0.6691
+  ]
+ },
+ "bnb-et-022": {
+  "src": "audio/lousa-q3/bnb-et-022.mp3",
+  "dur": 21.64,
+  "seg": [
+   0.1818,
+   0.6753
+  ]
+ },
+ "bnb-et-023": {
+  "src": "audio/lousa-q3/bnb-et-023.mp3",
+  "dur": 24.58,
+  "seg": [
+   0.1646,
+   0.6634
+  ]
+ },
+ "bnb-et-024": {
+  "src": "audio/lousa-q3/bnb-et-024.mp3",
+  "dur": 22.82,
+  "seg": [
+   0.1626,
+   0.6158
+  ]
+ },
+ "bnb-et-025": {
+  "src": "audio/lousa-q3/bnb-et-025.mp3",
+  "dur": 22.12,
+  "seg": [
+   0.1675,
+   0.6827
+  ]
+ },
+ "bnb-ju-001": {
+  "src": "audio/lousa-q3/bnb-ju-001.mp3",
+  "dur": 29.26,
+  "seg": [
+   0.1527,
+   0.6372
+  ]
+ },
+ "bnb-ju-002": {
+  "src": "audio/lousa-q3/bnb-ju-002.mp3",
+  "dur": 21.29,
+  "seg": [
+   0.1379,
+   0.6437
+  ]
+ },
+ "bnb-ju-003": {
+  "src": "audio/lousa-q3/bnb-ju-003.mp3",
+  "dur": 26.18,
+  "seg": [
+   0.1409,
+   0.6421
+  ]
+ },
+ "bnb-ju-004": {
+  "src": "audio/lousa-q3/bnb-ju-004.mp3",
+  "dur": 23.91,
+  "seg": [
+   0.1293,
+   0.6488
+  ]
+ },
+ "bnb-ju-005": {
+  "src": "audio/lousa-q3/bnb-ju-005.mp3",
+  "dur": 29.03,
+  "seg": [
+   0.1339,
+   0.6384
+  ]
+ },
+ "bnb-ju-006": {
+  "src": "audio/lousa-q3/bnb-ju-006.mp3",
+  "dur": 21.96,
+  "seg": [
+   0.1628,
+   0.6514
+  ]
+ },
+ "bnb-ju-007": {
+  "src": "audio/lousa-q3/bnb-ju-007.mp3",
+  "dur": 21.67,
+  "seg": [
+   0.179,
+   0.6619
+  ]
+ },
+ "bnb-ju-008": {
+  "src": "audio/lousa-q3/bnb-ju-008.mp3",
+  "dur": 24.33,
+  "seg": [
+   0.1475,
+   0.637
+  ]
+ },
+ "bnb-ju-009": {
+  "src": "audio/lousa-q3/bnb-ju-009.mp3",
+  "dur": 24.33,
+  "seg": [
+   0.1364,
+   0.6616
+  ]
+ },
+ "bnb-ju-010": {
+  "src": "audio/lousa-q3/bnb-ju-010.mp3",
+  "dur": 21.99,
+  "seg": [
+   0.1247,
+   0.6633
+  ]
+ },
+ "bnb-ju-011": {
+  "src": "audio/lousa-q3/bnb-ju-011.mp3",
+  "dur": 21.38,
+  "seg": [
+   0.1402,
+   0.6334
+  ]
+ },
+ "bnb-ju-012": {
+  "src": "audio/lousa-q3/bnb-ju-012.mp3",
+  "dur": 21.74,
+  "seg": [
+   0.1243,
+   0.6455
+  ]
+ },
+ "bnb-ju-013": {
+  "src": "audio/lousa-q3/bnb-ju-013.mp3",
+  "dur": 23.21,
+  "seg": [
+   0.1204,
+   0.6069
+  ]
+ },
+ "bnb-ju-014": {
+  "src": "audio/lousa-q3/bnb-ju-014.mp3",
+  "dur": 19.94,
+  "seg": [
+   0.1316,
+   0.6053
+  ]
+ },
+ "bnb-ju-015": {
+  "src": "audio/lousa-q3/bnb-ju-015.mp3",
+  "dur": 18.79,
+  "seg": [
+   0.1199,
+   0.652
+  ]
+ },
+ "bnb-ju-016": {
+  "src": "audio/lousa-q3/bnb-ju-016.mp3",
+  "dur": 20.84,
+  "seg": [
+   0.1508,
+   0.6425
+  ]
+ },
+ "bnb-ju-017": {
+  "src": "audio/lousa-q3/bnb-ju-017.mp3",
+  "dur": 20.87,
+  "seg": [
+   0.1575,
+   0.6851
+  ]
+ },
+ "bnb-ju-018": {
+  "src": "audio/lousa-q3/bnb-ju-018.mp3",
+  "dur": 22.22,
+  "seg": [
+   0.1217,
+   0.6693
+  ]
+ },
+ "bnb-ju-019": {
+  "src": "audio/lousa-q3/bnb-ju-019.mp3",
+  "dur": 23.34,
+  "seg": [
+   0.1338,
+   0.6237
+  ]
+ },
+ "bnb-ju-020": {
+  "src": "audio/lousa-q3/bnb-ju-020.mp3",
+  "dur": 24.36,
+  "seg": [
+   0.136,
+   0.6372
+  ]
+ },
+ "bnb-ju-021": {
+  "src": "audio/lousa-q3/bnb-ju-021.mp3",
+  "dur": 24.36,
+  "seg": [
+   0.1432,
+   0.6658
+  ]
+ },
+ "bnb-ju-022": {
+  "src": "audio/lousa-q3/bnb-ju-022.mp3",
+  "dur": 24.78,
+  "seg": [
+   0.1518,
+   0.5976
+  ]
+ },
+ "bnb-ju-023": {
+  "src": "audio/lousa-q3/bnb-ju-023.mp3",
+  "dur": 25.03,
+  "seg": [
+   0.1695,
+   0.6241
+  ]
+ },
+ "bnb-ju-024": {
+  "src": "audio/lousa-q3/bnb-ju-024.mp3",
+  "dur": 23.02,
+  "seg": [
+   0.1508,
+   0.6357
+  ]
+ },
+ "bnb-ju-025": {
+  "src": "audio/lousa-q3/bnb-ju-025.mp3",
+  "dur": 23.78,
+  "seg": [
+   0.1604,
+   0.6441
+  ]
+ },
+ "bnb-mb-001": {
+  "src": "audio/lousa-q3/bnb-mb-001.mp3",
+  "dur": 21.83,
+  "seg": [
+   0.2006,
+   0.8576
+  ]
+ },
+ "bnb-mb-002": {
+  "src": "audio/lousa-q3/bnb-mb-002.mp3",
+  "dur": 19.14,
+  "seg": [
+   0.2058,
+   0.8553
+  ]
+ },
+ "bnb-mb-003": {
+  "src": "audio/lousa-q3/bnb-mb-003.mp3",
+  "dur": 19.88,
+  "seg": [
+   0.2179,
+   0.8462
+  ]
+ },
+ "bnb-mb-004": {
+  "src": "audio/lousa-q3/bnb-mb-004.mp3",
+  "dur": 22.38,
+  "seg": [
+   0.2345,
+   0.8208
+  ]
+ },
+ "bnb-mb-005": {
+  "src": "audio/lousa-q3/bnb-mb-005.mp3",
+  "dur": 18.47,
+  "seg": [
+   0.219,
+   0.8349
+  ]
+ },
+ "bnb-mb-006": {
+  "src": "audio/lousa-q3/bnb-mb-006.mp3",
+  "dur": 19.27,
+  "seg": [
+   0.2222,
+   0.8148
+  ]
+ },
+ "bnb-mb-007": {
+  "src": "audio/lousa-q3/bnb-mb-007.mp3",
+  "dur": 18.54,
+  "seg": [
+   0.2019,
+   0.7981
+  ]
+ },
+ "bnb-mb-008": {
+  "src": "audio/lousa-q3/bnb-mb-008.mp3",
+  "dur": 18.73,
+  "seg": [
+   0.1967,
+   0.8098
+  ]
+ },
+ "bnb-mb-009": {
+  "src": "audio/lousa-q3/bnb-mb-009.mp3",
+  "dur": 21.8,
+  "seg": [
+   0.2241,
+   0.8132
+  ]
+ },
+ "bnb-mb-010": {
+  "src": "audio/lousa-q3/bnb-mb-010.mp3",
+  "dur": 18.34,
+  "seg": [
+   0.2351,
+   0.8245
+  ]
+ },
+ "bnb-mb-011": {
+  "src": "audio/lousa-q3/bnb-mb-011.mp3",
+  "dur": 18.86,
+  "seg": [
+   0.2358,
+   0.8679
+  ]
+ },
+ "bnb-mb-012": {
+  "src": "audio/lousa-q3/bnb-mb-012.mp3",
+  "dur": 19.02,
+  "seg": [
+   0.2161,
+   0.8419
+  ]
+ },
+ "bnb-mb-013": {
+  "src": "audio/lousa-q3/bnb-mb-013.mp3",
+  "dur": 18.34,
+  "seg": [
+   0.217,
+   0.8616
+  ]
+ },
+ "bnb-mb-014": {
+  "src": "audio/lousa-q3/bnb-mb-014.mp3",
+  "dur": 17.83,
+  "seg": [
+   0.2086,
+   0.8245
+  ]
+ },
+ "bnb-mb-015": {
+  "src": "audio/lousa-q3/bnb-mb-015.mp3",
+  "dur": 18.82,
+  "seg": [
+   0.2157,
+   0.8399
+  ]
+ },
+ "bnb-mb-016": {
+  "src": "audio/lousa-q3/bnb-mb-016.mp3",
+  "dur": 18.6,
+  "seg": [
+   0.2162,
+   0.8345
+  ]
+ },
+ "bnb-mb-017": {
+  "src": "audio/lousa-q3/bnb-mb-017.mp3",
+  "dur": 18.34,
+  "seg": [
+   0.1987,
+   0.8586
+  ]
+ },
+ "bnb-mb-018": {
+  "src": "audio/lousa-q3/bnb-mb-018.mp3",
+  "dur": 18.6,
+  "seg": [
+   0.2089,
+   0.839
+  ]
+ },
+ "bnb-mb-019": {
+  "src": "audio/lousa-q3/bnb-mb-019.mp3",
+  "dur": 20.36,
+  "seg": [
+   0.2006,
+   0.7536
+  ]
+ },
+ "bnb-mb-020": {
+  "src": "audio/lousa-q3/bnb-mb-020.mp3",
+  "dur": 19.85,
+  "seg": [
+   0.2226,
+   0.7962
+  ]
+ },
+ "bnb-mb-021": {
+  "src": "audio/lousa-q3/bnb-mb-021.mp3",
+  "dur": 20.81,
+  "seg": [
+   0.1948,
+   0.7593
+  ]
+ },
+ "bnb-mb-022": {
+  "src": "audio/lousa-q3/bnb-mb-022.mp3",
+  "dur": 20.1,
+  "seg": [
+   0.197,
+   0.7758
+  ]
+ },
+ "bnb-mb-023": {
+  "src": "audio/lousa-q3/bnb-mb-023.mp3",
+  "dur": 18.38,
+  "seg": [
+   0.2329,
+   0.8699
+  ]
+ },
+ "bnb-mb-024": {
+  "src": "audio/lousa-q3/bnb-mb-024.mp3",
+  "dur": 17.86,
+  "seg": [
+   0.2172,
+   0.8621
+  ]
+ },
+ "bnb-mb-025": {
+  "src": "audio/lousa-q3/bnb-mb-025.mp3",
+  "dur": 18.63,
+  "seg": [
+   0.2069,
+   0.8495
+  ]
  }
 }

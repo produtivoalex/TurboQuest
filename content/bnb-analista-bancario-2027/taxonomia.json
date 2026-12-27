@@ -1,0 +1,257 @@
+{
+ "version": 1,
+ "productId": "bnb-analista-bancario-2027",
+ "mode": "pre_edital",
+ "questionTopics": [
+  {
+   "id": "bank-sfn-estrutura",
+   "canonicalTopicId": "bank-sfn-estrutura",
+   "subject": "Conhecimentos Bancários",
+   "label": "Sistema Financeiro Nacional (CMN, BACEN, CVM e Bancos)",
+   "layer": "base",
+   "coverageTag": "bnb",
+   "coverageLabel": "🎯 Matriz BNB 2024",
+   "incidencePct": 96,
+   "yieldTier": "core",
+   "boardPattern": "CMN x BACEN x CVM x Bancos Comerciais/Múltiplos/Desenvolvimento em casos práticos.",
+   "classicTrap": "Atribuir emissão de moeda ou fiscalização bancária ao CMN em vez do BACEN.",
+   "summary": "Estrutura normativa (CMN, CNSP, CNPC), supervisora (BACEN, CVM, SUSEP, PREVIC) e operadora (bancos comerciais, múltiplos, desenvolvimento e cooperativas).",
+   "keyRules": [
+    "CMN é órgão exclusivamente NORMATIVO (não executa nem fiscaliza).",
+    "BACEN executa a política monetária, emite moeda e fiscaliza instituições financeiras.",
+    "Banco Múltiplo precisa de pelo menos 2 carteiras, sendo uma obrigatoriamente Comercial ou de Investimento."
+   ],
+   "watchOut": "Pegadinha clássica da Cesgranrio: atribuir ao CMN a fiscalização de bancos ou emissão de papel-moeda (ambas são do BACEN)."
+  },
+  {
+   "id": "bank-bnb-fne-microcredito",
+   "canonicalTopicId": "bank-bnb-fne-microcredito",
+   "subject": "Conhecimentos Bancários",
+   "label": "Crédito Rural, Pronaf, FNE e Microcrédito",
+   "layer": "banca",
+   "coverageTag": "bnb",
+   "coverageLabel": "🎯 Matriz BNB 2024",
+   "incidencePct": 95,
+   "yieldTier": "core",
+   "boardPattern": "Exclusivo BNB: FNE (Lei 7.827/89), Crediamigo, Agroamigo, semiárido e desenvolvimento regional.",
+   "classicTrap": "Desviar a prioridade legal do FNE para grandes conglomerados fora do Nordeste/Norte de MG e ES.",
+   "summary": "Lei nº 7.827/1989 (Fundo Constitucional de Financiamento do Nordeste), área de atuação do BNB (9 estados do NE + norte de MG e ES) e microfinança produtiva.",
+   "keyRules": [
+    "FNE prioriza mini/pequenos produtores rurais, micro e pequenas empresas e o semiárido nordestino.",
+    "Área de atuação do BNB inclui os 9 estados do Nordeste + parte norte de Minas Gerais e do Espírito Santo (área da SUDENE).",
+    "Crediamigo (microcrédito urbano) e Agroamigo (microcrédito rural/PRONAF B) operam com metodologia de aval solidário e orientação."
+   ],
+   "watchOut": "A atuação do BNB e do FNE abrange também o norte de MG e do ES (polígono/SUDENE), não apenas os 9 estados do Nordeste!"
+  },
+  {
+   "id": "bnb-credito-riscos",
+   "subject": "Conhecimentos Bancários",
+   "label": "Operações de Crédito e Riscos Bancários",
+   "incidencePct": 95,
+   "yieldTier": "core",
+   "boardPattern": "FGV cobra crédito em cenário prático: cadastro, análise, tipos de operação e os cinco riscos (crédito, mercado, operacional, liquidez e sistêmico) trocados entre si nos distratores.",
+   "classicTrap": "Confundir risco de <mark class=\"cv-hl is-blue\">liquidez</mark> (não ter caixa para pagar obrigações) com risco de <mark class=\"cv-hl is-green\">crédito</mark> (cliente não pagar o banco).",
+   "summary": "Crédito é confiança com prazo: o banco empresta hoje contando receber amanhã, e cada risco é um jeito diferente de essa conta dar errado.",
+   "keyRules": [
+    "CRÉDITO: confiança de que o tomador pagará no prazo; análise olha caráter, capacidade, capital, condições e garantias.",
+    "RISCO DE CRÉDITO: o cliente não paga. RISCO DE MERCADO: preços e taxas mudam contra o banco.",
+    "RISCO OPERACIONAL: falha de processo, pessoa ou sistema. RISCO DE LIQUIDEZ: falta caixa para honrar saques e obrigações.",
+    "RISCO SISTÊMICO: a crise de uma instituição contamina o sistema inteiro.",
+    "OPERAÇÕES: empréstimo (livre), financiamento (destino certo), desconto (antecipa recebível) e adiantamento."
+   ],
+   "watchOut": "A banca troca os nomes dos riscos. Grave pelo verbo: cliente não paga = crédito; preço oscila = mercado; processo falha = operacional; caixa seca = liquidez.",
+   "canonicalTopicId": "bnb-credito-riscos",
+   "layer": "base",
+   "coverageTag": "bnb",
+   "coverageLabel": "🎯 Matriz BNB 2024"
+  },
+  {
+   "id": "bnb-banco-nordeste",
+   "subject": "Conhecimentos Bancários",
+   "label": "O Banco do Nordeste e o Desenvolvimento Regional",
+   "incidencePct": 94,
+   "yieldTier": "core",
+   "boardPattern": "Questões sobre missão, área de atuação, FNE e programas do BNB; distratores tratam o BNB como banco comercial comum ou trocam sua área de atuação.",
+   "classicTrap": "O BNB não é banco comercial comum: é <mark class=\"cv-hl is-blue\">banco de desenvolvimento regional</mark>, e sua área inclui o norte de Minas Gerais e do Espírito Santo.",
+   "summary": "Conhecer a casa onde você quer trabalhar: o BNB existe para desenvolver o Nordeste financiando quem produz.",
+   "keyRules": [
+    "NATUREZA: sociedade de economia mista federal, banco de desenvolvimento regional, sede em Fortaleza.",
+    "ÁREA DE ATUAÇÃO: os nove estados do Nordeste mais o norte de Minas Gerais e do Espírito Santo (área da Sudene).",
+    "MISSÃO: impulsionar o desenvolvimento sustentável da região com crédito e serviços financeiros.",
+    "FNE: fundo constitucional que financia as operações de longo prazo do banco.",
+    "PÚBLICO: agricultura familiar, micro e pequenas empresas, empreendedores urbanos e rurais."
+   ],
+   "watchOut": "Se a alternativa disser que o BNB atua só nos nove estados do Nordeste, está incompleta: entram norte de MG e ES.",
+   "canonicalTopicId": "bnb-banco-nordeste",
+   "layer": "base",
+   "coverageTag": "bnb",
+   "coverageLabel": "🎯 Matriz BNB 2024"
+  },
+  {
+   "id": "bank-produtos-garantias",
+   "canonicalTopicId": "bank-produtos-garantias",
+   "subject": "Conhecimentos Bancários",
+   "label": "Serviços e Produtos Bancários, FGC e Garantias",
+   "layer": "base",
+   "coverageTag": "bnb",
+   "coverageLabel": "🎯 Matriz BNB 2024",
+   "incidencePct": 92,
+   "yieldTier": "core",
+   "boardPattern": "CDB/RDB, LCI/LCA, Debêntures, FGC, aval vs fiança e alienação fiduciária.",
+   "classicTrap": "Dizer que debênture ou fundo de investimento tem cobertura do FGC.",
+   "summary": "CDB, RDB, LCI, LCA, Poupança, Fundos, Debêntures, cobertura do FGC e garantias pessoais vs reais.",
+   "keyRules": [
+    "FGC cobre até R$ 250 mil por CPF/CNPJ e instituição (teto de R$ 1 milhão a cada 4 anos); NÃO cobre fundos nem debêntures.",
+    "Aval = garantia cambial em título de crédito; Fiança = garantia contratual (tem benefício de ordem em regra).",
+    "LCI e LCA são isentas de IR para pessoa física e lastreadas em crédito imobiliário/agronegócio."
+   ],
+   "watchOut": "Não confundir RDB (intransferível e não negociável) com CDB (transferível por endosso)."
+  },
+  {
+   "id": "bank-lavagem-compliance",
+   "canonicalTopicId": "bank-lavagem-compliance",
+   "subject": "Conhecimentos Bancários",
+   "label": "Prevenção à Lavagem de Dinheiro, COAF e Compliance",
+   "layer": "base",
+   "coverageTag": "bnb",
+   "coverageLabel": "🎯 Matriz BNB 2024",
+   "incidencePct": 90,
+   "yieldTier": "core",
+   "boardPattern": "Etapas da lavagem (colocação, ocultação, integração), COAF e comunicações obrigatórias.",
+   "classicTrap": "Trocar ocultação (camadas/dificultar rastreio) por integração (reinserção formal).",
+   "summary": "Lei nº 9.613/1998, as 3 fases da lavagem (Colocação, Ocultação e Integração), KYC (Conheça seu Cliente) e comunicações ao COAF.",
+   "keyRules": [
+    "Colocação = inserir dinheiro ilícito no sistema; Ocultação = quebrar rastro com camadas; Integração = retorno formal à economia.",
+    "Comunicações ao COAF ocorrem sem dar ciência ao cliente (sigilo absoluto; isenção de responsabilidade civil/adm de boa-fé).",
+    "PEP (Pessoa Exposta Politicamente) exige diligência reforçada e aprovação da alta administração."
+   ],
+   "watchOut": "A instituição financeira NÃO investiga crime nem bloqueia conta por conta própria como polícia — ela comunica operações suspeitas ao COAF."
+  },
+  {
+   "id": "bnb-juridico-garantias",
+   "subject": "Conhecimentos Bancários",
+   "label": "Aspectos Jurídicos, Contratos e Garantias",
+   "incidencePct": 90,
+   "yieldTier": "core",
+   "boardPattern": "FGV cobra a diferença fina: fiança x aval, hipoteca x penhor, alienação fiduciária x garantia comum, e os requisitos dos títulos de crédito.",
+   "classicTrap": "Na <mark class=\"cv-hl is-blue\">fiança</mark> há benefício de ordem (cobra primeiro do devedor); no <mark class=\"cv-hl is-green\">aval</mark>, o avalista responde como devedor solidário.",
+   "summary": "Garantia é o plano B do banco: se o cliente não pagar, é ela que transforma promessa em recuperação do dinheiro.",
+   "keyRules": [
+    "FIANÇA: garantia fidejussória em contrato; fiador pode exigir que cobrem primeiro do devedor (benefício de ordem), salvo renúncia.",
+    "AVAL: garantia em título de crédito; avalista é devedor solidário, sem benefício de ordem.",
+    "HIPOTECA: garantia real sobre bem imóvel, que continua com o devedor. PENHOR: sobre bem móvel, em regra entregue ao credor.",
+    "ALIENAÇÃO FIDUCIÁRIA: o bem fica em nome do credor até a quitação; o devedor usa, mas não é dono pleno.",
+    "TÍTULOS DE CRÉDITO: nota promissória (promessa), duplicata (ordem ligada a venda/serviço) e cheque (ordem de pagamento à vista)."
+   ],
+   "watchOut": "Hipoteca é imóvel, penhor é móvel. E na alienação fiduciária o dono formal, até quitar, é o banco.",
+   "canonicalTopicId": "bnb-juridico-garantias",
+   "layer": "base",
+   "coverageTag": "bnb",
+   "coverageLabel": "🎯 Matriz BNB 2024"
+  },
+  {
+   "id": "bank-pix-open-cambio",
+   "canonicalTopicId": "bank-pix-open-cambio",
+   "subject": "Conhecimentos Bancários",
+   "label": "Atualidades do Mercado Financeiro: Pix, Open Finance e Era Digital",
+   "layer": "base",
+   "coverageTag": "bnb",
+   "coverageLabel": "🎯 Matriz BNB 2024",
+   "incidencePct": 88,
+   "yieldTier": "core",
+   "boardPattern": "PIX, Open Finance, Copom/Selic, câmbio e instrumentos de política monetária.",
+   "classicTrap": "Inverter efeito de aumento da taxa Selic ou do compulsório sobre a liquidez.",
+   "summary": "Instrumentos de política monetária (Selic, redesconto, compulsório, open market), mercado de câmbio e arranjos digitais do BACEN.",
+   "keyRules": [
+    "Para conter inflação (política contracionista): SOBE Selic, SOBE compulsório ou VENDE títulos públicos.",
+    "Open Finance exige consentimento prévio e explícito do cliente para compartilhamento de dados.",
+    "PIX funciona 24/7 com liquidação em tempo real entre contas via SPI."
+   ],
+   "watchOut": "Subir o depósito compulsório REDUZ o dinheiro disponível para empréstimos (efeito contracionista)."
+  },
+  {
+   "id": "bnb-etica-asg",
+   "subject": "Conhecimentos Bancários",
+   "label": "Ética, PRSAC e Estratégia ASG",
+   "incidencePct": 88,
+   "yieldTier": "core",
+   "boardPattern": "Ética aplicada a situações do balcão, PRSAC (Resolução CMN 4.945/2021) e ASG; distratores confundem ética com moral e responsabilidade socioambiental com filantropia.",
+   "classicTrap": "PRSAC não é caridade: é <mark class=\"cv-hl is-blue\">gestão de risco</mark> social, ambiental e climático nas operações do banco.",
+   "summary": "Banco público lida com dinheiro da sociedade: ética, transparência e responsabilidade socioambiental fazem parte do trabalho, não são enfeite.",
+   "keyRules": [
+    "ÉTICA: reflexão sobre o certo e o errado na conduta; MORAL: conjunto de costumes e valores de um grupo.",
+    "CONFLITO DE INTERESSES: quando o interesse pessoal do empregado pode influenciar a decisão em nome do banco; deve ser declarado e evitado.",
+    "PRSAC: Política de Responsabilidade Social, Ambiental e Climática, exigida das instituições financeiras pela Resolução CMN 4.945/2021.",
+    "ASG (ESG): critérios Ambiental, Social e de Governança na estratégia e na concessão de crédito.",
+    "SIGILO BANCÁRIO: informações do cliente são protegidas por lei; quebra só nas hipóteses legais ou por ordem judicial."
+   ],
+   "watchOut": "A banca troca ética (princípio) com moral (costume) e trata ASG como marketing. ASG é critério de decisão e de risco.",
+   "canonicalTopicId": "bnb-etica-asg",
+   "layer": "base",
+   "coverageTag": "bnb",
+   "coverageLabel": "🎯 Matriz BNB 2024"
+  },
+  {
+   "id": "bank-pt-cesgranrio",
+   "canonicalTopicId": "bank-pt-cesgranrio",
+   "subject": "Língua Portuguesa",
+   "label": "Português: Interpretação, Gramática e Reescrita",
+   "layer": "base",
+   "coverageTag": "bnb",
+   "coverageLabel": "🎯 Matriz BNB 2024",
+   "incidencePct": 90,
+   "yieldTier": "core",
+   "boardPattern": "FGV cobra interpretação com inferência, gramática aplicada ao texto (crase, concordância, regência, pontuação) e reescrita mantendo o sentido.",
+   "classicTrap": "Na reescrita, a FGV muda uma palavra que <mark class=\"cv-hl is-blue\">inverte o sentido</mark> ou quebra a concordância; confira sujeito e verbo antes de marcar.",
+   "summary": "Compreensão textual, reescrita com manutenção de sentido, crase, concordância verbal/nominal e colocação pronominal.",
+   "keyRules": [
+    "Crase proibida antes de verbo, palavra masculina e expressões com palavras repetidas (\"cara a cara\").",
+    "Verbo \"haver\" no sentido de existir e \"fazer\" indicando tempo decorrido são impessoais (ficam no singular).",
+    "Palavras negativas, pronomes relativos/indefinidos e conjunções subordinativas atraem o pronome (próclise)."
+   ],
+   "watchOut": "Na Cesgranrio, reescrita que muda o nexo lógico (ex.: trocar concessão por causa) invalida a alternativa."
+  },
+  {
+   "id": "bank-matfin-juros-sistemas",
+   "canonicalTopicId": "bank-matfin-juros-sistemas",
+   "subject": "Matemática e Raciocínio Lógico",
+   "label": "Matemática Financeira: Juros, Taxas, Descontos, SAC e Price",
+   "layer": "base",
+   "coverageTag": "bnb",
+   "coverageLabel": "🎯 Matriz BNB 2024",
+   "incidencePct": 92,
+   "yieldTier": "core",
+   "boardPattern": "Juros simples vs compostos, taxas equivalentes/nominais/efetivas, SAC vs Price e desconto.",
+   "classicTrap": "Achar que na Tabela SAC as prestações são constantes (na SAC a amortização é constante; na Price a prestação é constante).",
+   "summary": "Juros simples e compostos, taxas proporcionais/equivalentes/nominais/efetivas, desconto comercial vs racional e amortização SAC vs Price.",
+   "keyRules": [
+    "Tabela SAC: amortização CONSTANTE, juros e prestações DECRESCENTES; Tabela Price: prestação CONSTANTE, amortização CRESCENTE.",
+    "Taxa equivalente composta: (1 + i_anual) = (1 + i_mensal)^12 (não basta multiplicar por 12!).",
+    "Juros compostos superam os simples para prazos > 1 período (para t = 1 e mesma taxa, são iguais)."
+   ],
+   "watchOut": "Para t < 1 período (ex.: meio mês), o montante dos juros simples é MAIOR que o dos juros compostos!"
+  },
+  {
+   "id": "bnb-mat-basica",
+   "subject": "Matemática e Raciocínio Lógico",
+   "label": "Matemática Básica e Raciocínio Lógico",
+   "incidencePct": 92,
+   "yieldTier": "core",
+   "boardPattern": "FGV cobra conta em contexto: porcentagem, regra de três, médias e lógica proposicional, com distratores montados a partir do erro de conta mais comum.",
+   "classicTrap": "Aumento seguido de desconto do mesmo percentual <mark class=\"cv-hl is-blue\">não volta ao valor inicial</mark>: a base da conta muda.",
+   "summary": "Metade da matemática da prova é conta do dia a dia bem feita: porcentagem, proporção e média sem cair na pressa.",
+   "keyRules": [
+    "PORCENTAGEM: aumento de 10% e depois desconto de 10% resulta em valor menor que o inicial.",
+    "REGRA DE TRÊS: grandezas diretamente proporcionais mantêm a razão; inversamente proporcionais invertem uma delas.",
+    "MÉDIA ARITMÉTICA: soma dos valores dividida pela quantidade; média ponderada pesa cada valor.",
+    "MDC: maior divisor comum; MMC: menor múltiplo comum — MDC reparte, MMC sincroniza.",
+    "LÓGICA: a negação de \"todos são\" é \"algum não é\"; a negação de \"p e q\" é \"não p ou não q\"."
+   ],
+   "watchOut": "Confira a base da porcentagem antes de calcular: é nela que a FGV esconde a pegadinha.",
+   "canonicalTopicId": "bnb-mat-basica",
+   "layer": "base",
+   "coverageTag": "bnb",
+   "coverageLabel": "🎯 Matriz BNB 2024"
+  }
+ ]
+}

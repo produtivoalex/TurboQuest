@@ -1229,6 +1229,11 @@
     'Ronda no Centro', 'Operação Escola Segura', 'Patrulha Viária', 'Comando de Trânsito'
   ];
 
+  const BNB_PHASE_NAMES = [
+    'Agência do Interior', 'Mesa do FNE', 'Crediamigo', 'Agroamigo',
+    'Cofre do Nordeste', 'Open Finance', 'Desenvolvimento Regional', 'Banco do Nordeste'
+  ];
+
   function getCampaignPhaseState(bank, manifest, role, productState, fullState) {
     const official = manifest?.roles?.find(r => r.id === role)?.subjects?.map(s => s.name);
     const pool = (bank || []).filter(q => (!role || !q.roles?.length || q.roles.includes(role)) && (!official || official.includes(q.subject)));
@@ -1301,7 +1306,8 @@
     const isGcm = String(manifest?.id || '').includes('gcm');
     const isPrf = String(manifest?.id || '').includes('prf');
     const isPir = String(manifest?.id || '').includes('piracuruca');
-    const names = isGcm ? GCM_PHASE_NAMES : (isPrf ? PRF_PHASE_NAMES : (isPir ? PIR_PHASE_NAMES : BANK_PHASE_NAMES));
+    const isBnb = String(manifest?.id || '').includes('bnb');
+    const names = isGcm ? GCM_PHASE_NAMES : (isPrf ? PRF_PHASE_NAMES : (isPir ? PIR_PHASE_NAMES : (isBnb ? BNB_PHASE_NAMES : BANK_PHASE_NAMES)));
     const missionIcons = ['🎯', '⚡', '🧭', '🔥', '👑'];
 
     const allMissions = chunks.map((chunk, globalIdx) => {

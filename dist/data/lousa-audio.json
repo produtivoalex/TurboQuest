@@ -5888,5 +5888,315 @@
     "dur": 7.5
    }
   ]
+ },
+ "bnb-credito-riscos": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/bnb-credito-riscos/e0-p0.mp3",
+    "dur": 2.6
+   },
+   "0-1": {
+    "src": "audio/lousa/bnb-credito-riscos/e0-p1.mp3",
+    "dur": 21.35
+   },
+   "0-2": {
+    "src": "audio/lousa/bnb-credito-riscos/e0-p2.mp3",
+    "dur": 10.63
+   },
+   "1-0": {
+    "src": "audio/lousa/bnb-credito-riscos/e1-p0.mp3",
+    "dur": 3.08
+   },
+   "1-1": {
+    "src": "audio/lousa/bnb-credito-riscos/e1-p1.mp3",
+    "dur": 15.85
+   },
+   "1-2": {
+    "src": "audio/lousa/bnb-credito-riscos/e1-p2.mp3",
+    "dur": 10.28
+   },
+   "2-0": {
+    "src": "audio/lousa/bnb-credito-riscos/e2-p0.mp3",
+    "dur": 2.95
+   },
+   "2-1": {
+    "src": "audio/lousa/bnb-credito-riscos/e2-p1.mp3",
+    "dur": 10.34
+   },
+   "2-2": {
+    "src": "audio/lousa/bnb-credito-riscos/e2-p2.mp3",
+    "dur": 5.93
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/bnb-credito-riscos/s0.mp3",
+    "dur": 10.34
+   },
+   {
+    "src": "audio/lousa/bnb-credito-riscos/s1.mp3",
+    "dur": 5.35
+   },
+   {
+    "src": "audio/lousa/bnb-credito-riscos/s2.mp3",
+    "dur": 7.34
+   },
+   {
+    "src": "audio/lousa/bnb-credito-riscos/s3.mp3",
+    "dur": 4.62
+   },
+   {
+    "src": "audio/lousa/bnb-credito-riscos/s4.mp3",
+    "dur": 6.92
+   }
+  ]
+ },
+ "bnb-banco-nordeste": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/bnb-banco-nordeste/e0-p0.mp3",
+    "dur": 3.08
+   },
+   "0-1": {
+    "src": "audio/lousa/bnb-banco-nordeste/e0-p1.mp3",
+    "dur": 17.54
+   },
+   "0-2": {
+    "src": "audio/lousa/bnb-banco-nordeste/e0-p2.mp3",
+    "dur": 7.11
+   },
+   "1-0": {
+    "src": "audio/lousa/bnb-banco-nordeste/e1-p0.mp3",
+    "dur": 2.73
+   },
+   "1-1": {
+    "src": "audio/lousa/bnb-banco-nordeste/e1-p1.mp3",
+    "dur": 13.1
+   },
+   "1-2": {
+    "src": "audio/lousa/bnb-banco-nordeste/e1-p2.mp3",
+    "dur": 7.05
+   },
+   "2-0": {
+    "src": "audio/lousa/bnb-banco-nordeste/e2-p0.mp3",
+    "dur": 3.53
+   },
+   "2-1": {
+    "src": "audio/lousa/bnb-banco-nordeste/e2-p1.mp3",
+    "dur": 9.32
+   },
+   "2-2": {
+    "src": "audio/lousa/bnb-banco-nordeste/e2-p2.mp3",
+    "dur": 7.62
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/bnb-banco-nordeste/s0.mp3",
+    "dur": 9.61
+   },
+   {
+    "src": "audio/lousa/bnb-banco-nordeste/s1.mp3",
+    "dur": 6.73
+   },
+   {
+    "src": "audio/lousa/bnb-banco-nordeste/s2.mp3",
+    "dur": 5.54
+   },
+   {
+    "src": "audio/lousa/bnb-banco-nordeste/s3.mp3",
+    "dur": 4.14
+   },
+   {
+    "src": "audio/lousa/bnb-banco-nordeste/s4.mp3",
+    "dur": 5.06
+   }
+  ]
+ },
+ "bnb-juridico-garantias": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/bnb-juridico-garantias/e0-p0.mp3",
+    "dur": 2.79
+   },
+   "0-1": {
+    "src": "audio/lousa/bnb-juridico-garantias/e0-p1.mp3",
+    "dur": 17.96
+   },
+   "0-2": {
+    "src": "audio/lousa/bnb-juridico-garantias/e0-p2.mp3",
+    "dur": 6.47
+   },
+   "1-0": {
+    "src": "audio/lousa/bnb-juridico-garantias/e1-p0.mp3",
+    "dur": 2.7
+   },
+   "1-1": {
+    "src": "audio/lousa/bnb-juridico-garantias/e1-p1.mp3",
+    "dur": 18.09
+   },
+   "1-2": {
+    "src": "audio/lousa/bnb-juridico-garantias/e1-p2.mp3",
+    "dur": 6.57
+   },
+   "2-0": {
+    "src": "audio/lousa/bnb-juridico-garantias/e2-p0.mp3",
+    "dur": 3.5
+   },
+   "2-1": {
+    "src": "audio/lousa/bnb-juridico-garantias/e2-p1.mp3",
+    "dur": 11.37
+   },
+   "2-2": {
+    "src": "audio/lousa/bnb-juridico-garantias/e2-p2.mp3",
+    "dur": 6.57
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/bnb-juridico-garantias/s0.mp3",
+    "dur": 11.43
+   },
+   {
+    "src": "audio/lousa/bnb-juridico-garantias/s1.mp3",
+    "dur": 5.35
+   },
+   {
+    "src": "audio/lousa/bnb-juridico-garantias/s2.mp3",
+    "dur": 7.56
+   },
+   {
+    "src": "audio/lousa/bnb-juridico-garantias/s3.mp3",
+    "dur": 6.7
+   },
+   {
+    "src": "audio/lousa/bnb-juridico-garantias/s4.mp3",
+    "dur": 7.82
+   }
+  ]
+ },
+ "bnb-etica-asg": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/bnb-etica-asg/e0-p0.mp3",
+    "dur": 3.24
+   },
+   "0-1": {
+    "src": "audio/lousa/bnb-etica-asg/e0-p1.mp3",
+    "dur": 21.1
+   },
+   "0-2": {
+    "src": "audio/lousa/bnb-etica-asg/e0-p2.mp3",
+    "dur": 8.33
+   },
+   "1-0": {
+    "src": "audio/lousa/bnb-etica-asg/e1-p0.mp3",
+    "dur": 3.14
+   },
+   "1-1": {
+    "src": "audio/lousa/bnb-etica-asg/e1-p1.mp3",
+    "dur": 18.06
+   },
+   "1-2": {
+    "src": "audio/lousa/bnb-etica-asg/e1-p2.mp3",
+    "dur": 7.82
+   },
+   "2-0": {
+    "src": "audio/lousa/bnb-etica-asg/e2-p0.mp3",
+    "dur": 3.11
+   },
+   "2-1": {
+    "src": "audio/lousa/bnb-etica-asg/e2-p1.mp3",
+    "dur": 10.15
+   },
+   "2-2": {
+    "src": "audio/lousa/bnb-etica-asg/e2-p2.mp3",
+    "dur": 5.86
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/bnb-etica-asg/s0.mp3",
+    "dur": 11.05
+   },
+   {
+    "src": "audio/lousa/bnb-etica-asg/s1.mp3",
+    "dur": 7.82
+   },
+   {
+    "src": "audio/lousa/bnb-etica-asg/s2.mp3",
+    "dur": 10.12
+   },
+   {
+    "src": "audio/lousa/bnb-etica-asg/s3.mp3",
+    "dur": 6.57
+   },
+   {
+    "src": "audio/lousa/bnb-etica-asg/s4.mp3",
+    "dur": 6.44
+   }
+  ]
+ },
+ "bnb-mat-basica": {
+  "parts": {
+   "0-0": {
+    "src": "audio/lousa/bnb-mat-basica/e0-p0.mp3",
+    "dur": 2.73
+   },
+   "0-1": {
+    "src": "audio/lousa/bnb-mat-basica/e0-p1.mp3",
+    "dur": 19.21
+   },
+   "0-2": {
+    "src": "audio/lousa/bnb-mat-basica/e0-p2.mp3",
+    "dur": 4.87
+   },
+   "1-0": {
+    "src": "audio/lousa/bnb-mat-basica/e1-p0.mp3",
+    "dur": 3.14
+   },
+   "1-1": {
+    "src": "audio/lousa/bnb-mat-basica/e1-p1.mp3",
+    "dur": 17.26
+   },
+   "1-2": {
+    "src": "audio/lousa/bnb-mat-basica/e1-p2.mp3",
+    "dur": 4.84
+   },
+   "2-0": {
+    "src": "audio/lousa/bnb-mat-basica/e2-p0.mp3",
+    "dur": 3.08
+   },
+   "2-1": {
+    "src": "audio/lousa/bnb-mat-basica/e2-p1.mp3",
+    "dur": 10.86
+   },
+   "2-2": {
+    "src": "audio/lousa/bnb-mat-basica/e2-p2.mp3",
+    "dur": 5.35
+   }
+  },
+  "schema": [
+   {
+    "src": "audio/lousa/bnb-mat-basica/s0.mp3",
+    "dur": 8.94
+   },
+   {
+    "src": "audio/lousa/bnb-mat-basica/s1.mp3",
+    "dur": 6.7
+   },
+   {
+    "src": "audio/lousa/bnb-mat-basica/s2.mp3",
+    "dur": 5.99
+   },
+   {
+    "src": "audio/lousa/bnb-mat-basica/s3.mp3",
+    "dur": 7.02
+   },
+   {
+    "src": "audio/lousa/bnb-mat-basica/s4.mp3",
+    "dur": 7.69
+   }
+  ]
  }
 }
