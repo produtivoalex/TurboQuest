@@ -2434,8 +2434,10 @@
         const adj = mapped && prefixRatio > 0
           ? (p - prefixRatio) / (1 - prefixRatio)
           : p;
-        const target = Math.min(1, Math.max(0, adj)) * total;
-        while (shown < words.length && target >= words[shown].start + words[shown].weight * 0.35) {
+        // A palavra surge quando a voz começa a dizê-la (com uma pequena
+        // antecipação), não depois de falada.
+        const target = Math.min(1, Math.max(0, adj * 1.03 + 0.008)) * total;
+        while (shown < words.length && target >= words[shown].start) {
           words[shown].el.classList.add('is-on');
           shown++;
         }
@@ -2485,7 +2487,7 @@
       }
 
       const plain = lousaPlain(text);
-      const startedAt = performance.now();
+      let startedAt = performance.now();
       let estDur = Math.min(14, Math.max(1.2, plain.length / 14.5));
 
       function timerLoop(mapped = true) {
@@ -2497,13 +2499,19 @@
       function playVoiceOnly(t, info) {
         if (info?.src) {
           audio = new Audio(info.src);
-          if (info.segStart > 0) {
-            audio.addEventListener('loadedmetadata', () => { try { audio.currentTime = info.segStart; } catch {} });
-          }
           if (info.segEnd > info.segStart) {
             audio.addEventListener('timeupdate', () => { if (audio.currentTime >= info.segEnd) audio.pause(); });
           }
-          audio.play().catch(() => speakFallback(t));
+          // Segmento: posiciona antes de tocar, senão o áudio recomeça
+          // do início do clipe a cada toque na tela.
+          if (info.segStart > 0) {
+            audio.addEventListener('loadedmetadata', () => {
+              try { audio.currentTime = info.segStart; } catch {}
+              audio.addEventListener('seeked', () => audio.play().catch(() => speakFallback(t)), { once: true });
+            }, { once: true });
+          } else {
+            audio.play().catch(() => speakFallback(t));
+          }
         } else {
           speakFallback(t);
         }
@@ -2540,10 +2548,10 @@
         const segStart = audioInfo.segStart || 0;
         const segEnd = audioInfo.segEnd || 0;
         if (audioInfo.dur) estDur = segEnd > segStart ? segEnd - segStart : audioInfo.dur;
+        let seekDone = segStart <= 0;
         audio.addEventListener('loadedmetadata', () => {
           if (audio.duration && isFinite(audio.duration)) {
             estDur = segEnd > segStart ? segEnd - segStart : audio.duration;
-            if (segStart > 0) { try { audio.currentTime = segStart; } catch {} }
           }
         });
         audio.addEventListener('ended', () => setProgress(1));
@@ -2569,7 +2577,27 @@
           }
           if (!finished) raf = requestAnimationFrame(audioLoop);
         };
-        audio.play().then(() => audioLoop()).catch(() => { audio = null; speakFallback(plain); });
+        // Segmento de clipe: só toca depois de posicionar no trecho
+        // certo. Tocar antes do seek fazia o áudio recomeçar do início
+        // do clipe a cada toque na tela.
+        const startPlayback = () => {
+          if (finished || !audio) return;
+          startedAt = performance.now();
+          lastAdvanceAt = performance.now();
+          audio.play().then(() => audioLoop()).catch(() => { audio = null; speakFallback(plain); });
+        };
+        if (segStart > 0) {
+          const doSeek = () => {
+            try { audio.currentTime = segStart; } catch {}
+            audio.addEventListener('seeked', () => { seekDone = true; startPlayback(); }, { once: true });
+            // Se o seek não confirmar, toca mesmo assim após uma espera.
+            setTimeout(() => { if (!seekDone && !finished) { seekDone = true; startPlayback(); } }, 900);
+          };
+          if (audio.readyState >= 1) doSeek();
+          else audio.addEventListener('loadedmetadata', doSeek, { once: true });
+        } else {
+          startPlayback();
+        }
       } else if (cadernoVoiceOn) {
         speakFallback(plain);
       } else {
@@ -2674,8 +2702,11 @@
             }, partIdx === 0 ? `${curExpl.title}. ` : '');
             return;
           }
-          const spokenPrefix = `${partIdx === 0 ? curExpl.title + '. ' : ''}${curP.speech || ''} `;
-          const text = `${spokenPrefix}${curP.text || ''} ${(curP.bullets || []).join('. ')} ${curP.calloutText || ''}`;
+          // Só o título é falado sem estar escrito; a fala do Caio está
+          // no balão e é escrita junto com a voz. Descontar a fala também
+          // atrasava a escrita em relação ao áudio.
+          const spokenPrefix = partIdx === 0 ? `${curExpl.title}. ` : '';
+          const text = `${spokenPrefix}${curP.speech || ''} ${curP.text || ''} ${(curP.bullets || []).join('. ')} ${curP.calloutText || ''}`;
           // As explicações do tópico usam o clipe da explicação original,
           // na ordem reordenada pela proximidade com a questão.
           const audioExplIdx = pack._qOffset
