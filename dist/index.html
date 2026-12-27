@@ -65,6 +65,14 @@
     .sync-discreet summary{cursor:pointer;font-weight:700;color:#94a3b8;list-style:none}
     .sync-discreet-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
     .sync-pin-input{width:110px;border:1px solid var(--line);background:#0f172a;color:#fff;border-radius:10px;padding:8px 10px;font-weight:800;letter-spacing:.2em;text-align:center}
+    /* Mini curso de boas-vindas (tour guiado) */
+    .tour-overlay{position:fixed;inset:0;z-index:90;cursor:pointer;-webkit-tap-highlight-color:transparent}
+    .tour-spot{position:fixed;border-radius:16px;box-shadow:0 0 0 9999px rgba(2,6,16,0.72);border:2px solid #facc15;transition:all .35s ease;pointer-events:none}
+    .tour-card{position:fixed;left:50%;transform:translateX(-50%);width:min(420px,calc(100vw - 32px));background:#111827;border:1px solid rgba(250,204,21,0.45);border-radius:18px;padding:16px 18px 14px;box-shadow:0 22px 50px #000000cc;transition:top .35s ease;pointer-events:none}
+    .tour-card b{color:#fde047;font-size:16.5px;display:block;margin-bottom:5px}
+    .tour-card p{color:#e2e8f0;font-size:14.5px;line-height:1.45;margin:0}
+    .tour-card small{color:#94a3b8;font-size:12px;display:block;margin-top:11px;font-weight:700}
+    .tour-skip{position:fixed;top:14px;right:14px;z-index:91;background:rgba(15,23,42,0.92);color:#e2e8f0;border:1px solid rgba(255,255,255,0.25);border-radius:999px;padding:8px 16px;font-size:13px;font-weight:800;cursor:pointer}
 
     /* Hero Arcade */
     .hero-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:16px;align-items:center;padding:16px 0 14px}
@@ -922,8 +930,8 @@
 </div>
 <div class="fx-overlay" id="fxOverlay" aria-hidden="true"></div>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
-<script src="/sfx.js?v=20261227sync1" defer></script>
-<script src="/engine.js?v=20261227sync1" defer></script>
-<script src="/app.js?v=20261227sync1" defer></script>
+<script src="/sfx.js?v=20261227tour1" defer></script>
+<script src="/engine.js?v=20261227tour1" defer></script>
+<script src="/app.js?v=20261227tour1" defer></script>
 </body>
 </html>

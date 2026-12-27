@@ -1586,6 +1586,9 @@
     try {
       const res = await fetch('./data/lousa-q3-audio.json', { cache: 'no-store' });
       if (res.ok) lousaQAudioManifest = await res.json();
+      // Clipes das explicações alternativas da questão (chaves id#b/id#c).
+      const alt = await fetch('./data/lousa-q3-alt-audio.json', { cache: 'no-store' });
+      if (alt.ok) lousaQAudioManifest = { ...(lousaQAudioManifest || {}), ...(await alt.json()) };
     } catch {}
     return lousaQAudioManifest || {};
   }
@@ -1662,11 +1665,16 @@
   // Explicações de questão escritas uma a uma (analogia própria, linguagem
   // simples, ilustração com placas da questão), em data/lousa-questoes.json.
   let lousaQExpl = null;
+  let lousaQExplAlt = null;
   async function loadQuestionExpl() {
     if (lousaQExpl) return lousaQExpl;
     try {
       const res = await fetch('./data/lousa-questoes.json', { cache: 'no-store' });
       if (res.ok) lousaQExpl = await res.json();
+      // Duas explicações alternativas por questão, sobre o exato assunto
+      // dela, escritas de formas diferentes.
+      const alt = await fetch('./data/lousa-questoes-alt.json', { cache: 'no-store' });
+      if (alt.ok) lousaQExplAlt = await alt.json();
     } catch {}
     return lousaQExpl || {};
   }
@@ -1675,7 +1683,7 @@
   // do cotidiano, dúvida do Caio na ilustração da questão, explicação com
   // exemplo da vida real e o segredo da banca com o gabarito — 3 partes
   // com "Toque na tela" e clipe gravado em 3 segmentos na voz dos packs.
-  function questionLousaExplanation(q, authored) {
+  function questionLousaExplanation(q, authored, clipKey) {
     const cs = getQuestionChalkScene(q);
     const letter = String.fromCharCode(65 + (q.answer ?? 0));
     const rightOpt = String(q.options?.[q.answer] || '').trim().replace(/\.$/, '');
@@ -1684,7 +1692,7 @@
       return {
         title: authored.title,
         isQuestionExpl: true,
-        qid: q.id,
+        qid: clipKey || q.id,
         audioSegs: [
           `${authored.title}. ${authored.speech}`,
           `${authored.analogy} ${bullets.join('. ')}`,
@@ -1737,10 +1745,25 @@
     return new Set(lousaPlain(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').split(/[^a-z0-9]+/).filter(t => t.length > 2 && !stop.has(t)));
   }
 
-  // Pack pronto para abrir a partir de uma questão: explicação da questão
-  // primeiro, depois as do tópico ordenadas pela proximidade com ela.
+  // Pack pronto para abrir a partir de uma questão: as 3 explicações da
+  // própria questão sobre o exato assunto dela, escritas de formas
+  // diferentes. Sem as alternativas, cai para as do tópico ordenadas
+  // pela proximidade com a questão.
   function packForQuestion(pack, q) {
     if (!pack || pack.isDynamic || !q) return pack;
+    const alt = (lousaQExplAlt || {})[q.id];
+    if (Array.isArray(alt) && alt.length >= 2) {
+      return {
+        ...pack,
+        _qOffset: 3,
+        _audioOrder: [],
+        explanations: [
+          questionLousaExplanation(q, (lousaQExpl || {})[q.id]),
+          questionLousaExplanation(q, alt[0], `${q.id}#b`),
+          questionLousaExplanation(q, alt[1], `${q.id}#c`)
+        ]
+      };
+    }
     const qt = lousaTokens(`${q.statement || ''} ${q.options?.[q.answer] || ''} ${q.explanation || ''}`);
     const scored = pack.explanations.map((e, i) => {
       const et = lousaTokens(`${e.title} ${e.parts.map(p => `${p.speech || ''} ${p.text || ''} ${(p.bullets || []).join(' ')} ${p.calloutText || ''}`).join(' ')}`);
@@ -4659,6 +4682,83 @@
     if (cur && cur !== 'home') show('home', true);
   });
 
+  // Mini curso de boas-vindas: destaques um por vez, em ordem de
+  // importância, no máximo 3 por tela. Toque em qualquer lugar avança.
+  // Só aparece para quem ainda não tem ID sincronizado.
+  function startWelcomeTour() {
+    const steps = [
+      { go: () => show('home'), sel: '.product-card:not(.is-soon)', title: '👋 Escolha seu concurso', text: 'Toque num card para abrir o concurso que você vai estudar.' },
+      { go: () => show('home'), sel: '#bottomNav', title: 'Missões, Revisão e Perfil', text: 'Você troca de área por aqui, na barra de baixo.' },
+      { go: () => { renderProductDetails(); show('product'); }, sel: '#productStart', title: '⚡ Estudar', text: 'Este botão abre sua trilha de missões.' },
+      { go: () => { renderTrailMap(); show('study'); }, sel: '.duo-node.is-active', title: 'Missões de 5 questões', text: 'Toque na missão para começar. A trilha já vem na ordem do que mais cai na prova.' },
+      { go: () => { renderTrailMap(); show('study'); }, sel: '#startMock', title: '🏆 Simulado oficial', text: 'Prova completa no formato do edital, com tempo e gabarito no fim.' },
+      { go: () => { renderProfile(); show('profile'); }, sel: '#revNowBtn', title: '🔁 Revisão automática', text: 'O app traz de volta, na hora certa, o que você está prestes a esquecer.' },
+      { go: () => { renderAchievementsView(); show('achievementsView'); }, sel: '#syncTopCard', title: '☁️ Salve seu progresso', text: 'Crie um ID de 4 dígitos aqui para não perder nada e continuar em outro aparelho.' },
+      { go: () => { renderTrailMap(); show('study'); document.querySelector('.duo-node.is-active')?.click(); setTimeout(() => document.querySelector('#mcContinue')?.click(), 250); }, sel: '#answers', title: 'Responda tocando', text: 'Depois de responder, toque em Ver na Lousa: a explicação vem desenhada e falada.' },
+      { go: () => {}, sel: '.q-emoji-tools', title: '💡 Dica e 50/50', text: 'Travou numa questão? Peça uma dica ou elimine duas alternativas.' }
+    ];
+    let idx = -1;
+    const overlay = document.createElement('div');
+    overlay.className = 'tour-overlay';
+    overlay.innerHTML = '<div class="tour-spot"></div><div class="tour-card"><b></b><p></p><small></small></div><button class="tour-skip" type="button">Pular ✕</button>';
+    document.body.appendChild(overlay);
+    const spot = overlay.querySelector('.tour-spot');
+    const card = overlay.querySelector('.tour-card');
+    function endTour() {
+      try { localStorage.setItem('tq-tour-done', '1'); } catch {}
+      overlay.remove();
+      window.removeEventListener('resize', position);
+    }
+    function position() {
+      const step = steps[idx];
+      const el = step && document.querySelector(step.sel);
+      if (!el) return;
+      const r = el.getBoundingClientRect();
+      const pad = 7;
+      spot.style.left = `${r.left - pad}px`;
+      spot.style.top = `${r.top - pad}px`;
+      spot.style.width = `${r.width + pad * 2}px`;
+      spot.style.height = `${r.height + pad * 2}px`;
+      const cardH = card.offsetHeight || 130;
+      const below = r.bottom + 16;
+      card.style.top = below + cardH < window.innerHeight - 10
+        ? `${below}px`
+        : `${Math.max(10, r.top - cardH - 16)}px`;
+    }
+    let transitioning = false;
+    function next() {
+      if (transitioning) return;
+      transitioning = true;
+      idx++;
+      if (idx >= steps.length) { endTour(); return; }
+      const step = steps[idx];
+      try { step.go(); } catch {}
+      setTimeout(() => {
+        const el = document.querySelector(step.sel);
+        if (!el || el.hidden || getComputedStyle(el).display === 'none') { transitioning = false; next(); return; }
+        card.querySelector('b').textContent = step.title;
+        card.querySelector('p').textContent = step.text;
+        card.querySelector('small').textContent = `${idx + 1} de ${steps.length} · toque em qualquer lugar para continuar`;
+        el.scrollIntoView({ block: 'center', behavior: 'smooth' });
+        setTimeout(() => { position(); transitioning = false; }, 380);
+        position();
+      }, 320);
+    }
+    overlay.addEventListener('click', e => {
+      if (e.target.closest('.tour-skip')) { endTour(); return; }
+      sfx()?.click();
+      next();
+    });
+    window.addEventListener('resize', position);
+    next();
+  }
+  function maybeStartWelcomeTour() {
+    const pin = localStorage.getItem('tq-sync-pin') || '';
+    if (/^\d{4}$/.test(pin)) return;
+    if (localStorage.getItem('tq-tour-done')) return;
+    setTimeout(startWelcomeTour, 900);
+  }
+
   syncBgScene('home');
   initAuth();
   fetch(`/content/catalog.json?v=${Date.now()}`, { cache: 'no-store' })
@@ -4671,6 +4771,7 @@
       await selectProduct(initialId, false);
       const savedPin = localStorage.getItem('tq-sync-pin') || '';
       if (/^\d{4}$/.test(savedPin)) syncWithFourDigitPin(savedPin);
+      else maybeStartWelcomeTour();
       runSmartNotifications();
     })
     .catch(() => toast('Não foi possível carregar o catálogo de estudos.'));
