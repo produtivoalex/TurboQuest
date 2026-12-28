@@ -8,13 +8,13 @@
  "saleReadiness": {
   "status": "ready",
   "blockers": [],
-  "audioIncluded": false,
+  "audioIncluded": true,
   "note": "Produto pré-edital de estudo publicado em 20/12/2026 a partir dos editais 001/2013 (CONSEP) e 001/2017 (IMA) de Piracuruca e do Pregão Eletrônico 035/2026 (banca do concurso de 2027 em contratação). Página de vendas (Etapa 7) e piloto observado (Etapa 8) pendentes; áudio não anunciado como incluído até revisão."
  },
  "ownerOnlyPublishing": true,
  "productScope": "Concurso de Agente de Trânsito do município de Piracuruca (PI), com edital previsto para 2027 (banca em contratação pelo Pregão Eletrônico 035/2026). Matriz de estudo pré-edital baseada no Edital 001/2017, o mais recente do cargo.",
  "exam": {
-  "board": "A definir — Pregão Eletrônico 035/2026 (propostas até 24/12/2026); bancas anteriores: CONSEP (2013) e Instituto Machado de Assis (2017)",
+  "board": "A definir — Pregão Eletrônico 035/2026 suspenso em 28/12/2026, aguardando retomada; bancas anteriores: CONSEP (2013) e Instituto Machado de Assis (2017)",
   "category": "concurso_publico",
   "categoryLabel": "Concurso Público · Prefeitura de Piracuruca (PI) · Agente de Trânsito",
   "notice": "Pré-edital — matriz de estudo 80/20 a partir do Edital 001/2017 (40 questões: Específicos 20, Português 10, Constitucional 5, Informática 5) e do conteúdo programático do Edital 001/2013; ajustar ao edital de 2027 quando publicado. O app usa 5 alternativas como formato de estudo; o edital de 2017 usou 4.",

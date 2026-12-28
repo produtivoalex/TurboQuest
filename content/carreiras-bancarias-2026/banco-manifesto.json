@@ -8,7 +8,7 @@
   "saleReadiness": {
     "status": "ready",
     "blockers": [],
-    "audioIncluded": false,
+    "audioIncluded": true,
     "note": "Trilha pré-edital integrada para Banco do Nordeste (BNB), Banco do Brasil (BB) e Caixa Econômica Federal (CEF) no padrão Cesgranrio, com núcleo comum compartilhado e desempenho separado por banco."
   },
   "ownerOnlyPublishing": true,

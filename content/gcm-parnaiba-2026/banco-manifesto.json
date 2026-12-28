@@ -8,7 +8,7 @@
   "saleReadiness": {
     "status": "ready",
     "blockers": [],
-    "audioIncluded": false,
+    "audioIncluded": true,
     "note": "Banco autoral revisado sobre as 10 disciplinas do Edital nº 001/2026 (IGEDUC). Em Legislação Municipal, consulte o texto integral da Lei nº 1.989/2003 e Leis Complementares no anexo oficial da banca para artigos específicos não reproduzidos publicamente."
   },
   "ownerOnlyPublishing": true,

@@ -11,7 +11,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Cinzel:wght@700;900&family=Dancing+Script:wght@700&family=Montserrat:ital,wght@0,800;0,900;1,900&family=Oswald:wght@600;700&family=Patrick+Hand&family=Playfair+Display:ital,wght@0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <title>TurboQuest</title>
+  <title>TurboQuest — Estude para o seu concurso na lousa falada</title>
+  <meta name="description" content="Trilha de missões por peso do edital, simulado oficial, revisão automática e explicação desenhada e falada em cada questão.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="TurboQuest — Estude para o seu concurso na lousa falada">
+  <meta property="og:description" content="Missões de 5 questões na ordem do que mais cai, simulado no formato da prova e explicação desenhada e falada questão a questão.">
+  <meta property="og:image" content="https://turboquest.pages.dev/assets/bg-gcm-parnaiba.webp">
+  <meta property="og:url" content="https://turboquest.pages.dev/">
+  <meta name="twitter:card" content="summary_large_image">
   <style>
     :root{
       --bg:#08080c;--ink:#f4f4f6;--soft:#a1a1aa;--line:#23232f;--card:#121218;--card2:#181822;
@@ -19,11 +26,11 @@
       --shadow:0 20px 50px #000000b3
     }
     *{box-sizing:border-box}[hidden]{display:none!important}
-    body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 "Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;min-height:100vh}
+    body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 "Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;min-height:100dvh}
     button,select,input{font:inherit}button{cursor:pointer;transition:transform .12s,box-shadow .15s,background .15s,border-color .15s}
     button:active:not(:disabled){transform:translateY(1px) scale(.99)}
     button:focus-visible,select:focus-visible,input:focus-visible,.product-card:focus-visible{outline:2px solid #3b82f6;outline-offset:2px}
-    .shell{max-width:1040px;margin:auto;padding:16px 20px 102px;position:relative;z-index:1}
+    .shell{max-width:1040px;margin:auto;padding:16px 20px calc(102px + env(safe-area-inset-bottom));position:relative;z-index:1}
 
     /* Netflix Cinema Dark Stage */
     .bg-stage{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;background:#07070a}
@@ -48,14 +55,14 @@
     .hud-pill{height:31px;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:4px;background:rgba(24,24,34,0.92);border:1px solid rgba(255,255,255,0.12);border-radius:10px;padding:0 9px;font-size:11.5px;font-weight:800;line-height:1;color:#e2e8f0;white-space:nowrap}
     .hud-pill.streak{background:rgba(249,115,22,0.14);border-color:rgba(251,146,60,0.38);color:#fdba74}
     .hud-pill.streak.is-risk{animation:streakPulse 2.2s ease-in-out infinite;border-color:rgba(251,113,133,0.55)}
-    .streak-risk{font-size:10.5px;color:#fda4af;font-weight:800;margin-left:1px}
+    .streak-risk{font-size:12px;color:#fda4af;font-weight:800;margin-left:1px}
     .hud-pill.xp{background:rgba(99,102,241,0.16);border-color:rgba(129,140,248,0.38);color:#c7d2fe;transition:box-shadow .25s,transform .25s}
     .hud-pill.xp.xp-flash{box-shadow:0 0 22px #38bdf899;transform:scale(1.06);border-color:#38bdf8}
     .hud-xp-bar{width:44px;height:6px;background:#0f172a;border-radius:999px;overflow:hidden;border:1px solid #334155}
     .hud-xp-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#38bdf8,#818cf8);border-radius:999px;transition:width .35s;position:relative;overflow:hidden}
     @keyframes streakPulse{0%,100%{box-shadow:0 0 0 0 rgba(251,113,133,0.35)}50%{box-shadow:0 0 0 6px rgba(251,113,133,0)}}
     .hud-btn{width:36px;height:36px;border:1px solid #334155;border-radius:11px;display:grid;place-items:center;background:rgba(30,41,59,0.9);color:#e2e8f0;font-size:15px}
-    .bottom-nav{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);width:min(520px,calc(100vw - 24px));z-index:25;display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:6px;background:rgba(12,12,17,0.94);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,0.1);border-radius:20px;box-shadow:0 18px 45px #000000cc}
+    .bottom-nav{position:fixed;bottom:calc(12px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(520px,calc(100vw - 24px));z-index:25;display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:6px;background:rgba(12,12,17,0.94);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,0.1);border-radius:20px;box-shadow:0 18px 45px #000000cc}
     .bnav-btn{border:1px solid transparent;background:transparent;color:#94a3b8;border-radius:16px;padding:8px 6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:11px;font-weight:800;letter-spacing:.01em}
     .bnav-btn .bnav-ico{font-size:19px;line-height:1}
     .bnav-btn:hover{color:#e2e8f0;background:rgba(30,41,59,0.55)}
@@ -73,6 +80,9 @@
     .tour-card p{color:#e2e8f0;font-size:14.5px;line-height:1.45;margin:0}
     .tour-card small{color:#94a3b8;font-size:12px;display:block;margin-top:11px;font-weight:700}
     .tour-skip{position:fixed;top:14px;right:14px;z-index:91;background:rgba(15,23,42,0.92);color:#e2e8f0;border:1px solid rgba(255,255,255,0.25);border-radius:999px;padding:8px 16px;font-size:13px;font-weight:800;cursor:pointer}
+    .loading-note{color:#cbd5e1;font-weight:700;padding:34px 10px;text-align:center;width:100%}
+    .install-banner{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(92px + env(safe-area-inset-bottom));z-index:60;width:min(460px,calc(100vw - 28px));background:#111827;border:1px solid rgba(96,165,250,.5);border-radius:16px;padding:13px 16px;display:flex;gap:12px;align-items:center;box-shadow:0 20px 45px #000000cc}
+    .install-banner p{margin:0;color:#e2e8f0;font-size:13.5px;line-height:1.4;flex:1}
 
     /* Hero Arcade */
     .hero-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:16px;align-items:center;padding:16px 0 14px}
@@ -192,7 +202,7 @@
     .explain-drawer>summary{cursor:pointer;font-weight:800;font-size:13px;color:#93c5fd;list-style:none;display:inline-flex;align-items:center;gap:6px;padding:6px 12px;background:rgba(30,41,59,0.8);border:1px solid #334155;border-radius:999px}
     .learning-quick{margin:10px 0 0;font-size:15.5px;font-weight:700;color:#f8fafc;line-height:1.4}
     .xp-fly{position:fixed;z-index:50;pointer-events:none;font-weight:900;font-size:14px;color:#38bdf8;background:rgba(15,23,42,0.92);border:1px solid #38bdf8;border-radius:999px;padding:4px 10px;box-shadow:0 0 18px #38bdf888;transition:transform .62s cubic-bezier(.2,.8,.2,1),opacity .62s ease}
-    .question-meta{display:flex;gap:7px;flex-wrap:wrap;align-items:center}.q-meta-compact{flex-wrap:nowrap;justify-content:space-between}.q-meta-line{flex:1;min-width:0;font-size:10.5px;line-height:1.25;border-radius:10px;padding:4px 9px}.q-emoji-tools{display:flex;gap:6px;flex:none}.q-emoji-btn{width:30px;height:30px;border-radius:10px;border:1px solid #334155;background:rgba(15,23,42,0.88);font-size:15px;display:grid;place-items:center;padding:0}.q-emoji-btn:hover:not(:disabled){border-color:#60a5fa}.q-emoji-btn:disabled{opacity:.35;cursor:default}.tag{font-size:11px;background:rgba(59,130,246,0.2);color:#93c5fd;border-radius:99px;padding:4px 10px;font-weight:750}.tag.warn{background:rgba(245,158,11,0.2);color:#fde68a}
+    .question-meta{display:flex;gap:7px;flex-wrap:wrap;align-items:center}.q-meta-compact{flex-wrap:nowrap;justify-content:space-between}.q-meta-line{flex:1;min-width:0;font-size:12px;line-height:1.25;border-radius:10px;padding:4px 9px}.q-emoji-tools{display:flex;gap:6px;flex:none}.q-emoji-btn{width:44px;height:44px;border-radius:10px;border:1px solid #334155;background:rgba(15,23,42,0.88);font-size:15px;display:grid;place-items:center;padding:0}.q-emoji-btn:hover:not(:disabled){border-color:#60a5fa}.q-emoji-btn:disabled{opacity:.35;cursor:default}.tag{font-size:11px;background:rgba(59,130,246,0.2);color:#93c5fd;border-radius:99px;padding:4px 10px;font-weight:750}.tag.warn{background:rgba(245,158,11,0.2);color:#fde68a}
     .quiz h2,.mock-shell h2{font-size:clamp(15.5px,3.8vw,19px);letter-spacing:-.015em;line-height:1.38;margin:10px 0 12px;color:#f8fafc;font-weight:600}
     .quiz h2 strong,.mock-shell h2 strong{color:#fde047;font-weight:850;text-decoration:underline;text-decoration-color:rgba(253,224,71,0.4);text-underline-offset:3px}
     .q-code{background:rgba(59,130,246,0.16);color:#93c5fd;border:1px solid rgba(96,165,250,0.28);padding:1px 6px;border-radius:6px;font-family:inherit;font-size:.94em;font-weight:750}
@@ -299,11 +309,11 @@
     .duo-node.is-active{background:linear-gradient(155deg,#f59e0b,#ea580c);border-color:#fde047;box-shadow:0 7px 0 #9a3412,0 0 32px rgba(245,158,11,0.62);animation:pulseUrgent 2s ease-in-out infinite}
     .duo-node.is-boss.is-active{background:linear-gradient(155deg,#ec4899,#9333ea);border-color:#f9a8d4;box-shadow:0 7px 0 #6b21a8,0 0 34px rgba(236,72,153,0.65)}
     .duo-node.is-locked{opacity:.48;cursor:not-allowed;filter:grayscale(.4)}
-    .duo-bubble{position:absolute;top:-42px;left:50%;transform:translateX(-50%);background:#fff;color:#9a3412;font-size:10.5px;font-weight:900;letter-spacing:.06em;padding:4px 10px;border-radius:999px;white-space:nowrap;box-shadow:0 6px 16px #0008;animation:bubbleBob 1.5s ease-in-out infinite}
+    .duo-bubble{position:absolute;top:-42px;left:50%;transform:translateX(-50%);background:#fff;color:#9a3412;font-size:12px;font-weight:900;letter-spacing:.06em;padding:4px 10px;border-radius:999px;white-space:nowrap;box-shadow:0 6px 16px #0008;animation:bubbleBob 1.5s ease-in-out infinite}
     .duo-bubble::after{content:"";position:absolute;bottom:-5px;left:50%;transform:translateX(-50%);border-left:5px solid transparent;border-right:5px solid transparent;border-top:6px solid #fff}
     @keyframes bubbleBob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,-5px)}}
     .duo-label{margin-top:8px;text-align:center;display:grid;gap:2px;max-width:210px}
-    .duo-label b{font-size:12.5px;color:#f8fafc}.duo-label small{font-size:10.5px;color:#93c5fd;font-weight:750;line-height:1.25}
+    .duo-label b{font-size:12.5px;color:#f8fafc}.duo-label small{font-size:12px;color:#93c5fd;font-weight:750;line-height:1.25}
     .trail-phase-block{width:100%;border-radius:0;padding:34px 10px 44px;border:0;margin:0;position:relative;overflow:hidden}
     .trail-phase-block::before,.trail-phase-block::after{content:"";position:absolute;left:0;right:0;height:56px;pointer-events:none;z-index:1}
     .trail-phase-block::before{top:0;background:linear-gradient(180deg,rgba(7,10,18,0.78),transparent)}
@@ -350,7 +360,7 @@
     .rev-topic-card{background:rgba(15,23,42,0.88);border:1px solid rgba(255,255,255,0.1);border-radius:15px;padding:12px;display:grid;gap:8px}
     .rev-topic-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
     .rev-topic-top b{font-size:14px;color:#f8fafc;line-height:1.25}
-    .rev-badge{font-size:10.5px;font-weight:800;padding:3px 8px;border-radius:999px;white-space:nowrap}
+    .rev-badge{font-size:12px;font-weight:800;padding:3px 8px;border-radius:999px;white-space:nowrap}
     .rev-badge.is-due{background:rgba(239,68,68,0.2);color:#fda4af;border:1px solid rgba(239,68,68,0.4)}
     .rev-badge.is-ok{background:rgba(34,197,94,0.18);color:#86efac;border:1px solid rgba(34,197,94,0.35)}
     .rev-badge.is-pilot{background:rgba(245,158,11,0.2);color:#fde047;border:1px solid rgba(245,158,11,0.4)}
@@ -470,7 +480,7 @@
     .league-row{display:flex;justify-content:space-between;align-items:center;padding:7px 10px;border-radius:10px;background:rgba(15,23,42,0.65);font-size:12.5px;border-left:3px solid transparent}
     .league-row.is-promo{border-left-color:#34d399}.league-row.is-risk{border-left-color:#f43f5e}.league-row.is-me{background:rgba(59,130,246,0.24);border:1px solid #60a5fa;font-weight:850}
     .victory-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}
-    .victory-stat{background:rgba(15,23,42,0.8);border:1px solid #26334d;border-radius:12px;padding:10px 6px}.victory-stat b{display:block;font-size:18px;color:#fff}.victory-stat small{font-size:10.5px;color:#94a3b8}
+    .victory-stat{background:rgba(15,23,42,0.8);border:1px solid #26334d;border-radius:12px;padding:10px 6px}.victory-stat b{display:block;font-size:18px;color:#fff}.victory-stat small{font-size:12px;color:#94a3b8}
 
     .floating-resume-wrap{position:sticky;top:10px;z-index:20;display:flex;justify-content:flex-end;margin-bottom:8px;pointer-events:none}
     .floating-resume-wrap[hidden]{display:none}
@@ -511,7 +521,7 @@
     .almost-card .ico{font-size:22px;flex:none}
     .almost-card .info{flex:1;min-width:0}
     .almost-card b{display:block;font-size:11.5px;color:#fff;line-height:1.25}
-    .almost-card small{display:block;font-size:10.5px;color:#fde68a;margin-bottom:3px}
+    .almost-card small{display:block;font-size:12px;color:#fde68a;margin-bottom:3px}
     .achievement-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
     .achievement{min-height:92px;padding:10px 7px;border-radius:15px;cursor:pointer}
     .achievement .icon{font-size:23px}
@@ -545,7 +555,7 @@
     .poster-lockup{display:grid;gap:1px;z-index:2;margin-top:auto;text-shadow:0 4px 18px rgba(0,0,0,0.98)}
     .poster-lockup.align-center{text-align:center;justify-items:center}
     .poster-lockup.align-left{text-align:left;justify-items:start}
-    .poster-sub{margin:4px 0 0;font-size:10.5px;line-height:1.25;color:#d4d4d8;font-weight:500;max-width:100%}
+    .poster-sub{margin:4px 0 0;font-size:12px;line-height:1.25;color:#d4d4d8;font-weight:500;max-width:100%}
     .nf-play-center{position:absolute;top:47%;left:50%;transform:translate(-50%,-50%);z-index:3;margin:0}
     .nf-play-btn{width:46px;height:46px;border-radius:50%;background:transparent!important;border:1px solid rgba(255,255,255,0.38)!important;padding:0;color:rgba(255,255,255,0.72);display:grid;place-items:center;filter:drop-shadow(0 4px 12px rgba(0,0,0,0.85));transition:transform .18s,color .18s,border-color .18s}
     .nf-play-btn:hover{transform:scale(1.1);color:rgba(255,255,255,0.95);border-color:rgba(255,255,255,0.75)!important}
@@ -576,7 +586,7 @@
 </head>
 <body>
 <div class="bg-stage" aria-hidden="true">
-  <div class="bg-layer active" id="bgLayerA" style="background-image:url('/assets/bg-caixa.jpg')"></div>
+  <div class="bg-layer active" id="bgLayerA" style="background-image:url('/assets/bg-caixa.webp')"></div>
   <div class="bg-layer" id="bgLayerB"></div>
   <div class="bg-veil"></div>
 </div>
@@ -596,7 +606,7 @@
     </div>
     <div class="carousel-shell">
       <button class="carousel-arrow prev" id="oppPrev" type="button" aria-label="Anterior"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></button>
-      <div class="carousel-track" id="libraryCards"></div>
+      <div class="carousel-track" id="libraryCards"><div class="loading-note" id="homeLoading">⚡ Carregando seus concursos…</div></div>
       <button class="carousel-arrow next" id="oppNext" type="button" aria-label="Próximo"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button>
     </div>
     <div class="studying-wrap" id="studyingNowWrap" hidden>
@@ -863,6 +873,7 @@
         <button class="textbtn" id="genPinBtn" type="button" style="font-size:12px">Gerar novo</button>
       </div>
       <p id="syncPinStatus" class="quiet" style="margin:6px 0 0;font-size:11.5px">Use um ID de 4 dígitos em qualquer aparelho.</p>
+      <button class="textbtn" id="replayTourBtn" type="button" style="font-size:12.5px;margin-top:10px">🎓 Rever o tutorial do app</button>
     </div>
   </section>
 

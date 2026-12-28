@@ -97,7 +97,80 @@
    "Tratar o BNB como banco comercial comum e esquecer o norte de MG e ES na área de atuação.",
    "Porcentagem sobre a base errada em aumento seguido de desconto."
   ],
-  "topicIntelligence": [],
+  "topicIntelligence": {
+   "bank-sfn-estrutura": {
+    "incidencePct": 96,
+    "yieldTier": "core",
+    "boardPattern": "CMN x BACEN x CVM x Bancos Comerciais/Múltiplos/Desenvolvimento em casos práticos.",
+    "classicTrap": "Atribuir emissão de moeda ou fiscalização bancária ao CMN em vez do BACEN."
+   },
+   "bank-bnb-fne-microcredito": {
+    "incidencePct": 95,
+    "yieldTier": "core",
+    "boardPattern": "Exclusivo BNB: FNE (Lei 7.827/89), Crediamigo, Agroamigo, semiárido e desenvolvimento regional.",
+    "classicTrap": "Desviar a prioridade legal do FNE para grandes conglomerados fora do Nordeste/Norte de MG e ES."
+   },
+   "bnb-credito-riscos": {
+    "incidencePct": 95,
+    "yieldTier": "core",
+    "boardPattern": "FGV cobra crédito em cenário prático: cadastro, análise, tipos de operação e os cinco riscos (crédito, mercado, operacional, liquidez e sistêmico) trocados entre si nos distratores.",
+    "classicTrap": "Confundir risco de <mark class=\"cv-hl is-blue\">liquidez</mark> (não ter caixa para pagar obrigações) com risco de <mark class=\"cv-hl is-green\">crédito</mark> (cliente não pagar o banco)."
+   },
+   "bnb-banco-nordeste": {
+    "incidencePct": 94,
+    "yieldTier": "core",
+    "boardPattern": "Questões sobre missão, área de atuação, FNE e programas do BNB; distratores tratam o BNB como banco comercial comum ou trocam sua área de atuação.",
+    "classicTrap": "O BNB não é banco comercial comum: é <mark class=\"cv-hl is-blue\">banco de desenvolvimento regional</mark>, e sua área inclui o norte de Minas Gerais e do Espírito Santo."
+   },
+   "bank-produtos-garantias": {
+    "incidencePct": 92,
+    "yieldTier": "core",
+    "boardPattern": "CDB/RDB, LCI/LCA, Debêntures, FGC, aval vs fiança e alienação fiduciária.",
+    "classicTrap": "Dizer que debênture ou fundo de investimento tem cobertura do FGC."
+   },
+   "bank-lavagem-compliance": {
+    "incidencePct": 90,
+    "yieldTier": "core",
+    "boardPattern": "Etapas da lavagem (colocação, ocultação, integração), COAF e comunicações obrigatórias.",
+    "classicTrap": "Trocar ocultação (camadas/dificultar rastreio) por integração (reinserção formal)."
+   },
+   "bnb-juridico-garantias": {
+    "incidencePct": 90,
+    "yieldTier": "core",
+    "boardPattern": "FGV cobra a diferença fina: fiança x aval, hipoteca x penhor, alienação fiduciária x garantia comum, e os requisitos dos títulos de crédito.",
+    "classicTrap": "Na <mark class=\"cv-hl is-blue\">fiança</mark> há benefício de ordem (cobra primeiro do devedor); no <mark class=\"cv-hl is-green\">aval</mark>, o avalista responde como devedor solidário."
+   },
+   "bank-pix-open-cambio": {
+    "incidencePct": 88,
+    "yieldTier": "core",
+    "boardPattern": "PIX, Open Finance, Copom/Selic, câmbio e instrumentos de política monetária.",
+    "classicTrap": "Inverter efeito de aumento da taxa Selic ou do compulsório sobre a liquidez."
+   },
+   "bnb-etica-asg": {
+    "incidencePct": 88,
+    "yieldTier": "core",
+    "boardPattern": "Ética aplicada a situações do balcão, PRSAC (Resolução CMN 4.945/2021) e ASG; distratores confundem ética com moral e responsabilidade socioambiental com filantropia.",
+    "classicTrap": "PRSAC não é caridade: é <mark class=\"cv-hl is-blue\">gestão de risco</mark> social, ambiental e climático nas operações do banco."
+   },
+   "bank-pt-cesgranrio": {
+    "incidencePct": 90,
+    "yieldTier": "core",
+    "boardPattern": "FGV cobra interpretação com inferência, gramática aplicada ao texto (crase, concordância, regência, pontuação) e reescrita mantendo o sentido.",
+    "classicTrap": "Na reescrita, a FGV muda uma palavra que <mark class=\"cv-hl is-blue\">inverte o sentido</mark> ou quebra a concordância; confira sujeito e verbo antes de marcar."
+   },
+   "bank-matfin-juros-sistemas": {
+    "incidencePct": 92,
+    "yieldTier": "core",
+    "boardPattern": "Juros simples vs compostos, taxas equivalentes/nominais/efetivas, SAC vs Price e desconto.",
+    "classicTrap": "Achar que na Tabela SAC as prestações são constantes (na SAC a amortização é constante; na Price a prestação é constante)."
+   },
+   "bnb-mat-basica": {
+    "incidencePct": 92,
+    "yieldTier": "core",
+    "boardPattern": "FGV cobra conta em contexto: porcentagem, regra de três, médias e lógica proposicional, com distratores montados a partir do erro de conta mais comum.",
+    "classicTrap": "Aumento seguido de desconto do mesmo percentual <mark class=\"cv-hl is-blue\">não volta ao valor inicial</mark>: a base da conta muda."
+   }
+  },
   "highYieldTopics": [
    "bnb-credito-riscos",
    "bank-bnb-fne-microcredito",

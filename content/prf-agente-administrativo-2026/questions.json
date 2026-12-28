@@ -49,7 +49,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -130,7 +130,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -211,7 +211,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -373,7 +373,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -454,7 +454,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -535,7 +535,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -616,7 +616,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -697,7 +697,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -778,7 +778,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -859,7 +859,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -940,7 +940,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -1021,7 +1021,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -1102,7 +1102,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -1183,7 +1183,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -1345,7 +1345,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -1426,7 +1426,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -1507,7 +1507,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -1588,7 +1588,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -2132,7 +2132,7 @@
     "factual": "passed"
    },
    "explanation": "Premissas são as informações de partida e a conclusão é o que se pretende estabelecer a partir delas, marcada aqui pelo portanto. As duas primeiras frases sustentam a terceira. As demais alternativas ou repetem premissas ou acrescentam ideias ausentes do texto.",
-   "highYield": false,
+   "highYield": true,
    "id": "prf-rlm-027",
    "isTrap": false,
    "options": [
@@ -2213,7 +2213,7 @@
     "factual": "passed"
    },
    "explanation": "O conjunto dos fiscais de plantão está contido no conjunto dos usuários de colete refletivo. Ana pertence ao conjunto menor, logo pertence ao maior. A inclusão não pode ser invertida.",
-   "highYield": false,
+   "highYield": true,
    "id": "prf-rlm-028",
    "isTrap": false,
    "options": [
@@ -4975,7 +4975,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -5058,7 +5058,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -5141,7 +5141,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -5224,7 +5224,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -5307,7 +5307,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -5390,7 +5390,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -5473,7 +5473,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -5556,7 +5556,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -5639,7 +5639,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -5722,7 +5722,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -5805,7 +5805,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -5888,7 +5888,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -6054,7 +6054,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -6220,7 +6220,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -6303,7 +6303,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -6386,7 +6386,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -6552,7 +6552,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -6635,7 +6635,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -6719,7 +6719,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -6803,7 +6803,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -6971,7 +6971,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -7055,7 +7055,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -7223,7 +7223,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -7307,7 +7307,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -7391,7 +7391,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -7475,7 +7475,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -7559,7 +7559,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -7727,7 +7727,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -7811,7 +7811,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -7895,7 +7895,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -7979,7 +7979,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -8063,7 +8063,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -8147,7 +8147,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -8231,7 +8231,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -8315,7 +8315,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -8399,7 +8399,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -8483,7 +8483,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -8567,7 +8567,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -8651,7 +8651,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -8735,7 +8735,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -8818,7 +8818,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -8902,7 +8902,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -8987,7 +8987,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -9071,7 +9071,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -9156,7 +9156,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -9241,7 +9241,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -9326,7 +9326,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -9411,7 +9411,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -9496,7 +9496,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -9580,7 +9580,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -9665,7 +9665,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -9750,7 +9750,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -9834,7 +9834,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -9918,7 +9918,7 @@
      "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -10570,7 +10570,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": false,
+   "highYield": true,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -11137,7 +11137,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": false,
+   "highYield": true,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -11623,7 +11623,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": false,
+   "highYield": true,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -11704,7 +11704,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": false,
+   "highYield": true,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -12028,7 +12028,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -12109,7 +12109,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -12190,7 +12190,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -12271,7 +12271,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -12352,7 +12352,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -12433,7 +12433,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -12514,7 +12514,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -12595,7 +12595,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -12676,7 +12676,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -12757,7 +12757,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -12838,7 +12838,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -12919,7 +12919,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -13000,7 +13000,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -13081,7 +13081,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -13162,7 +13162,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -13243,7 +13243,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -13324,7 +13324,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -13405,7 +13405,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -13486,7 +13486,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -13648,7 +13648,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -13729,7 +13729,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -13810,7 +13810,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -13891,7 +13891,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -13972,7 +13972,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -14053,7 +14053,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -14134,7 +14134,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -14215,7 +14215,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -14296,7 +14296,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -14377,7 +14377,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -14458,7 +14458,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -14539,7 +14539,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -14620,7 +14620,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -14701,7 +14701,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -14863,7 +14863,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -14944,7 +14944,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -15025,7 +15025,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -15106,7 +15106,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -15268,7 +15268,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -15349,7 +15349,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -15430,7 +15430,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -15511,7 +15511,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -15673,7 +15673,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -15754,7 +15754,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -15835,7 +15835,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -15916,7 +15916,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -15997,7 +15997,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -17374,7 +17374,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": false,
+   "highYield": true,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -17455,7 +17455,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": false,
+   "highYield": true,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -17617,7 +17617,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": false,
+   "highYield": true,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -18103,7 +18103,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -18184,7 +18184,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -18346,7 +18346,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -18427,7 +18427,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -18508,7 +18508,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -18589,7 +18589,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -18670,7 +18670,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -18751,7 +18751,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -18832,7 +18832,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -18913,7 +18913,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -18994,7 +18994,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -19075,7 +19075,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -19156,7 +19156,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -19237,7 +19237,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -19318,7 +19318,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -19399,7 +19399,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -19480,7 +19480,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -19642,7 +19642,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -19723,7 +19723,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -19804,7 +19804,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -19885,7 +19885,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -19966,7 +19966,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -20047,7 +20047,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -20452,7 +20452,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": false,
+   "highYield": true,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -20857,7 +20857,7 @@
      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
     }
    ],
-   "highYield": false,
+   "highYield": true,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -22153,7 +22153,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -22234,7 +22234,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -22315,7 +22315,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -22396,7 +22396,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -22477,7 +22477,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -22558,7 +22558,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -22639,7 +22639,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -22720,7 +22720,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -22801,7 +22801,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -22882,7 +22882,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -22963,7 +22963,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -23044,7 +23044,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -23125,7 +23125,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -23206,7 +23206,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -23287,7 +23287,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -23368,7 +23368,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -23449,7 +23449,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -23530,7 +23530,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -23611,7 +23611,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -23854,7 +23854,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -23935,7 +23935,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -24016,7 +24016,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -24097,7 +24097,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -26203,7 +26203,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -26284,7 +26284,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -26365,7 +26365,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -26446,7 +26446,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -26527,7 +26527,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -26608,7 +26608,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -26689,7 +26689,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -26770,7 +26770,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -26851,7 +26851,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -26932,7 +26932,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -27013,7 +27013,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -27175,7 +27175,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -27256,7 +27256,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -27337,7 +27337,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -27418,7 +27418,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -27499,7 +27499,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -27580,7 +27580,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -27742,7 +27742,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -27823,7 +27823,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -27904,7 +27904,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -27985,7 +27985,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -28066,7 +28066,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -28147,7 +28147,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -28228,7 +28228,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -28309,7 +28309,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -28390,7 +28390,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -28471,7 +28471,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -28552,7 +28552,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -28633,7 +28633,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -28714,7 +28714,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -28795,7 +28795,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -28876,7 +28876,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -28957,7 +28957,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -29038,7 +29038,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -29119,7 +29119,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -29200,7 +29200,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -29281,7 +29281,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -29362,7 +29362,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -29443,7 +29443,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -29524,7 +29524,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -29848,7 +29848,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -29929,7 +29929,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -30010,7 +30010,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -30091,7 +30091,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -30172,7 +30172,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -32278,7 +32278,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -32359,7 +32359,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -32440,7 +32440,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -32521,7 +32521,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -32602,7 +32602,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -32683,7 +32683,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -32764,7 +32764,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -32845,7 +32845,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -32926,7 +32926,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -33007,7 +33007,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -33169,7 +33169,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -33250,7 +33250,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -33331,7 +33331,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -33493,7 +33493,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -33574,7 +33574,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -33655,7 +33655,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -33736,7 +33736,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -33817,7 +33817,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -33898,7 +33898,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -33979,7 +33979,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -34060,7 +34060,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -34141,7 +34141,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -34222,7 +34222,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -34303,7 +34303,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -34384,7 +34384,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -34465,7 +34465,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -34546,7 +34546,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -34627,7 +34627,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -34708,7 +34708,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -34789,7 +34789,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -34870,7 +34870,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -35032,7 +35032,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -35113,7 +35113,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -35194,7 +35194,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -35275,7 +35275,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -35356,7 +35356,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -35437,7 +35437,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -35518,7 +35518,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -35599,7 +35599,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -35680,7 +35680,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -35761,7 +35761,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -35842,7 +35842,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -35923,7 +35923,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -36004,7 +36004,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -36085,7 +36085,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -36166,7 +36166,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -36247,7 +36247,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -36328,7 +36328,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -36409,7 +36409,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -36490,7 +36490,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -36571,7 +36571,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -36652,7 +36652,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -36733,7 +36733,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -36814,7 +36814,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -36895,7 +36895,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -36976,7 +36976,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -37057,7 +37057,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -37138,7 +37138,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -37300,7 +37300,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -37462,7 +37462,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -37543,7 +37543,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -37624,7 +37624,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -37705,7 +37705,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -37786,7 +37786,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -37867,7 +37867,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -37948,7 +37948,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -38029,7 +38029,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -38110,7 +38110,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -38191,7 +38191,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -38272,7 +38272,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -38353,7 +38353,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -38434,7 +38434,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -38515,7 +38515,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -38596,7 +38596,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -38677,7 +38677,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -38758,7 +38758,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -38839,7 +38839,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -38920,7 +38920,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -39001,7 +39001,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -39082,7 +39082,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -39163,7 +39163,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -39244,7 +39244,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -39325,7 +39325,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -39406,7 +39406,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -39487,7 +39487,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -39545,7 +39545,7 @@
     "factual": "passed"
    },
    "explanation": "Uma rede de computadores é formada por dispositivos interconectados capazes de trocar informações e compartilhar recursos. No escritório, isso aparece no uso comum de pastas, sistemas e impressora. A existência da rede local não depende de acesso à Internet.",
-   "highYield": true,
+   "highYield": false,
    "id": "prf-tic-041",
    "isTrap": false,
    "options": [
@@ -39626,7 +39626,7 @@
     "factual": "passed"
    },
    "explanation": "A PAN é a rede pessoal, de curtíssima distância, usada para ligar dispositivos próximos ao usuário, como celular e fone Bluetooth. LAN cobre um ambiente local maior, MAN cobre uma cidade e WAN cobre grandes distâncias.",
-   "highYield": true,
+   "highYield": false,
    "id": "prf-tic-042",
    "isTrap": false,
    "options": [
@@ -39707,7 +39707,7 @@
     "factual": "passed"
    },
    "explanation": "A LAN é a rede local, típica de um escritório, prédio ou campus próximo. Como os computadores estão no mesmo prédio e compartilham recursos internos, a classificação correta é LAN.",
-   "highYield": true,
+   "highYield": false,
    "id": "prf-tic-043",
    "isTrap": false,
    "options": [
@@ -39788,7 +39788,7 @@
     "factual": "passed"
    },
    "explanation": "A WAN é a rede de longa distância, que interliga locais afastados, inclusive países e continentes. A Internet é o maior exemplo de WAN por conectar redes em escala mundial.",
-   "highYield": true,
+   "highYield": false,
    "id": "prf-tic-044",
    "isTrap": false,
    "options": [
@@ -39869,7 +39869,7 @@
     "factual": "passed"
    },
    "explanation": "A MAN é a rede metropolitana, que cobre uma cidade ou área metropolitana e interliga redes locais nela situadas. Como as secretarias estão em bairros da mesma cidade, a classificação é MAN.",
-   "highYield": true,
+   "highYield": false,
    "id": "prf-tic-045",
    "isTrap": true,
    "options": [
@@ -39950,7 +39950,7 @@
     "factual": "passed"
    },
    "explanation": "Na topologia em estrela, cada computador se liga por cabo próprio a um nó central, como hub ou switch. Por isso, a falha de um cabo afeta apenas o nó correspondente, sem derrubar os demais.",
-   "highYield": true,
+   "highYield": false,
    "id": "prf-tic-046",
    "isTrap": false,
    "options": [
@@ -40031,7 +40031,7 @@
     "factual": "passed"
    },
    "explanation": "No barramento, todos os nós compartilham um cabo central. Se esse cabo principal falha, a comunicação da rede é afetada de forma geral. Na estrela, o ponto crítico é o equipamento central, e não um cabo compartilhado por todos.",
-   "highYield": true,
+   "highYield": false,
    "id": "prf-tic-047",
    "isTrap": true,
    "options": [
@@ -40193,7 +40193,7 @@
     "factual": "passed"
    },
    "explanation": "Na topologia em malha, também chamada de mesh, existem vários caminhos entre os nós. Essa redundância permite rotas alternativas quando uma ligação falha, o que aumenta a tolerância a falhas em comparação com barramento, estrela e anel simples.",
-   "highYield": true,
+   "highYield": false,
    "id": "prf-tic-049",
    "isTrap": true,
    "options": [
@@ -40274,7 +40274,7 @@
     "factual": "passed"
    },
    "explanation": "O hub, ou concentrador, retransmite os dados recebidos para todas as portas, sem selecionar o destinatário. O switch, ao contrário, encaminha os quadros apenas para a porta do destinatário, usando endereços MAC.",
-   "highYield": true,
+   "highYield": false,
    "id": "prf-tic-050",
    "isTrap": true,
    "options": [
@@ -40355,7 +40355,7 @@
     "factual": "passed"
    },
    "explanation": "O switch, ou comutador, encaminha quadros apenas para o destinatário, usando o endereço MAC das placas de rede. O roteador, por sua vez, interliga redes diferentes e trabalha com endereços IP para escolher rotas.",
-   "highYield": true,
+   "highYield": false,
    "id": "prf-tic-051",
    "isTrap": true,
    "options": [
@@ -40436,7 +40436,7 @@
     "factual": "passed"
    },
    "explanation": "O roteador interliga redes diferentes e escolhe rotas para os dados com base no endereço IP. O switch atua dentro da rede local usando MAC, e o hub apenas retransmite para todas as portas.",
-   "highYield": true,
+   "highYield": false,
    "id": "prf-tic-052",
    "isTrap": false,
    "options": [
@@ -40517,7 +40517,7 @@
     "factual": "passed"
    },
    "explanation": "O modem realiza a modulação e a demodulação do sinal, permitindo a comunicação do computador com a linha de acesso à Internet. Switch e hub distribuem dados na rede local, sem essa conversão de sinal.",
-   "highYield": true,
+   "highYield": false,
    "id": "prf-tic-053",
    "isTrap": false,
    "options": [
@@ -40598,7 +40598,7 @@
     "factual": "passed"
    },
    "explanation": "A fibra óptica transmite dados por pulsos de luz, oferecendo alta velocidade e baixa interferência eletromagnética. O par trançado usa sinais elétricos em fios de cobre, e o Bluetooth é indicado apenas para curtíssimas distâncias.",
-   "highYield": true,
+   "highYield": false,
    "id": "prf-tic-054",
    "isTrap": false,
    "options": [
@@ -40679,7 +40679,7 @@
     "factual": "passed"
    },
    "explanation": "O TCP/IP é o conjunto de protocolos que sustenta a comunicação na Internet, organizando o envio e o endereçamento dos dados entre redes. FTP, SMTP e HTTP são protocolos de aplicações específicas dentro desse conjunto.",
-   "highYield": true,
+   "highYield": false,
    "id": "prf-tic-055",
    "isTrap": false,
    "options": [
@@ -40760,7 +40760,7 @@
     "factual": "passed"
    },
    "explanation": "O HTTPS é a versão segura do HTTP, com criptografia na comunicação entre o navegador e o servidor, indicada pelo cadeado. O HTTP comum transmite os dados sem essa proteção, o que o torna inadequado para sistemas com informações sensíveis.",
-   "highYield": true,
+   "highYield": false,
    "id": "prf-tic-056",
    "isTrap": false,
    "options": [
@@ -40841,7 +40841,7 @@
     "factual": "passed"
    },
    "explanation": "O FTP é o protocolo de transferência de arquivos entre computadores em rede, usado para enviar e baixar arquivos de um servidor. SMTP, POP3 e IMAP tratam de correio eletrônico, e o HTTP trata de páginas web.",
-   "highYield": true,
+   "highYield": false,
    "id": "prf-tic-057",
    "isTrap": false,
    "options": [
@@ -40922,7 +40922,7 @@
     "factual": "passed"
    },
    "explanation": "O SMTP é o protocolo de envio de mensagens de e-mail. O IMAP permite acessar e gerenciar a caixa de entrada mantida no servidor, o que facilita o uso em vários dispositivos. O POP3 é associado ao download das mensagens para o equipamento do usuário.",
-   "highYield": true,
+   "highYield": false,
    "id": "prf-tic-058",
    "isTrap": true,
    "options": [
@@ -41003,7 +41003,7 @@
     "factual": "passed"
    },
    "explanation": "O endereço MAC é o endereço físico da placa de rede, usado na comunicação dentro da rede local pelo switch. O endereço IP é o endereço lógico, usado para localizar equipamentos e permitir a comunicação entre redes diferentes por meio do roteador.",
-   "highYield": true,
+   "highYield": false,
    "id": "prf-tic-059",
    "isTrap": true,
    "options": [
@@ -41084,7 +41084,7 @@
     "factual": "passed"
    },
    "explanation": "No modelo cliente-servidor, um servidor central concentra arquivos e serviços, e os computadores clientes fazem solicitações a ele. Na rede ponto a ponto, os equipamentos compartilham recursos diretamente entre si, sem um servidor central de serviços.",
-   "highYield": true,
+   "highYield": false,
    "id": "prf-tic-060",
    "isTrap": true,
    "options": [
@@ -41188,7 +41188,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -41269,7 +41269,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -41350,7 +41350,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -41431,7 +41431,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -41512,7 +41512,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -41674,7 +41674,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -41755,7 +41755,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -41836,7 +41836,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -41917,7 +41917,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -42079,7 +42079,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -42160,7 +42160,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -42241,7 +42241,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -42322,7 +42322,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -42484,7 +42484,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -42646,7 +42646,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -42727,7 +42727,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -42808,7 +42808,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -42889,7 +42889,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -42970,7 +42970,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -43051,7 +43051,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -43213,7 +43213,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -43294,7 +43294,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -43375,7 +43375,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -43456,7 +43456,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -43537,7 +43537,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -43618,7 +43618,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -43699,7 +43699,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -43780,7 +43780,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -43861,7 +43861,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -43942,7 +43942,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -44023,7 +44023,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -44104,7 +44104,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -44347,7 +44347,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -45400,7 +45400,7 @@
      "url": "https://www.gov.br/governodigital/pt-br"
     }
    ],
-   "highYield": false,
+   "highYield": true,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -46048,7 +46048,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/decreto/d1171.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -46129,7 +46129,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/decreto/d1171.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -46291,7 +46291,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/decreto/d1171.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -46534,7 +46534,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -46615,7 +46615,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/decreto/d1171.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -46696,7 +46696,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/decreto/d1171.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -47101,7 +47101,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/decreto/d1171.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -47182,7 +47182,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/decreto/d1171.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -47344,7 +47344,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/decreto/d1171.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -47506,7 +47506,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -47668,7 +47668,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/decreto/d1171.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -47911,7 +47911,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/decreto/d1171.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -48478,7 +48478,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
    ],
-   "highYield": false,
+   "highYield": true,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -48883,7 +48883,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/decreto/d1171.htm"
     }
    ],
-   "highYield": false,
+   "highYield": true,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -49126,7 +49126,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm"
     }
    ],
-   "highYield": false,
+   "highYield": true,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -49207,7 +49207,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/decreto/d1171.htm"
     }
    ],
-   "highYield": false,
+   "highYield": true,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -49855,7 +49855,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/decreto/d1171.htm"
     }
    ],
-   "highYield": false,
+   "highYield": true,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -50341,7 +50341,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9203.htm"
     }
    ],
-   "highYield": false,
+   "highYield": true,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -50503,7 +50503,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -50584,7 +50584,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -50665,7 +50665,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -50746,7 +50746,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -50827,7 +50827,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7724.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -50908,7 +50908,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -50989,7 +50989,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -51070,7 +51070,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -51151,7 +51151,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -51232,7 +51232,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -51313,7 +51313,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -51394,7 +51394,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -51475,7 +51475,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7724.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -51637,7 +51637,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12813.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -51718,7 +51718,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12813.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -51799,7 +51799,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12813.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -51880,7 +51880,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12813.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -51961,7 +51961,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12813.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -52042,7 +52042,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12813.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -52204,7 +52204,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12813.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -52285,7 +52285,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/decreto/d7203.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -52366,7 +52366,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/decreto/d7203.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -52852,7 +52852,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": false,
+   "highYield": true,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -53095,7 +53095,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": false,
+   "highYield": true,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -53824,7 +53824,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": false,
+   "highYield": true,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -53905,7 +53905,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": false,
+   "highYield": true,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -53986,7 +53986,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": false,
+   "highYield": true,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -54148,7 +54148,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": false,
+   "highYield": true,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -54229,7 +54229,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": false,
+   "highYield": true,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -54553,7 +54553,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -54634,7 +54634,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -54715,7 +54715,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -54796,7 +54796,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -54877,7 +54877,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -54958,7 +54958,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -55039,7 +55039,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -55201,7 +55201,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -55363,7 +55363,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -55525,7 +55525,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -55606,7 +55606,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -55768,7 +55768,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -55930,7 +55930,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -56092,7 +56092,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -56335,7 +56335,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -56497,7 +56497,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -56578,7 +56578,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -56659,7 +56659,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -56740,7 +56740,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -56821,7 +56821,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -56902,7 +56902,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -56983,7 +56983,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -57064,7 +57064,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -57226,7 +57226,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -57388,7 +57388,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -57469,7 +57469,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -57550,7 +57550,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -57631,7 +57631,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -57712,7 +57712,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -57793,7 +57793,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -57874,7 +57874,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -57955,7 +57955,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -58036,7 +58036,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -58279,7 +58279,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -58360,7 +58360,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -58441,7 +58441,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -58522,7 +58522,7 @@
      "url": "https://www.enap.gov.br/pt/"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -62653,7 +62653,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -62734,7 +62734,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -62815,7 +62815,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -62896,7 +62896,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -62977,7 +62977,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -63058,7 +63058,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -63139,7 +63139,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -63220,7 +63220,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -63301,7 +63301,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -63382,7 +63382,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -63463,7 +63463,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -63544,7 +63544,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -63625,7 +63625,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -63706,7 +63706,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -63787,7 +63787,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -63868,7 +63868,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -63949,7 +63949,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -64030,7 +64030,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -64111,7 +64111,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -64192,7 +64192,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -64273,7 +64273,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -64354,7 +64354,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -64435,7 +64435,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -64516,7 +64516,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -64597,7 +64597,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -64678,7 +64678,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -64759,7 +64759,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -64840,7 +64840,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -64921,7 +64921,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -65007,7 +65007,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -65088,7 +65088,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -65169,7 +65169,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -65250,7 +65250,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -65331,7 +65331,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -65412,7 +65412,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -65493,7 +65493,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -65574,7 +65574,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -65655,7 +65655,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -65741,7 +65741,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -65822,7 +65822,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -65903,7 +65903,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -65984,7 +65984,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -66070,7 +66070,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -66156,7 +66156,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -66237,7 +66237,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -66318,7 +66318,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -66399,7 +66399,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -66480,7 +66480,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -66566,7 +66566,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -66652,7 +66652,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -66976,7 +66976,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": false,
+   "highYield": true,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -67300,7 +67300,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": false,
+   "highYield": true,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -67786,7 +67786,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": false,
+   "highYield": true,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -67948,7 +67948,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": false,
+   "highYield": true,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -69001,7 +69001,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": false,
+   "highYield": true,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -72808,7 +72808,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -72889,7 +72889,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -72970,7 +72970,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -73051,7 +73051,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -73132,7 +73132,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -73213,7 +73213,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -73294,7 +73294,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -73375,7 +73375,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -73456,7 +73456,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -73537,7 +73537,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -73699,7 +73699,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -73780,7 +73780,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -73861,7 +73861,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -73942,7 +73942,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -74023,7 +74023,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -74104,7 +74104,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -74185,7 +74185,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -74266,7 +74266,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -74347,7 +74347,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -74509,7 +74509,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -74671,7 +74671,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -74752,7 +74752,7 @@
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -74833,7 +74833,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -74914,7 +74914,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -74995,7 +74995,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -75076,7 +75076,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -75157,7 +75157,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -75238,7 +75238,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -75319,7 +75319,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -75400,7 +75400,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -75481,7 +75481,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -75562,7 +75562,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -75643,7 +75643,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -75724,7 +75724,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -75805,7 +75805,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -75886,7 +75886,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -75967,7 +75967,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -76048,7 +76048,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -76129,7 +76129,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -76210,7 +76210,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": false,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -76291,7 +76291,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -76372,7 +76372,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -76453,7 +76453,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -76534,7 +76534,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -76615,7 +76615,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -76696,7 +76696,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {
@@ -76777,7 +76777,7 @@
      "url": "https://www.planalto.gov.br"
     }
    ],
-   "highYield": true,
+   "highYield": false,
    "isTrap": true,
    "topicCrosswalkStatus": "reviewed",
    "editorialReview": {

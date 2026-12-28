@@ -30,8 +30,8 @@ export async function onRequestPost({ request, env }) {
   const map = raw ? JSON.parse(raw) : {};
   map[id] = {
     id,
-    name: String(body.name || 'Concurseiro').trim().slice(0, 24) || 'Concurseiro',
-    avatar: String(body.avatar || 'default').slice(0, 24),
+    name: String(body.name || 'Concurseiro').replace(/[<>&"'`]/g, '').trim().slice(0, 24) || 'Concurseiro',
+    avatar: String(body.avatar || 'default').replace(/[<>&"'`]/g, '').slice(0, 24),
     xp: Math.max(0, Math.round(Number(body.xp || 0))),
     updatedAt: Date.now()
   };

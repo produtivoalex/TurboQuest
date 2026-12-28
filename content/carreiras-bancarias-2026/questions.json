@@ -2413,7 +2413,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -2510,7 +2510,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -2607,7 +2607,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -2706,7 +2706,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -2803,7 +2803,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -2900,7 +2900,7 @@
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l4595.htm"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -3288,7 +3288,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -3953,7 +3953,7 @@
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -4050,7 +4050,7 @@
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -4146,7 +4146,7 @@
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -4242,7 +4242,7 @@
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -4341,7 +4341,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -4438,7 +4438,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -4536,7 +4536,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -4633,7 +4633,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -4731,7 +4731,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -4828,7 +4828,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -4926,7 +4926,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -5023,7 +5023,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -5120,7 +5120,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -5218,7 +5218,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -5316,7 +5316,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -5413,7 +5413,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -5510,7 +5510,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -5611,7 +5611,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -5709,7 +5709,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -5810,7 +5810,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -5909,7 +5909,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -6013,7 +6013,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -6110,7 +6110,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -6212,7 +6212,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -6309,7 +6309,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -6406,7 +6406,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -6509,7 +6509,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -6607,7 +6607,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -8238,7 +8238,7 @@
           "url": "https://cartilha.cert.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -8333,7 +8333,7 @@
           "url": "https://cartilha.cert.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -8428,7 +8428,7 @@
           "url": "https://cartilha.cert.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -8523,7 +8523,7 @@
           "url": "https://cartilha.cert.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -8618,7 +8618,7 @@
           "url": "https://cartilha.cert.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -8713,7 +8713,7 @@
           "url": "https://cartilha.cert.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -8808,7 +8808,7 @@
           "url": "https://cartilha.cert.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -8903,7 +8903,7 @@
           "url": "https://cartilha.cert.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -8998,7 +8998,7 @@
           "url": "https://cartilha.cert.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -9094,7 +9094,7 @@
           "url": "https://cartilha.cert.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -9189,7 +9189,7 @@
           "url": "https://cartilha.cert.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -9285,7 +9285,7 @@
           "url": "https://cartilha.cert.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -9380,7 +9380,7 @@
           "url": "https://cartilha.cert.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -9475,7 +9475,7 @@
           "url": "https://cartilha.cert.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -9570,7 +9570,7 @@
           "url": "https://cartilha.cert.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -9666,7 +9666,7 @@
           "url": "https://cartilha.cert.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -11502,7 +11502,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -11600,7 +11600,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -11891,7 +11891,7 @@
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -11990,7 +11990,7 @@
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -12187,7 +12187,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -12285,7 +12285,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -12384,7 +12384,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -12483,7 +12483,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -12581,7 +12581,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -12679,7 +12679,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -12777,7 +12777,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -12875,7 +12875,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -12974,7 +12974,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -13072,7 +13072,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -13174,7 +13174,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -13273,7 +13273,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -13375,7 +13375,7 @@
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -13473,7 +13473,7 @@
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -13577,7 +13577,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -13680,7 +13680,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -13778,7 +13778,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -14459,7 +14459,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -14555,7 +14555,7 @@
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l13709.htm"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -14651,7 +14651,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -14747,7 +14747,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -14842,7 +14842,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -14937,7 +14937,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -15032,7 +15032,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -15127,7 +15127,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -15225,7 +15225,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -15321,7 +15321,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -15418,7 +15418,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -15514,7 +15514,7 @@
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l9613.htm"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -17588,7 +17588,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -17686,7 +17686,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -17785,7 +17785,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -17883,7 +17883,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -17984,7 +17984,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -18367,7 +18367,7 @@
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -18466,7 +18466,7 @@
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -18562,7 +18562,7 @@
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -19153,7 +19153,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -19251,7 +19251,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -19545,7 +19545,7 @@
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -19937,7 +19937,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -20234,7 +20234,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -20428,7 +20428,7 @@
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -20529,7 +20529,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -20628,7 +20628,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -20727,7 +20727,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -20825,7 +20825,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -20923,7 +20923,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -21021,7 +21021,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -21119,7 +21119,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -21217,7 +21217,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -21316,7 +21316,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -21413,7 +21413,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -21511,7 +21511,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -21609,7 +21609,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -21707,7 +21707,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -21805,7 +21805,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -21903,7 +21903,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -22001,7 +22001,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -22099,7 +22099,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -22197,7 +22197,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -22294,7 +22294,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -22392,7 +22392,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -22491,7 +22491,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -22589,7 +22589,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -22686,7 +22686,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -22784,7 +22784,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -22882,7 +22882,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -22980,7 +22980,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -23085,7 +23085,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -23185,7 +23185,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -23289,7 +23289,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -23393,7 +23393,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -23495,7 +23495,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -23593,7 +23593,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -23691,7 +23691,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -23795,7 +23795,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -23893,7 +23893,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -24768,7 +24768,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -24864,7 +24864,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -24960,7 +24960,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -25056,7 +25056,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -25152,7 +25152,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -25247,7 +25247,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -25342,7 +25342,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -25437,7 +25437,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -25532,7 +25532,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -25627,7 +25627,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -25723,7 +25723,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -25820,7 +25820,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -25916,7 +25916,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -26012,7 +26012,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -26110,7 +26110,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -26212,7 +26212,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -26316,7 +26316,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -26414,7 +26414,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -26516,7 +26516,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -26999,7 +26999,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -27094,7 +27094,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -27189,7 +27189,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -27285,7 +27285,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -27379,7 +27379,7 @@
           "url": "https://www.bcb.gov.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -27474,7 +27474,7 @@
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -27572,7 +27572,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -27667,7 +27667,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -27763,7 +27763,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": false,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -27858,7 +27858,7 @@
           "url": "https://www.academia.org.br/"
         }
       ],
-      "highYield": true,
+      "highYield": false,
       "isTrap": true,
       "topicCrosswalkStatus": "reviewed",
       "editorialReview": {
@@ -35104,7 +35104,7 @@
         "why": "Divisão institucional básica do regime de metas brasileiro."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Regime de Metas para a Inflação",
@@ -35205,7 +35205,7 @@
       },
       "isTrap": true,
       "trapNote": "A pegadinha clássica é confundir 'vender títulos' com 'injetar dinheiro'. Ao VENDER títulos, o BC recebe dinheiro do mercado (enxuga liquidez).",
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Instrumentos de Política Monetária",
@@ -35303,7 +35303,7 @@
         "why": "Distinção técnica muito cobrada em provas bancárias."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Taxa Selic",
@@ -35401,7 +35401,7 @@
         "why": "Relação inversa entre compulsório e oferta de crédito."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Recolhimentos Compulsórios",
@@ -35500,7 +35500,7 @@
       },
       "isTrap": true,
       "trapNote": "Atenção ao enunciado: 'apreciação do Real' significa que o dólar CAIU, e não subiu!",
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Regime de Câmbio Flutuante",
@@ -35598,7 +35598,7 @@
         "why": "Conceito essencial do mercado de câmbio brasileiro."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Metodologia da Taxa PTAX",
@@ -35696,7 +35696,7 @@
         "why": "Produto clássico de câmbio corporativo em provas do BB e BNB."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco do Brasil / BNDES / BACEN — ACC e ACE no Comércio Exterior",
@@ -35794,7 +35794,7 @@
         "why": "Siglas SPI e DICT aparecem com frequência nas provas recentes."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Infraestrutura do Pix (SPI e DICT)",
@@ -35894,7 +35894,7 @@
         "why": "Atualização essencial do regulamento do Pix muito cobrada em provas."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Mecanismo Especial de Devolução (MED)",
@@ -35992,7 +35992,7 @@
         "why": "Regra básica de cidadania financeira e atendimento bancário."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Tarifas do Pix",
@@ -36092,7 +36092,7 @@
         "why": "Regra de ouro do Open Finance em todas as provas da Cesgranrio."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Open Finance",
@@ -36190,7 +36190,7 @@
         "why": "Conceito moderno de meios de pagamento integrado ao Open Finance."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Iniciador de Transação de Pagamento (ITP)",
@@ -36288,7 +36288,7 @@
         "why": "Cadeia de transmissão da política monetária muito cobrada pela Cesgranrio."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Mecanismos de Transmissão da Política Monetária",
@@ -36386,7 +36386,7 @@
         "why": "Instrumento de comunicação e monitoramento de expectativas do BC."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Relatório Focus",
@@ -36485,7 +36485,7 @@
       },
       "isTrap": true,
       "trapNote": "A redução de limite no Pix é imediata; o aumento de limite exige prazo mínimo de espera (24h a 48h).",
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Limites de Valor no Pix",
@@ -36583,7 +36583,7 @@
         "why": "Instrumento clássico de intervenção cambial do Banco Central."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Operações de Swap Cambial",
@@ -36681,7 +36681,7 @@
         "why": "Comparação direta dos meios de pagamento no SPB."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Pix vs TED",
@@ -36781,7 +36781,7 @@
         "why": "Detalhe operacional importante do arranjo Pix."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Pix Cobrança e QR Codes",
@@ -36879,7 +36879,7 @@
         "why": "Atualização legislativa recente muito relevante para provas bancárias."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Lei nº 14.286/2021 — Marco Legal do Mercado de Câmbio",
@@ -36979,7 +36979,7 @@
         "why": "Conceito econômico por trás da agenda evolutiva do Banco Central."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Benefícios do Open Finance",
@@ -38540,7 +38540,7 @@
         "why": "Questão clássica sobre a governança do FGTS."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Lei nº 8.036/1990 — Conselho Curador do FGTS",
@@ -38639,7 +38639,7 @@
       },
       "isTrap": true,
       "trapNote": "O retorno do Saque-Aniversário para o Saque-Rescisão só produz efeito a partir do 1º dia do 25º mês após a solicitação.",
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Lei nº 8.036/1990 — Saque-Aniversário do FGTS",
@@ -38737,7 +38737,7 @@
         "why": "Números exatos muito cobrados em provas da Caixa."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Lei nº 8.036/1990 e CLT — Rescisão por Acordo",
@@ -38835,7 +38835,7 @@
         "why": "Divisão clássica entre Caixa e BB."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Caixa Econômica Federal — PIS e Abono Salarial",
@@ -38931,7 +38931,7 @@
         "why": "Requisitos mais cobrados sobre habitação e FGTS na Caixa."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Lei nº 8.036/1990 — Uso do FGTS na Aquisição de Moradia",
@@ -39029,7 +39029,7 @@
         "why": "Siglas MIP e DFI são clássicas em provas da Caixa."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Caixa Econômica Federal — Seguro Habitacional no SFH (MIP e DFI)",
@@ -39126,7 +39126,7 @@
       },
       "isTrap": true,
       "trapNote": "Não confunda a Caixa (empresa pública, sem ações na bolsa) com o Banco do Brasil (sociedade de economia mista).",
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Decreto-Lei nº 759/1969 — Constituição da Caixa Econômica Federal",
@@ -39225,7 +39225,7 @@
       },
       "isTrap": true,
       "trapNote": "Cuidado com materiais desatualizados que ainda citam o dia 7; pela Lei nº 14.438/2022 vigente, é dia 20!",
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Lei nº 8.036/1990 (alterada pela Lei nº 14.438/2022) — Prazo do FGTS",
@@ -39325,7 +39325,7 @@
         "why": "Programa social e habitacional central da Caixa Econômica Federal."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Lei nº 14.620/2023 — Programa Minha Casa, Minha Vida",
@@ -39423,7 +39423,7 @@
         "why": "Lista de alta incidência em provas da Caixa."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Lei nº 8.036/1990 — Hipóteses de Movimentação do FGTS",
@@ -39521,7 +39521,7 @@
         "why": "Tema específico da Caixa como banco de função social."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Lei nº 13.756/2018 e Caixa — Repasses Sociais das Loterias",
@@ -39619,7 +39619,7 @@
         "why": "Marco legal da inclusão bancária digital operada pela Caixa."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Lei nº 14.075/2020 — Conta do Tipo Poupança Social Digital",
@@ -39717,7 +39717,7 @@
         "why": "Atualização jurisprudencial de altíssimo impacto para concursos da Caixa."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Supremo Tribunal Federal — ADI 5090 (Correção do FGTS)",
@@ -39815,7 +39815,7 @@
         "why": "Exceção clássica da alíquota de 8% do FGTS."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Lei nº 8.036/1990 — Alíquota do Contrato de Aprendizagem",
@@ -39913,7 +39913,7 @@
         "why": "Aplicação prática diária nas agências da Caixa."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Lei nº 8.036/1990 — Amortização e Pagamento de Prestações com FGTS",
@@ -40013,7 +40013,7 @@
         "why": "Questão padrão de reescrita e interpretação da Cesgranrio."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Gramática e Semântica Textual",
@@ -40111,7 +40111,7 @@
         "why": "Análise de pressupostos e subentendidos é frequente na Cesgranrio."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Semântica e Pragmática",
@@ -40210,7 +40210,7 @@
       },
       "isTrap": true,
       "trapNote": "Sempre leia 'antes' no contexto: após negação, costuma ser conjunção/advérbio retificativo ('pelo contrário').",
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Vocabulário Ortográfico e Semântica",
@@ -40308,7 +40308,7 @@
         "why": "Classificação básica de funções da linguagem e gêneros textuais."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Funções da Linguagem e Tipologia Textual",
@@ -40406,7 +40406,7 @@
         "why": "Reconhecimento de conectivos é base de coesão e interpretação na Cesgranrio."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Conjunções Subordinativas",
@@ -40505,7 +40505,7 @@
       },
       "isTrap": true,
       "trapNote": "Memorize pelo prefixo: PORquanto = PORque (causa); CONquanto = embora (concessão).",
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Conectivos Coordenativos e Subordinativos",
@@ -40603,7 +40603,7 @@
         "why": "Distinção clássica de coesão referencial cobrada pela Cesgranrio."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Coesão Referencial",
@@ -40701,7 +40701,7 @@
         "why": "Eliminação rápida pelas 4 proibições clássicas de crase."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Emprego do Acento Grave (Crase)",
@@ -40800,7 +40800,7 @@
       },
       "isTrap": true,
       "trapNote": "Lembre do macete 'ATÉ SUA MARIA': após 'até', antes de 'sua' (possessivo) e antes de 'Maria' (nome próprio feminino), a crase é facultativa!",
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Crase Facultativa e Demonstrativos",
@@ -40899,7 +40899,7 @@
       },
       "isTrap": true,
       "trapNote": "Só ocorre crase em 'à distância de...' quando a distância é determinada (ex.: 'à distância de dez metros').",
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Paralelismo e Expressão 'A Distância'",
@@ -40998,7 +40998,7 @@
       },
       "isTrap": true,
       "trapNote": "Em locuções verbais, o verbo impessoal ('haver') contamina o auxiliar ('Deve haver'), mantendo ambos no singular.",
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Verbos Impessoais e Concordância",
@@ -41097,7 +41097,7 @@
       },
       "isTrap": true,
       "trapNote": "Teste passando para a voz passiva analítica: 'Todas as propostas foram analisadas' faz sentido -> concorda no plural!",
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Concordância com Pronome 'Se'",
@@ -41195,7 +41195,7 @@
         "why": "Cinco regras clássicas de concordância nominal reunidas."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Concordância Nominal",
@@ -41293,7 +41293,7 @@
         "why": "Regra de concordância facultativa muito cobrada em reescrita."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Concordância com Expressões Partitivas",
@@ -41392,7 +41392,7 @@
       },
       "isTrap": true,
       "trapNote": "A concordância com 'mais de um' é gramatical (com o numeral 'um'), ficando no singular!",
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Concordância com Numerais e Porcentagens",
@@ -41490,7 +41490,7 @@
         "why": "Os cinco verbos mais cobrados em regência pela Cesgranrio."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Regência Verbal",
@@ -41589,7 +41589,7 @@
       },
       "isTrap": true,
       "trapNote": "Jamais escreva 'cujo o', 'cuja a' ou 'cujas as': o artigo já está embutido no pronome relativo.",
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Pronome Relativo 'Cujo' e Regência",
@@ -41687,7 +41687,7 @@
         "why": "Regência dupla clássica cobrada em concursos bancários."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Regência dos Verbos Pagar e Perdoar",
@@ -41786,7 +41786,7 @@
       },
       "isTrap": true,
       "trapNote": "Também não são pronominais em norma culta: 'namorar' (namora alguém, não 'com') e 'esquecer' (quando sem pronome, sem 'de').",
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Verbos Não Pronominais",
@@ -41885,7 +41885,7 @@
       },
       "isTrap": true,
       "trapNote": "Sem vírgulas ('O diretor com os gerentes aprovaram'), o plural seria aceito; entre vírgulas, o sujeito é apenas 'O diretor'.",
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Concordância com Sujeito Composto",
@@ -41984,7 +41984,7 @@
       },
       "isTrap": true,
       "trapNote": "A palavra 'vista' nessa locução nunca muda de gênero.",
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Expressão 'Haja Vista'",
@@ -42082,7 +42082,7 @@
         "why": "Mudança de sentido por regência verbal."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Regência do Verbo Aspirar",
@@ -42180,7 +42180,7 @@
         "why": "Regra prática infalível para pronomes relativos."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Crase com Pronomes Relativos",
@@ -42278,7 +42278,7 @@
         "why": "Técnica essencial de interpretação na Cesgranrio."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Leitura e Compreensão Textual",
@@ -42376,7 +42376,7 @@
         "why": "Regra clássica de concordância do verbo 'ser'."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Concordância do Verbo Ser",
@@ -42474,7 +42474,7 @@
         "why": "Regência nominal de adjetivos muito comuns em textos bancários."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Regência Nominal",
@@ -42572,7 +42572,7 @@
         "why": "Leitura rápida de conectivos argumentativos."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Conjunções Adversativas",
@@ -42670,7 +42670,7 @@
         "why": "Macete infalível para crase antes de nomes de cidades e estados."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Crase com Topônimos",
@@ -42768,7 +42768,7 @@
         "why": "Atenção dupla: verbo auxiliar + particípio concordam juntos."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Concordância com Coletivos Partitivos",
@@ -42866,7 +42866,7 @@
         "why": "Questão recorrente de coesão referencial na Cesgranrio."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Coesão e Referenciação",
@@ -42965,7 +42965,7 @@
       },
       "isTrap": true,
       "trapNote": "Mesmo quando o sujeito é longo ('Os analistas de crédito da agência central'), é proibido colocar vírgula antes do verbo.",
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Emprego da Vírgula",
@@ -43063,7 +43063,7 @@
         "why": "Questão clássica da Cesgranrio sobre pontuação e semântica."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Orações Adjetivas Restritivas e Explicativas",
@@ -43161,7 +43161,7 @@
         "why": "Justificativa de pontuação muito cobrada em provas."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Aposto e Vocativo",
@@ -43259,7 +43259,7 @@
         "why": "Regra de ouro de pontuação em textos formais."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Pontuação de Conjunções Deslocadas",
@@ -43357,7 +43357,7 @@
         "why": "Função clássica da vírgula cobrada em provas de nível médio e superior."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Pontuação e Elipse Verbal",
@@ -43456,7 +43456,7 @@
       },
       "isTrap": true,
       "trapNote": "A mesóclise ('entregar-lhe-ei') só é usada no futuro se NÃO houver palavra atrativa antes do verbo!",
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Colocação Pronominal",
@@ -43554,7 +43554,7 @@
         "why": "Regra fonética clássica de pronome oblíquo."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Emprego de Pronomes Oblíquos",
@@ -43652,7 +43652,7 @@
         "why": "Erro de 'lheísmo' (usar 'lhe' para objeto direto) é muito cobrado."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Pronomes O/A vs Lhe",
@@ -43751,7 +43751,7 @@
       },
       "isTrap": true,
       "trapNote": "'Se você ver' é erro gravíssimo na norma culta; o futuro do subjuntivo de 'ver' é 'vir'!",
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Conjugação de Verbos Irregulares",
@@ -43849,7 +43849,7 @@
         "why": "Técnica rápida para acertar qualquer verbo derivado na Cesgranrio."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Verbos Derivados",
@@ -43948,7 +43948,7 @@
       },
       "isTrap": true,
       "trapNote": "No presente do indicativo, a 1ª pessoa de requerer é 'eu requeiro' (e no presente do subjuntivo, 'que eu requeira').",
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Conjugação do Verbo Requerer",
@@ -44046,7 +44046,7 @@
         "why": "Questão clássica de vozes verbais na Cesgranrio."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Vozes Verbais",
@@ -44144,7 +44144,7 @@
         "why": "A banca testa se você sabe que ditongo aberto só perdeu acento nas paroxítonas."
       },
       "isTrap": true,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Vocabulário Ortográfico (VOLP)",
@@ -44243,7 +44243,7 @@
         "why": "Trio de homônimos mais cobrado em provas bancárias."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Homônimos e Parônimos",
@@ -44341,7 +44341,7 @@
         "why": "Par de parônimos muito frequente na Cesgranrio."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Parônimos: Ratificar e Retificar",
@@ -44439,7 +44439,7 @@
         "why": "Regra prática que resolve 95% das questões de hífen."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Emprego do Hífen",
@@ -44537,7 +44537,7 @@
         "why": "Mnemônico rápido para não trocar os parônimos."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Parônimos: Iminente e Eminente",
@@ -44636,7 +44636,7 @@
       },
       "isTrap": true,
       "trapNote": "Nunca use 'onde' para retomar palavras temporais ('momento onde', 'época onde') ou situações abstratas.",
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Emprego de Onde e Aonde",
@@ -44734,7 +44734,7 @@
         "why": "Dificuldades ortográficas clássicas da Língua Portuguesa."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Dificuldades Ortográficas",
@@ -44832,7 +44832,7 @@
         "why": "Substituição de conectivos é questão garantida na Cesgranrio."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Coesão Sequencial",
@@ -44930,7 +44930,7 @@
         "why": "Identificação rápida de tempos verbais por desinência."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Correlação de Tempos e Modos Verbais",
@@ -45028,7 +45028,7 @@
         "why": "Regra clássica de ortografia e semântica temporal."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Emprego de Há e A",
@@ -45126,7 +45126,7 @@
         "why": "Parônimos de alta cobrança em provas de bancos e tribunais."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Parônimos: Discriminar e Descriminar",
@@ -45224,7 +45224,7 @@
         "why": "Vocabulário erudito de conectivos frequentemente cobrado pela Cesgranrio."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Vocabulário e Coesão",
@@ -45322,7 +45322,7 @@
         "why": "Questão de semântica contextual típica da Cesgranrio."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Semântica Contextual de Advérbios",
@@ -45420,7 +45420,7 @@
         "why": "Macete clássico que resolve 100% das questões de classificação do 'que'."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Funções do 'Que'",
@@ -45518,7 +45518,7 @@
         "why": "Regra prática de pontuação em textos dissertativos e corporativos."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Dois-Pontos e Ponto e Vírgula",
@@ -45616,7 +45616,7 @@
         "why": "Regra de acentuação muito cobrada pela Cesgranrio."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Regras de Acentuação Gráfica",
@@ -45714,7 +45714,7 @@
         "why": "Combina conjugação de verbos em '-ear' com o Novo Acordo Ortográfico."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Verbos Terminados em -EAR",
@@ -45812,7 +45812,7 @@
         "why": "Comando clássico de questões de interpretação da Cesgranrio."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Academia Brasileira de Letras — Interpretação e Inferência Textual",
@@ -45910,7 +45910,7 @@
         "why": "Regra direta para duplicação em juros simples."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -46012,7 +46012,7 @@
         "why": "Distrator clássico da Cesgranrio coloca o montante na letra E."
       },
       "isTrap": true,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -46117,7 +46117,7 @@
         "why": "Propriedade gráfica clássica cobrada em questões teóricas da Cesgranrio."
       },
       "isTrap": true,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -46218,7 +46218,7 @@
         "why": "Taxa nominal é sempre simples na conversão para a efetiva do período de capitalização."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Calculadora do Cidadão e Metodologia",
@@ -46320,7 +46320,7 @@
         "why": "Dividir 21% por 2 dá 10,5%, que é a armadilha de taxa proporcional."
       },
       "isTrap": true,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -46423,7 +46423,7 @@
         "why": "A diferença direta (10,6%) quase sempre aparece como distrator na Cesgranrio."
       },
       "isTrap": true,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Calculadora do Cidadão e Metodologia",
@@ -46526,7 +46526,7 @@
         "why": "No desconto por fora, calcula-se a porcentagem direto sobre o valor de face."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -46628,7 +46628,7 @@
         "why": "1.344 (desconto comercial) é a armadilha imediata se você multiplicar direto."
       },
       "isTrap": true,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -46731,7 +46731,7 @@
         "why": "Relação clássica que dispensa descobrir o valor nominal N."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -46833,7 +46833,7 @@
         "why": "Calcular a razão da PA decrescente evita recalcular saldos longos."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Calculadora do Cidadão e Metodologia",
@@ -46937,7 +46937,7 @@
         "why": "A soma dos juros no SAC é sempre uma PA exata."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -47039,7 +47039,7 @@
         "why": "Inversão SAC × Price é tema garantido na Cesgranrio."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Calculadora do Cidadão e Metodologia",
@@ -47137,7 +47137,7 @@
         "why": "Usar PG das amortizações resolve em 10 segundos."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -47241,7 +47241,7 @@
         "why": "Quando VPL = 0, a TIR coincide exatamente com a TMA."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -47345,7 +47345,7 @@
         "why": "Relação fundamental entre os dois indicadores de orçamento de capital."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -47443,7 +47443,7 @@
         "why": "A soma simples (30%) é sempre maior que o desconto sucessivo real."
       },
       "isTrap": true,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -47546,7 +47546,7 @@
         "why": "Calcular 20% sobre o custo dá R$ 192, que é a pegadinha clássica."
       },
       "isTrap": true,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -47649,7 +47649,7 @@
         "why": "A Cesgranrio fornece os valores de log para questões de prazo em juros compostos."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -47751,7 +47751,7 @@
         "why": "Nunca se nega uma condicional mantendo 'Se... então'."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Fundação Cesgranrio — Padrão de Raciocínio Lógico-Matemático",
@@ -47849,7 +47849,7 @@
         "why": "Contrapositiva é a equivalência favorita da Cesgranrio em RLM."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Fundação Cesgranrio — Padrão de Raciocínio Lógico-Matemático",
@@ -47947,7 +47947,7 @@
         "why": "Memorizar NE-Y-MA evita confundir com a negação MANÉ."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Fundação Cesgranrio — Padrão de Raciocínio Lógico-Matemático",
@@ -48045,7 +48045,7 @@
         "why": "A banca sempre põe 'Todos' como distrator para pegar quem pensa no oposto sem lógica formal."
       },
       "isTrap": true,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Fundação Cesgranrio — Padrão de Raciocínio Lógico-Matemático",
@@ -48144,7 +48144,7 @@
         "why": "Regra infalível para negação de 'e' e 'ou'."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Fundação Cesgranrio — Padrão de Raciocínio Lógico-Matemático",
@@ -48242,7 +48242,7 @@
         "why": "Soma tudo e subtrai o total para achar o excesso da interseção."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Fundação Cesgranrio — Padrão de Raciocínio Lógico-Matemático",
@@ -48346,7 +48346,7 @@
         "why": "Única linha falsa da condicional resolve toda a questão."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Fundação Cesgranrio — Padrão de Raciocínio Lógico-Matemático",
@@ -48444,7 +48444,7 @@
         "why": "A soma simples (+20%) é a armadilha imediata."
       },
       "isTrap": true,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -48549,7 +48549,7 @@
         "why": "Observar que 400 é metade de 800 resolve sem nem calcular k."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -48651,7 +48651,7 @@
         "why": "Para apenas 2 pessoas, basta trocar os números de lugar (A fica com 3, B com 2)."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -48753,7 +48753,7 @@
         "why": "Equivalência de capitais no composto sempre divide ou multiplica por (1+i)^n."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -48857,7 +48857,7 @@
         "why": "Simplificar 45/360 para 1/8 agiliza a conta sem calculadora."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Calculadora do Cidadão e Metodologia",
@@ -48961,7 +48961,7 @@
         "why": "Não use potência (1+i)^12 quando o enunciado pedir juros simples."
       },
       "isTrap": true,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -49060,7 +49060,7 @@
         "why": "Regra clássica de interpretação da condicional na Cesgranrio."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Fundação Cesgranrio — Padrão de Raciocínio Lógico-Matemático",
@@ -49158,7 +49158,7 @@
         "why": "Silogismo categórico clássico resolvido por inclusão de conjuntos."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Fundação Cesgranrio — Padrão de Raciocínio Lógico-Matemático",
@@ -49256,7 +49256,7 @@
         "why": "Compatibilizar tempo e taxa é o primeiro passo obrigatório."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -49358,7 +49358,7 @@
         "why": "A proporção das parcelas restantes dispensa até calcular os juros."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Calculadora do Cidadão e Metodologia",
@@ -49462,7 +49462,7 @@
         "why": "Comparação direta de fatores resolve sem precisar do valor do capital."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -49564,7 +49564,7 @@
         "why": "É exatamente o cálculo de Valor Presente em juros compostos."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -49666,7 +49666,7 @@
         "why": "A banca sempre inclui -5% para capturar quem soma percentuais."
       },
       "isTrap": true,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -49771,7 +49771,7 @@
         "why": "Definição básica de classificação de tabelas-verdade."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Fundação Cesgranrio — Padrão de Raciocínio Lógico-Matemático",
@@ -49869,7 +49869,7 @@
         "why": "A negação sempre troca o tipo de quantificador (Todo ↔ Algum)."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Fundação Cesgranrio — Padrão de Raciocínio Lógico-Matemático",
@@ -49967,7 +49967,7 @@
         "why": "Unifica quantificadores e equivalência condicional."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Fundação Cesgranrio — Padrão de Raciocínio Lógico-Matemático",
@@ -50065,7 +50065,7 @@
         "why": "Multiplicar 5.600 por 0,88 dá R$ 4.928, erro clássico."
       },
       "isTrap": true,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -50168,7 +50168,7 @@
         "why": "Dividir por 10.000 dá 5,00%, armadilha clássica em questões de CET."
       },
       "isTrap": true,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Calculadora do Cidadão e Metodologia",
@@ -50273,7 +50273,7 @@
         "why": "Técnica padrão da Cesgranrio para problemas de verdades e mentiras."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Fundação Cesgranrio — Padrão de Raciocínio Lógico-Matemático",
@@ -50371,7 +50371,7 @@
         "why": "33,1% ÷ 3 = 11,03% é a armadilha de juros simples."
       },
       "isTrap": true,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -50474,7 +50474,7 @@
         "why": "Esquecer que o zero volta na 2ª casa faz o candidato calcular 9×8×7×6."
       },
       "isTrap": true,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Fundação Cesgranrio — Padrão de Raciocínio Lógico-Matemático",
@@ -50577,7 +50577,7 @@
         "why": "Atenção ao 'sem reposição' para não usar 5/12 × 5/12."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Fundação Cesgranrio — Padrão de Raciocínio Lógico-Matemático",
@@ -50679,7 +50679,7 @@
         "why": "Comparação estrutural mais cobrada pela Cesgranrio."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Calculadora do Cidadão e Metodologia",
@@ -50777,7 +50777,7 @@
         "why": "Resolve sistemas de duas aplicações sem montar equações longas."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -50881,7 +50881,7 @@
         "why": "Regra conceitual rápida que dispensa elevar à 12ª potência."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Calculadora do Cidadão e Metodologia",
@@ -50981,7 +50981,7 @@
         "why": "'Não é verdade que...' sempre pede a negação do que vem depois."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Fundação Cesgranrio — Padrão de Raciocínio Lógico-Matemático",
@@ -51079,7 +51079,7 @@
         "why": "Aumentar os mesmos 20% gera 96, nunca 100."
       },
       "isTrap": true,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -51184,7 +51184,7 @@
         "why": "Calcular juros sobre os R$ 2.000 cheios dá 5%, que é a armadilha favorita da banca."
       },
       "isTrap": true,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Calculadora do Cidadão e Metodologia",
@@ -51289,7 +51289,7 @@
         "why": "Fórmula direta para razão da PA das prestações no SAC."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -51393,7 +51393,7 @@
         "why": "Fluxos pequenos e divisíveis indicam conta exata na prova."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -51497,7 +51497,7 @@
         "why": "O 'ou exclusivo' é exatamente o oposto da bicondicional."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Fundação Cesgranrio — Padrão de Raciocínio Lógico-Matemático",
@@ -51595,7 +51595,7 @@
         "why": "Sequências da Cesgranrio costumam usar razão dobrada."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Fundação Cesgranrio — Padrão de Raciocínio Lógico-Matemático",
@@ -51699,7 +51699,7 @@
         "why": "Quadrados perfeitos (1,21; 1,44; 1,69) são recorrentes em prova."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -51797,7 +51797,7 @@
         "why": "A taxa efetiva de um desconto por fora é sempre maior que a taxa nominal de desconto."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Educação Financeira e Taxas de Juros",
@@ -51901,7 +51901,7 @@
         "why": "A média simples entre 4.200 e 4.800 (4.500) é o distrator clássico."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Fundação Cesgranrio — Padrão de Raciocínio Lógico-Matemático",
@@ -56455,7 +56455,7 @@
         "why": "Pilar complementar ao trio CID (Confidencialidade, Integridade, Disponibilidade)."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "CERT.br — Cartilha de Segurança para a Internet",
@@ -56551,7 +56551,7 @@
         "why": "Inverter chave pública e privada entre sigilo e assinatura é a pegadinha clássica de TI."
       },
       "isTrap": true,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "ITI — Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil)",
@@ -56648,7 +56648,7 @@
         "why": "Hash nunca é usado para decifrar dados."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "CERT.br — Cartilha de Segurança para a Internet",
@@ -56744,7 +56744,7 @@
         "why": "Explicação padrão para o uso conjunto de RSA/ECC e AES."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "CERT.br — Cartilha de Segurança para a Internet",
@@ -56840,7 +56840,7 @@
         "why": "Quando o alvo é um executivo de alto nível, também se chama Whaling."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "CERT.br — Cartilha de Segurança para a Internet",
@@ -56936,7 +56936,7 @@
         "why": "Vulnerabilidade clássica da lista OWASP Top 10."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "OWASP Top 10 — Segurança em Aplicações Web",
@@ -57032,7 +57032,7 @@
         "why": "Questão clássica associando tipo de ataque ao pilar CID afetado."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "CERT.br — Cartilha de Segurança para a Internet",
@@ -57128,7 +57128,7 @@
         "why": "Diferenciar Vírus, Worm e Trojan é clássico em informática bancária."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "CERT.br — Cartilha de Segurança para a Internet",
@@ -57224,7 +57224,7 @@
         "why": "Conceito-chave nas arquiteturas modernas de segurança do BB e Caixa."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "NIST — Cloud Computing & Cybersecurity Standards",
@@ -57320,7 +57320,7 @@
         "why": "Distinção mais cobrada em computação em nuvem."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "NIST — Cloud Computing & Cybersecurity Standards",
@@ -57416,7 +57416,7 @@
         "why": "Arquitetura padrão do setor bancário brasileiro."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "NIST — Cloud Computing & Cybersecurity Standards",
@@ -57512,7 +57512,7 @@
         "why": "Docker e Kubernetes são base da TI moderna de BB e Caixa."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "NIST — Cloud Computing & Cybersecurity Standards",
@@ -57608,7 +57608,7 @@
         "why": "Classificação básica de comandos SQL sempre cobrada."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "PostgreSQL / ANSI SQL — Documentação Oficial de Linguagem SQL",
@@ -57704,7 +57704,7 @@
         "why": "Candidatos acham que o SQL bloqueia UPDATE sem WHERE."
       },
       "isTrap": true,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "PostgreSQL / ANSI SQL — Documentação Oficial de Linguagem SQL",
@@ -57801,7 +57801,7 @@
         "why": "Diferença clássica em provas de SQL da Cesgranrio."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "PostgreSQL / ANSI SQL — Documentação Oficial de Linguagem SQL",
@@ -57897,7 +57897,7 @@
         "why": "Exemplo da transferência bancária é o mais usado para cobrar ACID."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "PostgreSQL / ANSI SQL — Documentação Oficial de Linguagem SQL",
@@ -57993,7 +57993,7 @@
         "why": "Mnemônico clássico de normalização relacional."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "PostgreSQL / ANSI SQL — Documentação Oficial de Linguagem SQL",
@@ -58089,7 +58089,7 @@
         "why": "Base de APIs RESTful cobrada em TI bancária."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "OWASP Top 10 — Segurança em Aplicações Web",
@@ -58185,7 +58185,7 @@
         "why": "A banca adora inverter 401 e 403."
       },
       "isTrap": true,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "OWASP Top 10 — Segurança em Aplicações Web",
@@ -58282,7 +58282,7 @@
         "why": "Pergunta direta de Big Data em editais do BB e Caixa."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "NIST — Cloud Computing & Cybersecurity Standards",
@@ -58378,7 +58378,7 @@
         "why": "Comparação clássica de engenharia de dados bancários."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "PostgreSQL / ANSI SQL — Documentação Oficial de Linguagem SQL",
@@ -58474,7 +58474,7 @@
         "why": "Identificar se há rótulo resolve 90% das questões de ML."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "NIST — Cloud Computing & Cybersecurity Standards",
@@ -58570,7 +58570,7 @@
         "why": "Contraste clássico com Underfitting (ruim nos dois)."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "NIST — Cloud Computing & Cybersecurity Standards",
@@ -58666,7 +58666,7 @@
         "why": "Junto com SQL Injection, forma a dupla clássica da OWASP."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "OWASP Top 10 — Segurança em Aplicações Web",
@@ -58762,7 +58762,7 @@
         "why": "Pilar técnico de segurança do Open Finance Brasil."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "OWASP Top 10 — Segurança em Aplicações Web",
@@ -58858,7 +58858,7 @@
         "why": "Diferença clássica entre Phishing (isca) e Pharming (desvio de DNS)."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "CERT.br — Cartilha de Segurança para a Internet",
@@ -58954,7 +58954,7 @@
         "why": "Medida nº 1 de resiliência contra ransomware."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "CERT.br — Cartilha de Segurança para a Internet",
@@ -59050,7 +59050,7 @@
         "why": "Estrutura padrão da ICP-Brasil cobrada em provas bancárias."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "ITI — Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil)",
@@ -59146,7 +59146,7 @@
         "why": "Conceito fundamental de bancos relacionais."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "PostgreSQL / ANSI SQL — Documentação Oficial de Linguagem SQL",
@@ -59242,7 +59242,7 @@
         "why": "Diferenciar INNER JOIN de LEFT JOIN é clássico em SQL."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "PostgreSQL / ANSI SQL — Documentação Oficial de Linguagem SQL",
@@ -59338,7 +59338,7 @@
         "why": "Tendência atual em engenharia de dados em nuvem."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "PostgreSQL / ANSI SQL — Documentação Oficial de Linguagem SQL",
@@ -59434,7 +59434,7 @@
         "why": "Tema atualíssimo de IA Generativa nos editais bancários."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "NIST — Cloud Computing & Cybersecurity Standards",
@@ -59530,7 +59530,7 @@
         "why": "Golpe muito comum contra clientes bancários no Brasil."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "CERT.br — Cartilha de Segurança para a Internet",
@@ -59626,7 +59626,7 @@
         "why": "Conceito básico de segurança de redes corporativas."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "CERT.br — Cartilha de Segurança para a Internet",
@@ -59721,7 +59721,7 @@
         "why": "Principal inovação estrutural do Drex cobrada em atualidades."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Drex (Real Digital)",
@@ -59816,7 +59816,7 @@
         "why": "Preserva a intermediação financeira e a estabilidade do SFN."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Drex (Real Digital)",
@@ -59911,7 +59911,7 @@
         "why": "O MED é tema frequente sobre segurança no ecossistema Pix."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Pix (MED, Pix Automático e Funcionalidades)",
@@ -60006,7 +60006,7 @@
         "why": "Diferencie Pix Automático (empresa cobra com autorização) de Pix Agendado Recorrente (usuário empurra)."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Pix (MED, Pix Automático e Funcionalidades)",
@@ -60103,7 +60103,7 @@
         "why": "A banca adora trocar Pix Saque por Pix Troco."
       },
       "isTrap": true,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Pix (MED, Pix Automático e Funcionalidades)",
@@ -60199,7 +60199,7 @@
         "why": "Princípio básico do Open Finance na Cesgranrio."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Open Finance Brasil",
@@ -60294,7 +60294,7 @@
         "why": "Integra conhecimentos de SFN com atualidades."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Open Finance Brasil",
@@ -60389,7 +60389,7 @@
         "why": "Trocar SCD por SEP é a pegadinha clássica sobre fintechs."
       },
       "isTrap": true,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Fintechs (SCD, SEP e ITP)",
@@ -60489,7 +60489,7 @@
         "why": "O ITP é peça-chave da fase de iniciação de pagamentos do Open Finance."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Fintechs (SCD, SEP e ITP)",
@@ -60584,7 +60584,7 @@
         "why": "Tendência forte no mercado financeiro brasileiro."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Fintechs (SCD, SEP e ITP)",
@@ -60679,7 +60679,7 @@
         "why": "Base das políticas de responsabilidade socioambiental (PRSAC) exigidas pelo BC."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Drex (Real Digital)",
@@ -60774,7 +60774,7 @@
         "why": "Distinção avançada em finanças sustentáveis."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Drex (Real Digital)",
@@ -60869,7 +60869,7 @@
         "why": "Tema de altíssima incidência em concursos do Banco do Brasil."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Lei nº 14.181/2021 — Prevenção e Tratamento do Superendividamento",
@@ -60966,7 +60966,7 @@
         "why": "Combate ao crédito predatório no varejo."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Lei nº 14.181/2021 — Prevenção e Tratamento do Superendividamento",
@@ -61061,7 +61061,7 @@
         "why": "Conceito essencial da economia verde e mercado de carbono."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Drex (Real Digital)",
@@ -61156,7 +61156,7 @@
         "why": "A tradução literal 'banco sombra' induz o candidato a achar que é crime."
       },
       "isTrap": true,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Fintechs (SCD, SEP e ITP)",
@@ -61252,7 +61252,7 @@
         "why": "Dinâmica competitiva básica do mercado bancário atual."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Fintechs (SCD, SEP e ITP)",
@@ -61347,7 +61347,7 @@
         "why": "Inovação recente da agenda evolutiva do Pix no Banco Central."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Pix (MED, Pix Automático e Funcionalidades)",
@@ -61442,7 +61442,7 @@
         "why": "Tema muito alinhado ao perfil do Banco do Brasil."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Drex (Real Digital)",
@@ -61537,7 +61537,7 @@
         "why": "Base conceitual ligada ao projeto Drex e ao futuro do mercado de capitais."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Drex (Real Digital)",
@@ -61632,7 +61632,7 @@
         "why": "Ganha força em provas após a Lei do Superendividamento."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Lei nº 14.181/2021 — Prevenção e Tratamento do Superendividamento",
@@ -61727,7 +61727,7 @@
         "why": "Fundamental para entender a rede de atendimento de BB, Caixa e BNB."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Banco Central do Brasil — Open Finance Brasil",
@@ -61825,7 +61825,7 @@
         "why": "Termos essenciais de contratos de crédito em inglês."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Oxford Learner's Dictionaries — Business & Finance Vocabulary",
@@ -61921,7 +61921,7 @@
         "why": "Vocabulário clássico de produtos de varejo bancário."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Oxford Learner's Dictionaries — Business & Finance Vocabulary",
@@ -62017,7 +62017,7 @@
         "why": "A Cesgranrio adora cobrar os dois sentidos de 'policy' na mesma frase."
       },
       "isTrap": true,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Cambridge Dictionary — Linking Words, Phrasal Verbs & False Friends",
@@ -62114,7 +62114,7 @@
         "why": "Dupla campeã de falsos cognatos nas provas da Cesgranrio."
       },
       "isTrap": true,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Cambridge Dictionary — Linking Words, Phrasal Verbs & False Friends",
@@ -62211,7 +62211,7 @@
         "why": "Ambos induzem tradução literal errada em português."
       },
       "isTrap": true,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Cambridge Dictionary — Linking Words, Phrasal Verbs & False Friends",
@@ -62308,7 +62308,7 @@
         "why": "Conectivos lógicos são cobrados em quase todas as provas de inglês."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Cambridge Dictionary — Linking Words, Phrasal Verbs & False Friends",
@@ -62404,7 +62404,7 @@
         "why": "Falsa aparência de 'fornecido' engana quem não conhece a conjunção."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Cambridge Dictionary — Linking Words, Phrasal Verbs & False Friends",
@@ -62500,7 +62500,7 @@
         "why": "Conectivo adversativo de altíssima frequência em textos econômicos."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Cambridge Dictionary — Linking Words, Phrasal Verbs & False Friends",
@@ -62596,7 +62596,7 @@
         "why": "Dois phrasal verbs muito parecidos que a banca adora contrastar."
       },
       "isTrap": true,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Cambridge Dictionary — Linking Words, Phrasal Verbs & False Friends",
@@ -62693,7 +62693,7 @@
         "why": "Muito comum em comunicados de tecnologia e produtos bancários."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Cambridge Dictionary — Linking Words, Phrasal Verbs & False Friends",
@@ -62789,7 +62789,7 @@
         "why": "Phrasal verbs frequentes em notícias corporativas de compliance."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Cambridge Dictionary — Linking Words, Phrasal Verbs & False Friends",
@@ -62885,7 +62885,7 @@
         "why": "Questão clássica de coesão referencial em inglês."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Cambridge Dictionary — Linking Words, Phrasal Verbs & False Friends",
@@ -62981,7 +62981,7 @@
         "why": "Dupla básica de vocabulário de investimentos."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Oxford Learner's Dictionaries — Business & Finance Vocabulary",
@@ -63077,7 +63077,7 @@
         "why": "Termo financeiro universalmente mantido em inglês no Brasil."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Oxford Learner's Dictionaries — Business & Finance Vocabulary",
@@ -63173,7 +63173,7 @@
         "why": "Distingue três termos que todo brasileiro traduz errado como 'taxa'."
       },
       "isTrap": true,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Cambridge Dictionary — Linking Words, Phrasal Verbs & False Friends",
@@ -63270,7 +63270,7 @@
         "why": "A banca testa tanto o sentido quanto a estrutura sem 'of' após despite."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Cambridge Dictionary — Linking Words, Phrasal Verbs & False Friends",
@@ -63366,7 +63366,7 @@
         "why": "Conceito clássico de Inglês Instrumental."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Cambridge Dictionary — Linking Words, Phrasal Verbs & False Friends",
@@ -63462,7 +63462,7 @@
         "why": "Interpretação direta de vocabulário de risco de crédito."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Oxford Learner's Dictionaries — Business & Finance Vocabulary",
@@ -63558,7 +63558,7 @@
         "why": "Diferença recorrente em textos de governança e ESG."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Oxford Learner's Dictionaries — Business & Finance Vocabulary",
@@ -63654,7 +63654,7 @@
         "why": "Combina phrasal verb e conjunção condicional negativa."
       },
       "isTrap": false,
-      "highYield": true,
+      "highYield": false,
       "sources": [
         {
           "title": "Cambridge Dictionary — Linking Words, Phrasal Verbs & False Friends",

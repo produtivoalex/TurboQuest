@@ -8,7 +8,7 @@
  "saleReadiness": {
   "status": "ready",
   "blockers": [],
-  "audioIncluded": false,
+  "audioIncluded": true,
   "note": "Produto pré-edital publicado para estudo em 20/12/2026: 945 questões aprovadas, 40 tópicos com micro-teoria e packs de lousa, simulado 60q/100pts validado. Página de vendas (Etapa 7) e piloto observado (Etapa 8) pendentes; áudio da lousa em produção — não anunciar como incluído até revisar."
  },
  "ownerOnlyPublishing": true,
@@ -127,7 +127,248 @@
    "Troca de papéis entre órgãos e institutos",
    "Negação incorreta de proposição condicional"
   ],
-  "topicIntelligence": [],
+  "topicIntelligence": {
+   "prf-pt-interpretacao": {
+    "incidencePct": 95,
+    "yieldTier": "core",
+    "boardPattern": "Cebraspe cobra inferência autorizada, função da linguagem predominante e variação adequada ao contexto.",
+    "classicTrap": "Alternativa verdadeira no mundo real, mas sem apoio no texto."
+   },
+   "prf-pt-generos": {
+    "incidencePct": 75,
+    "yieldTier": "medium",
+    "boardPattern": "Identificar tipo/gênero pela estrutura e pela finalidade do texto.",
+    "classicTrap": "Confundir tema do texto com gênero textual."
+   },
+   "prf-pt-ortografia": {
+    "incidencePct": 85,
+    "yieldTier": "high",
+    "boardPattern": "Cebraspe cobra grafia correta em palavras de uso administrativo e acentuação.",
+    "classicTrap": "Grafia antiga (pré-Acordo) apresentada como correta."
+   },
+   "prf-pt-coesao": {
+    "incidencePct": 92,
+    "yieldTier": "core",
+    "boardPattern": "Identificar o termo retomado por pronome ou expressão e o efeito da troca de conectivos.",
+    "classicTrap": "Atribuir o pronome ao referente mais próximo, e não ao correto."
+   },
+   "prf-pt-morfologia": {
+    "incidencePct": 85,
+    "yieldTier": "high",
+    "boardPattern": "Classificar a palavra pelo uso no contexto, não pela forma isolada.",
+    "classicTrap": "Classificar pela terminação sem olhar a função na frase."
+   },
+   "prf-pt-sintaxe": {
+    "incidencePct": 90,
+    "yieldTier": "core",
+    "boardPattern": "Cebraspe cobra análise sintática de frases administrativas e reescrita mantendo o sentido.",
+    "classicTrap": "Confundir predicativo com objeto direto."
+   },
+   "prf-rlm-proposicoes": {
+    "incidencePct": 85,
+    "yieldTier": "high",
+    "boardPattern": "Traduzir frases do cotidiano para a forma lógica e julgar o valor lógico.",
+    "classicTrap": "Tratar frase interrogativa ou exclamativa como proposição."
+   },
+   "prf-rlm-argumentacao": {
+    "incidencePct": 88,
+    "yieldTier": "core",
+    "boardPattern": "Cebraspe cobra validade do argumento e conclusão necessária.",
+    "classicTrap": "Aceitar conclusão plausível que não decorre das premissas."
+   },
+   "prf-rlm-conectivos": {
+    "incidencePct": 92,
+    "yieldTier": "core",
+    "boardPattern": "Construir tabela-verdade curta e negar proposições compostas.",
+    "classicTrap": "Negar o condicional como outro condicional."
+   },
+   "prf-rlm-combinatoria": {
+    "incidencePct": 70,
+    "yieldTier": "medium",
+    "boardPattern": "Decidir se a ordem importa antes de escolher a fórmula.",
+    "classicTrap": "Usar combinação quando a ordem importa (arranjo)."
+   },
+   "prf-rlm-probabilidade": {
+    "incidencePct": 75,
+    "yieldTier": "medium",
+    "boardPattern": "Calcular probabilidade como casos favoráveis sobre casos possíveis.",
+    "classicTrap": "Somar probabilidades de eventos que se sobrepõem sem descontar a interseção."
+   },
+   "prf-rlm-aritmetica": {
+    "incidencePct": 85,
+    "yieldTier": "high",
+    "boardPattern": "Cebraspe cobra interpretação do enunciado antes da conta.",
+    "classicTrap": "Aplicar porcentagem sobre a base errada."
+   },
+   "prf-arq-conceitos": {
+    "incidencePct": 88,
+    "yieldTier": "core",
+    "boardPattern": "Cebraspe cobra fases do ciclo de vida e valor do documento.",
+    "classicTrap": "Confundir arquivo intermediário com permanente."
+   },
+   "prf-arq-gestao": {
+    "incidencePct": 92,
+    "yieldTier": "core",
+    "boardPattern": "Identificar prazo de guarda e destinação correta do documento.",
+    "classicTrap": "Eliminar documento sem cumprir o prazo da tabela de temporalidade."
+   },
+   "prf-arq-armazenamento": {
+    "incidencePct": 80,
+    "yieldTier": "high",
+    "boardPattern": "Cebraspe cobra condições ideais de guarda e agentes de deterioração.",
+    "classicTrap": "Tratar preservação como apenas limpeza do depósito."
+   },
+   "prf-const-poder-constituinte": {
+    "incidencePct": 75,
+    "yieldTier": "medium",
+    "boardPattern": "Cebraspe cobra características do poder originário e limites ao poder de emenda.",
+    "classicTrap": "Tratar o poder derivado como ilimitado."
+   },
+   "prf-const-direitos-fundamentais": {
+    "incidencePct": 95,
+    "yieldTier": "core",
+    "boardPattern": "Cebraspe cobra o remédio cabível para cada situação e o rol do art. 5º.",
+    "classicTrap": "Trocar habeas data por mandado de segurança."
+   },
+   "prf-const-poder-executivo": {
+    "incidencePct": 85,
+    "yieldTier": "high",
+    "boardPattern": "Identificar a competência de cada ente e as atribuições presidenciais.",
+    "classicTrap": "Atribuir à União competência comum ou concorrente."
+   },
+   "prf-const-ordem-social": {
+    "incidencePct": 80,
+    "yieldTier": "high",
+    "boardPattern": "Cebraspe cobra os três pilares da seguridade e deveres ambientais.",
+    "classicTrap": "Confundir assistência social (sem contribuição) com previdência (contributiva)."
+   },
+   "prf-etica-conceitos": {
+    "incidencePct": 75,
+    "yieldTier": "medium",
+    "boardPattern": "Cebraspe cobra a distinção ética x moral e princípios aplicáveis ao caso concreto.",
+    "classicTrap": "Tratar ética e moral como sinônimos perfeitos."
+   },
+   "prf-etica-funcao-publica": {
+    "incidencePct": 92,
+    "yieldTier": "core",
+    "boardPattern": "Identificar dever, vedação ou comissão de ética competente no caso concreto.",
+    "classicTrap": "Atribuir à comissão de ética poder de aplicar demissão."
+   },
+   "prf-etica-transparencia": {
+    "incidencePct": 88,
+    "yieldTier": "core",
+    "boardPattern": "Cebraspe cobra prazos e exceções da LAI e hipóteses de conflito de interesses.",
+    "classicTrap": "Tratar toda informação pública como sigilosa por padrão."
+   },
+   "prf-tic-internet": {
+    "incidencePct": 85,
+    "yieldTier": "high",
+    "boardPattern": "Cebraspe cobra diferenças entre internet, intranet e extranet e boas práticas de uso.",
+    "classicTrap": "Confundir intranet (rede interna restrita) com internet pública."
+   },
+   "prf-tic-sistema-operacional": {
+    "incidencePct": 82,
+    "yieldTier": "high",
+    "boardPattern": "Cebraspe cobra operações de arquivos e atalhos mais usados.",
+    "classicTrap": "Confundir mover com copiar arquivo."
+   },
+   "prf-tic-redes": {
+    "incidencePct": 78,
+    "yieldTier": "high",
+    "boardPattern": "Identificar equipamento e protocolo pela função descrita.",
+    "classicTrap": "Trocar roteador por switch."
+   },
+   "prf-tic-hardware-software": {
+    "incidencePct": 75,
+    "yieldTier": "medium",
+    "boardPattern": "Cebraspe cobra função de cada componente e classificação de software.",
+    "classicTrap": "Classificar sistema operacional como software aplicativo."
+   },
+   "prf-tic-transformacao-digital": {
+    "incidencePct": 72,
+    "yieldTier": "medium",
+    "boardPattern": "Cebraspe cobra conceitos de governo digital e validade de documentos eletrônicos.",
+    "classicTrap": "Tratar documento digital assinado como sem valor jurídico."
+   },
+   "prf-tic-seguranca-cloud": {
+    "incidencePct": 90,
+    "yieldTier": "core",
+    "boardPattern": "Identificar a ameaça ou a medida de proteção adequada ao caso.",
+    "classicTrap": "Confundir backup com sincronização em nuvem."
+   },
+   "prf-adm-evolucao": {
+    "incidencePct": 90,
+    "yieldTier": "core",
+    "boardPattern": "Cebraspe cobra características de cada modelo e marcos das reformas.",
+    "classicTrap": "Atribuir traço patrimonialista ao modelo gerencial."
+   },
+   "prf-adm-gestao-pessoas": {
+    "incidencePct": 85,
+    "yieldTier": "high",
+    "boardPattern": "Cebraspe cobra conceitos de gestão de pessoas aplicados ao caso concreto.",
+    "classicTrap": "Confundir avaliação de desempenho com avaliação de cargos."
+   },
+   "prf-adm-etd": {
+    "incidencePct": 78,
+    "yieldTier": "high",
+    "boardPattern": "Identificar o nível de avaliação de treinamento descrito no caso.",
+    "classicTrap": "Confundir treinamento (cargo atual) com desenvolvimento (carreira)."
+   },
+   "prf-leg-art144": {
+    "incidencePct": 90,
+    "yieldTier": "core",
+    "boardPattern": "Cebraspe cobra o rol do art. 144 e a missão constitucional da PRF.",
+    "classicTrap": "Atribuir à PRF o patrulhamento de rodovias estaduais."
+   },
+   "prf-leg-ctb-art20": {
+    "incidencePct": 92,
+    "yieldTier": "core",
+    "boardPattern": "Identificar a competência da PRF no caso concreto de fiscalização e autuação.",
+    "classicTrap": "Confundir competência da PRF com a dos órgãos estaduais de trânsito."
+   },
+   "prf-leg-organizacao": {
+    "incidencePct": 82,
+    "yieldTier": "high",
+    "boardPattern": "Cebraspe cobra atribuições e estrutura organizacional da PRF.",
+    "classicTrap": "Atribuir à PRF atribuição de outro órgão do Sistema Nacional de Trânsito."
+   },
+   "prf-dadm-organizacao": {
+    "incidencePct": 88,
+    "yieldTier": "core",
+    "boardPattern": "Cebraspe cobra a natureza jurídica de cada entidade e a diferença entre descentralização e desconcentração.",
+    "classicTrap": "Confundir desconcentração (órgãos) com descentralização (entidades)."
+   },
+   "prf-dadm-atos": {
+    "incidencePct": 95,
+    "yieldTier": "core",
+    "boardPattern": "Cebraspe cobra requisitos e atributos no caso concreto e a invalidação do ato.",
+    "classicTrap": "Tratar todo ato administrativo como autoexecutável."
+   },
+   "prf-dadm-agentes": {
+    "incidencePct": 92,
+    "yieldTier": "core",
+    "boardPattern": "Cebraspe cobra provimento/vacância e responsabilidade civil, penal e administrativa.",
+    "classicTrap": "Confundir exoneração com demissão."
+   },
+   "prf-dadm-poderes": {
+    "incidencePct": 90,
+    "yieldTier": "core",
+    "boardPattern": "Identificar o poder exercido e o vício (excesso ou desvio) no caso concreto.",
+    "classicTrap": "Confundir poder de polícia com poder disciplinar."
+   },
+   "prf-dadm-licitacao": {
+    "incidencePct": 85,
+    "yieldTier": "high",
+    "boardPattern": "Cebraspe cobra modalidade cabível e hipóteses de contratação direta.",
+    "classicTrap": "Confundir dispensa com inexigibilidade de licitação."
+   },
+   "prf-dadm-controle": {
+    "incidencePct": 80,
+    "yieldTier": "high",
+    "boardPattern": "Cebraspe cobra o tipo de controle e a responsabilidade objetiva (teoria do risco administrativo).",
+    "classicTrap": "Exigir prova de culpa do agente para responsabilizar o Estado."
+   }
+  },
   "highYieldTopics": [
    {
     "topicId": "prf-pt-interpretacao",

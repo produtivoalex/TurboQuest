@@ -70,7 +70,7 @@
     if (!/^\d{4}$/.test(savedPin) || pinSyncInFlight) return;
     pinSyncInFlight = true;
     try {
-      const getRes = await fetch(`/api/sync?pin=${encodeURIComponent(savedPin)}`, { cache: 'no-store' });
+      const getRes = await fetch('/api/sync', { cache: 'no-store', headers: { 'x-tq-pin': savedPin } });
       const getJson = await getRes.json().catch(() => null);
       if (getRes.ok && getJson?.found && getJson?.payload?.products) {
         const beforeCoins = state.coins;
@@ -113,7 +113,7 @@
   let bgUseA = true, currentView = 'home';
 
   function bgSceneFor() {
-    return '/assets/bg-caixa.jpg';
+    return '/assets/bg-caixa.webp';
   }
 
   function applyBgUrl(url) {
@@ -175,9 +175,9 @@
     if (productCache.has(productEntry.id)) return productCache.get(productEntry.id);
     const base = productEntry.basePath;
     const [m, t, q] = await Promise.all([
-      fetch(`${base}/banco-manifesto.json?v=${Date.now()}`, { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error('Manifesto indisponível'); return r.json(); }),
-      fetch(`${base}/taxonomia.json?v=${Date.now()}`, { cache: 'no-store' }).then(r => r.ok ? r.json() : { questionTopics: [] }).catch(() => ({ questionTopics: [] })),
-      fetch(`${base}/questions.json?v=${Date.now()}`, { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error('Banco indisponível'); return r.json(); })
+      fetch(`${base}/banco-manifesto.json`).then(r => { if (!r.ok) throw new Error('Manifesto indisponível'); return r.json(); }),
+      fetch(`${base}/taxonomia.json`).then(r => r.ok ? r.json() : { questionTopics: [] }).catch(() => ({ questionTopics: [] })),
+      fetch(`${base}/questions.json`).then(r => { if (!r.ok) throw new Error('Banco indisponível'); return r.json(); })
     ]);
     const bundle = { manifest: m, taxonomy: t, bank: (q.questions || []).filter(item => item.status === 'approved') };
     productCache.set(productEntry.id, bundle);
@@ -304,7 +304,7 @@
       badge: 'Combo · 3 Bancos',
       accent: '#facc15',
       font: "'Montserrat', sans-serif",
-      bg: '/assets/bg-bb.jpg',
+      bg: '/assets/bg-bb.webp',
       lockupAlign: 'center',
       lockupHtml: `<span style="font-size:8.5px;font-weight:900;letter-spacing:.2em;color:#fde047">COMBO · 3 BANCOS</span><span style="font-family:'Playfair Display',serif;font-style:italic;font-size:15px;color:#f4f4f5">Carreiras</span><span style="font-family:'Montserrat',sans-serif;font-weight:900;font-size:21px;line-height:1;background:linear-gradient(180deg,#fef08a,#f59e0b);-webkit-background-clip:text;color:transparent">BANCÁRIAS</span>`,
       salary: 'R$ 6.000+ (salário + benefícios)',
@@ -316,7 +316,7 @@
       badge: 'Edital Ativo',
       accent: '#38bdf8',
       font: "'Anton', sans-serif",
-      bg: '/assets/bg-gcm-parnaiba.jpg',
+      bg: '/assets/bg-gcm-parnaiba.webp',
       lockupAlign: 'left',
       lockupHtml: `<span style="font-size:8.5px;font-weight:900;letter-spacing:.16em;color:#38bdf8">SEGURANÇA MUNICIPAL</span><span style="font-family:'Anton',sans-serif;font-style:italic;font-size:29px;line-height:.92;color:#fff">GCM</span><span style="font-family:'Oswald',sans-serif;font-size:17px;letter-spacing:.08em;color:#7dd3fc">PARNAÍBA</span>`,
       salary: 'R$ 1.850 + gratificações',
@@ -328,7 +328,7 @@
       badge: 'Pré-Edital · FGV',
       accent: '#fb923c',
       font: "'Cinzel', serif",
-      bg: '/assets/bg-bnb.jpg',
+      bg: '/assets/bg-bnb.webp',
       lockupAlign: 'center',
       lockupHtml: `<span style="font-family:'Dancing Script',cursive;font-size:20px;line-height:1;color:#fdba74">Banco do</span><span style="font-family:'Cinzel',serif;font-weight:900;font-size:19px;letter-spacing:.1em;color:#fff">NORDESTE</span>`,
       salary: 'R$ 4.381,78 inicial',
@@ -340,7 +340,7 @@
       badge: 'Em breve',
       accent: '#f59e0b',
       font: "'Cinzel', serif",
-      bg: '/assets/bg-inss.jpg',
+      bg: '/assets/bg-inss.webp',
       lockupAlign: 'center',
       lockupHtml: `<span style="font-family:'Playfair Display',serif;font-style:italic;font-size:13px;color:#fcd34d">Previdência</span><span style="font-family:'Cinzel',serif;font-weight:900;font-size:30px;letter-spacing:.12em;line-height:.98;color:#fff">INSS</span>`,
       salary: 'R$ 5.905,79 inicial',
@@ -352,7 +352,7 @@
       badge: 'Em breve',
       accent: '#ef4444',
       font: "'Bebas Neue', sans-serif",
-      bg: '/assets/bg-prf.jpg',
+      bg: '/assets/bg-prf.webp',
       lockupAlign: 'left',
       lockupHtml: `<span style="font-size:8.5px;font-weight:900;letter-spacing:.18em;color:#ef4444">OPERAÇÃO RODOVIA</span><span style="font-family:'Bebas Neue',sans-serif;font-size:36px;letter-spacing:.08em;line-height:.9;color:#fff">PRF</span>`,
       salary: 'R$ 10.790,87 inicial',
@@ -364,7 +364,7 @@
       badge: 'Em breve',
       accent: '#fde047',
       font: "'Montserrat', sans-serif",
-      bg: '/assets/bg-bb.jpg',
+      bg: '/assets/bg-bb.webp',
       lockupAlign: 'center',
       lockupHtml: `<span style="font-family:'Oswald',sans-serif;font-size:13px;letter-spacing:.2em;color:#fef08a">BANCO DO</span><span style="font-family:'Montserrat',sans-serif;font-weight:900;font-size:24px;line-height:.95;color:#facc15">BRASIL</span>`,
       salary: 'R$ 5.436+ (com benefícios)',
@@ -376,7 +376,7 @@
       badge: 'Em breve',
       accent: '#60a5fa',
       font: "'Oswald', sans-serif",
-      bg: '/assets/bg-caixa.jpg',
+      bg: '/assets/bg-caixa.webp',
       lockupAlign: 'left',
       lockupHtml: `<span style="font-family:'Montserrat',sans-serif;font-weight:900;font-size:25px;line-height:.95;color:#fff">CAIXA</span><span style="font-family:'Oswald',sans-serif;font-size:14px;letter-spacing:.18em;color:#60a5fa">ECONÔMICA</span>`,
       salary: 'R$ 5.575+ (com benefícios)',
@@ -441,7 +441,7 @@
 
   function openOpportunityDetails(entry, isSoon = false) {
     const metaInfo = CONTEST_POSTER_META[entry.id] || {};
-    if ($('#productHeroBg')) $('#productHeroBg').style.backgroundImage = `url('${metaInfo.bg || '/assets/bg-bb.jpg'}')`;
+    if ($('#productHeroBg')) $('#productHeroBg').style.backgroundImage = `url('${metaInfo.bg || '/assets/bg-bb.webp'}')`;
     if (isSoon) {
       $('#productKicker').textContent = '⏳ Em breve';
       $('#productTitle').textContent = metaInfo.title || entry.title;
@@ -480,7 +480,7 @@
 
     const cardBg = document.createElement('div');
     cardBg.className = 'card-bg';
-    cardBg.style.backgroundImage = `url('${metaInfo.bg || '/assets/bg-bb.jpg'}')`;
+    cardBg.style.backgroundImage = `url('${metaInfo.bg || '/assets/bg-bb.webp'}')`;
 
     const top = document.createElement('div');
     top.className = 'card-top';
@@ -616,7 +616,7 @@
   function renderProductDetails() {
     if (!manifest) return;
     const metaInfo = CONTEST_POSTER_META[manifest.id] || {};
-    if ($('#productHeroBg')) $('#productHeroBg').style.backgroundImage = `url('${metaInfo.bg || '/assets/bg-bb.jpg'}')`;
+    if ($('#productHeroBg')) $('#productHeroBg').style.backgroundImage = `url('${metaInfo.bg || '/assets/bg-bb.webp'}')`;
     $('#productKicker').textContent = manifest.mode === 'pre_edital' ? '🛡️ Pré-Edital' : '🚨 Edital Ativo';
     $('#productTitle').textContent = metaInfo.title || manifest.title;
     $('#productMeta').textContent = CONTEST_SHORT_DESC[manifest.id] || manifest.title;
@@ -1261,7 +1261,7 @@
         bonusDone: session.campaignMission.bonusDone,
         bonusQuestionIds: (session.campaignMission.bonusQuestions || []).map(q => q.id)
       } : null,
-      isBonus: Boolean(session.isBonus),
+      isBonus: Boolean(session.isBonus), shuffleSeed: session.shuffleSeed || 0,
       sessionMs, questionMs, result: sessionResult, answeredIndex: selectedAnswer,
       confidenceSaved, causeSaved, role: ps.role
     };
@@ -1560,7 +1560,7 @@
     }
     // Piloto da Etapa 1 continua como reserva (ex.: pack de Bancárias).
     try {
-      const res = await fetch('./data/caderno-vivo-piloto.json', { cache: 'no-store' });
+      const res = await fetch('./data/caderno-vivo-piloto.json');
       if (res.ok) {
         for (const p of await res.json()) {
           if (!covered.has(p.id)) merged.push(p);
@@ -1574,7 +1574,7 @@
   async function loadLousaAudio() {
     if (lousaAudioManifest) return lousaAudioManifest;
     try {
-      const res = await fetch('./data/lousa-audio.json', { cache: 'no-store' });
+      const res = await fetch('./data/lousa-audio.json');
       if (res.ok) lousaAudioManifest = await res.json();
     } catch {}
     return lousaAudioManifest || {};
@@ -1584,10 +1584,10 @@
   async function loadQuestionAudio() {
     if (lousaQAudioManifest) return lousaQAudioManifest;
     try {
-      const res = await fetch('./data/lousa-q3-audio.json', { cache: 'no-store' });
+      const res = await fetch('./data/lousa-q3-audio.json');
       if (res.ok) lousaQAudioManifest = await res.json();
       // Clipes das explicações alternativas da questão (chaves id#b/id#c).
-      const alt = await fetch('./data/lousa-q3-alt-audio.json', { cache: 'no-store' });
+      const alt = await fetch('./data/lousa-q3-alt-audio.json');
       if (alt.ok) lousaQAudioManifest = { ...(lousaQAudioManifest || {}), ...(await alt.json()) };
     } catch {}
     return lousaQAudioManifest || {};
@@ -1669,11 +1669,11 @@
   async function loadQuestionExpl() {
     if (lousaQExpl) return lousaQExpl;
     try {
-      const res = await fetch('./data/lousa-questoes.json', { cache: 'no-store' });
+      const res = await fetch('./data/lousa-questoes.json');
       if (res.ok) lousaQExpl = await res.json();
       // Duas explicações alternativas por questão, sobre o exato assunto
       // dela, escritas de formas diferentes.
-      const alt = await fetch('./data/lousa-questoes-alt.json', { cache: 'no-store' });
+      const alt = await fetch('./data/lousa-questoes-alt.json');
       if (alt.ok) lousaQExplAlt = await alt.json();
     } catch {}
     return lousaQExpl || {};
@@ -3096,7 +3096,7 @@
       const refill = manifest?.mode === 'pre_edital'
         ? E.buildPreEditalQueue(remaining, pState(), state, manifest, pState().role, 30, Date.now())
         : E.buildQueue(remaining, pState(), manifest, pState().role, 30, Date.now(), state);
-      queue.push(...refill);
+      queue.push(...E.diversifySessionOptions(refill, (session.shuffleSeed || 0) + queue.length));
     }
     at++;
     draw();
@@ -3130,10 +3130,12 @@
   }
 
   function beginSession(minutes, kind, opts = {}) {
+    const shuffleSeed = Date.now();
     if (E.diversifySessionOptions && Array.isArray(queue)) {
-      queue = E.diversifySessionOptions(queue);
+      queue = E.diversifySessionOptions(queue, shuffleSeed);
     }
     session = {
+      shuffleSeed,
       minutes,
       kind,
       lives: opts.lives || 0,
@@ -3258,13 +3260,14 @@
       ps.activeSession = null; save(); renderResume();
       return toast('Sessão antiga incompatível removida.');
     }
-    queue = E.diversifySessionOptions ? E.diversifySessionOptions(saved.queueIds.map(id => byId.get(id))) : saved.queueIds.map(id => byId.get(id));
+    queue = E.diversifySessionOptions ? E.diversifySessionOptions(saved.queueIds.map(id => byId.get(id)), saved.shuffleSeed || 0) : saved.queueIds.map(id => byId.get(id));
     at = saved.at;
     let restoredMission = saved.campaignMission || null;
     if (restoredMission && Array.isArray(restoredMission.bonusQuestionIds)) {
       restoredMission = { ...restoredMission, bonusQuestions: restoredMission.bonusQuestionIds.map(id => byId.get(id)).filter(Boolean) };
     }
     session = {
+      shuffleSeed: saved.shuffleSeed || 0,
       minutes: saved.minutes || 0,
       kind: saved.kind || 'regular',
       lives: saved.lives || 0,
@@ -3415,7 +3418,7 @@
       questionIds: mockState.questions.map(q => q.id),
       answers: { ...mockState.answers },
       flagged: [...mockState.flagged],
-      timeByQ: { ...mockState.timeByQ }
+      timeByQ: { ...mockState.timeByQ }, shuffleSeed: mockState.shuffleSeed || 0
     };
     save();
   }
@@ -3425,11 +3428,13 @@
     ps.pausedMock = null;
     save();
     const role = $('#role').value || manifest.roles[0]?.id;
-    const questions = E.buildOfficialMock(bank, manifest, role);
+    const shuffleSeed = Date.now();
+    const questions = E.diversifySessionOptions(E.buildOfficialMock(bank, manifest, role), shuffleSeed);
     if (!questions.length) return toast('Banco insuficiente para montar o simulado.');
     const durationMs = (manifest.exam.durationHours || 4) * 3600000;
     mockState = {
       role,
+      shuffleSeed,
       questions,
       at: 0,
       answers: {},
@@ -3885,7 +3890,7 @@
         $('#leagueBoard').replaceChildren(...rowsToShow.map(r => {
           const row = document.createElement('div');
           row.className = `league-row is-${r.zone}${r.isUser ? ' is-me' : ''}`;
-          row.innerHTML = `<span><b>#${r.rank}</b> ${r.icon} ${r.name}</span><span>${r.xp} XP</span>`;
+          row.innerHTML = `<span><b>#${r.rank}</b> ${escapeSvgTxt(r.icon)} ${escapeSvgTxt(r.name)}</span><span>${r.xp} XP</span>`;
           return row;
         }));
       }
@@ -4069,7 +4074,7 @@
     localStorage.setItem('tq-sync-pin', pin);
     if (statusEl) statusEl.textContent = `Sincronizando ID ${pin}…`;
     try {
-      const getRes = await fetch(`/api/sync?pin=${encodeURIComponent(pin)}`, { cache: 'no-store' });
+      const getRes = await fetch('/api/sync', { cache: 'no-store', headers: { 'x-tq-pin': pin } });
       const getJson = await getRes.json().catch(() => null);
       if (getRes.status === 501 || getJson?.reason === 'kv_not_configured') {
         if (statusEl) statusEl.textContent = `ID ${pin} salvo neste aparelho. Para nuvem entre dispositivos, vincule o KV "TQ_SYNC" no Cloudflare Pages (ou use "Copiar backup").`;
@@ -4444,9 +4449,10 @@
     $('#mockResumeModal').hidden = true;
     const ps = pState();
     const byId = new Map(bank.map(q => [q.id, q]));
-    const qs = (ps.pausedMock?.questionIds || []).map(id => byId.get(id)).filter(Boolean);
+    const qs = E.diversifySessionOptions((ps.pausedMock?.questionIds || []).map(id => byId.get(id)).filter(Boolean), ps.pausedMock?.shuffleSeed || 0);
     if (!qs.length) return launchNewOfficialMock();
     mockState = {
+      shuffleSeed: ps.pausedMock?.shuffleSeed || 0,
       questions: qs, role: ps.pausedMock.role || ps.role || manifest.roles[0]?.id,
       at: ps.pausedMock.at || 0, answers: ps.pausedMock.answers || {},
       flagged: new Set(ps.pausedMock.flagged || []), struck: {},
@@ -4759,6 +4765,34 @@
     setTimeout(startWelcomeTour, 900);
   }
 
+  if ($('#replayTourBtn')) $('#replayTourBtn').addEventListener('click', () => startWelcomeTour());
+
+  // Convite de instalação do PWA (uma vez, dispensável).
+  let installPromptEvent = null;
+  window.addEventListener('beforeinstallprompt', e => {
+    e.preventDefault();
+    installPromptEvent = e;
+    if (localStorage.getItem('tq-install-dismissed')) return;
+    setTimeout(() => {
+      if (!installPromptEvent || document.querySelector('.install-banner')) return;
+      const banner = document.createElement('div');
+      banner.className = 'install-banner';
+      banner.innerHTML = '<p><b>Instale o TurboQuest</b><br>Abre mais rápido, guarda os áudios e avisa do streak.</p><button class="blue" type="button" style="padding:9px 15px">Instalar</button><button class="textbtn" type="button" aria-label="Dispensar">✕</button>';
+      const [installBtn, closeBtn] = banner.querySelectorAll('button');
+      installBtn.addEventListener('click', async () => {
+        banner.remove();
+        installPromptEvent.prompt();
+        await installPromptEvent.userChoice.catch(() => {});
+        installPromptEvent = null;
+      });
+      closeBtn.addEventListener('click', () => {
+        banner.remove();
+        try { localStorage.setItem('tq-install-dismissed', '1'); } catch {}
+      });
+      document.body.appendChild(banner);
+    }, 45000);
+  });
+
   syncBgScene('home');
   initAuth();
   fetch(`/content/catalog.json?v=${Date.now()}`, { cache: 'no-store' })
@@ -4774,7 +4808,11 @@
       else maybeStartWelcomeTour();
       runSmartNotifications();
     })
-    .catch(() => toast('Não foi possível carregar o catálogo de estudos.'));
+    .catch(() => {
+      const el = $('#homeLoading');
+      if (el) el.innerHTML = 'Não foi possível carregar os concursos.<br><button class="blue" type="button" style="margin-top:12px;padding:10px 18px" onclick="location.reload()">Tentar de novo</button>';
+      toast('Não foi possível carregar o catálogo de estudos.');
+    });
 
   setInterval(() => { updateStreakRisk(); runSmartNotifications(); }, 60000);
   if ('serviceWorker' in navigator) {

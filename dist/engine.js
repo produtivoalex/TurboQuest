@@ -1366,28 +1366,42 @@
     };
   }
 
-  function diversifySessionOptions(questions) {
+  // Embaralha as alternativas de cada questão com semente da sessão:
+  // a posição do gabarito fica uniforme (o banco concentra respostas em
+  // A/B) e estável ao pausar/retomar com a mesma semente.
+  function diversifySessionOptions(questions, seed = 0) {
     if (!Array.isArray(questions) || !questions.length) return [];
-    let prevAns = -1;
+    const hash = str => {
+      let h = 2166136261;
+      for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
+      return h >>> 0;
+    };
+    const rng = s => () => { s = (Math.imul(s, 1664525) + 1013904223) >>> 0; return s / 4294967296; };
+    // Posições-alvo do gabarito balanceadas ao longo da sessão.
+    const maxOpts = Math.max(...questions.map(q => (q.options || []).length), 2);
+    const targets = questions.map((_, i) => i % maxOpts);
+    const randT = rng(hash(`targets:${seed}`));
+    for (let i = targets.length - 1; i > 0; i--) {
+      const j = Math.floor(randT() * (i + 1));
+      [targets[i], targets[j]] = [targets[j], targets[i]];
+    }
     return questions.map((q, idx) => {
       const opts = Array.isArray(q.options) ? q.options : [];
       if (opts.length < 2 || !Number.isInteger(q.answer) || q.answer < 0 || q.answer >= opts.length) return q;
-      const candidates = opts.map((_, i) => i).filter(i => i !== prevAns);
-      // Pick a target index deterministically varied from prevAns
-      const seed = (String(q.id || '').split('').reduce((s, ch) => s + ch.charCodeAt(0), 0) + idx * 7) % candidates.length;
-      const targetAns = candidates[seed];
-      prevAns = targetAns;
-      if (targetAns === q.answer) return q;
-      // Swap q.answer with targetAns, and shuffle remaining indices lightly
-      const perm = opts.map((_, i) => i);
-      const tmp = perm[targetAns];
-      perm[targetAns] = perm[q.answer];
-      perm[q.answer] = tmp;
-      const newOpts = perm.map(oldIdx => opts[oldIdx]);
+      const target = Math.min(targets[idx], opts.length - 1);
+      const rand = rng(hash(`${q.id}:${seed}`));
+      const wrong = opts.map((_, i) => i).filter(i => i !== q.answer);
+      for (let i = wrong.length - 1; i > 0; i--) {
+        const j = Math.floor(rand() * (i + 1));
+        [wrong[i], wrong[j]] = [wrong[j], wrong[i]];
+      }
+      const perm = [];
+      let w = 0;
+      for (let pos = 0; pos < opts.length; pos++) perm.push(pos === target ? q.answer : wrong[w++]);
       const newWhyWrong = Array.isArray(q.whyWrong) && q.whyWrong.length === opts.length
         ? perm.map(oldIdx => q.whyWrong[oldIdx])
         : q.whyWrong;
-      return { ...q, options: newOpts, answer: targetAns, whyWrong: newWhyWrong };
+      return { ...q, options: perm.map(oldIdx => opts[oldIdx]), answer: target, whyWrong: newWhyWrong };
     });
   }
 
