@@ -9999,6 +9999,966 @@
    0.6919
   ]
  },
+ "bank-hard-001": {
+  "src": "audio/lousa-q3/bank-hard-001.mp3",
+  "dur": 32.17,
+  "seg": [
+   0.1643,
+   0.5523
+  ]
+ },
+ "bank-hard-002": {
+  "src": "audio/lousa-q3/bank-hard-002.mp3",
+  "dur": 32.39,
+  "seg": [
+   0.1958,
+   0.6085
+  ]
+ },
+ "bank-hard-003": {
+  "src": "audio/lousa-q3/bank-hard-003.mp3",
+  "dur": 31.69,
+  "seg": [
+   0.2004,
+   0.6101
+  ]
+ },
+ "bank-hard-004": {
+  "src": "audio/lousa-q3/bank-hard-004.mp3",
+  "dur": 31.53,
+  "seg": [
+   0.2038,
+   0.6096
+  ]
+ },
+ "bank-hard-005": {
+  "src": "audio/lousa-q3/bank-hard-005.mp3",
+  "dur": 30.15,
+  "seg": [
+   0.1816,
+   0.6049
+  ]
+ },
+ "bank-hard-006": {
+  "src": "audio/lousa-q3/bank-hard-006.mp3",
+  "dur": 30.5,
+  "seg": [
+   0.1842,
+   0.5838
+  ]
+ },
+ "bank-hard-007": {
+  "src": "audio/lousa-q3/bank-hard-007.mp3",
+  "dur": 30.09,
+  "seg": [
+   0.1966,
+   0.5879
+  ]
+ },
+ "bank-hard-008": {
+  "src": "audio/lousa-q3/bank-hard-008.mp3",
+  "dur": 30.02,
+  "seg": [
+   0.1724,
+   0.5862
+  ]
+ },
+ "bank-hard-009": {
+  "src": "audio/lousa-q3/bank-hard-009.mp3",
+  "dur": 30.12,
+  "seg": [
+   0.1962,
+   0.6038
+  ]
+ },
+ "bank-hard-010": {
+  "src": "audio/lousa-q3/bank-hard-010.mp3",
+  "dur": 32.42,
+  "seg": [
+   0.1929,
+   0.616
+  ]
+ },
+ "bank-hard-011": {
+  "src": "audio/lousa-q3/bank-hard-011.mp3",
+  "dur": 30.95,
+  "seg": [
+   0.1962,
+   0.6094
+  ]
+ },
+ "bank-hard-012": {
+  "src": "audio/lousa-q3/bank-hard-012.mp3",
+  "dur": 31.56,
+  "seg": [
+   0.1815,
+   0.6049
+  ]
+ },
+ "bank-hard-013": {
+  "src": "audio/lousa-q3/bank-hard-013.mp3",
+  "dur": 31.11,
+  "seg": [
+   0.1971,
+   0.6133
+  ]
+ },
+ "bank-hard-014": {
+  "src": "audio/lousa-q3/bank-hard-014.mp3",
+  "dur": 31.66,
+  "seg": [
+   0.1841,
+   0.6205
+  ]
+ },
+ "bank-hard-015": {
+  "src": "audio/lousa-q3/bank-hard-015.mp3",
+  "dur": 30.5,
+  "seg": [
+   0.2097,
+   0.6161
+  ]
+ },
+ "bank-hard-016": {
+  "src": "audio/lousa-q3/bank-hard-016.mp3",
+  "dur": 29.38,
+  "seg": [
+   0.1765,
+   0.6085
+  ]
+ },
+ "bank-hard-017": {
+  "src": "audio/lousa-q3/bank-hard-017.mp3",
+  "dur": 32.49,
+  "seg": [
+   0.1638,
+   0.605
+  ]
+ },
+ "bank-hard-018": {
+  "src": "audio/lousa-q3/bank-hard-018.mp3",
+  "dur": 32.04,
+  "seg": [
+   0.22,
+   0.609
+  ]
+ },
+ "bank-hard-019": {
+  "src": "audio/lousa-q3/bank-hard-019.mp3",
+  "dur": 31.88,
+  "seg": [
+   0.1922,
+   0.6097
+  ]
+ },
+ "bank-hard-020": {
+  "src": "audio/lousa-q3/bank-hard-020.mp3",
+  "dur": 32.42,
+  "seg": [
+   0.1955,
+   0.6109
+  ]
+ },
+ "bank-hard-021": {
+  "src": "audio/lousa-q3/bank-hard-021.mp3",
+  "dur": 31.08,
+  "seg": [
+   0.2046,
+   0.6371
+  ]
+ },
+ "bank-hard-022": {
+  "src": "audio/lousa-q3/bank-hard-022.mp3",
+  "dur": 28.58,
+  "seg": [
+   0.1609,
+   0.609
+  ]
+ },
+ "bank-hard-023": {
+  "src": "audio/lousa-q3/bank-hard-023.mp3",
+  "dur": 28.49,
+  "seg": [
+   0.2058,
+   0.6269
+  ]
+ },
+ "bank-hard-024": {
+  "src": "audio/lousa-q3/bank-hard-024.mp3",
+  "dur": 28.36,
+  "seg": [
+   0.1786,
+   0.6111
+  ]
+ },
+ "bank-hard-025": {
+  "src": "audio/lousa-q3/bank-hard-025.mp3",
+  "dur": 33.29,
+  "seg": [
+   0.1993,
+   0.6106
+  ]
+ },
+ "bank-hard-026": {
+  "src": "audio/lousa-q3/bank-hard-026.mp3",
+  "dur": 30.12,
+  "seg": [
+   0.2008,
+   0.6233
+  ]
+ },
+ "bank-hard-027": {
+  "src": "audio/lousa-q3/bank-hard-027.mp3",
+  "dur": 31.02,
+  "seg": [
+   0.1919,
+   0.624
+  ]
+ },
+ "bank-hard-028": {
+  "src": "audio/lousa-q3/bank-hard-028.mp3",
+  "dur": 31.34,
+  "seg": [
+   0.1944,
+   0.5963
+  ]
+ },
+ "bank-hard-029": {
+  "src": "audio/lousa-q3/bank-hard-029.mp3",
+  "dur": 30.98,
+  "seg": [
+   0.212,
+   0.6268
+  ]
+ },
+ "bank-hard-030": {
+  "src": "audio/lousa-q3/bank-hard-030.mp3",
+  "dur": 33.45,
+  "seg": [
+   0.1951,
+   0.6341
+  ]
+ },
+ "bank-hard-031": {
+  "src": "audio/lousa-q3/bank-hard-031.mp3",
+  "dur": 31.85,
+  "seg": [
+   0.1736,
+   0.634
+  ]
+ },
+ "bank-hard-032": {
+  "src": "audio/lousa-q3/bank-hard-032.mp3",
+  "dur": 32.62,
+  "seg": [
+   0.1779,
+   0.6383
+  ]
+ },
+ "bank-hard-033": {
+  "src": "audio/lousa-q3/bank-hard-033.mp3",
+  "dur": 30.7,
+  "seg": [
+   0.1837,
+   0.625
+  ]
+ },
+ "bank-hard-034": {
+  "src": "audio/lousa-q3/bank-hard-034.mp3",
+  "dur": 34.02,
+  "seg": [
+   0.1887,
+   0.6425
+  ]
+ },
+ "bank-hard-035": {
+  "src": "audio/lousa-q3/bank-hard-035.mp3",
+  "dur": 30.31,
+  "seg": [
+   0.1804,
+   0.6219
+  ]
+ },
+ "bank-hard-036": {
+  "src": "audio/lousa-q3/bank-hard-036.mp3",
+  "dur": 30.54,
+  "seg": [
+   0.182,
+   0.6341
+  ]
+ },
+ "bank-hard-037": {
+  "src": "audio/lousa-q3/bank-hard-037.mp3",
+  "dur": 31.05,
+  "seg": [
+   0.1758,
+   0.6219
+  ]
+ },
+ "bank-hard-038": {
+  "src": "audio/lousa-q3/bank-hard-038.mp3",
+  "dur": 32.55,
+  "seg": [
+   0.1768,
+   0.6582
+  ]
+ },
+ "bank-hard-039": {
+  "src": "audio/lousa-q3/bank-hard-039.mp3",
+  "dur": 32.33,
+  "seg": [
+   0.1833,
+   0.6574
+  ]
+ },
+ "bank-hard-040": {
+  "src": "audio/lousa-q3/bank-hard-040.mp3",
+  "dur": 31.62,
+  "seg": [
+   0.1795,
+   0.639
+  ]
+ },
+ "bank-hard-041": {
+  "src": "audio/lousa-q3/bank-hard-041.mp3",
+  "dur": 30.98,
+  "seg": [
+   0.1811,
+   0.6359
+  ]
+ },
+ "bank-hard-042": {
+  "src": "audio/lousa-q3/bank-hard-042.mp3",
+  "dur": 29.61,
+  "seg": [
+   0.1947,
+   0.6557
+  ]
+ },
+ "bank-hard-043": {
+  "src": "audio/lousa-q3/bank-hard-043.mp3",
+  "dur": 30.5,
+  "seg": [
+   0.1922,
+   0.6647
+  ]
+ },
+ "bank-hard-044": {
+  "src": "audio/lousa-q3/bank-hard-044.mp3",
+  "dur": 30.57,
+  "seg": [
+   0.1956,
+   0.6492
+  ]
+ },
+ "bank-hard-045": {
+  "src": "audio/lousa-q3/bank-hard-045.mp3",
+  "dur": 31.85,
+  "seg": [
+   0.1849,
+   0.6566
+  ]
+ },
+ "bank-hard-046": {
+  "src": "audio/lousa-q3/bank-hard-046.mp3",
+  "dur": 30.54,
+  "seg": [
+   0.1899,
+   0.6323
+  ]
+ },
+ "bank-hard-047": {
+  "src": "audio/lousa-q3/bank-hard-047.mp3",
+  "dur": 32.39,
+  "seg": [
+   0.1829,
+   0.644
+  ]
+ },
+ "bank-hard-048": {
+  "src": "audio/lousa-q3/bank-hard-048.mp3",
+  "dur": 28.58,
+  "seg": [
+   0.1835,
+   0.6331
+  ]
+ },
+ "bank-hard-049": {
+  "src": "audio/lousa-q3/bank-hard-049.mp3",
+  "dur": 29.58,
+  "seg": [
+   0.1957,
+   0.664
+  ]
+ },
+ "bank-hard-050": {
+  "src": "audio/lousa-q3/bank-hard-050.mp3",
+  "dur": 28.3,
+  "seg": [
+   0.1815,
+   0.6252
+  ]
+ },
+ "bank-hard-051": {
+  "src": "audio/lousa-q3/bank-hard-051.mp3",
+  "dur": 30.47,
+  "seg": [
+   0.1765,
+   0.6275
+  ]
+ },
+ "bank-hard-052": {
+  "src": "audio/lousa-q3/bank-hard-052.mp3",
+  "dur": 32.26,
+  "seg": [
+   0.1764,
+   0.6279
+  ]
+ },
+ "bank-hard-053": {
+  "src": "audio/lousa-q3/bank-hard-053.mp3",
+  "dur": 28.71,
+  "seg": [
+   0.1855,
+   0.6387
+  ]
+ },
+ "bank-hard-054": {
+  "src": "audio/lousa-q3/bank-hard-054.mp3",
+  "dur": 31.94,
+  "seg": [
+   0.1794,
+   0.624
+  ]
+ },
+ "bank-hard-055": {
+  "src": "audio/lousa-q3/bank-hard-055.mp3",
+  "dur": 32.2,
+  "seg": [
+   0.1885,
+   0.6189
+  ]
+ },
+ "bank-hard-056": {
+  "src": "audio/lousa-q3/bank-hard-056.mp3",
+  "dur": 28.9,
+  "seg": [
+   0.1873,
+   0.6414
+  ]
+ },
+ "bank-hard-057": {
+  "src": "audio/lousa-q3/bank-hard-057.mp3",
+  "dur": 30.18,
+  "seg": [
+   0.1826,
+   0.6433
+  ]
+ },
+ "bank-hard-058": {
+  "src": "audio/lousa-q3/bank-hard-058.mp3",
+  "dur": 29.45,
+  "seg": [
+   0.1823,
+   0.6692
+  ]
+ },
+ "bank-hard-059": {
+  "src": "audio/lousa-q3/bank-hard-059.mp3",
+  "dur": 31.43,
+  "seg": [
+   0.1809,
+   0.6304
+  ]
+ },
+ "bank-hard-060": {
+  "src": "audio/lousa-q3/bank-hard-060.mp3",
+  "dur": 29.45,
+  "seg": [
+   0.1864,
+   0.6353
+  ]
+ },
+ "bank-hard-061": {
+  "src": "audio/lousa-q3/bank-hard-061.mp3",
+  "dur": 37.74,
+  "seg": [
+   0.1639,
+   0.6183
+  ]
+ },
+ "bank-hard-062": {
+  "src": "audio/lousa-q3/bank-hard-062.mp3",
+  "dur": 31.18,
+  "seg": [
+   0.1518,
+   0.5759
+  ]
+ },
+ "bank-hard-063": {
+  "src": "audio/lousa-q3/bank-hard-063.mp3",
+  "dur": 33.42,
+  "seg": [
+   0.145,
+   0.5613
+  ]
+ },
+ "bank-hard-064": {
+  "src": "audio/lousa-q3/bank-hard-064.mp3",
+  "dur": 31.5,
+  "seg": [
+   0.138,
+   0.586
+  ]
+ },
+ "bank-hard-065": {
+  "src": "audio/lousa-q3/bank-hard-065.mp3",
+  "dur": 33.26,
+  "seg": [
+   0.1337,
+   0.5689
+  ]
+ },
+ "bank-hard-066": {
+  "src": "audio/lousa-q3/bank-hard-066.mp3",
+  "dur": 29.19,
+  "seg": [
+   0.1624,
+   0.6055
+  ]
+ },
+ "bank-hard-067": {
+  "src": "audio/lousa-q3/bank-hard-067.mp3",
+  "dur": 31.34,
+  "seg": [
+   0.135,
+   0.5798
+  ]
+ },
+ "bank-hard-068": {
+  "src": "audio/lousa-q3/bank-hard-068.mp3",
+  "dur": 31.5,
+  "seg": [
+   0.166,
+   0.5918
+  ]
+ },
+ "bank-hard-069": {
+  "src": "audio/lousa-q3/bank-hard-069.mp3",
+  "dur": 32.94,
+  "seg": [
+   0.1575,
+   0.5748
+  ]
+ },
+ "bank-hard-070": {
+  "src": "audio/lousa-q3/bank-hard-070.mp3",
+  "dur": 31.02,
+  "seg": [
+   0.1406,
+   0.5426
+  ]
+ },
+ "bank-hard-071": {
+  "src": "audio/lousa-q3/bank-hard-071.mp3",
+  "dur": 28.65,
+  "seg": [
+   0.1566,
+   0.5803
+  ]
+ },
+ "bank-hard-072": {
+  "src": "audio/lousa-q3/bank-hard-072.mp3",
+  "dur": 31.05,
+  "seg": [
+   0.1429,
+   0.5714
+  ]
+ },
+ "bank-hard-073": {
+  "src": "audio/lousa-q3/bank-hard-073.mp3",
+  "dur": 36.3,
+  "seg": [
+   0.1395,
+   0.5639
+  ]
+ },
+ "bank-hard-074": {
+  "src": "audio/lousa-q3/bank-hard-074.mp3",
+  "dur": 28.07,
+  "seg": [
+   0.1386,
+   0.5843
+  ]
+ },
+ "bank-hard-075": {
+  "src": "audio/lousa-q3/bank-hard-075.mp3",
+  "dur": 29.93,
+  "seg": [
+   0.1502,
+   0.5856
+  ]
+ },
+ "bank-hard-076": {
+  "src": "audio/lousa-q3/bank-hard-076.mp3",
+  "dur": 34.98,
+  "seg": [
+   0.123,
+   0.5451
+  ]
+ },
+ "bank-hard-077": {
+  "src": "audio/lousa-q3/bank-hard-077.mp3",
+  "dur": 30.31,
+  "seg": [
+   0.1581,
+   0.5771
+  ]
+ },
+ "bank-hard-078": {
+  "src": "audio/lousa-q3/bank-hard-078.mp3",
+  "dur": 28.2,
+  "seg": [
+   0.1509,
+   0.5453
+  ]
+ },
+ "bank-hard-079": {
+  "src": "audio/lousa-q3/bank-hard-079.mp3",
+  "dur": 29.38,
+  "seg": [
+   0.1347,
+   0.5806
+  ]
+ },
+ "bank-hard-080": {
+  "src": "audio/lousa-q3/bank-hard-080.mp3",
+  "dur": 32.49,
+  "seg": [
+   0.1342,
+   0.5739
+  ]
+ },
+ "bank-hard-081": {
+  "src": "audio/lousa-q3/bank-hard-081.mp3",
+  "dur": 30.18,
+  "seg": [
+   0.1544,
+   0.5676
+  ]
+ },
+ "bank-hard-082": {
+  "src": "audio/lousa-q3/bank-hard-082.mp3",
+  "dur": 30.06,
+  "seg": [
+   0.1449,
+   0.5654
+  ]
+ },
+ "bank-hard-083": {
+  "src": "audio/lousa-q3/bank-hard-083.mp3",
+  "dur": 28.87,
+  "seg": [
+   0.1485,
+   0.5782
+  ]
+ },
+ "bank-hard-084": {
+  "src": "audio/lousa-q3/bank-hard-084.mp3",
+  "dur": 30.22,
+  "seg": [
+   0.1298,
+   0.5781
+  ]
+ },
+ "bank-hard-085": {
+  "src": "audio/lousa-q3/bank-hard-085.mp3",
+  "dur": 30.44,
+  "seg": [
+   0.1347,
+   0.5604
+  ]
+ },
+ "bank-hard-086": {
+  "src": "audio/lousa-q3/bank-hard-086.mp3",
+  "dur": 28.36,
+  "seg": [
+   0.164,
+   0.5789
+  ]
+ },
+ "bank-hard-087": {
+  "src": "audio/lousa-q3/bank-hard-087.mp3",
+  "dur": 29.9,
+  "seg": [
+   0.1374,
+   0.5758
+  ]
+ },
+ "bank-hard-088": {
+  "src": "audio/lousa-q3/bank-hard-088.mp3",
+  "dur": 29.48,
+  "seg": [
+   0.1425,
+   0.5767
+  ]
+ },
+ "bank-hard-089": {
+  "src": "audio/lousa-q3/bank-hard-089.mp3",
+  "dur": 31.75,
+  "seg": [
+   0.1531,
+   0.5653
+  ]
+ },
+ "bank-hard-090": {
+  "src": "audio/lousa-q3/bank-hard-090.mp3",
+  "dur": 31.11,
+  "seg": [
+   0.1519,
+   0.5858
+  ]
+ },
+ "bank-hard-091": {
+  "src": "audio/lousa-q3/bank-hard-091.mp3",
+  "dur": 24.3,
+  "seg": [
+   0.2009,
+   0.6407
+  ]
+ },
+ "bank-hard-092": {
+  "src": "audio/lousa-q3/bank-hard-092.mp3",
+  "dur": 22.63,
+  "seg": [
+   0.1937,
+   0.698
+  ]
+ },
+ "bank-hard-093": {
+  "src": "audio/lousa-q3/bank-hard-093.mp3",
+  "dur": 22.89,
+  "seg": [
+   0.2193,
+   0.6658
+  ]
+ },
+ "bank-hard-094": {
+  "src": "audio/lousa-q3/bank-hard-094.mp3",
+  "dur": 23.85,
+  "seg": [
+   0.188,
+   0.6241
+  ]
+ },
+ "bank-hard-095": {
+  "src": "audio/lousa-q3/bank-hard-095.mp3",
+  "dur": 25.0,
+  "seg": [
+   0.1751,
+   0.6139
+  ]
+ },
+ "bank-hard-096": {
+  "src": "audio/lousa-q3/bank-hard-096.mp3",
+  "dur": 25.16,
+  "seg": [
+   0.1919,
+   0.5937
+  ]
+ },
+ "bank-hard-097": {
+  "src": "audio/lousa-q3/bank-hard-097.mp3",
+  "dur": 24.81,
+  "seg": [
+   0.1971,
+   0.649
+  ]
+ },
+ "bank-hard-098": {
+  "src": "audio/lousa-q3/bank-hard-098.mp3",
+  "dur": 22.57,
+  "seg": [
+   0.2283,
+   0.7087
+  ]
+ },
+ "bank-hard-099": {
+  "src": "audio/lousa-q3/bank-hard-099.mp3",
+  "dur": 24.39,
+  "seg": [
+   0.1792,
+   0.615
+  ]
+ },
+ "bank-hard-100": {
+  "src": "audio/lousa-q3/bank-hard-100.mp3",
+  "dur": 22.89,
+  "seg": [
+   0.227,
+   0.6865
+  ]
+ },
+ "bank-hard-101": {
+  "src": "audio/lousa-q3/bank-hard-101.mp3",
+  "dur": 22.95,
+  "seg": [
+   0.2182,
+   0.7238
+  ]
+ },
+ "bank-hard-102": {
+  "src": "audio/lousa-q3/bank-hard-102.mp3",
+  "dur": 21.61,
+  "seg": [
+   0.2155,
+   0.7155
+  ]
+ },
+ "bank-hard-103": {
+  "src": "audio/lousa-q3/bank-hard-103.mp3",
+  "dur": 22.86,
+  "seg": [
+   0.2493,
+   0.737
+  ]
+ },
+ "bank-hard-104": {
+  "src": "audio/lousa-q3/bank-hard-104.mp3",
+  "dur": 21.58,
+  "seg": [
+   0.2408,
+   0.7507
+  ]
+ },
+ "bank-hard-105": {
+  "src": "audio/lousa-q3/bank-hard-105.mp3",
+  "dur": 21.0,
+  "seg": [
+   0.2493,
+   0.7335
+  ]
+ },
+ "bank-hard-106": {
+  "src": "audio/lousa-q3/bank-hard-106.mp3",
+  "dur": 20.46,
+  "seg": [
+   0.2166,
+   0.73
+  ]
+ },
+ "bank-hard-107": {
+  "src": "audio/lousa-q3/bank-hard-107.mp3",
+  "dur": 21.86,
+  "seg": [
+   0.2216,
+   0.7635
+  ]
+ },
+ "bank-hard-108": {
+  "src": "audio/lousa-q3/bank-hard-108.mp3",
+  "dur": 26.02,
+  "seg": [
+   0.1985,
+   0.6412
+  ]
+ },
+ "bank-hard-109": {
+  "src": "audio/lousa-q3/bank-hard-109.mp3",
+  "dur": 22.02,
+  "seg": [
+   0.2529,
+   0.75
+  ]
+ },
+ "bank-hard-110": {
+  "src": "audio/lousa-q3/bank-hard-110.mp3",
+  "dur": 21.7,
+  "seg": [
+   0.2515,
+   0.7456
+  ]
+ },
+ "bank-hard-111": {
+  "src": "audio/lousa-q3/bank-hard-111.mp3",
+  "dur": 21.45,
+  "seg": [
+   0.2429,
+   0.7429
+  ]
+ },
+ "bank-hard-112": {
+  "src": "audio/lousa-q3/bank-hard-112.mp3",
+  "dur": 21.1,
+  "seg": [
+   0.2397,
+   0.7548
+  ]
+ },
+ "bank-hard-113": {
+  "src": "audio/lousa-q3/bank-hard-113.mp3",
+  "dur": 20.65,
+  "seg": [
+   0.2285,
+   0.7389
+  ]
+ },
+ "bank-hard-114": {
+  "src": "audio/lousa-q3/bank-hard-114.mp3",
+  "dur": 21.35,
+  "seg": [
+   0.2435,
+   0.7391
+  ]
+ },
+ "bank-hard-115": {
+  "src": "audio/lousa-q3/bank-hard-115.mp3",
+  "dur": 21.19,
+  "seg": [
+   0.2263,
+   0.737
+  ]
+ },
+ "bank-hard-116": {
+  "src": "audio/lousa-q3/bank-hard-116.mp3",
+  "dur": 19.62,
+  "seg": [
+   0.2427,
+   0.7544
+  ]
+ },
+ "bank-hard-117": {
+  "src": "audio/lousa-q3/bank-hard-117.mp3",
+  "dur": 22.22,
+  "seg": [
+   0.2021,
+   0.6554
+  ]
+ },
+ "bank-hard-118": {
+  "src": "audio/lousa-q3/bank-hard-118.mp3",
+  "dur": 22.6,
+  "seg": [
+   0.2137,
+   0.6755
+  ]
+ },
+ "bank-hard-119": {
+  "src": "audio/lousa-q3/bank-hard-119.mp3",
+  "dur": 18.95,
+  "seg": [
+   0.25,
+   0.7882
+  ]
+ },
+ "bank-hard-120": {
+  "src": "audio/lousa-q3/bank-hard-120.mp3",
+  "dur": 25.35,
+  "seg": [
+   0.2314,
+   0.7095
+  ]
+ },
  "prf-rlm-001": {
   "src": "audio/lousa-q3/prf-rlm-001.mp3",
   "dur": 33.8,

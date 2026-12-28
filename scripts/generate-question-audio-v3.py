@@ -28,7 +28,7 @@ EXPL = os.path.join(ROOT, "dist", "data", "lousa-questoes.json")
 MANIFEST = os.path.join(ROOT, "dist", "data", "lousa-q3-audio.json")
 VOICE = "avocado_v2:MAI_01"
 SPEED = "125"
-CONCURRENCY = 4
+CONCURRENCY = 12
 
 
 def plain(html: str) -> str:

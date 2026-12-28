@@ -23943,11 +23943,11 @@
       "difficulty": "medium",
       "statement": "Segundo o art. 5º, §§ 1º e 2º, do Código Penal (territorialidade), para os efeitos penais consideram-se como **extensão do território nacional**:",
       "options": [
-        "Apenas as embaixadas e os consulados brasileiros situados no exterior, bem como os imóveis ocupados por missões diplomáticas, que para todos os efeitos penais são tratados como se estivessem dentro do território nacional brasileiro.",
+        "Apenas as embaixadas e os consulados brasileiros situados no exterior, bem como os imóveis ocupados por missões diplomáticas, que para todos os efeitos penais são tratados como se estivessem dentro do território nacional brasileiro para fins de aplicação da lei penal.",
         "As embarcações e aeronaves brasileiras, de natureza pública ou a serviço do governo brasileiro onde quer que se encontrem, bem como as aeronaves e embarcações brasileiras, mercantes ou de propriedade privada, que se achem, respectivamente, no espaço aéreo correspondente ou em alto-mar.",
-        "Exclusivamente os navios militares brasileiros ancorados em portos nacionais ou em águas territoriais, não alcançando aeronaves públicas em voo internacional nem embarcações mercantes privadas que naveguem em alto-mar sob bandeira brasileira.",
-        "Somente o mar territorial brasileiro até doze milhas náuticas da costa, incluídas as ilhas costeiras, excluindo-se expressamente as aeronaves e embarcações públicas ou privadas que se encontrem fora desse limite geográfico definido em lei.",
-        "Qualquer navio ou aeronave privada estrangeira em alto-mar ou no espaço aéreo internacional, desde que tripulada ou comandada por cidadão brasileiro, ainda que registrada em outro país e submetida à legislação do Estado de origem."
+        "Exclusivamente os navios militares brasileiros ancorados em portos nacionais ou em águas territoriais, não alcançando aeronaves públicas em voo internacional nem embarcações mercantes privadas que naveguem em alto-mar sob bandeira brasileira em águas internacionais.",
+        "Somente o mar territorial brasileiro até doze milhas náuticas da costa, incluídas as ilhas costeiras, excluindo-se expressamente as aeronaves e embarcações públicas ou privadas que se encontrem fora desse limite geográfico definido em lei para fins penais.",
+        "Qualquer navio ou aeronave privada estrangeira em alto-mar ou no espaço aéreo internacional, desde que tripulada ou comandada por cidadão brasileiro, ainda que registrada em outro país e submetida à legislação do Estado de origem durante a viagem internacional."
       ],
       "answer": 1,
       "explanation": "O art. 5º, § 1º, do CP define o território nacional por extensão: **embarcações e aeronaves públicas/a serviço do governo brasileiro** (onde quer que estejam!) e **mercantes/privadas brasileiras** quando em **alto-mar ou espaço aéreo correspondente**. (Atenção: embaixadas NÃO são extensão do território nacional — apenas gozam de inviolabilidade diplomática!).",
