@@ -1684,10 +1684,10 @@
       "statement": "Sobre a diferença entre Fundo de Investimento Aberto e Fundo de Investimento Fechado no mercado financeiro brasileiro, assinale a alternativa CORRETA:",
       "options": [
         "No fundo aberto, os cotistas podem solicitar resgate de suas cotas a qualquer momento conforme o regulamento; no fundo fechado, as cotas só são resgatadas ao término do prazo de duração, sendo negociadas no mercado secundário antes disso.",
-        "O fundo fechado é garantido pelo FGC até R$ 250 mil, enquanto o fundo aberto não tem CNPJ.",
-        "No fundo aberto é proibida a entrada de novos cotistas após a primeira semana de funcionamento.",
-        "Fundos fechados não precisam de administrador nem de custodiante registrados na CVM.",
-        "Cotas de fundos abertos podem ser negociadas livremente em bolsa entre terceiros como ações."
+        "O fundo fechado conta com garantia do FGC até o limite de R$ 250 mil por investidor, enquanto o fundo aberto não possui CNPJ próprio nem é registrado perante a Comissão de Valores Mobiliários.",
+        "No fundo aberto, é proibida a entrada de novos cotistas após a primeira semana de funcionamento, ficando o patrimônio definitivamente fechado para novas aplicações dos investidores interessados.",
+        "Os fundos fechados estão dispensados de manter administrador e custodiante registrados na CVM, pois suas cotas são administradas diretamente pelos próprios cotistas reunidos em assembleia geral.",
+        "As cotas de fundos abertos podem ser negociadas livremente em bolsa de valores entre terceiros, como se fossem ações de companhias abertas, sem qualquer solicitação de resgate ao administrador do fundo."
       ],
       "answer": 0,
       "explanation": "Em fundos abertos, admite-se ingresso de novos recursos e resgate de cotas pelos investidores conforme liquidez do regulamento. Em fundos fechados (como muitos FIIs), o patrimônio é fechado após a captação, não havendo resgate antecipado: quem quiser sair antes vende suas cotas a outro investidor no mercado secundário (bolsa/balcão).",
@@ -1980,10 +1980,10 @@
       "statement": "Pelas normas do Banco Central e da Lei nº 9.613/1998, por qual prazo mínimo as instituições financeiras devem conservar o cadastro dos clientes e os registros de todas as transações realizadas, contados do encerramento da conta ou da conclusão da operação?",
       "options": [
         "5 (cinco) anos, no mínimo (podendo ser ampliado em normas específicas para até 10 anos em certos controles regulatórios).",
-        "6 (seis) meses apenas.",
-        "1 (um) ano contado da abertura da conta.",
-        "30 (trinta) dias após a compensação do cheque.",
-        "Não há obrigação legal de guardar registros após o saque."
+        "6 (seis) meses apenas, contados da realização de cada transação, prazo após o qual os cadastros dos clientes e os registros das operações.",
+        "1 (um) ano contado da abertura da conta, independentemente de sua movimentação posterior ou do encerramento do relacionamento com o cliente.",
+        "30 (trinta) dias após a compensação de cada cheque depositado, prazo suficiente, segundo a norma, para conferência.",
+        "Não há obrigação legal de guardar registros após o saque dos valores pelo cliente, podendo a instituição financeira eliminar os registros."
       ],
       "answer": 0,
       "explanation": "O art. 10, § 2º, da Lei nº 9.613/1998 exige que os cadastros e registros de transações sejam conservados durante o período mínimo de 5 (cinco) anos a partir do encerramento da conta ou da conclusão da transação (podendo a autoridade competente ampliar esse prazo — e a Circular BACEN nº 3.978/2020 prevê guarda por 10 anos para registros/análises PLD/FT).",
@@ -2277,10 +2277,10 @@
       "statement": "O sigilo das operações ativas e passivas e dos serviços prestados pelas instituições financeiras é regulado pela Lei Complementar nº 105/2001. Segundo essa lei, a quebra do sigilo bancário pode ocorrer sem autorização judicial específica quando:",
       "options": [
         "Houver comunicação de operações suspeitas aos órgãos competentes na forma prevista para prevenção à lavagem de dinheiro (COAF) ou troca de informações cadastrais/fiscais nos estritos termos legais.",
-        "Qualquer vizinho ou jornalista solicitar o extrato bancário na gerência.",
-        "Um gerente decidir publicar saldos de clientes inadimplentes em rede social.",
-        "Um concorrente comercial pedir os dados da conta para pesquisa de mercado.",
-        "Qualquer funcionário do banco desejar consultar a conta de celebridades por curiosidade."
+        "Qualquer vizinho, conhecido ou jornalista solicitar formalmente à gerência da agência o extrato bancário completo de determinado cliente, apresentando justificativa de interesse público na divulgação.",
+        "Um gerente decidir, por iniciativa própria, publicar em rede social os saldos e as movimentações de clientes inadimplentes, como forma de constrangê-los a regularizar suas dívidas com a instituição.",
+        "Um concorrente comercial solicitar os dados da conta de determinado cliente para fins de pesquisa de mercado e prospecção de novos negócios, ainda que sem autorização do titular das informações.",
+        "Qualquer funcionário do banco desejar consultar, por mera curiosidade pessoal, a movimentação financeira de celebridades e pessoas públicas que mantenham relacionamento com a instituição financeira."
       ],
       "answer": 0,
       "explanation": "A LC nº 105/2001 protege o sigilo bancário, prevendo que não constitui violação a troca de informações entre instituições para fins cadastrais, o fornecimento ao BACEN/CVM em fiscalização, a comunicação ao COAF (Lei nº 9.613/98) e o acesso pelo Fisco nos termos do art. 6º (validado pelo STF na ADI 2390).",
@@ -2865,10 +2865,10 @@
       "statement": "Qual é a definição correta de Depósito Compulsório (recolhimento compulsório) como instrumento clássico de política monetária do Banco Central?",
       "options": [
         "Parcela dos depósitos captados pelos bancos comerciais que deve ser obrigatoriamente mantida retida junto ao Banco Central, limitando a criação de moeda escritural via empréstimos.",
-        "Imposto municipal cobrado sobre saques em caixas eletrônicos 24 horas.",
-        "Taxa opcional paga por clientes que aplicam em ações na bolsa de valores.",
-        "Reserva de lucro distribuída livremente como dividendo aos acionistas.",
-        "Seguro obrigatório contra roubo de agências bancárias."
+        "Imposto de competência municipal cobrado sobre os saques realizados em caixas eletrônicos 24 horas, cuja arrecadação é destinada ao financiamento de serviços públicos locais dos municípios.",
+        "Taxa opcional paga voluntariamente pelos clientes que aplicam recursos em ações negociadas na bolsa de valores, como contrapartida pelos serviços de custódia prestados pelas corretoras.",
+        "Reserva de lucros acumulados que a instituição financeira pode distribuir livremente aos seus acionistas, na forma de dividendos, sem qualquer interferência ou recolhimento ao Banco Central.",
+        "Seguro de contratação obrigatória destinado a cobrir prejuízos decorrentes de roubos e furtos contra agências bancárias, incluindo valores em cofre e equipamentos de atendimento ao público."
       ],
       "answer": 0,
       "explanation": "O depósito compulsório obriga os bancos a reter parte de seus depósitos à vista, a prazo e de poupança no Banco Central. Ao elevar a alíquota do compulsório, o BACEN reduz o multiplicador bancário e a capacidade dos bancos de emprestar (política contracionista).",
@@ -3156,10 +3156,10 @@
       "statement": "Sobre a responsabilidade administrativa e a governança do COAF (Conselho de Controle de Atividades Financeiras), previsto na Lei nº 9.613/1998, é correto afirmar que o COAF tem por finalidade:",
       "options": [
         "Receber, examinar e identificar ocorrências suspeitas de atividades ilícitas previstas na Lei de Lavagem de Dinheiro, disciplinando e aplicando penas administrativas aos setores sem órgão regulador próprio e comunicando às autoridades competentes.",
-        "Julgar criminalmente os réus acusados de lavagem de dinheiro aplicando pena de reclusão.",
-        "Substituir o Banco Central na emissão de notas de real e fixação da taxa Selic.",
-        "Autorizar a abertura de agências bancárias comerciais em todo o país.",
-        "Garantir depósitos à vista em falências bancárias até R$ 250 mil."
+        "Julgar criminalmente os réus acusados de lavagem de dinheiro, aplicando pena de reclusão e multa após processo penal conduzido pelo próprio conselho, com produção de provas, interrogatório dos acusados, oitiva de testemunhas e prolação de sentença condenatória ou absolutória.",
+        "Substituir o Banco Central na emissão de notas de real e na fixação da taxa Selic, definindo a política monetária brasileira a partir das informações recebidas sobre operações suspeitas, bem como administrando as reservas internacionais do país.",
+        "Autorizar a abertura de agências bancárias comerciais em todo o país, aprovando previamente os pedidos de instalação de novos pontos de atendimento das instituições financeiras, fiscalizando suas condições de segurança e determinando fechamentos.",
+        "Garantir os depósitos à vista mantidos pelos clientes em caso de falência ou liquidação extrajudicial de instituições financeiras, pagando a cada credor o valor de até R$ 250 mil por conglomerado, com recursos arrecadados das contribuições obrigatórias das instituições participantes."
       ],
       "answer": 0,
       "explanation": "O COAF atua como Unidade de Inteligência Financeira (UIF) do Brasil: recebe comunicações de operações suspeitas, produz relatórios de inteligência financeira (RIFs) encaminhados ao MP/Polícia quando há indícios fundados, e regula/pune administrativamente setores obrigados que não possuam órgão fiscalizador próprio.",
@@ -3347,10 +3347,10 @@
       "statement": "Nos termos da Lei nº 7.827/1989, o Fundo Constitucional de Financiamento do Nordeste (FNE), administrado pelo Banco do Nordeste do Brasil (BNB), tem como objetivo central:",
       "options": [
         "Contribuir para o desenvolvimento econômico e social da Região Nordeste por meio da execução de programas de financiamento aos setores produtivos, em consonância com o plano regional de desenvolvimento.",
-        "Financiar exclusivamente campanhas publicitárias de grandes bancos privados do Sudeste.",
-        "Cobrir déficits de previdência complementar fechada de servidores federais em Brasília.",
-        "Substituir o FGC na cobertura de contas correntes em todo o território nacional.",
-        "Aplicar recursos unicamente em títulos públicos estrangeiros na Europa."
+        "Financiar exclusivamente campanhas publicitárias e ações de marketing de grandes bancos privados sediados no Sudeste, com o objetivo de ampliar sua participação de mercado nas demais regiões do país.",
+        "Cobrir os déficits atuariais de fundos de previdência complementar fechada de servidores federais sediados em Brasília, garantindo o pagamento dos benefícios de aposentadoria de seus participantes e assistidos.",
+        "Substituir o Fundo Garantidor de Créditos na cobertura de contas correntes e de depósitos mantidos em instituições financeiras em todo o território nacional, até o limite regulamentar vigente para cada titular.",
+        "Aplicar seus recursos unicamente na aquisição de títulos públicos estrangeiros emitidos por governos europeus, buscando rentabilidade em moeda forte para os projetos financiados na Região Nordeste do Brasil."
       ],
       "answer": 0,
       "explanation": "A Lei nº 7.827/1989 (art. 2º) instituiu o FNE com a finalidade de contribuir para o desenvolvimento econômico e social do Nordeste, mediante execução de programas de financiamento aos setores produtivos (agropecuário, industrial, agroindustrial, comercial, serviços e infraestrutura regional) operados pelo BNB.",
@@ -3538,10 +3538,10 @@
       "statement": "Na concessão de financiamentos com recursos do FNE pelo Banco do Nordeste (art. 3º da Lei nº 7.827/1989), a legislação estabelece tratamento preferencial e prioritário para:",
       "options": [
         "Atividades produtivas de mini e pequenos produtores rurais, micro e pequenas empresas, uso de matérias-primas/mão de obra locais e projetos localizados no semiárido.",
-        "Apenas multinacionais estrangeiras sediadas fora da região Nordeste.",
-        "Especulação financeira em bolsas de derivativos internacionais.",
-        "Grandes shoppings de luxo em capitais do Sul do país.",
-        "Empréstimos pessoais exclusivos para consumo de bens importados."
+        "Apenas multinacionais estrangeiras sediadas fora do Nordeste, ainda que empreguem mão de obra importada em suas atividades produtivas regionais.",
+        "Operações de especulação financeira realizadas em bolsas de derivativos internacionais, com o objetivo de obter ganhos de curto prazo a partir da variação de preços de ativos negociados no exterior.",
+        "A construção de grandes shoppings centers de luxo em capitais do Sul do país, ainda que sem qualquer vínculo com a geração de emprego e renda nos municípios da área de atuação do fundo.",
+        "Empréstimos pessoais de livre destinação, exclusivos para o consumo de bens importados de alto valor, sem exigência de aplicação dos recursos em atividades produtivas na Região Nordeste."
       ],
       "answer": 0,
       "explanation": "O art. 3º da Lei nº 7.827/1989 determina diretrizes prioritárias claras para o FNE: apoio a mini/pequenos produtores rurais e micro/pequenas empresas, redução de desigualdades intra-regionais com atenção especial ao semiárido, uso sustentável do meio ambiente e aproveitamento de vocações e mão de obra regionais.",
@@ -3822,10 +3822,10 @@
       "statement": "De acordo com a Constituição Federal (art. 159, I, \"c\") e a Lei nº 7.827/1989, de onde provém a principal fonte ordinária de recursos que abastece o Fundo Constitucional de Financiamento do Nordeste (FNE)?",
       "options": [
         "De percentual da arrecadação federal do Imposto sobre a Renda (IR) e do Imposto sobre Produtos Industrializados (IPI) destinado aos Fundos Constitucionais (sendo 1,8% para o FNE dentro dos 3% totais do FNO/FNE/FCO).",
-        "De tarifa mensal descontada obrigatoriamente de todas as contas poupança do Nordeste.",
-        "Exclusivamente de multas de trânsito arrecadadas pelas guardas municipais.",
-        "De doações voluntárias sem previsão constitucional ou orçamentária.",
-        "Da venda obrigatória de imóveis residenciais da União na Amazônia."
+        "De tarifa mensal descontada obrigatoriamente de todas as contas de poupança mantidas por residentes da Região Nordeste, cujo montante seria transferido pelas instituições financeiras ao fundo para financiamento de empreendimentos produtivos.",
+        "Exclusivamente das multas de trânsito arrecadadas pelas guardas municipais dos municípios nordestinos, recolhidas aos cofres do fundo por determinação constitucional, de modo que o volume de recursos disponíveis.",
+        "De doações voluntárias realizadas por empresas e pessoas físicas, sem qualquer previsão constitucional ou orçamentária, captadas por campanhas públicas de arrecadação promovidas pelo banco administrador do fundo.",
+        "Da venda obrigatória de imóveis residenciais pertencentes à União situados na Amazônia Legal, cujos recursos seriam destinados ao financiamento de empreendimentos produtivos no Nordeste."
       ],
       "answer": 0,
       "explanation": "Pelo art. 159, I, \"c\", da CF/88 e art. 6º da Lei nº 7.827/1989, a União entrega 3% do produto da arrecadação do IR e do IPI para aplicação em programas de financiamento ao setor produtivo das Regiões Norte, Nordeste e Centro-Oeste, cabendo 1,8% ao Nordeste (FNE), 0,6% ao Norte (FNO) e 0,6% ao Centro-Oeste (FCO).",
@@ -6474,10 +6474,10 @@
       "statement": "Sobre o comportamento dos montantes nos regimes de juros simples e juros compostos para uma mesma taxa positiva i > 0 e mesmo capital C > 0, é CORRETO afirmar que:",
       "options": [
         "Para t = 1 período os montantes são iguais; para t > 1 período os juros compostos são maiores; e para 0 < t < 1 período (ex.: meio período) os juros simples geram montante ligeiramente maior.",
-        "Os juros compostos são sempre maiores que os simples para qualquer t > 0, inclusive para t = 0,5.",
-        "Os juros simples superam os juros compostos quando o prazo é de 10 anos.",
-        "Para t = 1 período, os juros compostos já rendem o dobro dos juros simples.",
-        "As duas curvas nunca se cruzam em nenhum ponto positivo."
+        "Os juros compostos geram montante sempre maior que os juros simples para qualquer prazo positivo, inclusive para períodos fracionários como t = 0,5, sem exceção em nenhuma hipótese considerada.",
+        "Os juros simples superam os juros compostos quando o prazo da aplicação é longo, como no caso de dez anos, pois o crescimento linear acaba ultrapassando o crescimento exponencial ao longo do tempo.",
+        "Para t = 1 período, os juros compostos já rendem o dobro do montante obtido com juros simples, uma vez que a capitalização dos juros sobre juros ocorre desde o primeiro período da aplicação.",
+        "As duas curvas de montante nunca se cruzam em nenhum ponto positivo do gráfico, mantendo-se permanentemente separadas para qualquer prazo e qualquer taxa de juros positiva considerada na comparação."
       ],
       "answer": 0,
       "explanation": "Comparando (1 + i·t) com (1 + i)^t: em t = 0 e t = 1 os valores coincidem. Para 0 < t < 1, a reta dos juros simples passa ACIMA da curva exponencial dos compostos (M_simples > M_composto). A partir de t > 1, a exponencial dispara acima (M_composto > M_simples).",
@@ -6865,10 +6865,10 @@
       "statement": "Na metodologia de vendas consultivas SPIN Selling aplicada ao atendimento bancário, as perguntas de \"Implicação\" (I) têm como objetivo principal:",
       "options": [
         "Fazer o cliente perceber as consequências e impactos financeiros negativos de não resolver o problema identificado (ex.: o custo acumulado de pagar juros altos no rotativo).",
-        "Coletar apenas dados cadastrais iniciais como CPF, endereço e estado civil.",
-        "Impor o fechamento imediato do contrato sem ouvir as objeções do cliente.",
-        "Criticar a concorrência com informações falsas para gerar medo.",
-        "Substituir a assinatura do termo de adesão por gravação informal."
+        "Coletar apenas os dados cadastrais iniciais do cliente, como CPF, endereço residencial, estado civil e ocupação profissional, para atualização das informações constantes no sistema da instituição financeira.",
+        "Impor o fechamento imediato do contrato de venda, sem ouvir as objeções apresentadas pelo cliente, utilizando técnicas de pressão para que a decisão seja tomada ainda durante o atendimento na agência.",
+        "Criticar os produtos e serviços oferecidos pela concorrência com informações falsas ou distorcidas, com o objetivo de gerar medo e insegurança no cliente quanto à manutenção de seu relacionamento atual.",
+        "Substituir a assinatura do termo de adesão ao produto contratado por uma simples gravação informal de voz, dispensando a formalização documental exigida pelas normas internas e pela regulamentação vigente."
       ],
       "answer": 0,
       "explanation": "No método SPIN: Situação (entender o contexto atual), Problema (identificar dores/necessidades), Implicação (explorar o impacto/custo de manter o problema sem solução) e Necessidade de Solução (levar o cliente a enxergar o valor da solução proposta).",
@@ -7150,10 +7150,10 @@
       "statement": "No atendimento presencial de agências bancárias (Lei nº 10.048/2000 e Lei nº 14.626/2023), têm direito a atendimento prioritário imediato:",
       "options": [
         "Pessoas com deficiência, pessoas com transtorno do espectro autista, pessoas idosas (60+ anos, com prioridade especial aos 80+), gestantes, lactantes, pessoas com crianças de colo, obesos e doadores de sangue (conforme lei).",
-        "Apenas clientes que possuam aplicações financeiras superiores a R$ 500 mil.",
-        "Somente servidores públicos federais fardados em serviço.",
-        "Exclusivamente aposentados com mais de 75 anos, excluindo gestantes e pessoas com deficiência.",
-        "Qualquer cliente que pague tarifa avulsa de urgência no caixa."
+        "Apenas clientes que possuam aplicações financeiras superiores a R$ 500 mil na instituição, classificados no segmento de alta renda, aos quais se assegura guichê exclusivo e atendimento imediato, independentemente de idade.",
+        "Somente servidores públicos federais fardados em serviço, como policiais e militares, que apresentem documento funcional no guichê, ficando os demais usuários, inclusive idosos, gestantes e pessoas com deficiência.",
+        "Exclusivamente aposentados com mais de 75 anos de idade, excluindo-se gestantes, lactantes, pessoas com deficiência, pessoas com transtorno do espectro autista e demais grupos, que deveriam aguardar na fila comum.",
+        "Qualquer cliente que pague tarifa avulsa de urgência no caixa da agência, adquirindo o direito de passar à frente dos demais usuários, inclusive daqueles com prioridade legal, mediante simples pagamento do valor estabelecido."
       ],
       "answer": 0,
       "explanation": "A Lei nº 10.048/2000 (atualizada pela Lei nº 14.626/2023) garante atendimento prioritário em instituições financeiras a pessoas com deficiência, pessoas com transtorno do espectro autista (TEA), idosos com 60+ anos (prioridade especial 80+), gestantes, lactantes, pessoas com criança de colo, obesos, pessoas com mobilidade reduzida e doadores de sangue (mediante comprovante nos termos legais).",
@@ -7249,10 +7249,10 @@
       "statement": "No relacionamento pós-venda e na fidelização de clientes bancários, o indicador NPS (Net Promoter Score) mede principalmente:",
       "options": [
         "O grau de lealdade e disposição do cliente em recomendar o banco/serviço a amigos e familiares (classificando em Promotores, Neutros e Detratores).",
-        "O lucro líquido trimestral obtido com tarifas de manutenção.",
-        "A velocidade média de processamento do servidor de banco de dados.",
-        "A quantidade de agências físicas fechadas no semestre.",
-        "O percentual de inadimplência do cartão de crédito."
+        "O lucro líquido trimestral obtido com tarifas de manutenção de contas e pacotes de serviços prestados a clientes pessoas físicas e jurídicas.",
+        "A velocidade média de processamento do servidor de banco de dados durante as transações realizadas pelos clientes nos canais digitais do banco.",
+        "A quantidade de agências físicas fechadas no semestre, como indicador da digitalização e da redução da rede de atendimento presencial do banco.",
+        "O percentual de inadimplência do cartão de crédito, considerando faturas vencidas há mais de noventa dias em relação ao total da carteira."
       ],
       "answer": 0,
       "explanation": "O NPS (Net Promoter Score) avalia a lealdade do cliente com base na pergunta \"De 0 a 10, o quanto você recomendaria a empresa?\": notas 9–10 são Promotores, 7–8 Neutros e 0–6 Detratores. O cálculo é (% Promotores − % Detratores).",
@@ -7439,10 +7439,10 @@
       "statement": "De acordo com as normas de transparência do Banco Central e do CDC, o Custo Efetivo Total (CET) informado obrigatoriamente ao cliente antes da contratação de um empréstimo representa:",
       "options": [
         "A taxa percentual anual que engloba todos os encargos e despesas da operação (juros, tributos/IOF, tarifas, seguros obrigatórios ou opcionais contratados e demais custos).",
-        "Apenas a taxa básica de juros nominal sem considerar IOF nem tarifas.",
-        "Somente o valor da tarifa de abertura de cadastro isolada.",
-        "O lucro líquido esperado pelo acionista do banco na operação.",
-        "A multa aplicada exclusivamente se o cliente quitar antecipadamente."
+        "Apenas a taxa básica de juros nominal pactuada no contrato, sem considerar o IOF, as tarifas cobradas, os seguros vinculados ou qualquer outro encargo incidente sobre a operação de crédito.",
+        "Somente o valor isolado da tarifa de abertura de cadastro cobrada no início do relacionamento, desconsiderando juros, tributos e demais despesas que compõem o custo total do empréstimo.",
+        "O lucro líquido que o banco espera obter com a operação de crédito, calculado após a dedução dos custos de captação, das provisões para perdas e das despesas administrativas envolvidas.",
+        "A multa compensatória aplicada exclusivamente na hipótese de o cliente quitar antecipadamente o empréstimo, como forma de ressarcir a instituição pela perda dos juros futuros contratados."
       ],
       "answer": 0,
       "explanation": "O CET (Resolução CMN nº 3.517/2007 / consolidada) expressa em percentual anual todos os custos reais do crédito para o consumidor — somando taxa de juros, IOF, tarifas, registros e seguros vinculados — permitindo comparar propostas entre bancos de forma honesta.",
@@ -7821,10 +7821,10 @@
       "statement": "Na segmentação de clientes no varejo bancário, qual critério combina variáveis comportamentais e ciclo de vida para ofertar soluções sob medida, em vez de oferecer o mesmo pacote padronizado para todos?",
       "options": [
         "Segmentação por perfil/ciclo de vida e comportamento de consumo (ex.: universitário, produtor rural, MEI, aposentado, alta renda), permitindo personalização da proposta de valor.",
-        "Atendimento único massificado idêntico sem análise de dados.",
-        "Classificação discriminatória proibida por cor ou crença religiosa.",
-        "Sorteio aleatório mensal de produtos para envio de spam.",
-        "Exclusão completa de microempreendedores do portfólio bancário."
+        "Atendimento único e massificado, idêntico para todos os clientes, sem análise de dados, perfil ou ciclo de vida, oferecendo o mesmo pacote padronizado de produtos e tarifas a universitários.",
+        "Classificação discriminatória dos clientes por critérios proibidos, como cor, raça ou crença religiosa, utilizados para definir quais produtos serão oferecidos a cada grupo e quais tarifas serão cobradas.",
+        "Sorteio aleatório mensal de produtos entre os clientes da base, com envio de mensagens publicitárias em massa, sem qualquer critério de perfil, renda ou comportamento.",
+        "Exclusão completa dos microempreendedores individuais do portfólio bancário, concentrando o atendimento apenas em grandes empresas e clientes de altíssima renda."
       ],
       "answer": 0,
       "explanation": "A segmentação estratégica combina critérios demográficos, econômicos (renda/faturamento), geográficos e comportamentais/ciclo de vida para adequar canais, tarifas e produtos às necessidades reais de cada público.",
@@ -8488,10 +8488,10 @@
       "statement": "Um banco utiliza um sistema de autenticação em dois fatores (2FA) no qual o cliente digita sua senha alfanumérica e, em seguida, aprova a transação via leitor de impressão digital no smartphone cadastrado. Quais categorias de fatores estão sendo combinadas?",
       "options": [
         "Conhecimento (\"algo que você sabe\": senha) e Inerência (\"algo que você é\": biometria), além da posse do dispositivo cadastrado.",
-        "Apenas duas senhas do mesmo fator de conhecimento.",
-        "Somente endereço IP público e nome completo.",
-        "Apenas posse de dois cartões plásticos sem biometria nem senha.",
-        "Somente verificação de navegador anônimo."
+        "Apenas duas senhas do mesmo fator de conhecimento, pois a impressão digital também seria uma informação memorizada pelo cliente da conta.",
+        "Somente o endereço IP público da conexão e o nome completo do cliente, dispensando senha e qualquer verificação biométrica adicional no acesso.",
+        "Apenas a posse de dois cartões plásticos diferentes, sem uso de biometria nem de senha para comprovar a identidade do cliente na transação.",
+        "Somente a verificação de navegador em modo anônimo, recurso que impediria o rastreamento e garantiria a autenticidade do acesso realizado."
       ],
       "answer": 0,
       "explanation": "Os três fatores clássicos de autenticação forte são: 1) Conhecimento (algo que sabe: senha/PIN); 2) Posse (algo que tem: token/celular cadastrado); 3) Inerência (algo que é: digital, face, íris). A combinação de categorias distintas torna a conta muito mais segura.",
@@ -9345,10 +9345,10 @@
       "statement": "No contexto de Ciência de Dados e Big Data aplicados à inteligência comercial dos bancos, os \"3 Vs\" originais que caracterizam Big Data são:",
       "options": [
         "Volume (enorme quantidade de dados), Velocidade (geração e processamento rápido/tempo real) e Variedade (dados estruturados e não estruturados).",
-        "Vendas, Vantagem e Vencimento.",
-        "Vírus, VPN e Virtualização.",
-        "Validade, Verificação e Volatilidade exclusiva.",
-        "Voz, Vídeo e Vibração."
+        "Vendas (produtos comercializados), Vantagem (diferencial competitivo) e Vencimento (maturidade das operações de crédito dos clientes).",
+        "Vírus (programas maliciosos), VPN (redes privadas virtuais de acesso remoto) e Virtualização (criação de máquinas virtuais em servidores).",
+        "Validade (prazo de vigência dos registros), Verificação (conferência manual de documentos) e Volatilidade exclusiva (oscilação de preços).",
+        "Voz (atendimento telefônico), Vídeo (chamadas por imagem) e Vibração (alertas sonoros dos dispositivos móveis), canais utilizados pelos clientes."
       ],
       "answer": 0,
       "explanation": "Os três pilares clássicos (3 Vs) do Big Data são Volume (escala massiva de dados), Velocidade (fluxo contínuo/tempo real) e Variedade (dados estruturados de tabelas + semiestruturados JSON/XML + não estruturados como textos, áudio e logs), posteriormente expandidos com Veracidade e Valor.",
@@ -9631,10 +9631,10 @@
       "statement": "Quando um banco utiliza APIs (Application Programming Interfaces) padronizadas e seguras no Open Finance para trocar informações autorizadas com outras instituições, uma API funciona tecnicamente como:",
       "options": [
         "Um conjunto de regras, contratos e interfaces que permite que dois sistemas distintos se comuniquem e troquem dados de forma padronizada e controlada.",
-        "Um cabo físico exclusivo de fibra ótica ligado direto ao smartphone do cliente.",
-        "Um vírus autorizado para invadir bancos concorrentes.",
-        "Uma planilha manual em Excel enviada por correio físico.",
-        "Um teclado virtual sem conexão com servidores."
+        "Um cabo físico de fibra ótica ligado ao smartphone de cada cliente, pelo qual os bancos transmitem os dados autorizados no Open Finance.",
+        "Um vírus autorizado para invadir bancos concorrentes e extrair, sem consentimento, dados cadastrais e transacionais de seus respectivos clientes.",
+        "Uma planilha manual em Excel enviada por correio físico entre as instituições, com os dados dos clientes que autorizaram o compartilhamento.",
+        "Um teclado virtual sem conexão com servidores, usado apenas para o cliente digitar a senha de acesso de forma embaralhada no aplicativo."
       ],
       "answer": 0,
       "explanation": "API (Interface de Programação de Aplicações) é a ponte padronizada de software que permite integração segura entre aplicações distintas (como sistemas de bancos no Open Finance e iniciação de pagamentos via PIX), mediante autenticação e regras claras de acesso.",
@@ -9725,10 +9725,10 @@
       "statement": "O Drex (anteriormente chamado de Real Digital), projeto conduzido pelo Banco Central do Brasil, caracteriza-se corretamente como:",
       "options": [
         "Uma moeda digital emitida pelo Banco Central (CBDC) com lastro e paridade 1:1 com o Real tradicional, voltada a viabilizar transações programáveis e liquidação tokenizada segura.",
-        "Uma criptomoeda privada descentralizada e sem lastro, idêntica ao Bitcoin.",
-        "Um novo imposto federal sobre transferências via PIX.",
-        "Uma rede social corporativa exclusiva para funcionários de bancos privados.",
-        "Um título de capitalização emitido pelas loterias estaduais."
+        "Uma criptomoeda privada, descentralizada e sem lastro em moeda soberana, cuja cotação flutua livremente no mercado, de forma idêntica ao funcionamento do Bitcoin e de outros criptoativos.",
+        "Um novo imposto federal incidente sobre transferências realizadas via Pix, criado para financiar a modernização da infraestrutura de pagamentos instantâneos administrada pelo Banco Central.",
+        "Uma rede social corporativa exclusiva para funcionários de bancos privados, destinada à troca de mensagens internas e ao compartilhamento de documentos entre instituições do sistema financeiro.",
+        "Um título de capitalização emitido pelas loterias estaduais, com sorteios periódicos de prêmios em dinheiro e resgate do valor aplicado apenas ao final do prazo de vigência contratado."
       ],
       "answer": 0,
       "explanation": "O Drex é a versão digital da moeda soberana brasileira (CBDC — Central Bank Digital Currency) emitida e regulada pelo BACEN, mantendo exatamente o mesmo valor do Real (1 Drex = R$ 1,00), utilizando tecnologia de registro distribuído (DLT) para contratos inteligentes e liquidação tokenizada.",
@@ -9819,10 +9819,10 @@
       "statement": "Nos critérios ESG (Environmental, Social and Governance) incorporados às decisões de crédito e sustentabilidade dos bancos brasileiros, a letra \"G\" (Governança) refere-se principalmente a:",
       "options": [
         "Práticas de transparência, ética corporativa, independência do conselho, prevenção à corrupção/lavagem de dinheiro e respeito aos direitos de acionistas e stakeholders.",
-        "Exclusivamente ao reflorestamento de áreas amazônicas.",
-        "Apenas à doação filantrópica de cestas básicas no Natal.",
-        "Ao aumento livre da emissão de gases de efeito estufa sem controle.",
-        "À substituição da auditoria interna por decisões informais."
+        "Exclusivamente ao reflorestamento de áreas amazônicas degradadas e à recuperação de matas ciliares, sem qualquer relação com transparência, ética corporativa.",
+        "Apenas à doação filantrópica de cestas básicas no período de Natal e a ações assistenciais pontuais promovidas pela empresa junto a comunidades carentes.",
+        "Ao aumento livre da emissão de gases de efeito estufa sem qualquer controle ou meta de redução, permitindo que as empresas financiadas expandam suas atividades poluentes sem monitoramento pelo banco.",
+        "À substituição da auditoria interna e dos controles de conformidade por decisões informais da diretoria, dispensando registros, prestação de contas e fiscalização independente."
       ],
       "answer": 0,
       "explanation": "Na tríade ESG: E (Ambiental) trata de emissões, clima, desmatamento e eficiência energética; S (Social) trata de diversidade, direitos humanos, saúde/segurança e comunidade; G (Governança) abrange ética, compliance, conselho de administração, auditoria e transparência.",
@@ -9913,10 +9913,10 @@
       "statement": "No ecossistema do PIX e do Open Finance, a figura do ITP (Iniciador de Transação de Pagamento) regulada pelo Banco Central permite ao cliente:",
       "options": [
         "Iniciar um pagamento via PIX diretamente de dentro de um aplicativo parceiro ou comércio eletrônico (com sua autorização), sem precisar copiar código ou abrir manualmente o app do seu banco detentor da conta.",
-        "Sacar dinheiro sem possuir saldo em nenhuma conta bancária no país.",
-        "Transferir recursos de contas de terceiros sem qualquer autenticação.",
-        "Emitir moeda digital própria fora do sistema financeiro.",
-        "Cancelar retroativamente pagamentos já liquidados sem acordo com o recebedor."
+        "Sacar dinheiro em caixas eletrônicos sem possuir saldo em nenhuma conta bancária no país, pois o iniciador de transação criaria os recursos no momento do saque e os debitaria posteriormente de conta a ser aberta.",
+        "Transferir recursos de contas de terceiros sem qualquer autenticação ou consentimento do titular, bastando conhecer o número da conta e a agência de origem, o que permitiria a movimentação de valores por pessoas não autorizadas.",
+        "Emitir moeda digital própria, fora do sistema financeiro nacional e sem lastro em reais, para utilização em compras no comércio eletrônico, dispensando autorização do Banco Central e a conversão prévia dos valores mantidos.",
+        "Cancelar retroativamente pagamentos já liquidados e creditados na conta do recebedor, sem acordo com a parte beneficiada e sem necessidade de comprovação de fraude ou erro."
       ],
       "answer": 0,
       "explanation": "O ITP (Iniciador de Transação de Pagamento) é instituição autorizada pelo BACEN no Open Finance que ordena a iniciação do pagamento junto à instituição onde o cliente tem conta — sempre mediante autenticação e consentimento do usuário — tornando o checkout digital muito mais fluido.",
@@ -10103,10 +10103,10 @@
       "statement": "O que caracteriza o fenômeno de \"Shadow Banking\" (sistema bancário sombra) discutido nos relatórios de estabilidade financeira mundial e do Banco Central?",
       "options": [
         "Atividades de intermediação de crédito e transformação de liquidez/prazos realizadas por entidades não bancárias fora da regulação prudencial bancária tradicional completa.",
-        "O funcionamento noturno exclusivo de caixas eletrônicos após as 22 horas.",
-        "A manutenção de agências físicas em bairros sem iluminação pública.",
-        "A impressão de cédulas falsas por quadrilhas criminosas.",
-        "O atendimento exclusivo em modo escuro nos aplicativos móveis."
+        "O funcionamento noturno exclusivo de caixas eletrônicos e terminais de autoatendimento após as 22 horas, período em que as agências físicas permanecem fechadas ao atendimento presencial.",
+        "A manutenção de agências e postos de atendimento em bairros sem iluminação pública adequada, o que exigiria reforço de segurança patrimonial por parte das instituições financeiras locais.",
+        "A impressão e a circulação de cédulas falsas produzidas por quadrilhas criminosas especializadas, que atuam à margem do sistema monetário oficial administrado pelo Banco Central do Brasil.",
+        "O atendimento prestado exclusivamente por meio de aplicativos móveis configurados em modo escuro, recurso visual destinado a reduzir o consumo de bateria e o cansaço visual dos usuários."
       ],
       "answer": 0,
       "explanation": "Shadow Banking refere-se à intermediação de crédito realizada por agentes financeiros não bancários (como certos fundos de crédito, securitizadoras e plataformas não sujeitas às mesmas exigências de capital e compulsório dos bancos comerciais tradicionais), exigindo monitoramento sistêmico.",
@@ -12447,10 +12447,10 @@
       "statement": "No trecho \"O banco reduziu as tarifas; **contudo**, exigiu atualização cadastral\", a conjunção destacada estabelece relação lógica de:",
       "options": [
         "Adversidade (oposição/contraste).",
-        "Conclusão.",
-        "Explicação.",
-        "Alternância.",
-        "Condição."
+        "Conclusão, equivalente a 'portanto'.",
+        "Explicação, equivalente a 'pois'.",
+        "Alternância, equivalente a 'ou... ou'.",
+        "Condição, equivalente a 'se' ou 'caso'."
       ],
       "answer": 0,
       "explanation": "\"Contudo\" é conjunção coordenativa adversativa (equivalente a \"mas\", \"porém\", \"entretanto\", \"todavia\"), introduzindo ideia de contraste ou ressalva.",
@@ -14806,10 +14806,10 @@
       "statement": "Sobre o Drex (Real Digital), iniciativa em desenvolvimento pelo Banco Central do Brasil, assinale a alternativa CORRETA.",
       "options": [
         "Trata-se de moeda digital emitida pelo Banco Central (CBDC), com mesma equivalência de valor do real físico (1 Drex = R$ 1), voltada inicialmente a liquidações no atacado e ativos tokenizados.",
-        "É uma criptomoeda privada descentralizada sem lastro e com cotação flutuante diante do real.",
-        "Substituirá integralmente o PIX e extinguirá o papel-moeda imediatamente no lançamento.",
-        "É emitida exclusivamente por bancos comerciais privados sem supervisão do BACEN.",
-        "Funciona apenas para compras internacionais em dólar."
+        "É uma criptomoeda privada e descentralizada, sem lastro em moeda soberana e com cotação flutuante diante do real, negociada livremente em corretoras de criptoativos no Brasil e no exterior pelos investidores.",
+        "Substituirá integralmente o Pix e extinguirá o papel-moeda em circulação imediatamente no momento de seu lançamento oficial, obrigando todos os brasileiros a migrar suas contas para a nova plataforma digital.",
+        "É emitida exclusivamente por bancos comerciais privados, sem qualquer supervisão, regulação ou participação do Banco Central do Brasil na definição de suas regras de funcionamento e de sua política de emissão.",
+        "Funciona apenas para a realização de compras internacionais denominadas em dólar norte-americano, não podendo ser utilizada em pagamentos, transferências ou liquidações realizadas dentro do território brasileiro."
       ],
       "answer": 0,
       "explanation": "O Drex é a CBDC (Central Bank Digital Currency) brasileira, emitida pelo BACEN em tecnologia DLT/blockchain regulada, mantendo paridade 1:1 com o Real e foco em contratos inteligentes e tokenização.",
@@ -15576,10 +15576,10 @@
       "statement": "No Sistema Financeiro Nacional, o **Conselho Nacional de Seguros Privados (CNSP)** e o **Conselho Nacional de Previdência Complementar (CNPC)** exercem funções:",
       "options": [
         "Normativas em seus respectivos subsistemas (seguros/capitalização/previdência aberta e previdência fechada), de modo análogo ao CMN no subsistema monetário.",
-        "Exclusivamente executivas e de fiscalização direta de bancos comerciais.",
-        "De emissão de moeda nacional e controle da taxa Selic.",
-        "De administração direta do FGTS e do PIS/PASEP.",
-        "De intermediação de ações na B3."
+        "Exclusivamente executivas e de fiscalização direta de bancos comerciais, aplicando sanções a instituições financeiras, autorizando a abertura de agências.",
+        "De emissão de moeda nacional e controle da taxa Selic, definindo a política monetária do país, administrando as reservas internacionais e regulando a liquidez do sistema bancário.",
+        "De administração direta do FGTS e do PIS/PASEP, gerindo os recursos dos fundos dos trabalhadores, definindo as regras de saque das contas vinculadas.",
+        "De intermediação de ações negociadas na B3, executando ordens de compra e venda de valores mobiliários por conta de investidores."
       ],
       "answer": 0,
       "explanation": "O SFN divide-se em três grandes subsistemas com órgãos normativos de cúpula: Moeda/Crédito (CMN), Seguros Privados/Capitalização/Previdência Aberta (CNSP → SUSEP) e Previdência Fechada (CNPC → PREVIC).",
@@ -15974,10 +15974,10 @@
       "statement": "No contexto das provas da banca Cesgranrio para carreiras bancárias (Conhecimentos Bancários), analise a seguinte situação: sobre os **Bancos de Investimento**, assinale a alternativa CORRETA quanto às suas operações típicas.",
       "options": [
         "São especializados em participação societária temporária, financiamento de capital fixo/de giro e coordenação de ofertas públicas de valores mobiliários, NÃO podendo captar depósitos à vista.",
-        "Captam depósitos à vista em conta corrente com talão de cheques e cartão de débito.",
-        "São bancos exclusivos de fomento agrícola sem fins lucrativos.",
-        "Têm monopólio na emissão de caderneta de poupança rural.",
-        "Atuam apenas na guarda de ouro do Banco Central."
+        "Captam depósitos à vista em conta corrente movimentada por talão de cheques, cartão de débito e Pix, atendendo o público de varejo com rede de agências, caixas eletrônicos e aplicativos.",
+        "São bancos exclusivos de fomento agrícola, sem fins lucrativos, criados para financiar apenas pequenos produtores rurais com recursos do Tesouro Nacional, sendo-lhes vedada qualquer atuação no mercado de capitais.",
+        "Têm monopólio na emissão de caderneta de poupança rural, sendo as únicas instituições autorizadas a captar essa modalidade de depósito e a aplicar os recursos exclusivamente em crédito rural.",
+        "Atuam apenas na guarda e custódia do ouro físico pertencente ao Banco Central, mantendo o metal em cofres de segurança e movimentando-o somente por ordem da autoridade monetária."
       ],
       "answer": 0,
       "explanation": "Bancos de Investimento NÃO mantêm contas de depósito à vista (conta corrente); captam por CDB, RDB e repasses, financiando médio e longo prazo e estruturando emissões no mercado de capitais.",
@@ -16072,10 +16072,10 @@
       "statement": "No contexto das provas da banca Cesgranrio para carreiras bancárias (Conhecimentos Bancários), analise a seguinte situação: a **B3 (Brasil, Bolsa, Balcão)** atua no Sistema Financeiro Nacional como:",
       "options": [
         "Infraestrutura de mercado financeiro privada responsável pela negociação, compensação, liquidação e registro de ações, derivativos e títulos.",
-        "Autarquia federal que substitui a CVM na punição criminal de investidores.",
-        "Banco comercial estatal responsável pelo crédito imobiliário.",
-        "Fundo garantidor de depósitos bancários à vista.",
-        "Órgão formulador da meta de inflação."
+        "Autarquia federal que substitui a CVM na fiscalização do mercado de capitais e na punição criminal de investidores que cometam ilícitos.",
+        "Banco comercial estatal responsável pelo crédito imobiliário habitacional e pelo financiamento de obras de infraestrutura urbana no país.",
+        "Fundo garantidor de depósitos à vista e a prazo mantidos pelos clientes nas instituições financeiras, até o limite regulamentar vigente.",
+        "Órgão colegiado formulador da meta de inflação perseguida pelo Banco Central e das diretrizes gerais da política monetária do país."
       ],
       "answer": 0,
       "explanation": "A B3 é entidade privada administradora de mercados organizados de bolsa e balcão, além de central depositária e câmara de compensação (clearing) sob supervisão da CVM e do BACEN.",
@@ -16663,10 +16663,10 @@
       "statement": "Sobre o **IOF (Imposto sobre Operações Financeiras)** incidente sobre rendimentos de resgates em renda fixa (como CDB e fundos de curto prazo), é CORRETO afirmar que:",
       "options": [
         "Incide de forma regressiva apenas nos resgates efetuados em até 29 dias da aplicação, tornando-se isento (alíquota zero) a partir do 30º dia.",
-        "Incide com alíquota fixa de 15% por todo o prazo da aplicação.",
-        "É cobrado sobre o valor total do principal, mesmo que não haja rendimento.",
-        "Substitui o Imposto de Renda após 1 ano.",
-        "Aplica-se exclusivamente à caderneta de poupança."
+        "Incide com alíquota fixa de 15% sobre os rendimentos durante todo o prazo da aplicação, independentemente do tempo de permanência dos recursos.",
+        "É cobrado sobre o valor total do principal investido, mesmo sem qualquer rendimento no período, reduzindo o montante aplicado pelo investidor.",
+        "Substitui o Imposto de Renda sobre os rendimentos após um ano de aplicação, sendo o único tributo devido no resgate dos recursos investidos.",
+        "Aplica-se exclusivamente aos rendimentos da caderneta de poupança, não alcançando CDB, fundos de investimento ou outros títulos de renda fixa."
       ],
       "answer": 0,
       "explanation": "O IOF sobre aplicações financeiras segue tabela regressiva de 96% (1º dia) até 3% (29º dia), zerando a partir do 30º dia de aplicação e incidindo apenas sobre o rendimento.",
@@ -17455,10 +17455,10 @@
       "statement": "No modelo das **Três Linhas de Defesa** de gerenciamento de riscos e controles internos em bancos, a **Auditoria Interna** corresponde à:",
       "options": [
         "3ª Linha de Defesa, fornecendo avaliação independente e objetiva à alta administração e ao conselho sobre a eficácia dos controles e da governança.",
-        "1ª Linha de Defesa, exercida pelos gerentes comerciais na ponta do atendimento.",
-        "2ª Linha de Defesa, formada apenas pelos clientes da agência.",
-        "Fiscalização externa exclusiva da Receita Federal.",
-        "Atividade comercial de captação de depósitos."
+        "1ª Linha de Defesa, exercida pelos gerentes comerciais e gestores operacionais na ponta do atendimento e na execução cotidiana dos processos.",
+        "2ª Linha de Defesa, formada apenas pelos clientes da agência, que monitoram os serviços e comunicam falhas pelos canais de reclamação do banco.",
+        "Fiscalização externa exclusiva da Receita Federal, responsável por auditar demonstrações financeiras e tributos das instituições do sistema financeiro.",
+        "Atividade comercial de captação de depósitos e venda de investimentos, desempenhada para ampliar a base de clientes e a receita da instituição."
       ],
       "answer": 0,
       "explanation": "Nas Três Linhas: 1ª = Gestores operacionais/negócios (donos do risco na ponta); 2ª = Compliance e Gestão de Riscos (monitoram e apoiam); 3ª = Auditoria Interna (avaliação independente).",
@@ -17650,10 +17650,10 @@
       "statement": "No contexto das provas da banca Cesgranrio para carreiras bancárias (Conhecimentos Bancários), analise a seguinte situação: diferencie corretamente **Selic-Meta** e **Selic-Over** no sistema financeiro brasileiro:",
       "options": [
         "A Selic-Meta é a taxa de referência definida pelo Copom, enquanto a Selic-Over é a taxa média efetivamente praticada nas operações diárias de financiamento lastreadas em títulos públicos federais.",
-        "A Selic-Over é definida pelo Senado e a Selic-Meta pelos bancos privados.",
-        "Ambas referem-se exclusivamente à remuneração da caderneta de poupança.",
-        "A Selic-Over é sempre 5 pontos percentuais acima da Selic-Meta por lei.",
-        "A Selic-Meta aplica-se apenas a empréstimos internacionais em euro."
+        "A Selic-Over é a taxa de referência definida periodicamente pelo Senado Federal, enquanto a Selic-Meta resulta das operações diárias realizadas livremente pelos bancos privados no mercado.",
+        "Ambas as taxas referem-se exclusivamente à remuneração da caderneta de poupança, sendo calculadas a partir dos depósitos de pessoas físicas mantidos nas instituições financeiras do país.",
+        "A Selic-Over é mantida, por determinação legal expressa, sempre cinco pontos percentuais acima da Selic-Meta, de modo a remunerar as operações compromissadas realizadas entre os bancos.",
+        "A Selic-Meta aplica-se apenas a empréstimos internacionais contratados em euro por empresas brasileiras, não exercendo influência sobre as taxas de juros praticadas no mercado interno."
       ],
       "answer": 0,
       "explanation": "O Copom fixa a Selic-Meta, e o BACEN atua no mercado aberto (operações compromissadas com títulos públicos no sistema Selic) para manter a taxa efetiva diária (Selic-Over) colada à meta.",
@@ -17847,10 +17847,10 @@
       "statement": "Sobre o **PIX** (arranjo de pagamentos instantâneos do Banco Central), assinale a alternativa CORRETA acerca da cobrança de tarifas e funcionamento.",
       "options": [
         "Funciona 24 horas por dia, 7 dias por semana (inclusive feriados), sendo gratuito para pessoas físicas na maioria das transações pessoais de transferência e pagamento.",
-        "Opera apenas em dias úteis das 6h30 às 17h00, como a TED.",
-        "Exige obrigatoriamente a criação de chave CPF para conseguir receber ou enviar qualquer transferência.",
-        "Só pode ser usado entre contas do mesmo banco.",
-        "Tem liquidação padrão em D+2 dias úteis."
+        "Opera apenas em dias úteis, das 6h30 às 17h00, com liquidação no mesmo dia somente dentro desse horário, de forma semelhante ao funcionamento tradicional da TED entre instituições distintas.",
+        "Exige obrigatoriamente a criação prévia de uma chave Pix do tipo CPF para que o usuário consiga receber ou enviar qualquer transferência, não sendo admitidos dados bancários tradicionais.",
+        "Só pode ser utilizado em transferências entre contas mantidas na mesma instituição financeira, pois não há interoperabilidade entre bancos, fintechs e cooperativas participantes do arranjo.",
+        "Possui liquidação padrão em D+2 dias úteis, de modo que o valor transferido só fica disponível para o recebedor dois dias úteis após a ordem de pagamento ser comandada pelo pagador."
       ],
       "answer": 0,
       "explanation": "O PIX liquida em segundos 24/7/365, é gratuito para pessoas físicas em transferências/compras comuns (salvo exceções comerciais previstas pelo BC) e permite transferências mesmo digitando dados bancários sem chave.",
@@ -17948,10 +17948,10 @@
       "statement": "No PIX, o **Mecanismo Especial de Devolução (MED)** foi criado pelo Banco Central com a finalidade específica de:",
       "options": [
         "Viabilizar o bloqueio cautelar e a devolução rápida de recursos em casos de fundada suspeita de fraude ou falha operacional nas instituições participantes.",
-        "Permitir que qualquer pagador cancele um PIX por mero arrependimento comercial sem autorização do recebedor.",
-        "Substituir o Seguro-Desemprego.",
-        "Converter automaticamente reais em dólares no cartão de crédito.",
-        "Pagar dividendos de ações na B3."
+        "Permitir que qualquer pagador cancele um Pix já liquidado por mero arrependimento comercial, sem autorização do recebedor nem prova de fraude.",
+        "Substituir o pagamento do Seguro-Desemprego aos trabalhadores demitidos sem justa causa, mediante crédito automático dos valores devidos diretamente na conta indicada pelo beneficiário.",
+        "Converter automaticamente reais em dólares nas compras realizadas com cartão de crédito internacional emitido pelas instituições participantes do Pix.",
+        "Pagar os dividendos e demais proventos distribuídos pelas companhias abertas aos seus acionistas, substituindo os procedimentos de custódia e liquidação adotados no âmbito da B3."
       ],
       "answer": 0,
       "explanation": "O MED permite que, mediante notificação de fraude/golpe ou erro operacional da instituição, os valores ainda disponíveis na conta recebedora sejam bloqueados cautelarmente e devolvidos após análise.",
@@ -18044,10 +18044,10 @@
       "statement": "De acordo com a Constituição Federal (art. 159, I, \"c\") e a Lei nº 7.827/1989, os recursos destinados aos Fundos Constitucionais de Financiamento (FNO, FNE e FCO) provêm de:",
       "options": [
         "3% do produto da arrecadação dos Impostos sobre a Renda (IR) e sobre Produtos Industrializados (IPI), cabendo ao FNE a maior parcela (1,8%).",
-        "10% da arrecadação do IPVA dos estados do Nordeste.",
-        "Exclusivamente de multas aplicadas pelo Banco Central.",
-        "Contribuição mensal obrigatória descontada do FGTS dos trabalhadores.",
-        "Doações privadas voluntárias deduzidas do IPTU."
+        "10% da arrecadação do IPVA cobrado pelos estados do Nordeste sobre veículos automotores, repassados anualmente para projetos produtivos regionais.",
+        "Exclusivamente multas aplicadas pelo Banco Central às instituições financeiras infratoras e penalidades impostas pela Comissão de Valores Mobiliários.",
+        "Contribuição mensal obrigatória descontada dos depósitos do FGTS dos trabalhadores, em percentual definido pelo Conselho Curador do fundo.",
+        "Doações privadas voluntárias de empresas e pessoas físicas, dedutíveis do IPTU devido aos municípios onde estejam os imóveis dos doadores."
       ],
       "answer": 0,
       "explanation": "A CF/88 destina 3% da arrecadação do IR e do IPI aos Fundos Constitucionais: 1,8% para o FNE (Nordeste), 0,6% para o FNO (Norte) e 0,6% para o FCO (Centro-Oeste).",
@@ -18331,10 +18331,10 @@
       "statement": "Conforme a Lei nº 8.036/1990, qual das situações abaixo **AUTORIZA** o trabalhador a movimentar (sacar) o saldo de sua conta vinculada do FGTS?",
       "options": [
         "Demissão sem justa causa, aposentadoria concedida pela Previdência Social, aquisição de moradia própria (observadas as regras) ou doença grave prevista em lei.",
-        "Pedido de demissão voluntária sem acordo, com saque imediato de 100% do saldo.",
-        "Dispensa por justa causa comprovada pelo empregador.",
-        "Compra de automóvel zero quilômetro.",
-        "Pagamento de multa de trânsito gravíssima."
+        "Pedido de demissão voluntária sem acordo com o empregador, com saque imediato de 100% do saldo da conta vinculada, acrescido da multa de 40% sobre os depósitos.",
+        "Dispensa por justa causa comprovada pelo empregador, em razão de falta grave praticada pelo trabalhador, hipótese em que a lei asseguraria o saque integral.",
+        "Compra de automóvel zero quilômetro para uso pessoal ou familiar, mediante apresentação da nota fiscal do veículo à Caixa Econômica Federal.",
+        "Pagamento de multa de trânsito gravíssima aplicada ao trabalhador, mediante apresentação do auto de infração e do boleto de cobrança."
       ],
       "answer": 0,
       "explanation": "O art. 20 da Lei nº 8.036/1990 autoriza o saque em hipóteses taxativas: despedida sem justa causa, aposentadoria, compra da casa própria, doenças graves (neoplasia, HIV, etc.), calamidade pública, entre outras. Pedido de demissão comum e justa causa não dão direito ao saque imediato integral.",
@@ -18430,10 +18430,10 @@
       "statement": "Na modalidade **Saque-Aniversário** do FGTS, caso o trabalhador opte por ela e posteriormente seja demitido sem justa causa, ele terá direito a sacar:",
       "options": [
         "Apenas a multa rescisória de 40% sobre os depósitos do FGTS, permanecendo o saldo principal retido para os saques anuais futuros.",
-        "O saldo integral da conta + a multa de 40% imediatamente.",
-        "Nem o saldo nem a multa rescisória de 40%.",
-        "O dobro do saldo com recursos do Tesouro Nacional.",
-        "Apenas os juros dos últimos 30 dias."
+        "O saldo integral da conta vinculada, acrescido da multa rescisória de 40%, liberado imediatamente na demissão sem justa causa.",
+        "Nem o saldo da conta vinculada nem a multa rescisória de 40%, pois a opção pelo saque-aniversário extingue ambos os direitos.",
+        "O dobro do saldo acumulado na conta, complementado com recursos do Tesouro Nacional como compensação pela opção realizada.",
+        "Apenas os juros e a correção monetária dos últimos 30 dias, sem acesso ao saldo principal nem à multa rescisória devida."
       ],
       "answer": 0,
       "explanation": "Quem adere ao Saque-Aniversário abre mão do saque integral do saldo na rescisão sem justa causa, recebendo na demissão somente a multa rescisória (40%) prevista em lei.",
@@ -18822,10 +18822,10 @@
       "statement": "No contexto das provas da banca Cesgranrio para carreiras bancárias (Conhecimentos Bancários), analise a seguinte situação: sobre os **Títulos de Capitalização**, é CORRETO afirmar que:",
       "options": [
         "São produtos regulados pela SUSEP em que parte do pagamento forma a provisão matemática de capitalização e outra parte custeia sorteios e carregamento, NÃO sendo investimentos de alta rentabilidade.",
-        "São aplicações de renda fixa emitidas pelo Banco Central com rentabilidade acima da Selic.",
-        "Possuem garantia integral do FGC até R$ 250 mil.",
-        "Permitem resgate de 100% do valor pago já no primeiro mês, com juros compostos elevados.",
-        "Substituem integralmente os seguros de automóvel."
+        "São aplicações de renda fixa emitidas pelo Banco Central com rentabilidade garantida acima da taxa Selic, negociáveis no mercado secundário como títulos públicos federais e resgatáveis a qualquer momento pelo valor atualizado.",
+        "Possuem garantia integral do Fundo Garantidor de Créditos até o limite de R$ 250 mil por cliente e por conglomerado financeiro, da mesma forma que depósitos à vista, caderneta de poupança e certificados de depósito bancário.",
+        "Permitem o resgate de 100% do valor pago já no primeiro mês de vigência, acrescido de juros compostos elevados e dos prêmios de sorteio eventualmente obtidos, sem qualquer desconto de carregamento ou penalidade por resgate antecipado.",
+        "Substituem integralmente os seguros de automóvel, de vida e residencial, pois a provisão matemática formada pelos pagamentos mensais garante indenização completa ao subscritor em caso de sinistro."
       ],
       "answer": 0,
       "explanation": "Títulos de capitalização são fiscalizados pela SUSEP (não pelo BACEN), não têm FGC, dividem o aporte em cota de capitalização + sorteio + carregamento, e o resgate antecipado costuma devolver menos que o total aplicado.",
@@ -18921,10 +18921,10 @@
       "statement": "Sobre os **Acordos de Basileia** aplicados à regulação prudencial bancária no Brasil pelo CMN/BACEN, o **Índice de Basileia** mede:",
       "options": [
         "A relação mínima entre o Patrimônio de Referência (capital próprio) do banco e seus ativos ponderados pelo risco (RWA), visando garantir solvência.",
-        "A quantidade de agências físicas que o banco deve abrir por município.",
-        "O lucro mínimo mensal obrigatório das cooperativas.",
-        "A taxa de câmbio oficial para importações agrícolas.",
-        "O percentual máximo de saque em caixas eletrônicos."
+        "A quantidade mínima de agências físicas que cada banco deve manter abertas por município atendido, como forma de garantir a presença da instituição em todas as regiões do país.",
+        "O lucro mínimo mensal que as cooperativas de crédito são obrigadas a apurar e distribuir entre seus associados, sob pena de intervenção do Banco Central em sua administração.",
+        "A taxa de câmbio oficial adotada nas importações de produtos agrícolas, fixada pelas autoridades monetárias dos países signatários.",
+        "O percentual máximo do saldo em conta corrente que o cliente pode sacar diariamente em caixas eletrônicos, como medida de proteção contra fraudes e sequestros-relâmpago."
       ],
       "answer": 0,
       "explanation": "O Índice de Basileia mede a solidez/solvência bancária: quanto de capital próprio (Patrimônio de Referência) o banco mantém frente aos riscos de suas operações (RWA). No Brasil, o mínimo regulamentar é superior ao padrão internacional (em regra 10,5% somando adicionais).",
@@ -19117,10 +19117,10 @@
       "statement": "No contexto das provas da banca Cesgranrio para carreiras bancárias (Conhecimentos Bancários), analise a seguinte situação: quando o Banco Central realiza operações de **Redesconto Bancário**, ele está:",
       "options": [
         "Concedendo empréstimos de liquidez aos bancos comerciais que enfrentam descasamento momentâneo de caixa, atuando como emprestador de última instância.",
-        "Vendendo ações da Petrobras na B3.",
-        "Concedendo desconto comercial em boletos de consumidores finais.",
-        "Perdoando dívidas fiscais de municípios.",
-        "Reduzindo a alíquota de IOF sobre cartões."
+        "Vendendo ações da Petrobras na B3 para reduzir sua participação acionária em empresas estatais e, com isso, enxugar o balanço da autoridade monetária.",
+        "Concedendo desconto comercial diretamente em boletos de consumidores finais, reduzindo o valor nominal dos títulos pagos antecipadamente pelos clientes.",
+        "Perdoando dívidas fiscais de municípios inadimplentes com a União, mediante a baixa contábil dos débitos inscritos em dívida ativa e a liberação de certidões.",
+        "Reduzindo a alíquota do IOF incidente sobre operações com cartões de crédito internacionais, com o objetivo de estimular o consumo de bens e serviços."
       ],
       "answer": 0,
       "explanation": "O Redesconto é instrumento clássico de política monetária: o BC empresta recursos a instituições financeiras com necessidade temporária de liquidez, cobrando a taxa de redesconto.",
@@ -19313,10 +19313,10 @@
       "statement": "No mercado de **Seguros**, o princípio da **boa-fé objetiva** e o conceito de **franquia** significam, respectivamente, que:",
       "options": [
         "Segurado e seguradora devem agir com veracidade nas informações de risco; e a franquia é a parcela do prejuízo em que o segurado participa antes da indenização pela seguradora.",
-        "A seguradora nunca pode cobrar prêmio mensal; e franquia é o lucro líquido do corretor.",
-        "O segurado pode omitir doenças preexistentes; e franquia é sinônimo de apólice.",
-        "A franquia é paga apenas quando não ocorre nenhum sinistro.",
-        "Seguro de vida tem cobertura automática do FGC."
+        "A seguradora nunca pode cobrar prêmio mensal do segurado durante a vigência da apólice; e a franquia corresponde ao lucro líquido obtido pelo corretor de seguros na intermediação do contrato.",
+        "O segurado pode omitir doenças preexistentes e outros fatos relevantes ao contratar o seguro; e a franquia é sinônimo de apólice, documento que formaliza as condições gerais da cobertura contratada.",
+        "A franquia é paga pelo segurado apenas quando não ocorre nenhum sinistro durante a vigência do seguro, funcionando como uma espécie de prêmio adicional devido à seguradora ao final do contrato.",
+        "O seguro de vida conta com cobertura automática do Fundo Garantidor de Créditos (FGC) até o limite de R$ 250 mil, da mesma forma que os depósitos mantidos em instituições financeiras autorizadas."
       ],
       "answer": 0,
       "explanation": "Em seguros (regulados pela SUSEP), a omissão/declaração falsa rompe a boa-fé e pode levar à perda da indenização; a franquia é a participação obrigatória do segurado nos sinistros aplicáveis.",
@@ -19409,10 +19409,10 @@
       "statement": "No âmbito do **FNE (Fundo Constitucional de Financiamento do Nordeste)**, a definição anual das diretrizes, prioridades e programas de aplicação dos recursos cabe:",
       "options": [
         "À SUDENE (Conselho Deliberativo), em articulação com os Ministérios setoriais e com operação financeira pelo Banco do Nordeste (BNB).",
-        "Exclusivamente à Comissão de Valores Mobiliários (CVM).",
-        "Aos bancos comerciais privados estrangeiros.",
-        "À Prefeitura de cada capital sem participação federal.",
-        "Ao Conselho Curador do FGTS."
+        "Exclusivamente à Comissão de Valores Mobiliários, que definiria as diretrizes e prioridades de aplicação dos recursos do fundo.",
+        "Aos bancos comerciais privados estrangeiros que operam no país, reunidos em conselho próprio, responsáveis por definir anualmente as prioridades.",
+        "À prefeitura de cada capital nordestina, isoladamente, sem participação federal, cabendo a cada município definir as diretrizes.",
+        "Ao Conselho Curador do FGTS, órgão responsável pela gestão do fundo dos trabalhadores, que acumularia também a definição das diretrizes."
       ],
       "answer": 0,
       "explanation": "Pela Lei nº 7.827/1989 e LC nº 125/2007, a SUDENE (Conselho Deliberativo) aprova as diretrizes e prioridades regionais do FNE, cabendo ao BNB a administração e aplicação dos recursos.",
@@ -19705,10 +19705,10 @@
       "statement": "No **Crédito Direto ao Consumidor (CDC)** concedido pelos bancos e financeiras para aquisição de bens (como veículos ou eletrodomésticos), uma característica típica é:",
       "options": [
         "Financiamento parcelado com incidência de IOF e juros pré-definidos, podendo ter alienação fiduciária do próprio bem financiado.",
-        "Ausência total de contrato ou análise cadastral.",
-        "Prazo único obrigatório de 30 anos.",
-        "Impossibilidade de quitação antecipada com redução proporcional de juros.",
-        "Exclusividade para empresas exportadoras."
+        "Ausência total de contrato formal ou de análise cadastral, bastando a entrega do bem para validar o financiamento entre as partes envolvidas.",
+        "Prazo único e obrigatório de 30 anos para todos os contratos, independentemente do valor do bem ou da renda do consumidor que o adquiriu.",
+        "Impossibilidade de quitação antecipada com redução proporcional de juros, devendo o consumidor pagar todos os encargos até o fim do contrato.",
+        "Exclusividade para empresas exportadoras que financiem máquinas destinadas à produção de bens voltados ao mercado internacional de consumo."
       ],
       "answer": 0,
       "explanation": "O CDC financia bens/serviços ao consumidor final em parcelas, sujeito ao IOF e às regras do CDC (inclusive direito à liquidação antecipada com redução proporcional de juros, art. 52, § 2º, CDC).",
@@ -19803,10 +19803,10 @@
       "statement": "No Sistema Financeiro Nacional, as **Sociedades de Crédito, Financiamento e Investimento (Financeiras)** têm como atividade principal:",
       "options": [
         "Financiar bens, serviços e capital de giro por meio de Crédito Direto ao Consumidor (CDC) e empréstimos pessoais, captando via Letras de Câmbio (LC) ou RDB.",
-        "Captar depósitos à vista em conta corrente movimentada por cheque e PIX.",
-        "Emitir papel-moeda e controlar reservas internacionais.",
-        "Administrar fundos de pensão fechados.",
-        "Autorizar a abertura de bolsas de valores."
+        "Captar depósitos à vista em conta corrente movimentada por cheque, cartão de débito e Pix, oferecendo ao público de varejo os mesmos serviços dos bancos comerciais.",
+        "Emitir papel-moeda e controlar as reservas internacionais do país, definindo a política cambial e intervindo no mercado de câmbio para conter oscilações excessivas da moeda nacional.",
+        "Administrar fundos de pensão fechados de empresas estatais e privadas, gerindo as contribuições de participantes e patrocinadores e pagando benefícios complementares de aposentadoria.",
+        "Autorizar a abertura e o funcionamento de bolsas de valores e de mercadorias, fiscalizando as negociações de ações e derivativos e aplicando sanções cabíveis."
       ],
       "answer": 0,
       "explanation": "Financeiras são instituições não bancárias especializadas em CDC e crédito pessoal; NÃO podem captar depósitos à vista, captando principalmente por Letras de Câmbio (LC) e RDB.",
@@ -19901,10 +19901,10 @@
       "statement": "No contexto das provas da banca Cesgranrio para carreiras bancárias (Conhecimentos Bancários), analise a seguinte situação: sobre o **Spread Bancário** no Brasil, pode-se defini-lo corretamente como:",
       "options": [
         "A diferença entre a taxa de juros cobrada pelos bancos nas operações de empréstimo (aplicação) e a taxa paga aos depositantes/investidores na captação.",
-        "O valor fixo cobrado pela impressão de talões de cheques.",
-        "A multa aplicada pelo COAF em casos de lavagem de dinheiro.",
-        "A taxa de conversão entre euro e dólar turismo.",
-        "O limite máximo de cobertura do FGC."
+        "O valor fixo cobrado pelas instituições financeiras pela impressão de talões de cheques entregues aos correntistas, calculado por folha emitida e debitado em conta.",
+        "A multa aplicada pelo COAF em casos de lavagem de dinheiro, calculada sobre o valor das operações suspeitas não comunicadas pelas instituições financeiras.",
+        "A taxa de conversão entre o euro e o dólar turismo praticada pelas casas de câmbio nas operações de compra e venda de moeda estrangeira em espécie.",
+        "O limite máximo de cobertura do Fundo Garantidor de Créditos por cliente e por conglomerado financeiro, atualmente fixado em R$ 250 mil."
       ],
       "answer": 0,
       "explanation": "Spread bancário = Taxa de Empréstimo − Taxa de Captação. Nele estão embutidos inadimplência, custos administrativos, compulsórios, impostos e margem do banco.",
@@ -20789,10 +20789,10 @@
       "statement": "Na frase \"Caso o cliente **requeira** a portabilidade, o banco **intervirá** no prazo legal\", as formas verbais destacadas estão:",
       "options": [
         "Corretas: \"requeira\" (presente do subjuntivo de requerer) e \"intervirá\" (futuro do presente de intervir, conjugado como vir).",
-        "Incorretas: o certo seria \"requeça\" e \"interverá\".",
-        "Incorretas: o certo seria \"requera\" e \"interviria\".",
-        "Corretas apenas na linguagem informal.",
-        "Incorretas por falta de concordância com \"cliente\"."
+        "Incorretas: o certo seria \"requeça\" (presente do subjuntivo de requerer) e \"interverá\" (futuro do presente de intervir).",
+        "Incorretas: o certo seria \"requera\" (presente do subjuntivo de requerer) e \"interviria\" (futuro do pretérito de intervir).",
+        "Corretas apenas na linguagem informal do dia a dia, devendo ser evitadas em textos formais e comunicações oficiais da instituição bancária.",
+        "Incorretas por falta de concordância com \"cliente\", pois os verbos deveriam estar no plural para concordar com o sujeito da oração."
       ],
       "answer": 0,
       "explanation": "\"Requerer\" faz \"eu requeiro / que ele requeira\" no presente do subjuntivo (não \"requera\"). \"Intervir\" segue exatamente o verbo \"vir\": virá → intervirá (e nunca \"interverá\").",
@@ -21671,10 +21671,10 @@
       "statement": "Observe as frases: (I) \"O banco fechou o posto **mal** o expediente terminou.\" (II) \"O atendimento ao público foi **mau** avaliado?\" Assinale a avaliação CORRETA sobre o uso de **mal/mau**:",
       "options": [
         "A frase I está correta (\"mal\" = assim que), mas a frase II está incorreta, pois antes de particípio/adjetivo (\"avaliado\") usa-se o advérbio \"mal\".",
-        "Ambas estão corretas.",
-        "A frase I deveria usar \"mau\" e a II está correta.",
-        "Ambas deveriam usar \"mau\".",
-        "Em I, \"mal\" deveria ir para o plural (\"maus\")."
+        "Ambas as frases estão corretas, pois 'mau' pode funcionar como advérbio de modo quando acompanha particípio com valor adjetivo.",
+        "A frase I deveria usar 'mau', por se tratar de adjetivo que qualifica o expediente, e a frase II está correta, pois 'mau avaliado' expressa qualidade negativa.",
+        "Ambas as frases deveriam usar 'mau', uma vez que esse termo é invariável e substitui 'mal' em qualquer contexto, seja como advérbio de tempo, seja de modo.",
+        "Em I, 'mal' deveria ir para o plural, na forma 'maus', para concordar com o sujeito plural 'os expedientes' subentendido na oração."
       ],
       "answer": 0,
       "explanation": "Mal opõe-se a BEM (e também significa \"assim que\" na frase I). Mau opõe-se a BOM. Em \"mal avaliado\", o contrário é \"bem avaliado\", logo o correto é **mal**, não \"mau\".",
@@ -21769,10 +21769,10 @@
       "statement": "Na oração \"Os clientes que **mantêm** saldo médio elevado **têm** direito à isenção\", os acentos diferenciais nos verbos destacados justificam-se porque:",
       "options": [
         "Ambos os verbos estão na 3ª pessoa do plural do presente do indicativo, recebendo acento circunflexo para diferenciar do singular (\"mantém\" / \"tem\").",
-        "Ambos são proparoxítonas.",
-        "O Acordo Ortográfico aboliu o acento em \"têm\" e \"mantêm\".",
-        "Estão no pretérito perfeito do indicativo.",
-        "O sujeito está no singular."
+        "Ambos os verbos são proparoxítonas e, por essa razão, recebem acento circunflexo obrigatório na sílaba tônica, conforme a regra geral de acentuação.",
+        "O Acordo Ortográfico aboliu o acento em 'têm' e 'mantêm', de modo que as formas grafadas no enunciado estão incorretas e devem ser substituídas.",
+        "Ambos os verbos estão conjugados no pretérito perfeito do indicativo, tempo em que a terceira pessoa do plural dos verbos 'ter' e 'manter' recebe o acento.",
+        "O sujeito da oração está no singular, pois 'os clientes' funciona apenas como complemento, e o acento circunflexo serve para indicar que a ação é praticada por uma única pessoa."
       ],
       "answer": 0,
       "explanation": "Ter e Vir (e derivados: manter, conter, intervir, provir) mantiveram o acento diferencial de número no Acordo Ortográfico: singular = tem / mantém (agudo); plural = têm / mantêm (circunflexo).",
@@ -21965,10 +21965,10 @@
       "statement": "No contexto das provas da banca Cesgranrio para carreiras bancárias (Língua Portuguesa), analise a seguinte situação: em \"À medida que o cliente poupa, sua reserva cresce\", a locução **À medida que** expressa ideia de:",
       "options": [
         "Proporcionalidade (simultaneidade progressiva).",
-        "Concessão.",
-        "Finalidade.",
-        "Conformidade.",
-        "Alternância."
+        "Concessão, pois equivale a 'embora o cliente poupe'.",
+        "Finalidade, pois indica o objetivo pretendido.",
+        "Conformidade, pois expressa que a reserva cresce.",
+        "Alternância, pois apresenta duas possibilidades."
       ],
       "answer": 0,
       "explanation": "\"À medida que\" e \"à proporção que\" são locuções conjuntivas proporcionais (e sempre levam crase!). Na análise das alternativas, confirma-se que valor proporcional. Regra-chave para a prova: À medida que = Proporcionalidade (com crase!). Na medida em que = Causal (sem crase!).",
@@ -22846,10 +22846,10 @@
       "statement": "Quando um texto substitui \"o Banco Central do Brasil\" pela expressão \"**a autarquia monetária**\" no parágrafo seguinte, ocorre recurso de coesão lexical por:",
       "options": [
         "Substituição / hiperonímia ou descrição definida (retomada anafórica).",
-        "Catáfora pura sem referente.",
-        "Pleonasmo vicioso.",
-        "Solecismo sintático.",
-        "Barbarismo fonético."
+        "Catáfora pura, pois a expressão antecipa um referente que só será citado depois.",
+        "Pleonasmo vicioso, pois a expressão repete inutilmente uma ideia já expressa.",
+        "Solecismo sintático, pois há erro de construção na concordância.",
+        "Barbarismo fonético, pois a substituição decorre de pronúncia incorreta."
       ],
       "answer": 0,
       "explanation": "Retomar um referente já citado por meio de uma expressão equivalente (\"o Banco Central\" → \"a autarquia monetária\") é coesão lexical/anafórica por substituição (evita repetição mecânica).",
@@ -22944,10 +22944,10 @@
       "statement": "Um investimento rendeu **taxa nominal de 15%** no ano, enquanto a inflação acumulada no mesmo período foi de **10%**. Usando a equação de Fisher, a **taxa real aproximada** (ou exata) de ganho foi:",
       "options": [
         "Aproximadamente 4,55% (pois 1,15 ÷ 1,10 − 1 = 0,04545...).",
-        "Exatamente 5,00% (15% − 10%).",
-        "Exatamente 25,00% (15% + 10%).",
-        "Exatamente 1,50%.",
-        "Negativa em −5,00%."
+        "Exatamente 5,00%, pela subtração simples de 15% − 10%.",
+        "Exatamente 25,00%, pela soma simples de 15% + 10% no ano.",
+        "Exatamente 1,50%, correspondente a um décimo da taxa nominal.",
+        "Negativa em −5,00%, pois a inflação superou o rendimento obtido."
       ],
       "answer": 0,
       "explanation": "Pela fórmula de Fisher: (1 + r) = (1 + i) / (1 + j) ⇒ (1 + r) = 1,15 / 1,10 = 1,04545... ⇒ r ≈ 4,55%. Subtrair direto (15% − 10% = 5%) é erro clássico em Matemática Financeira!",
@@ -24059,10 +24059,10 @@
       "statement": "Na estratégia comercial bancária, ofertar um **seguro residencial** ao cliente que acabou de contratar um **financiamento imobiliário** — deixando claro que a contratação do seguro adicional é opcional (respeitada a escolha da seguradora) — caracteriza:",
       "options": [
         "Cross-selling (venda cruzada consultiva legítima).",
-        "Venda casada ilegal.",
-        "Up-selling obrigatório.",
-        "Dumping financeiro.",
-        "Fraude contábil."
+        "Venda casada ilegal imposta ao cliente na contratação.",
+        "Up-selling obrigatório do produto contratado.",
+        "Dumping financeiro para eliminar concorrentes.",
+        "Fraude contábil no registro da receita obtida."
       ],
       "answer": 0,
       "explanation": "Cross-selling é oferecer produto complementar compatível com a necessidade do cliente de forma transparente e opcional. Só vira venda casada se houver imposição ou condicionamento.",
@@ -24251,10 +24251,10 @@
       "statement": "De acordo com o **art. 49 do CDC (Direito de Arrependimento)**, quando o consumidor contrata um serviço ou produto financeiro **fora do estabelecimento comercial** (por telefone, internet ou aplicativo), ele pode desistir do contrato:",
       "options": [
         "No prazo de 7 dias a contar da assinatura ou do ato de recebimento do produto/serviço, com devolução integral dos valores eventualmente pagos.",
-        "Apenas em 24 horas e pagando multa de 20%.",
-        "Somente se provar defeito técnico grave no produto.",
-        "Em até 30 dias úteis, retendo o banco 50% do valor.",
-        "Não existe direito de arrependimento para contratações pela internet."
+        "Apenas em 24 horas da contratação, e ainda mediante o pagamento de multa de 20% sobre o valor total do produto ou serviço contratado.",
+        "Somente se o consumidor comprovar defeito técnico grave no produto ou falha relevante do serviço, não cabendo desistência por arrependimento.",
+        "Em até 30 dias úteis da contratação, podendo o banco reter 50% do valor pago como compensação pelos custos administrativos da operação.",
+        "Não existe direito de arrependimento nas contratações pela internet ou por telefone, pois a aceitação eletrônica torna o contrato definitivo."
       ],
       "answer": 0,
       "explanation": "Art. 49 do CDC: contratação fora do estabelecimento (internet, telefone, domicílio) garante arrependimento imotivado em 7 dias corridos, com restituição imediata e integral de valores pagos.",
@@ -24348,10 +24348,10 @@
       "statement": "No relacionamento com o cliente, quando ocorre uma **objeção** (\"a taxa está alta\" ou \"vou pensar melhor\"), a técnica recomendada na venda consultiva é:",
       "options": [
         "Ouvir com empatia sem interromper, validar a preocupação, esclarecer o valor/benefício total e propor alternativa adequada ao perfil.",
-        "Encerrar o atendimento imediatamente demonstrando irritação.",
-        "Discutir com o cliente dizendo que ele não entende de finanças.",
-        "Conceder desconto falso omitindo tarifas futuras.",
-        "Ameaçar cancelar a conta corrente do cliente."
+        "Encerrar o atendimento imediatamente demonstrando irritação, sinalizando que as condições oferecidas não admitem questionamentos do cliente.",
+        "Discutir com o cliente afirmando que ele não entende de finanças e que suas objeções decorrem de desconhecimento sobre os produtos do banco.",
+        "Conceder desconto meramente aparente, omitindo deliberadamente tarifas e encargos que serão cobrados durante a vigência do contrato firmado.",
+        "Ameaçar cancelar a conta corrente do cliente caso ele não aceite de imediato as condições propostas, usando a ameaça como pressão de venda."
       ],
       "answer": 0,
       "explanation": "Objeção é um pedido de mais informação ou segurança. Contornar objeções exige escuta ativa, empatia, transparência e demonstração de valor ajustada à necessidade.",
@@ -24540,10 +24540,10 @@
       "statement": "No contexto das provas da banca Cesgranrio para carreiras bancárias (Atendimento, Vendas e Ética Bancária), analise a seguinte situação: no atendimento multicanal (omnichannel) dos bancos modernos, o conceito de **omnichannel** significa:",
       "options": [
         "Integração contínua e fluida entre todos os canais (app, internet banking, WhatsApp, agência e central), mantendo o histórico único do cliente.",
-        "Obrigar o cliente a repetir todo o problema do zero em cada canal.",
-        "Fechar todos os canais digitais e atender só por carta.",
-        "Ter preços e regras conflitantes entre agência e aplicativo.",
-        "Usar apenas um único canal telefônico."
+        "Obrigar o cliente a repetir todo o problema do zero em cada canal, sem compartilhar o histórico entre as equipes de atendimento do banco.",
+        "Fechar todos os canais digitais e atender os clientes apenas por cartas e correspondências físicas enviadas pelos correios à agência bancária.",
+        "Manter preços e regras conflitantes entre agência e aplicativo, de modo que o cliente receba condições diferentes conforme o canal escolhido.",
+        "Usar apenas um único canal telefônico centralizado, desativando aplicativo, internet banking, WhatsApp e o atendimento presencial nas agências."
       ],
       "answer": 0,
       "explanation": "Omnichannel integra canais físicos e digitais de modo que o cliente comece uma solicitação no app e conclua na agência ou chat sem perder o contexto.",
@@ -24636,10 +24636,10 @@
       "statement": "Em matéria de responsabilidade pelo fato ou vício do serviço bancário no **CDC**, a responsabilidade do banco fornecedor perante o consumidor é, em regra:",
       "options": [
         "Objetiva, respondendo independentemente da existência de culpa pela reparação dos danos causados por defeitos relativos à prestação dos serviços.",
-        "Inexistente em fraudes eletrônicas ou falhas de sistema.",
-        "Dependente de prova de dolo intencional do presidente do banco.",
-        "Limitada a R$ 100,00 por ocorrência.",
-        "Afastada sempre que houver contrato de adesão."
+        "Inexistente em casos de fraudes eletrônicas ou falhas de sistema, pois os riscos decorrentes do uso de canais digitais seriam integralmente assumidos pelo consumidor.",
+        "Dependente de prova do dolo intencional do presidente do banco, cabendo ao consumidor demonstrar que a direção da instituição agiu deliberadamente para causar o dano.",
+        "Limitada ao valor máximo de R$ 100,00 por ocorrência, qualquer que seja a extensão do dano material ou moral sofrido pelo consumidor em decorrência do defeito.",
+        "Afastada sempre que houver contrato de adesão assinado pelo cliente, pois a aceitação das cláusulas contratuais implicaria renúncia prévia."
       ],
       "answer": 0,
       "explanation": "Pelo art. 14 do CDC (e Súmula 479 do STJ: instituições financeiras respondem objetivamente por fortuito interno em fraudes bancárias), a responsabilidade é objetiva.",
@@ -24924,10 +24924,10 @@
       "statement": "Na arquitetura moderna de segurança conhecida como **Zero Trust (Confiança Zero)**, adotada por grandes bancos, a premissa central é:",
       "options": [
         "\"Nunca confie, sempre verifique\" — todo acesso (mesmo dentro da rede interna) deve ser autenticado, autorizado e validado continuamente com menor privilégio.",
-        "Confiar automaticamente em qualquer dispositivo conectado ao Wi-Fi do escritório.",
-        "Desativar criptografia dentro da rede corporativa.",
-        "Permitir acesso administrativo irrestrito a todos os estagiários.",
-        "Substituir backups por senhas compartilhadas."
+        "Confiar automaticamente em qualquer dispositivo conectado ao Wi-Fi do escritório, dispensando autenticação para acessos da rede interna do banco.",
+        "Desativar a criptografia dentro da rede corporativa, pois o tráfego interno já estaria protegido pelo firewall instalado no perímetro da rede.",
+        "Permitir acesso administrativo irrestrito a todos os estagiários, para agilizar o atendimento e evitar bloqueios nas tarefas rotineiras do banco.",
+        "Substituir os backups por senhas compartilhadas entre a equipe, garantindo que qualquer funcionário acesse os sistemas críticos da instituição."
       ],
       "answer": 0,
       "explanation": "Zero Trust parte do princípio de que não existe perímetro interno confiável por padrão: cada requisição é verificada quanto a identidade, dispositivo e menor privilégio.",
@@ -25020,10 +25020,10 @@
       "statement": "No contexto das provas da banca Cesgranrio para carreiras bancárias (Tecnologia da Informação e Comunicação), analise a seguinte situação: qual é a principal diferença entre **Criptografia Simétrica** e **Criptografia Assimétrica**?",
       "options": [
         "A simétrica usa a mesma chave para cifrar e decifrar; a assimétrica usa um par de chaves distintas (pública e privada).",
-        "A simétrica não usa chave nenhuma.",
-        "A assimétrica usa apenas uma única senha numérica compartilhada.",
-        "A simétrica só funciona em computadores quânticos.",
-        "A assimétrica não permite assinatura digital."
+        "A simétrica não usa chave nenhuma, valendo-se apenas de algoritmos públicos de embaralhamento dos dados transmitidos.",
+        "A assimétrica usa apenas uma única senha numérica compartilhada, que serve tanto para cifrar quanto para decifrar as mensagens trocadas.",
+        "A simétrica só funciona em computadores quânticos, sendo inviável nos sistemas convencionais usados atualmente pelas instituições financeiras.",
+        "A assimétrica não permite assinatura digital de documentos, pois suas chaves servem apenas para ocultar o conteúdo das mensagens enviadas."
       ],
       "answer": 0,
       "explanation": "Simétrica (ex.: AES) = 1 chave compartilhada (rápida). Assimétrica (ex.: RSA, ECC) = chave pública + chave privada (viabiliza assinatura digital e troca segura de chaves).",
@@ -25306,10 +25306,10 @@
       "statement": "No mercado financeiro, o **Open Insurance** é uma iniciativa regulada pela SUSEP que funciona de modo análogo ao Open Finance, permitindo ao consumidor:",
       "options": [
         "Compartilhar seus dados de seguros, previdência complementar aberta e capitalização entre sociedades autorizadas, mediante consentimento prévio.",
-        "Contratar seguros gratuitamente sem pagar prêmio.",
-        "Cancelar apólices de terceiros sem autorização.",
-        "Transferir recursos do FGTS para ações de risco.",
-        "Dispensa de regulação estatal."
+        "Contratar seguros de qualquer ramo gratuitamente, sem pagar prêmio à seguradora, pois o compartilhamento de dados substituiria o prêmio.",
+        "Cancelar apólices de seguros contratadas por terceiros, sem necessidade de autorização do titular, bastando acessar os dados compartilhados.",
+        "Transferir recursos acumulados no FGTS diretamente para ações de risco negociadas em bolsa, dispensando os requisitos legais de saque e a intermediação da Caixa.",
+        "Dispensar a regulação estatal sobre o mercado de seguros, permitindo que qualquer empresa ofereça coberturas sem autorização da SUSEP."
       ],
       "answer": 0,
       "explanation": "O Open Insurance (SUSEP) replica a lógica de portabilidade e compartilhamento consentido de dados no mercado de seguros, previdência aberta e capitalização, integrando-se ao Open Finance.",
@@ -25401,10 +25401,10 @@
       "statement": "No contexto das provas da banca Cesgranrio para carreiras bancárias (Atualidades do Mercado Financeiro), analise a seguinte situação: a expressão **Shadow Banking** (sistema bancário paralelo) refere-se a:",
       "options": [
         "Intermediação financeira de crédito realizada por entidades não bancárias fora da regulação bancária tradicional completa (como certos fundos de crédito e veículos de securitização).",
-        "Agências bancárias que funcionam apenas no período noturno.",
-        "Caixas eletrônicos sem câmera de segurança.",
-        "Moedas metálicas antigas fora de circulação.",
-        "Software antivírus gratuito."
+        "Agências bancárias que funcionam apenas no período noturno, atendendo clientes fora do horário comercial tradicional, com equipe reduzida e serviços limitados ao autoatendimento.",
+        "Caixas eletrônicos instalados em locais públicos sem câmera de segurança ou vigilância presencial, cuja operação ocorreria à margem dos controles internos de monitoramento e de prevenção.",
+        "Moedas metálicas antigas retiradas de circulação pelo Banco Central e mantidas apenas para colecionadores, sem poder liberatório para pagamento de dívidas ou para qualquer operação.",
+        "Software antivírus gratuito instalado nos computadores dos clientes para proteção contra programas maliciosos, distribuído pelas instituições financeiras como medida complementar."
       ],
       "answer": 0,
       "explanation": "Shadow Banking engloba instituições e veículos não bancários que oferecem crédito ou liquidez semelhante à bancária sem estarem sujeitos às mesmas exigências prudenciais de Basileia ou cobertura de seguro-depósito.",
@@ -25496,10 +25496,10 @@
       "statement": "No contexto da agenda sustentável e de mercado de capitais, os **Green Bonds (Títulos Verdes)** são títulos de dívida cujos recursos captados destinam-se exclusivamente a:",
       "options": [
         "Financiar ou refinanciar projetos com benefícios ambientais claros (como energia renovável, eficiência energética e reflorestamento).",
-        "Cobrir prejuízos de cassinos e apostas esportivas.",
-        "Pagar bônus salariais sem vínculo ambiental.",
-        "Comprar exclusivamente dólares em espécie.",
-        "Subsidiar combustíveis fósseis altamente poluentes."
+        "Cobrir prejuízos decorrentes de cassinos, casas de apostas esportivas e demais atividades de jogos de azar.",
+        "Pagar bônus salariais e participações nos lucros a executivos e empregados da empresa emissora, sem vínculo com projetos ambientais ou sociais.",
+        "Comprar exclusivamente dólares em espécie para formação de reserva cambial própria da empresa emissora, protegendo seu caixa de oscilações.",
+        "Subsidiar a expansão de combustíveis fósseis altamente poluentes, como a abertura de novas frentes de extração de carvão mineral e petróleo."
       ],
       "answer": 0,
       "explanation": "Green Bonds (títulos verdes) são instrumentos de dívida rotulados (ESG) cujo uso dos recursos é carimbado para projetos ambientais sustentáveis.",
@@ -25591,10 +25591,10 @@
       "statement": "No contexto das provas da banca Cesgranrio para carreiras bancárias (Atualidades do Mercado Financeiro), analise a seguinte situação: um **Iniciador de Transação de Pagamento (ITP)** no ecossistema do Open Finance e do PIX tem como função:",
       "options": [
         "Iniciar uma ordem de pagamento (como um PIX) a pedido do cliente, sem deter em nenhum momento os fundos envolvidos na transação.",
-        "Guardar os depósitos à vista dos clientes em cofre próprio.",
-        "Imprimir papel-moeda para os bancos.",
-        "Substituir o Banco Central na fiscalização.",
-        "Cobrar IOF extra de 10% por clique."
+        "Guardar os depósitos à vista dos clientes em cofre próprio, mantendo contas correntes movimentáveis por cheque e cartão e assumindo sua custódia.",
+        "Imprimir papel-moeda para os bancos comerciais, suprindo a rede de agências e caixas eletrônicos com cédulas novas produzidas sob sua responsabilidade.",
+        "Substituir o Banco Central na fiscalização das instituições financeiras participantes do Open Finance, aplicando sanções cabíveis.",
+        "Cobrar IOF extra de 10% por clique realizado pelo cliente no aplicativo parceiro, tributo que incidiria sobre cada ordem de pagamento iniciada."
       ],
       "answer": 0,
       "explanation": "O ITP (como carteiras digitais ou e-commerces autorizados) apenas dispara o comando de pagamento no banco onde o cliente tem conta, sem nunca manter conta de depósito nem custodiar o dinheiro.",
@@ -25784,10 +25784,10 @@
       "statement": "In credit risk analysis, the noun **default** (as in \"the **default** rate among small borrowers declined\") refers to:",
       "options": [
         "Inadimplência (descumprimento de pagamento da dívida).",
-        "Lucro líquido recorde.",
-        "Isenção tributária.",
-        "Taxa de câmbio fixa.",
-        "Aumento de capital social."
+        "Lucro líquido recorde apurado no exercício social.",
+        "Isenção tributária concedida a pequenos tomadores.",
+        "Taxa de câmbio fixa definida pela autoridade monetária.",
+        "Aumento de capital social realizado pelos acionistas."
       ],
       "answer": 0,
       "explanation": "Em finanças, \"default\" significa inadimplência / calote (não honrar uma obrigação financeira no vencimento). Na análise das alternativas, confirma-se que default = inadimplência. Regra-chave para a prova: Default (finanças) = INADIMPLÊNCIA (default rate = taxa de inadimplência).",
@@ -26378,10 +26378,10 @@
       "statement": "Se um projeto tem investimento inicial de R$ 10.000,00 e retorno único de R$ 11.500,00 ao fim de 1 ano, sendo a TMA de 10% ao ano, seu VPL é:",
       "options": [
         "Positivo (aprox. R$ 454,55), pois 11.500 ÷ 1,10 − 10.000 > 0.",
-        "Negativo.",
-        "Igual a zero.",
-        "Igual a R$ 1.500,00.",
-        "Indeterminado."
+        "Negativo, pois o retorno de R$ 11.500,00, descontado à TMA.",
+        "Igual a zero, pois a rentabilidade de 15% do projeto coincide com ela.",
+        "Igual a R$ 1.500,00, correspondente à simples diferença.",
+        "Indeterminado, pois o cálculo do VPL exige conhecer a inflação."
       ],
       "answer": 0,
       "explanation": "VPL = −10.000 + 11.500/1,10 = −10.000 + 10.454,55 = +R$ 454,55 (> 0). Na análise das alternativas, confirma-se que vPL positivo. Regra-chave para a prova: VPL = Valor Presente dos Retornos − Investimento Inicial!",
@@ -26582,10 +26582,10 @@
       "statement": "No código de ética das instituições financeiras públicas, receber presentes de alto valor ou vantagens financeiras de fornecedores em troca de favorecimento configura:",
       "options": [
         "Conflito de interesses e violação ética grave sujeita a sanção disciplinar e legal.",
-        "Bonificação comercial permitida.",
-        "Cortesia institucional obrigatória.",
-        "Prática de relacionamento recomendada.",
-        "Benefício trabalhista regular."
+        "Bonificação comercial permitida, desde que registrada na contabilidade da instituição financeira.",
+        "Cortesia institucional obrigatória para estreitar o relacionamento com fornecedores do banco.",
+        "Prática de relacionamento recomendada pelos códigos de conduta das instituições financeiras.",
+        "Benefício trabalhista regular, incorporável à remuneração do empregado para efeitos legais."
       ],
       "answer": 0,
       "explanation": "Códigos de ética proíbem receber brindes relevantes ou vantagens que comprometam a imparcialidade nas decisões bancárias. Na análise das alternativas, confirma-se que grave violação ética. Regra-chave para a prova: Presente de alto valor de fornecedor = CONFLITO DE INTERESSES (Proibido!).",
@@ -26963,10 +26963,10 @@
       "statement": "No protocolo **HTTPS** utilizado nos sites e aplicativos bancários, a segurança do canal de comunicação é garantida principalmente pelo uso de:",
       "options": [
         "TLS/SSL com certificado digital, garantindo criptografia e autenticidade do servidor.",
-        "Texto puro sem criptografia na porta 80.",
-        "Apenas bloqueio de pop-ups do navegador.",
-        "Compressão ZIP sem senha.",
-        "Protocolo FTP anônimo."
+        "Texto puro sem criptografia na porta 80, apenas confiando na rede interna do banco.",
+        "Apenas o bloqueio de pop-ups e janelas indesejadas pelo navegador, sem cifragem dos dados trafegados.",
+        "Compressão ZIP sem senha, que apenas reduz o tamanho das mensagens enviadas ao servidor.",
+        "Protocolo FTP anônimo, sem autenticação do servidor nem criptografia do canal de dados."
       ],
       "answer": 0,
       "explanation": "HTTPS usa TLS (sucessor do SSL) para cifrar o tráfego e autenticar o servidor via certificado digital ICP/AC. Na análise das alternativas, confirma-se que base técnica do HTTPS. Regra-chave para a prova: HTTPS = HTTP + TLS/SSL (Criptografia + Certificado Digital).",
@@ -27059,10 +27059,10 @@
       "statement": "No contexto das provas da banca Cesgranrio para carreiras bancárias (Tecnologia da Informação e Comunicação), analise a seguinte situação: em políticas de **Backup corporativo**, a regra **3-2-1** recomenda manter:",
       "options": [
         "3 cópias dos dados, em 2 mídias/suportes diferentes, sendo 1 cópia fora do local principal (off-site/nuvem imutável).",
-        "3 senhas iguais em 2 computadores e 1 pen drive.",
-        "3 dias sem salvar nada e 1 backup mensal.",
-        "2 cópias no mesmo disco rígido.",
-        "1 cópia única no computador do usuário."
+        "3 senhas iguais utilizadas em 2 computadores diferentes e anotadas em 1 pen drive guardado junto aos equipamentos.",
+        "3 dias consecutivos sem salvar qualquer alteração nos arquivos de trabalho, seguidos de 1 único backup mensal realizado.",
+        "2 cópias idênticas dos dados gravadas no mesmo disco rígido do servidor principal, em pastas diferentes.",
+        "1 cópia única dos dados mantida apenas no computador pessoal do usuário responsável pelo arquivo, sem replicação em servidores."
       ],
       "answer": 0,
       "explanation": "Regra 3-2-1: 3 cópias (original + 2 backups), em 2 tipos de mídia distintos, com 1 cópia externa (off-site) para resistir a incêndios ou ransomware.",
@@ -27344,10 +27344,10 @@
       "statement": "No contexto das provas da banca Cesgranrio para carreiras bancárias (Atualidades do Mercado Financeiro), analise a seguinte situação: o conceito de **Banking as a Service (BaaS)** permite que:",
       "options": [
         "Empresas não financeiras (como varejistas ou plataformas de software) ofereçam serviços financeiros (conta digital, PIX, cartão) integrados via APIs de uma instituição regulada.",
-        "Bancos deixem de usar internet e voltem apenas ao papel.",
-        "Qualquer pessoa imprima notas de real em casa.",
-        "Clientes sejam proibidos de usar aplicativos móveis.",
-        "Fintechs operem sem nenhuma parceria ou autorização regulatória."
+        "Bancos deixem de usar internet e voltem a operar apenas com documentos em papel, eliminando aplicativos móveis, transferências eletrônicas e canais digitais de atendimento.",
+        "Qualquer pessoa imprima notas de real em casa, utilizando impressoras comuns, e as coloque em circulação como moeda oficial, desde que o valor impresso seja registrado em aplicativo de instituição parceira.",
+        "Clientes sejam proibidos de utilizar aplicativos móveis para movimentar suas contas, devendo comparecer pessoalmente a uma agência bancária para qualquer operação.",
+        "Fintechs operem sem nenhuma parceria com instituição regulada e sem autorização do Banco Central, captando depósitos do público, emitindo moeda eletrônica e concedendo crédito."
       ],
       "answer": 0,
       "explanation": "No BaaS, um banco ou instituição autorizada disponibiliza sua infraestrutura regulatória via APIs para que empresas não financeiras ofertem produtos financeiros com sua própria marca.",
@@ -31586,11 +31586,11 @@
       "difficulty": "medium",
       "statement": "Uma construtora precisa participar de uma licitação pública e apresentar uma garantia de execução contratual. Ela procura um banco para contratar uma **Fiança Bancária (Carta de Fiança)**. Sob a ótica do banco emissor, essa operação caracteriza-se como:",
       "options": [
-        "Um título de renda fixa emitido pelo cliente e garantido pelo FGC.",
-        "Uma operação proibida aos bancos comerciais e restrita às corretoras de seguros.",
+        "Um título de renda fixa emitido pelo próprio cliente e garantido pelo Fundo Garantidor de Créditos, negociado no mercado secundário como forma de captar recursos para a execução do contrato licitado.",
+        "Uma operação proibida aos bancos comerciais e restrita exclusivamente às corretoras de seguros, que seriam as únicas instituições autorizadas a garantir obrigações assumidas por terceiros perante o poder público.",
         "Uma garantia fidejussória (prestação de serviço/obrigação contingente) na qual o banco garante o cumprimento da obrigação do cliente mediante cobrança de comissão, sem desembolso imediato de caixa.",
-        "Um empréstimo em espécie depositado na conta do órgão público no ato da emissão.",
-        "Uma garantia real constituída exclusivamente por hipoteca de imóvel do próprio banco."
+        "Um empréstimo em espécie depositado imediatamente na conta do órgão público no ato da emissão da carta, de modo que o valor garantido fica bloqueado até o término da execução do contrato administrativo.",
+        "Uma garantia real constituída exclusivamente por hipoteca de imóvel pertencente ao próprio banco emissor, registrada em cartório em favor do órgão público beneficiário da garantia contratual exigida."
       ],
       "answer": 2,
       "explanation": "Na Fiança Bancária, o banco atua como fiador de seu cliente perante terceiros (ex.: licitações, contratos comerciais, processos judiciais). Trata-se de garantia pessoal/fidejussória com cobrança de comissão (tarifa): o banco só desembolsa dinheiro se o cliente descumprir a obrigação garantida, passando então a ter direito de regresso contra o cliente.",
@@ -32779,10 +32779,10 @@
       "difficulty": "medium",
       "statement": "Sobre os **fundos de investimento** no Brasil, qual é a diferença essencial entre o **Fundo de Renda Fixa Referenciado DI** e o **Fundo Multimercado**?",
       "options": [
-        "O Fundo Referenciado DI aplica obrigatoriamente no mínimo 67% em ações na B3 e o Multimercado apenas em poupança.",
-        "O Fundo Multimercado possui cobertura integral do FGC até R$ 250 mil e o Referenciado DI não.",
-        "O Fundo Referenciado DI é isento de Imposto de Renda e de come-cotas para pessoas físicas.",
-        "Ambos são garantidos pelo Banco Central contra qualquer variação negativa de cota.",
+        "O Fundo Referenciado DI deve aplicar obrigatoriamente no mínimo 67% do patrimônio em ações negociadas na B3, enquanto o Fundo Multimercado só pode investir em caderneta de poupança e títulos de capitalização.",
+        "O Fundo Multimercado possui cobertura integral do Fundo Garantidor de Créditos até R$ 250 mil por investidor, ao passo que o Fundo Referenciado DI não conta com qualquer mecanismo de garantia semelhante.",
+        "O Fundo Referenciado DI é totalmente isento de Imposto de Renda e da cobrança semestral do come-cotas para pessoas físicas, independentemente do prazo de permanência do investidor na aplicação realizada.",
+        "Ambos os fundos são garantidos pelo Banco Central contra qualquer variação negativa no valor das cotas, de modo que o investidor jamais pode resgatar montante inferior ao capital inicialmente aplicado.",
         "O Fundo Referenciado DI busca acompanhar um indicador de referência (como o CDI) aplicando quase todo o patrimônio em títulos pós-fixados de baixo risco, enquanto o Multimercado possui liberdade para combinar renda fixa, câmbio, ações e derivativos."
       ],
       "answer": 4,
@@ -33378,10 +33378,10 @@
       "statement": "Conforme a **Circular BACEN nº 3.978/2020** (que dispõe sobre política, procedimentos e controles internos de prevenção à lavagem de dinheiro e ao financiamento do terrorismo), as instituições financeiras devem manter os registros de operações realizadas e os documentos cadastrais de clientes por um prazo mínimo de:",
       "options": [
         "10 (dez) anos, contados a partir do primeiro dia do ano seguinte ao término do relacionamento com o cliente ou à conclusão da operação.",
-        "6 (seis) meses após a liquidação da operação.",
-        "2 (dois) anos contados da data de abertura da conta.",
-        "1 (um) ano após a comunicação ao COAF.",
-        "90 (noventa) dias para operações em espécie e 1 ano para transferências eletrônicas."
+        "6 (seis) meses contados da liquidação da operação, findos os quais os registros podem ser eliminados sem comunicação prévia ao regulador.",
+        "2 (dois) anos contados da abertura da conta, independentemente da manutenção do relacionamento ou de novas operações realizadas pelo cliente.",
+        "1 (um) ano contado da comunicação da operação suspeita ao COAF, após o qual documentos e registros podem ser descartados pela instituição.",
+        "90 (noventa) dias para operações em espécie e 1 (um) ano para transferências eletrônicas, contados da data de sua efetivação pelo cliente."
       ],
       "answer": 0,
       "explanation": "A Circular BACEN nº 3.978/2020 ampliou e padronizou o prazo de guarda e conservação de documentos cadastrais, registros de operações e dossiês de análise de PLD/FT para o mínimo de 10 anos (contados do primeiro dia do ano seguinte ao término do relacionamento ou à realização/conclusão da operação).",
@@ -33977,11 +33977,11 @@
       "difficulty": "medium",
       "statement": "Em uma agência bancária, um cliente tenta realizar **cinco depósitos em espécie de R$ 9.500,00** no mesmo dia, em caixas diferentes, totalizando R$ 47.500,00, claramente para tentar escapar dos controles e limites automáticos de comunicação. Essa técnica ilícita é conhecida na literatura de **PLD/FT** como:",
       "options": [
-        "Chinese Wall.",
+        "Chinese Wall, barreira de informações.",
         "Smurfing (ou estruturação / fracionamento).",
-        "Phishing.",
-        "Hedge cambial.",
-        "Underwriting."
+        "Phishing, fraude eletrônica para capturar senhas.",
+        "Hedge cambial, proteção contra variações.",
+        "Underwriting, garantia firme em ofertas."
       ],
       "answer": 1,
       "explanation": "Smurfing (ou estruturação/fracionamento) consiste em dividir uma quantia elevada em várias operações menores logo abaixo do limite de registro ou comunicação automática para tentar burlar os controles de prevenção à lavagem de dinheiro. Essa prática é um forte indício de suspeição e deve ser comunicada ao COAF.",
@@ -34377,10 +34377,10 @@
       "statement": "De acordo com a **Lei Complementar nº 105/2001 (Sigilo Bancário)**, as instituições financeiras devem conservar sigilo em suas operações ativas e passivas e serviços prestados. Contudo, **NÃO** constitui violação do dever de sigilo:",
       "options": [
         "A comunicação às autoridades competentes da prática de ilícitos penais ou administrativos, inclusive o fornecimento de informações sobre operações que envolvam recursos provenientes de qualquer prática criminosa (como ao COAF).",
-        "A divulgação de extratos bancários de clientes inadimplentes em murais da agência.",
-        "O fornecimento de dados financeiros de correntistas a empresas de marketing sem consentimento.",
-        "A entrega de informações bancárias sigilosas a qualquer particular que apresente o CPF do titular.",
-        "A publicação mensal dos saldos de poupança de servidores públicos em jornais locais."
+        "A divulgação de extratos bancários completos de clientes inadimplentes em murais afixados nas agências, com o objetivo de expor os devedores e pressioná-los a quitar suas obrigações perante a instituição.",
+        "O fornecimento de dados financeiros e de hábitos de consumo dos correntistas a empresas de marketing e publicidade, sem o consentimento prévio dos titulares, para fins de prospecção comercial de produtos.",
+        "A entrega de informações bancárias sigilosas a qualquer particular que se apresente na agência munido apenas do número do CPF do titular, dispensada a comprovação de vínculo ou de autorização expressa.",
+        "A publicação mensal, em jornais de circulação local, dos saldos de poupança mantidos por servidores públicos, como medida de transparência sobre a situação financeira dos agentes do Estado brasileiro."
       ],
       "answer": 0,
       "explanation": "O art. 1º, § 3º, inciso IV da Lei Complementar nº 105/2001 estabelece expressamente que não constitui violação do dever de sigilo a comunicação, às autoridades competentes, da prática de ilícitos penais ou administrativos, abrangendo o fornecimento de informações ao COAF nos termos da Lei de Lavagem de Dinheiro.",
@@ -36453,11 +36453,11 @@
       "difficulty": "medium",
       "statement": "Como medida de segurança contra fraudes e sequestros-relâmpago, o **Banco Central do Brasil** estabeleceu regras padrão para os **limites noturnos do Pix** em contas de pessoas físicas. De acordo com essa regulamentação:",
       "options": [
-        "O aumento do limite noturno entra em vigor instantaneamente, em 1 segundo, após o pedido no app.",
+        "O aumento do limite noturno solicitado pelo cliente entra em vigor instantaneamente, em apenas um segundo após o pedido no aplicativo, sem qualquer prazo de espera ou análise de segurança pela instituição.",
         "Há um limite padrão reduzido (como R$ 1.000,00) para transações no período noturno (em regra das 20h às 6h), podendo o cliente solicitar alteração ou configurar horário noturno a partir das 22h no aplicativo.",
-        "O Pix é totalmente bloqueado entre 18h e 8h em todo o território nacional.",
-        "Não existe qualquer limite de valor para transferências noturnas via Pix.",
-        "Apenas transferências para bancos públicos funcionam no período noturno."
+        "O Pix é totalmente bloqueado entre 18h e 8h em todo o território nacional, de modo que nenhuma transferência pode ser realizada nesse período, ainda que entre contas do mesmo titular.",
+        "Não existe qualquer limite de valor para transferências noturnas realizadas via Pix, podendo o cliente movimentar integralmente o saldo da conta a qualquer hora da madrugada sem restrições.",
+        "Apenas transferências destinadas a contas mantidas em bancos públicos funcionam no período noturno, ficando suspensas as operações para instituições privadas até o início do horário comercial."
       ],
       "answer": 1,
       "explanation": "Pelas normas de segurança do Pix do BACEN, o limite padrão para transferências no período noturno (20h às 6h, podendo o cliente optar por iniciar às 22h) é reduzido (padrão de R$ 1.000,00), e pedidos de aumento de limite não são imediatos: levam entre 24h e 48h para serem efetivados, justamente para evitar ações sob coação.",
@@ -36750,10 +36750,10 @@
       "difficulty": "medium",
       "statement": "Sobre os **QR Codes** utilizados em pagamentos via **Pix**, qual é a principal diferença entre o **QR Code Estático** e o **QR Code Dinâmico**?",
       "options": [
-        "O QR Code Dinâmico só funciona fora do Brasil e o Estático exige conexão por cabo.",
-        "O QR Code Estático permite alterar a taxa Selic da operação e o Dinâmico não.",
-        "O QR Code Dinâmico é exclusivo para saques em espécie no caixa eletrônico.",
-        "Não há nenhuma diferença técnica ou funcional entre ambos.",
+        "O QR Code Dinâmico só funciona em transações realizadas fora do Brasil, por depender de convênios internacionais de pagamento, enquanto o QR Code Estático exige conexão física por cabo entre o aparelho do pagador e o terminal do recebedor.",
+        "O QR Code Estático permite ao recebedor alterar a taxa Selic incidente sobre a operação no momento do pagamento, ao passo que o QR Code Dinâmico mantém a taxa básica de juros fixada pelo Banco Central.",
+        "O QR Code Dinâmico é exclusivo para saques em espécie realizados em caixas eletrônicos, substituindo o cartão físico na autenticação do cliente, enquanto o QR Code Estático se destina apenas a depósitos identificados efetuados em terminais.",
+        "Não há nenhuma diferença técnica ou funcional entre ambos, pois os dois códigos contêm exatamente as mesmas informações, admitem reutilização ilimitada, permitem incluir vencimento, juros e multa e geram conciliação automática idêntica para o recebedor.",
         "O QR Code Estático pode ser reutilizado em várias transações (como em pequenas lojas ou doações), enquanto o QR Code Dinâmico é gerado exclusivamente para uma única transação, permitindo incluir vencimento, juros, multa e conciliação automática."
       ],
       "answer": 4,
@@ -36849,10 +36849,10 @@
       "statement": "No **mercado de câmbio** regulado pelo **Banco Central do Brasil** (atualizado pelo **Marco Legal do Câmbio — Lei nº 14.286/2021**), pessoas físicas podem realizar operações de compra e venda de moeda estrangeira em espécie ou transferências internacionais. Segundo esse marco legal, qual regra se aplica ao porte de dinheiro em espécie em viagens internacionais?",
       "options": [
         "O viajante que ingressar no País ou dele sair com moeda nacional ou estrangeira em espécie em valor superior a US$ 10.000,00 (ou equivalente) deve declará-lo à Receita Federal.",
-        "É proibido sair do Brasil com qualquer quantia em dólar ou euro em espécie.",
-        "O limite isento de declaração ao sair do país é de apenas R$ 1.000,00.",
-        "Qualquer compra de dólar exige autorização prévia do Copom.",
-        "Cidadãos brasileiros são proibidos de manter contas em moeda estrangeira no exterior."
+        "É proibido sair do Brasil com qualquer quantia em dólar ou euro em espécie, devendo o viajante usar apenas cartões internacionais ou transferências.",
+        "O limite isento de declaração ao sair do país é de apenas R$ 1.000,00 em espécie, de modo que valores superiores a esse montante devem ser declarados à Receita Federal antes do embarque do viajante.",
+        "Qualquer compra de moeda estrangeira por pessoa física exige autorização prévia e expressa do Copom, ainda que se trate de pequena quantia destinada a despesas de viagem de turismo ao exterior do país.",
+        "Cidadãos brasileiros residentes no país são proibidos de manter contas em moeda estrangeira no exterior, devendo encerrar eventuais contas dessa natureza e repatriar integralmente os valores nelas depositados."
       ],
       "answer": 0,
       "explanation": "O Marco Legal do Câmbio (Lei nº 14.286/2021) modernizou a legislação cambial brasileira e alterou o limite de porte de moeda em espécie em viagens internacionais sem necessidade de declaração: passou de R$ 10.000,00 para US$ 10.000,00 (dez mil dólares americanos ou equivalente em outras moedas). Acima desse valor, é obrigatória a declaração à Receita Federal.",
@@ -37919,11 +37919,11 @@
       "difficulty": "medium",
       "statement": "Em conformidade com a **Lei nº 7.827/1989**, o **Banco do Nordeste (BNB)** recebe uma remuneração pela administração do FNE e assume o **risco operacional (del credere)** nas operações de crédito contratadas. O que significa assumir o **risco operacional** nessas operações?",
       "options": [
-        "O FNE só pode financiar empresas que já tenham falido anteriormente.",
+        "O FNE só pode financiar empresas que já tenham falido anteriormente, como forma de recuperação de empreendimentos encerrados, assumindo o banco administrador o risco de emprestar a tomadores sem atividade econômica em funcionamento.",
         "O banco administrador responde pelo risco de inadimplência das operações contratadas com recursos do FNE (salvo exceções legais específicas com risco compartilhado ou da União), incentivando rigorosa análise de crédito.",
-        "O tomador do empréstimo fica isento de pagar as parcelas caso sua empresa dê prejuízo.",
-        "O Banco Central cobre automaticamente qualquer calote do FNE sem ônus ao BNB.",
-        "Os funcionários da agência pagam do próprio salário os financiamentos atrasados."
+        "O tomador do empréstimo fica isento de pagar as parcelas do financiamento caso sua empresa apresente prejuízo no exercício, transferindo-se integralmente ao banco administrador o ônus do insucesso do empreendimento financiado.",
+        "O Banco Central cobre automaticamente qualquer calote ocorrido nas operações do FNE, sem ônus algum ao Banco do Nordeste, reembolsando integralmente os valores não pagos pelos tomadores com recursos da autoridade monetária.",
+        "Os funcionários da agência pagam do próprio salário os financiamentos atrasados pelos clientes, descontando-se mensalmente de sua remuneração os valores correspondentes às parcelas inadimplidas das operações que aprovaram."
       ],
       "answer": 1,
       "explanation": "Pela Lei nº 7.827/1989 (art. 9º-A e 17-A), o banco operador (BNB) faz jus à taxa de administração/del credere e assume, em regra, o risco das operações contratadas com recursos do FNE (existindo hipóteses legais específicas de risco compartilhado ou integral do Fundo em determinadas linhas emergenciais/PRONAF). Isso estimula análise criteriosa de crédito e cobrança eficiente.",
@@ -38019,11 +38019,11 @@
       "difficulty": "medium",
       "statement": "Além do FNE, o **Banco do Nordeste** também atua como agente operador em projetos estruturantes apoiados pelo **FDNE (Fundo de Desenvolvimento do Nordeste)**, gerido pela **SUDENE**. Qual é a diferença prática entre o **FNE** e o **FDNE**?",
       "options": [
-        "O FNE é um fundo privado de ações e o FDNE é administrado pelo Banco do Brasil.",
-        "Não existe nenhuma diferença: ambos têm exatamente as mesmas fontes e regras na Lei nº 7.827/1989.",
+        "O FNE é um fundo privado de investimento em ações negociadas em bolsa, administrado por gestoras independentes e destinado a investidores qualificados, enquanto o FDNE é administrado pelo Banco do Brasil e voltado ao financiamento regional.",
+        "Não existe nenhuma diferença prática entre os dois fundos, pois ambos possuem exatamente as mesmas fontes de recursos, regras de aplicação, público-alvo e forma de gestão previstas na Lei nº 7.827/1989, sendo a distinção apenas nominal.",
         "O FNE financia amplamente empreendimentos de todos os portes (com prioridade para mini/pequenos e MPEs) via crédito direto, enquanto o FDNE foca em grandes projetos estruturantes e de infraestrutura regional em parceria com a SUDENE.",
-        "O FNE é destinado exclusivamente ao Sul do Brasil e o FDNE ao Norte.",
-        "O FDNE financia apenas microcrédito urbano de até R$ 500,00 para ambulantes."
+        "O FNE é destinado exclusivamente ao financiamento de empreendimentos localizados na Região Sul do Brasil, ao passo que o FDNE atende apenas projetos situados na Região Norte, cabendo a cada fundo atuar fora da área de atuação da SUDENE e do Banco do Nordeste.",
+        "O FDNE financia apenas operações de microcrédito urbano de até R$ 500,00 destinadas a ambulantes e trabalhadores informais, sem qualquer atuação em grandes projetos de infraestrutura, enquanto o FNE concentra os investimentos estruturantes de maior porte da região."
       ],
       "answer": 2,
       "explanation": "Embora ambos visem ao desenvolvimento do Nordeste, o FNE (Lei nº 7.827/89) é um fundo constitucional com fluxo contínuo de 1,8% do IR/IPI operado diretamente pelo BNB e focado prioritariamente em mini/pequenos produtores e MPEs (além de médios e grandes). Já o FDNE (MP nº 2.156-5/2001) é gerido pela SUDENE e voltado a grandes projetos estruturantes e de infraestrutura de interesse regional.",
@@ -38119,11 +38119,11 @@
       "difficulty": "medium",
       "statement": "Alinhado à agenda **ESG** e à transição energética no Nordeste, o **Banco do Nordeste (BNB)** disponibiliza a linha **FNE Sol** (dentro do programa FNE Verde). Qual é a finalidade específica do **FNE Sol**?",
       "options": [
-        "Conceder crédito pessoal para viagens turísticas de lazer no verão nordestino.",
-        "Substituir a conta de luz residencial por títulos de capitalização do BNB.",
-        "Financiar apenas grandes hidrelétricas fora da área de atuação da SUDENE.",
+        "Conceder crédito pessoal sem destinação específica para o custeio de viagens turísticas de lazer durante o verão nordestino, incluindo passagens, hospedagem, alimentação e passeios recreativos dos beneficiários.",
+        "Substituir integralmente a conta de luz residencial dos clientes por títulos de capitalização do BNB, cujos sorteios periódicos quitariam as faturas de energia elétrica das famílias participantes do programa.",
+        "Financiar apenas a construção de grandes usinas hidrelétricas situadas fora da área de atuação da SUDENE, sem contemplar sistemas de geração distribuída instalados em imóveis de empresas ou residências.",
         "Financiar a implantação de sistemas de micro e minigeração distribuída de energia elétrica a partir de fontes renováveis (como energia solar fotovoltaica e eólica) para empresas, produtores rurais e pessoas físicas.",
-        "Financiar exclusivamente a compra de combustíveis fósseis para usinas termelétricas a carvão."
+        "Financiar exclusivamente a compra de combustíveis fósseis, como carvão mineral e óleo combustível, destinados ao abastecimento de usinas termelétricas convencionais instaladas na Região Nordeste."
       ],
       "answer": 3,
       "explanation": "O FNE Sol é uma linha de financiamento de sucesso do BNB (integrada ao FNE Verde) voltada à instalação de sistemas de geração de energia renovável (principalmente solar fotovoltaica) para empresas urbanas, empreendimentos rurais e também pessoas físicas residenciais na área de atuação do banco.",
@@ -38312,10 +38312,10 @@
       "statement": "De acordo com a **Lei nº 7.827/1989**, a aplicação dos recursos do **FNE** deve observar o tratamento **diferenciado e favorecido** aos segmentos produtivos prioritários. Qual critério orienta os **encargos financeiros e prazos** concedidos pelo FNE?",
       "options": [
         "Condições mais favorecidas (juros menores, prazos maiores e bônus de adimplência) para mini e pequenos produtores rurais, micro e pequenas empresas e empreendimentos no semiárido, em comparação a grandes empresas em áreas mais dinâmicas.",
-        "Taxas de juros idênticas às do cheque especial para todos os portes de empresa, sem distinção.",
-        "Juros mais baixos para grandes multinacionais e juros mais altos para a agricultura familiar.",
-        "Prazos máximos de 30 dias para qualquer financiamento rural ou industrial.",
-        "Cobrança de tarifas dobradas para projetos localizados no semiárido nordestino."
+        "Taxas de juros uniformes, equivalentes às praticadas no cheque especial, aplicadas a todos os portes de empresa e regiões, sem qualquer distinção de tratamento entre os beneficiários do fundo.",
+        "Juros mais baixos e prazos mais longos para grandes multinacionais instaladas em centros dinâmicos, e encargos mais elevados para a agricultura familiar e os pequenos produtores do semiárido.",
+        "Prazos máximos de apenas 30 dias para qualquer financiamento rural, industrial ou de serviços, independentemente do porte do empreendimento, da região ou do ciclo de maturação do projeto financiado.",
+        "Cobrança de tarifas e encargos financeiros dobrados para projetos localizados no semiárido nordestino, como forma de compensar o maior risco climático associado a essas operações de crédito."
       ],
       "answer": 0,
       "explanation": "Pela Lei nº 7.827/1989 (art. 3º e Lei nº 10.177/2001), os financiamentos do FNE concedem tratamento preferencial e encargos mais favorecidos (inclusive bônus de adimplência para pagamentos em dia) aos mini e pequenos produtores rurais, microempresas, empresas de pequeno porte e projetos localizados no semiárido.",
@@ -38900,11 +38900,11 @@
       "difficulty": "medium",
       "statement": "Um trabalhador deseja utilizar o saldo de sua conta vinculada do **FGTS** para **comprar seu primeiro imóvel residencial urbano** no âmbito do **Sistema Financeiro da Habitação (SFH)**. Para que o saque seja autorizado pela **Caixa**, além de o imóvel estar dentro do teto do SFH, exige-se do comprador que ele:",
       "options": [
-        "Transfira o imóvel para o nome do empregador até a quitação integral do financiamento.",
+        "Transfira o imóvel adquirido para o nome do empregador até a quitação integral do financiamento, como garantia dos depósitos realizados na conta vinculada durante o contrato de trabalho.",
         "Conte com o mínimo de 3 anos de trabalho sob o regime do FGTS (consecutivos ou não) e não seja proprietário de outro imóvel residencial no município onde reside ou trabalha (nem em municípios limítrofes/região metropolitana).",
-        "Tenha no mínimo 15 anos ininterruptos na mesma empresa privada.",
-        "Já possua pelo menos dois imóveis residenciais quitados na mesma cidade para servir de garantia.",
-        "Seja servidor público federal estatutário com idade superior a 60 anos."
+        "Tenha no mínimo 15 anos ininterruptos de trabalho na mesma empresa privada, sem qualquer afastamento ou mudança de empregador, requisito indispensável para a utilização do saldo da conta vinculada na aquisição de moradia.",
+        "Já possua pelo menos dois imóveis residenciais quitados na mesma cidade onde pretende adquirir o novo bem, para servir de garantia adicional à operação de financiamento habitacional.",
+        "Seja servidor público federal estatutário com idade superior a 60 anos, categoria à qual a lei reservaria o direito de utilizar o saldo do FGTS na compra do primeiro imóvel residencial urbano."
       ],
       "answer": 1,
       "explanation": "Pelas regras do art. 20, inciso VII da Lei nº 8.036/1990 e normas do Conselho Curador do FGTS, para usar o FGTS na aquisição de moradia própria exige-se: (1) mínimo de 3 anos de trabalho sob o regime do FGTS (somando períodos, mesmo em empresas diferentes); (2) não possuir financiamento ativo no SFH em qualquer parte do país; e (3) não ser proprietário de imóvel residencial no município de residência/trabalho ou região metropolitana.",
@@ -39686,11 +39686,11 @@
       "difficulty": "medium",
       "statement": "No que se refere à **remuneração das contas vinculadas do FGTS**, além dos juros de **3% ao ano + Taxa Referencial (TR)** e da **distribuição de resultados** prevista em lei, o **Supremo Tribunal Federal (STF)** decidiu em 2024 (ADI 5090) que a correção do FGTS:",
       "options": [
-        "Passa a render exatamente 100% do Ibovespa com garantia do FGC.",
-        "Foi extinta, deixando as contas do FGTS sem qualquer correção monetária ou juros.",
-        "Passa a ser paga apenas aos trabalhadores que ganharem na Mega-Sena.",
+        "Passa a render exatamente 100% da variação do Ibovespa, com garantia integral do Fundo Garantidor de Créditos sobre o saldo das contas vinculadas, de modo que o trabalhador participaria integralmente das altas e das baixas do mercado acionário brasileiro.",
+        "Foi extinta pelo Supremo Tribunal Federal, deixando as contas vinculadas do FGTS sem qualquer correção monetária ou juros a partir de 2024, de forma que os saldos depositados pelos empregadores permaneceriam congelados nominalmente.",
+        "Passa a ser paga apenas aos trabalhadores que ganharem na Mega-Sena, condicionando-se a correção monetária das contas vinculadas à obtenção de prêmio em loteria federal, enquanto os demais trabalhadores manteriam seus saldos.",
         "Não pode ser inferior ao Índice Nacional de Preços ao Consumidor Amplo (IPCA), devendo o Conselho Curador complementar a remuneração com o resultado do fundo caso a soma de TR + 3% + distribuição de lucros fique abaixo da inflação.",
-        "Deve ser substituída integralmente pela variação do dólar americano a partir de 2024."
+        "Deve ser substituída integralmente pela variação do dólar americano a partir de 2024, abandonando-se a Taxa Referencial, os juros de 3% ao ano e a distribuição de resultados, de modo que a remuneração das contas vinculadas acompanhasse o dólar."
       ],
       "answer": 3,
       "explanation": "No julgamento da ADI 5090 (junho de 2024), o STF manteve a fórmula legal (TR + 3% ao ano + distribuição de resultados), mas fixou tese determinando que a remuneração das contas vinculadas do FGTS não pode ficar abaixo da inflação medida pelo IPCA (com efeitos prospectivos para novos depósitos/saldos a partir da decisão), cabendo ao Conselho Curador compensar eventual diferença utilizando resultados do fundo.",
@@ -41262,11 +41262,11 @@
       "difficulty": "medium",
       "statement": "No período *\"A maioria dos correntistas **optou** pelo atendimento digital nos últimos anos\"*, a concordância do verbo no singular está correta. Caso o autor reescrevesse o verbo no plural (**optaram**), essa alteração seria:",
       "options": [
-        "Incorreta, pois 'correntistas' é objeto indireto da oração.",
-        "Permitida apenas na linguagem coloquial, sendo proibida em textos oficiais.",
+        "Incorreta, pois 'correntistas' exerce a função de objeto indireto da oração e, portanto, não pode determinar a concordância do verbo, que deve permanecer obrigatoriamente no singular para concordar com o núcleo do sujeito.",
+        "Permitida apenas na linguagem coloquial e informal, sendo proibida em textos oficiais, documentos bancários e redações formais, nos quais a concordância com expressões partitivas deve ser feita exclusivamente com o núcleo singular da expressão.",
         "Igualmente correta pela norma-padrão, pois expressões partitivas seguidas de substantivo plural admitem concordância tanto com o núcleo singular ('maioria') quanto com o especificador plural ('correntistas').",
-        "Incorreta, pois expressões partitivas nunca admitem verbo no plural.",
-        "Obrigatória apenas se a frase estivesse na voz passiva."
+        "Incorreta, pois expressões partitivas como 'a maioria de' nunca admitem verbo no plural, mesmo quando seguidas de substantivo plural, devendo a concordância ser feita sempre com o núcleo singular da expressão.",
+        "Obrigatória apenas se a frase estivesse construída na voz passiva, hipótese em que o verbo passaria a concordar com o agente da passiva no plural; na voz ativa, como no período apresentado, só cabe o singular."
       ],
       "answer": 2,
       "explanation": "Com expressões partitivas ('a maioria de', 'grande parte de', 'a metade de') seguidas de determinante/substantivo no plural ('dos correntistas'), a norma-padrão admite dupla concordância: no singular (concordando com o núcleo 'maioria') ou no plural (concordância atrativa com 'correntistas').",
@@ -41952,11 +41952,11 @@
       "difficulty": "medium",
       "statement": "Leia o trecho: *\"Os indicadores de sustentabilidade **haja vista** os investimentos recentes em energia solar melhoraram na região.\"* De acordo com a norma-padrão, sobre a expressão **haja vista** no contexto, é **CORRETO** afirmar que:",
       "options": [
-        "É sinônimo de 'embora', indicando oposição.",
+        "É sinônimo de 'embora', indicando oposição ou concessão entre as orações, de modo que o trecho equivaleria a dizer que os indicadores melhoraram, embora os investimentos em energia solar tenham ocorrido na região.",
         "Pode permanecer invariável ('haja vista os investimentos') ou concordar no plural com o termo seguinte quando sem preposição ('hajam vista os investimentos'), sendo errado escrever 'haja visto'.",
-        "Deve ser grafada obrigatoriamente como 'haja visto' por concordar com 'investimentos'.",
-        "Exige crase obrigatória antes de 'os investimentos'.",
-        "Só pode ser usada no início da frase, jamais intercalada."
+        "Deve ser grafada obrigatoriamente como 'haja visto', por concordar em gênero e número com o substantivo masculino plural 'investimentos', ao qual a expressão se refere diretamente no período.",
+        "Exige crase obrigatória antes de 'os investimentos', devendo o trecho ser grafado como 'haja vista à os investimentos recentes', pois a expressão rege a preposição 'a' e o substantivo assim determinado.",
+        "Só pode ser usada no início da frase, jamais intercalada entre o sujeito e o verbo, razão pela qual o trecho apresentado está mal construído e deveria ser reescrito com a expressão deslocada para a abertura do período."
       ],
       "answer": 1,
       "explanation": "A expressão 'haja vista' equivale a 'visto que', 'tendo em vista'. A palavra 'vista' é invariável (nunca 'visto'!). O verbo 'haver' pode ficar sempre no singular ('haja vista os investimentos' ou 'haja vista aos investimentos') ou, quando não há preposição 'a', concordar no plural com o substantivo seguinte ('hajam vista os investimentos').",
@@ -43916,11 +43916,11 @@
       "difficulty": "medium",
       "statement": "Na frase *\"Se o cliente **requerer** a portabilidade salarial hoje, o banco **fará** a transferência no mesmo dia\"*, há um erro clássico de conjugação verbal no verbo **requerer**. Qual é a forma **CORRETA** desse verbo no contexto?",
       "options": [
-        "requeira.",
+        "requeira, forma do presente do subjuntivo que, segundo a norma-padrão, deve ser empregada obrigatoriamente.",
         "requerer (na verdade, o futuro do subjuntivo de requerer é exatamente 'requerer' — a frase já está correta!).",
-        "requiser.",
-        "requeresse.",
-        "requerirá."
+        "requiser, forma do futuro do subjuntivo construída por analogia direta com o verbo 'querer' (se ele quiser).",
+        "requeresse, forma do pretérito imperfeito do subjuntivo exigida sempre que a oração principal estiver no futuro do presente.",
+        "requerirá, forma do futuro do presente do indicativo que deve substituir o subjuntivo após a conjunção 'se'."
       ],
       "answer": 1,
       "explanation": "Embora pareça derivado de 'querer', o verbo 'requerer' tem conjugação própria em vários tempos e NÃO segue 'querer' no pretérito perfeito nem no futuro do subjuntivo: diz-se 'ele requereu' (não 'requís') e 'se o cliente requerer' (não 'requiser'!). Portanto, a frase apresentada no enunciado já está perfeitamente correta.",
@@ -53034,10 +53034,10 @@
       "difficulty": "easy",
       "statement": "Conforme a **Lei nº 10.048/2000** (com redação atualizada pela **Lei nº 14.626/2023**), têm direito a **atendimento prioritário** nas agências bancárias:",
       "options": [
-        "apenas idosos com idade igual ou superior a 65 anos e gestantes.",
-        "exclusivamente clientes que possuam conta salário ou benefícios do INSS.",
-        "apenas pessoas com deficiência física visível e idosos acima de 70 anos.",
-        "clientes que agendaram horário pelo aplicativo, acima de qualquer critério legal.",
+        "apenas idosos com idade igual ou superior a 65 anos e gestantes, ficando excluídos os demais grupos mencionados na legislação de acessibilidade e de atendimento prioritário vigente no país.",
+        "exclusivamente clientes que possuam conta-salário ou que recebam benefícios previdenciários pagos pelo INSS, independentemente de sua idade, condição de saúde ou eventual situação de vulnerabilidade.",
+        "apenas pessoas com deficiência física visível e idosos com idade acima de 70 anos, não alcançando gestantes, lactantes, pessoas com criança de colo ou portadores de mobilidade reduzida temporária.",
+        "clientes que agendaram previamente o horário de atendimento pelo aplicativo do banco, os quais passam à frente de qualquer critério legal de prioridade estabelecido para os demais usuários do serviço.",
         "pessoas com deficiência, com transtorno do espectro autista, idosos (60+), gestantes, lactantes, pessoas com criança de colo, obesos, pessoas com mobilidade reduzida e doadores de sangue."
       ],
       "answer": 4,
@@ -55070,11 +55070,11 @@
       "difficulty": "medium",
       "statement": "Durante o atendimento a um cliente que busca **rentabilidade acima da inflação para sua reserva de emergência**, um atendente ético e bem treinado **NÃO deve** recomendar um **título de capitalização**, porque esse produto:",
       "options": [
-        "não possui sorteios de prêmios em dinheiro.",
-        "é proibido pelo Banco Central para pessoas físicas.",
+        "não possui sorteios de prêmios em dinheiro, limitando-se a uma reserva programada resgatável a qualquer momento sem qualquer desconto aplicado.",
+        "é proibido pelo Banco Central para pessoas físicas, podendo ser vendido apenas a pessoas jurídicas que diversifiquem aplicações de curto prazo.",
         "tem como foco principal a formação programada de reserva aliada a sorteios, podendo gerar perda financeira se resgatado antecipadamente.",
-        "possui liquidez imediata com rendimento garantido de 150% do CDI.",
-        "não pode ser vendido em agências de bancos públicos."
+        "possui liquidez imediata e rendimento garantido de 150% do CDI, superando a inflação e as principais aplicações de renda fixa do mercado.",
+        "não pode ser vendido em agências de bancos públicos, ficando restrito às instituições financeiras privadas autorizadas pelo órgão regulador."
       ],
       "answer": 2,
       "explanation": "O título de capitalização não é um investimento financeiro típico, pois parte dos aportes custeia os sorteios e despesas administrativas; o resgate antecipado costuma devolver valor inferior ao pago (tabela de resgate), tornando-o inadequado para reserva de emergência.",
@@ -56231,11 +56231,11 @@
       "difficulty": "medium",
       "statement": "Na gestão comercial moderna dos bancos, a prática informalmente chamada de **\"empurroterapia\"** (vender produtos sem utilidade para o cliente apenas para bater metas de curto prazo) é combatida porque:",
       "options": [
-        "reduz o volume de cancelamentos e aumenta a confiança no gerente.",
-        "aumenta o NPS da agência de forma sustentável.",
-        "é exigida pela Resolução CVM nº 30.",
+        "reduz o volume de cancelamentos precoces e aumenta a confiança dos clientes no gerente e na instituição ao longo do relacionamento comercial.",
+        "aumenta o NPS da agência de forma sustentável, pois os clientes passam a recomendar o banco a amigos e familiares com maior frequência.",
+        "é exigida pela Resolução CVM nº 30, que obriga a oferta de produtos padronizados a todos os clientes, independentemente de seu perfil financeiro.",
         "gera alto índice de cancelamento precoce, reclamações no Banco Central, perda de confiança e destruição de valor no longo prazo.",
-        "reduz os custos de Ouvidoria e processos judiciais."
+        "reduz os custos de Ouvidoria, de reclamações no Banco Central e de processos judiciais, fortalecendo a reputação da instituição no mercado."
       ],
       "answer": 3,
       "explanation": "Vender produtos inadequados destrói o relacionamento, eleva cancelamentos (churn), aumenta demandas no SAC, Ouvidoria e BACEN, além de gerar passivos judiciais e reputacionais para a instituição.",
@@ -56327,11 +56327,11 @@
       "difficulty": "medium",
       "statement": "Um aplicativo bancário exibe uma tela de cadastro com uma caixa de seleção **já pré-marcada por padrão** autorizando o compartilhamento de dados do cliente com empresas parceiras de varejo para envio de publicidade. À luz da **LGPD (Lei nº 13.709/2018)**, essa prática:",
       "options": [
-        "é válida, pois o cliente pode desmarcar se quiser.",
+        "é válida, pois o cliente pode desmarcar a caixa de seleção se quiser, bastando atenção no momento do cadastro para recusar o compartilhamento de seus dados com empresas parceiras.",
         "é irregular, pois o consentimento deve ser livre, informado, inequívoco e para finalidade determinada, não se admitindo autorização genérica ou pré-marcada.",
-        "é obrigatória para validar a abertura de conta digital.",
-        "dispensa qualquer menção na política de privacidade do banco.",
-        "substitui o contrato de abertura de conta corrente."
+        "é obrigatória para validar a abertura de conta digital, pois a legislação exige que o cliente autorize previamente o compartilhamento de seus dados com parceiros.",
+        "dispensa qualquer menção na política de privacidade do banco, uma vez que a caixa de seleção pré-marcada, por si só, já informaria suficientemente o cliente.",
+        "substitui o contrato de abertura de conta corrente, pois a manifestação registrada na tela de cadastro, ainda que pré-marcada, valeria como aceitação."
       ],
       "answer": 1,
       "explanation": "Pelo art. 5º, XII, e art. 8º da LGPD, o consentimento é a manifestação livre, informada e inequívoca pela qual o titular concorda com o tratamento para uma finalidade determinada. Caixas pré-marcadas (opt-out forçado) violam o requisito de manifestação inequívoca.",
@@ -57001,11 +57001,11 @@
       "difficulty": "easy",
       "statement": "Um grupo criminoso utiliza milhares de dispositivos infectados (uma **botnet**) para disparar simultaneamente milhões de requisições contra os servidores de internet banking de uma instituição, tornando o aplicativo inacessível aos clientes legítimos. Esse ataque compromete principalmente o pilar da **disponibilidade** e chama-se:",
       "options": [
-        "Ransomware.",
-        "Keylogger.",
+        "Ransomware, sequestro de dados.",
+        "Keylogger, programa que registra teclas.",
         "DDoS (Distributed Denial of Service).",
-        "Man-in-the-Middle.",
-        "Sniffing."
+        "Man-in-the-Middle, interceptação ativa.",
+        "Sniffing, captura passiva de pacotes."
       ],
       "answer": 2,
       "explanation": "O ataque DDoS (Negação de Serviço Distribuída) usa múltiplos computadores/dispositivos comprometidos (botnet) para sobrecarregar banda, CPU ou memória do alvo, tirando o serviço do ar e violando a disponibilidade.",
@@ -58347,10 +58347,10 @@
       "difficulty": "medium",
       "statement": "Qual é a diferença arquitetural central entre um **Data Warehouse (DW)** e um **Data Lake** em uma instituição financeira?",
       "options": [
-        "O Data Warehouse armazena apenas dados não estruturados de áudio e vídeo; o Data Lake armazena apenas tabelas SQL.",
-        "O Data Lake substitui o sistema transacional de caixa (OLTP) em tempo real.",
-        "O Data Warehouse não permite consultas históricas, mantendo apenas dados do dia atual.",
-        "Não existe diferença técnica; são sinônimos comerciais para planilhas.",
+        "O Data Warehouse armazena apenas dados não estruturados, como áudios, vídeos e imagens em estado bruto, enquanto o Data Lake guarda exclusivamente tabelas relacionais consultadas por meio de comandos SQL.",
+        "O Data Lake substitui integralmente o sistema transacional de caixa (OLTP) em tempo real, processando saques, depósitos e pagamentos no exato momento em que as operações são realizadas pelos clientes.",
+        "O Data Warehouse não permite consultas a dados históricos de períodos anteriores, mantendo armazenadas apenas as informações referentes ao dia atual de movimentação das contas e dos produtos bancários.",
+        "Não existe qualquer diferença técnica entre os dois conceitos, pois ambos são apenas sinônimos comerciais utilizados para designar planilhas eletrônicas compartilhadas entre as áreas de negócio do banco.",
         "O Data Warehouse armazena dados já tratados e estruturados (schema-on-write) para BI; o Data Lake armazena grandes volumes de dados em estado bruto/nativo (estruturados ou não), definindo o esquema na leitura (schema-on-read)."
       ],
       "answer": 4,
@@ -59690,11 +59690,11 @@
       "difficulty": "medium",
       "statement": "Na arquitetura do **Drex** (plataforma de moeda digital brasileira conduzida pelo Banco Central), um dos principais ganhos esperados para operações financeiras — como a compra e venda de títulos públicos ou imóveis tokenizados — é o uso de **contratos inteligentes (smart contracts)** para garantir:",
       "options": [
-        "a substituição do Real por Bitcoin nas transações cotidianas.",
+        "a substituição do Real por Bitcoin nas transações cotidianas, com pagamentos liquidados em criptoativo descentralizado sem emissão estatal.",
         "a liquidação atômica (entrega contra pagamento — DvP), em que a transferência do ativo e o pagamento ocorrem simultaneamente ou nenhum dos dois se concretiza.",
-        "a eliminação total de qualquer supervisão do Banco Central ou da CVM.",
-        "a valorização especulativa diária do Drex frente ao papel-moeda.",
-        "o fim da incidência de sigilo bancário e da LGPD nas operações."
+        "a eliminação total de qualquer supervisão do Banco Central ou da CVM sobre as operações, que passariam a funcionar de forma descentralizada.",
+        "a valorização especulativa diária do Drex frente ao papel-moeda, gerando ganhos de capital com a oscilação de sua cotação no mercado.",
+        "o fim do sigilo bancário e da proteção de dados da LGPD nas operações, cujos registros se tornariam públicos e consultáveis por terceiros."
       ],
       "answer": 1,
       "explanation": "O Drex utiliza tecnologia de registro distribuído (DLT) com contratos inteligentes programáveis para viabilizar liquidação atômica (Delivery versus Payment — DvP): o bem tokenizado só muda de dono se o pagamento em Drex ocorrer no mesmo instante, reduzindo risco de contraparte e custos de intermediação.",
@@ -60743,10 +60743,10 @@
       "difficulty": "hard",
       "statement": "No mercado de capitais sustentável, qual é a diferença entre um **Green Bond (Título Verde)** tradicional e um **Sustainability-Linked Bond (SLB)**?",
       "options": [
-        "O Green Bond só pode ser emitido por bancos públicos; o SLB só por ONGs.",
-        "O SLB financia exclusivamente energia solar; o Green Bond financia qualquer despesa corrente sem metas.",
-        "Ambos são isentos de registro e não possuem métricas de acompanhamento.",
-        "O Green Bond paga juros negativos obrigatoriamente.",
+        "O Green Bond só pode ser emitido por bancos públicos de desenvolvimento, por se tratar de instrumento de política estatal, enquanto o Sustainability-Linked Bond é restrito a organizações não governamentais e entidades sem fins lucrativos.",
+        "O Sustainability-Linked Bond financia exclusivamente projetos de energia solar fotovoltaica previamente aprovados por certificadora internacional, ao passo que o Green Bond pode custear qualquer despesa corrente do emissor, inclusive folha de pagamento e dividendos.",
+        "Ambos os instrumentos são isentos de registro na Comissão de Valores Mobiliários e de qualquer métrica de acompanhamento, pois a simples autodeclaração do emissor quanto ao caráter sustentável da emissão dispensa auditoria externa, relatórios de alocação de recursos.",
+        "O Green Bond paga juros negativos obrigatoriamente ao investidor, que aceita devolver ao emissor parte do capital aplicado em troca do benefício ambiental gerado, enquanto o Sustainability-Linked Bond assegura remuneração sempre superior à dos títulos convencionais.",
         "O Green Bond exige destinação específica dos recursos captados para projetos ambientais elegíveis; o SLB permite uso geral dos recursos, mas atrela as condições financeiras do título (como a taxa de juros) ao cumprimento de metas de sustentabilidade (KPIs)."
       ],
       "answer": 4,
@@ -61125,11 +61125,11 @@
       "difficulty": "medium",
       "statement": "Nos relatórios de estabilidade financeira, o termo **Shadow Banking** (intermediação financeira não bancária) designa atividades de intermediação de crédito realizadas por entidades que:",
       "options": [
-        "operam exclusivamente no mercado ilegal de agiotagem policial.",
+        "operam exclusivamente no mercado ilegal de agiotagem, emprestando dinheiro a juros extorsivos sem qualquer registro formal, atividade tipificada como crime contra a economia popular e reprimida pelos órgãos de segurança pública.",
         "realizam intermediação de crédito e transformação de liquidez/maturidade fora do perímetro tradicional de regulação prudencial e sem acesso direto à rede de proteção dos bancos (como FGC e redesconto do BC).",
-        "são bancos públicos federais supervisionados diretamente pelo Banco Central.",
-        "atuam apenas na custódia de ouro físico do Tesouro Nacional.",
-        "emitem papel-moeda oficial em substituição à Casa da Moeda."
+        "são bancos públicos federais supervisionados diretamente pelo Banco Central, sujeitos às exigências prudenciais de Basileia, ao recolhimento compulsório e à cobertura do Fundo Garantidor de Créditos.",
+        "atuam apenas na custódia de ouro físico pertencente ao Tesouro Nacional, guardando as reservas metálicas do país em cofres de segurança máxima e movimentando o metal somente mediante ordem expressa do Ministério da Fazenda.",
+        "emitem papel-moeda oficial em substituição à Casa da Moeda do Brasil, colocando em circulação cédulas e moedas metálicas com poder liberatório para pagamento de dívidas em todo o território nacional."
       ],
       "answer": 1,
       "explanation": "Shadow Banking (atualmente chamado pelo FSB de NBFI — Non-Bank Financial Intermediation) engloba fundos de crédito, securitizadoras e veículos que intermediam crédito fora do balanço bancário tradicional, sem a mesma regulação prudencial (Basileia) nem acesso ao redesconto do BC ou cobertura do FGC.",
@@ -62180,10 +62180,10 @@
       "difficulty": "medium",
       "statement": "In a corporate memo: **\"All branch tellers must attend the cybersecurity workshop, which will eventually reduce operational fraud.\"** The words **attend** and **eventually** mean, respectively:",
       "options": [
-        "atender e casualmente.",
-        "esperar e talvez.",
-        "entender e raramente.",
-        "substituir e imediatamente.",
+        "atender (um cliente) e casualmente (por acaso).",
+        "esperar (aguardar alguém) e talvez (possivelmente).",
+        "entender (compreender algo) e raramente (poucas vezes).",
+        "substituir (trocar uma pessoa) e imediatamente (sem demora).",
         "participar de (comparecer a) e finalmente (com o tempo)."
       ],
       "answer": 4,
@@ -62374,10 +62374,10 @@
       "statement": "In a credit approval rule: **\"The small business will receive the subsidized interest rate, provided that it maintains at least ten formal employees.\"** The expression **provided that** can be replaced, without changing the meaning, by:",
       "options": [
         "on condition that (as long as).",
-        "even though.",
-        "nevertheless.",
-        "due to.",
-        "furthermore."
+        "even though (embora, concessão).",
+        "nevertheless (contudo, oposição).",
+        "due to (devido a, ideia de causa).",
+        "furthermore (adição, além disso)."
       ],
       "answer": 0,
       "explanation": "'Provided that' introduces a condition ('contanto que', 'desde que', 'sob a condição de que'), being synonymous with 'on condition that' or 'as long as'.",
@@ -62950,11 +62950,11 @@
       "difficulty": "easy",
       "statement": "In an investment guide: **\"Treasury bills offer high liquidity and a steady yield, making them suitable for conservative portfolios.\"** The words **liquidity** and **yield** mean, respectively:",
       "options": [
-        "risco e prejuízo.",
-        "prazo de carência e imposto.",
-        "volatilidade e dívida.",
+        "risco de perda do capital investido e prejuízo acumulado no período.",
+        "prazo de carência para resgate do investimento e imposto incidente.",
+        "volatilidade dos preços do ativo no mercado e dívida contraída pelo emissor.",
         "liquidez (facilidade de conversão em dinheiro) e rendimento (retorno).",
-        "inflação e tarifa administrativa."
+        "inflação acumulada no período de aplicação e tarifa administrativa."
       ],
       "answer": 3,
       "explanation": "In finance, 'liquidity' is how quickly and easily an asset can be converted into cash without significant loss of value (liquidez), and 'yield' is the income return on an investment (rendimento/rentabilidade).",
@@ -63527,11 +63527,11 @@
       "difficulty": "medium",
       "statement": "In corporate sustainability (ESG) reports, companies often distinguish between **shareholders** and **stakeholders**. Respectively, these two terms refer to:",
       "options": [
-        "funcionários terceirizados e clientes inadimplentes.",
+        "funcionários terceirizados contratados por empresas prestadoras de serviços e clientes inadimplentes que deixaram de pagar suas obrigações perante a companhia.",
         "acionistas (detentores de ações) e todas as partes interessadas afetadas pelo negócio (clientes, empregados, comunidade, reguladores e acionistas).",
-        "credores externos e auditores governamentais apenas.",
-        "diretores executivos e fornecedores estrangeiros.",
-        "consumidores finais e concorrentes exclusivos."
+        "credores externos que financiam as operações da empresa por meio de empréstimos e debêntures e auditores governamentais responsáveis pela fiscalização.",
+        "diretores executivos responsáveis pela gestão cotidiana dos negócios e fornecedores estrangeiros que abastecem a cadeia produtiva da empresa com insumos importados.",
+        "consumidores finais que adquirem os produtos e serviços oferecidos pela empresa no mercado e concorrentes exclusivos que disputam o mesmo segmento de atuação."
       ],
       "answer": 1,
       "explanation": "'Shareholders' (or stockholders) are specifically the owners of company shares (acionistas). 'Stakeholders' is a broader term encompassing all groups with an interest in or affected by the company's operations: employees, customers, suppliers, communities, regulators, and shareholders.",
