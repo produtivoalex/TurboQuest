@@ -13,10 +13,10 @@
       "statement": "Leia o trecho: \"A Guarda Civil Municipal é o braço preventivo da cidade junto às praças e escolas, atuando como escudo da convivência comunitária.\" A expressão destacada (\"escudo da convivência comunitária\") exemplifica qual figura de linguagem?",
       "options": [
         "Metáfora, pois estabelece comparação implícita entre a atuação da Guarda e a função protetora de um escudo.",
-        "Pleonasmo vicioso, por repetir desnecessariamente ideias já expressas pelo verbo atuar.",
-        "Eufemismo, ao suavizar uma notícia negativa sobre violência urbana.",
-        "Hipérbole, ao exagerar numericamente a quantidade de agentes em serviço.",
-        "Onomatopeia, ao reproduzir o som emitido pelos equipamentos de proteção."
+        "Pleonasmo vicioso, por repetir desnecessariamente ideias já expressas pelo verbo atuar, sem efeito expressivo algum.",
+        "Eufemismo, ao suavizar uma notícia negativa sobre violência urbana e criminalidade nas praças da cidade.",
+        "Hipérbole, ao exagerar numericamente a quantidade de agentes em serviço nas praças e escolas do município.",
+        "Onomatopeia, ao reproduzir o som emitido pelos equipamentos de proteção utilizados pelos guardas municipais."
       ],
       "answer": 0,
       "explanation": "A metáfora consiste no emprego de uma palavra ou expressão fora de seu sentido literal por meio de uma comparação implícita (sem conectivo comparativo como \"tal qual\" ou \"como\"). Chamar a Guarda de \"escudo da convivência\" transfere a ideia de proteção do escudo para a instituição.",
@@ -1146,8 +1146,8 @@
         "Parnaíba está situada no litoral do estado do Piauí.",
         "A prova objetiva da GCM Parnaíba possui 60 questões.",
         "Verifique se o condutor portava o documento obrigatório!",
-        "5 + 8 = 15.",
-        "Todo guarda municipal deve cumprir o estatuto."
+        "5 + 8 = 15, conforme o cálculo apresentado no relatório.",
+        "Todo guarda municipal deve cumprir o estatuto da corporação."
       ],
       "answer": 2,
       "explanation": "Proposição lógica é toda sentença declarativa à qual se pode atribuir valor lógico (Verdadeiro ou Falso) — mesmo que seja claramente falsa como \"5 + 8 = 15\". Frases imperativas/ordens (\"Verifique...\"), perguntas e exclamações sem declaração não são proposições.",
@@ -1240,11 +1240,11 @@
       "difficulty": "medium",
       "statement": "Sabe-se que a proposição composta \"Ou a viatura seguiu para o Porto das Barcas, ou permaneceu na Pedra do Sal\" é FALSA. Logo, pode-se concluir com certeza que:",
       "options": [
-        "A viatura seguiu para o Porto das Barcas e não permaneceu na Pedra do Sal.",
+        "A viatura seguiu para o Porto das Barcas e não permaneceu na Pedra do Sal durante o turno.",
         "Ambas as afirmações têm o mesmo valor lógico (ou ambas são verdadeiras, ou ambas são falsas).",
-        "A viatura certamente permaneceu na Pedra do Sal.",
-        "Apenas a primeira afirmação é verdadeira.",
-        "Pelo menos uma das afirmações é necessariamente verdadeira."
+        "A viatura certamente permaneceu na Pedra do Sal e não seguiu para o Porto das Barcas naquela ocasião.",
+        "Apenas a primeira afirmação é verdadeira, sendo a segunda necessariamente falsa em qualquer hipótese.",
+        "Pelo menos uma das afirmações é necessariamente verdadeira, ainda que a outra possa ser falsa."
       ],
       "answer": 1,
       "explanation": "O conectivo \"Ou..., ou...\" representa a **disjunção exclusiva** (P ⊻ Q), que só é verdadeira quando os valores lógicos são DIFERENTES (V e F, ou F e V). Portanto, quando ela é FALSA, ambas as proposições simples têm valores lógicos IGUAIS (ou V e V, ou F e F).",
@@ -1727,10 +1727,10 @@
       "difficulty": "hard",
       "statement": "Considere verdadeiras as premissas: \"Todos os guardas do turno A conhecem o CTB\" e \"Alguns moradores do bairro conhecem o CTB\". Logo, conclui-se LOGICAMENTE que:",
       "options": [
-        "Alguns moradores do bairro são guardas do turno A.",
-        "Todos os guardas do turno A são moradores do bairro.",
-        "Nenhum morador do bairro é guarda do turno A.",
-        "Quem conhece o CTB pertence necessariamente ao turno A.",
+        "Alguns moradores do bairro são guardas do turno A que conhecem o CTB.",
+        "Todos os guardas do turno A são moradores do bairro e conhecem integralmente o CTB.",
+        "Nenhum morador do bairro é guarda do turno A, ainda que conheça o CTB.",
+        "Quem conhece o CTB pertence necessariamente ao turno A da Guarda Municipal.",
         "Não é possível garantir que algum morador do bairro seja guarda do turno A."
       ],
       "answer": 4,
@@ -2291,10 +2291,10 @@
       "difficulty": "medium",
       "statement": "Ao enviar um comunicado oficial por e-mail para 40 guardas municipais sem que um destinatário veja o endereço eletrônico dos demais colegas, o remetente deve inserir os endereços no campo:",
       "options": [
-        "Para (To)",
-        "Cc (Com cópia)",
+        "Para (To) — destinatários",
+        "Cc (cópia para todos)",
         "Cco (Com cópia oculta)",
-        "Assunto (Subject)",
+        "Campo Assunto (Subject)",
         "Responder a (Reply-To)"
       ],
       "answer": 2,
@@ -2851,10 +2851,10 @@
       "statement": "Quanto aos limites geográficos oficiais do município de Parnaíba (PI), o município limita-se a LESTE, a OESTE e ao NORTE, respectivamente, com:",
       "options": [
         "Luís Correia e Ilha Grande (Leste); Araioses-MA pelo Rio Parnaíba (Oeste); Oceano Atlântico (Norte).",
-        "Teresina (Leste); Fortaleza-CE (Oeste); Buriti dos Lopes (Norte).",
-        "Camocim-CE (Leste); Piripiri (Oeste); Luís Correia (Norte).",
-        "Ilha Grande (Leste); Cocal (Oeste); Rio Parnaíba ao Sul.",
-        "Bom Princípio do Piauí (Leste); Luís Correia (Oeste); Araioses-MA (Norte)."
+        "Teresina, capital do estado (Leste); Fortaleza-CE, no litoral cearense (Oeste); Buriti dos Lopes (Norte).",
+        "Camocim-CE, no litoral do Ceará (Leste); Piripiri, no interior piauiense (Oeste); Luís Correia (Norte).",
+        "Ilha Grande, município vizinho (Leste); Cocal, no interior do estado (Oeste); rio Parnaíba ao sul do município.",
+        "Bom Princípio do Piauí, município vizinho (Leste); Luís Correia, no litoral (Oeste); Araioses-MA (Norte)."
       ],
       "answer": 0,
       "explanation": "Os limites geográficos de Parnaíba são: ao **Norte**, Oceano Atlântico; ao **Sul**, Buriti dos Lopes e Bom Princípio do Piauí; a **Leste**, Luís Correia e Ilha Grande; e a **Oeste**, Araioses (no estado do Maranhão), separado pelo Rio Parnaíba.",
@@ -2945,10 +2945,10 @@
       "statement": "Parnaíba é internacionalmente conhecida como a porta de entrada do **Delta do Parnaíba**, formação hidrográfica singular porque constitui:",
       "options": [
         "O único delta em mar aberto localizado nas Américas, formando um arquipélago com dezenas de ilhas entre o Piauí e o Maranhão.",
-        "O maior estuário artificial construído para geração hidrelétrica no Nordeste brasileiro.",
-        "Uma bacia lacustre fechada sem comunicação direta com o Oceano Atlântico.",
-        "Um canyon rochoso situado exclusivamente no território do estado do Ceará.",
-        "A foz subterrânea do Rio São Francisco no litoral piauiense."
+        "O maior estuário artificial construído para geração hidrelétrica no Nordeste brasileiro, no litoral norte do Piauí.",
+        "Uma bacia lacustre fechada sem comunicação direta com o Oceano Atlântico, formada apenas por lagoas interiores sem saída para o mar.",
+        "Um canyon rochoso situado exclusivamente no território do estado do Ceará, sem qualquer relação com a foz do rio Parnaíba.",
+        "A foz subterrânea do Rio São Francisco no litoral piauiense, onde o rio deságua diretamente no Oceano Atlântico após atravessar o sertão."
       ],
       "answer": 0,
       "explanation": "O Delta do Parnaíba é o **único delta em mar aberto das Américas** (e um dos três maiores deltas oceânicos do mundo, ao lado do Nilo e do Mekong), dividindo-se em braços que formam mais de 70 ilhas e ilhotas entre os estados do Piauí e do Maranhão.",
@@ -3039,9 +3039,9 @@
       "options": [
         "A Praia da Pedra do Sal, situada em Parnaíba, abriga parque de geração de energia eólica e destaca-se no turismo litorâneo.",
         "A economia parnaibana depende exclusivamente da agricultura de soja irrigada, inexistindo setor de serviços.",
-        "O município possui o menor PIB do litoral piauiense e não exerce influência comercial regional.",
-        "A carcinicultura e a pesca artesanal são atividades proibidas em todo o estuário local.",
-        "A cidade é a capital administrativa do estado do Piauí desde a reforma de 1852."
+        "O município possui o menor PIB do litoral piauiense e não exerce influência comercial regional sobre as cidades vizinhas.",
+        "A carcinicultura e a pesca artesanal são atividades proibidas em todo o estuário local, inclusive nas comunidades ribeirinhas tradicionais.",
+        "A cidade é a capital administrativa do estado do Piauí desde a reforma de 1852, sede permanente do governo estadual."
       ],
       "answer": 0,
       "explanation": "A **Praia da Pedra do Sal** fica em Parnaíba (na Ilha Grande de Santa Isabel) e combina atividade turística com um complexo de energia eólica. Além disso, Parnaíba é a segunda maior cidade do Piauí, polo regional de comércio, educação, saúde, ecoturismo (Rota das Emoções), pesca e carcinicultura.",
@@ -4365,11 +4365,11 @@
       "difficulty": "hard",
       "statement": "De acordo com o art. 58 do CTB, quando NÃO houver ciclovia, ciclofaixa ou acostamento, ou quando não for possível a utilização destes, a circulação de bicicletas deverá ocorrer:",
       "options": [
-        "Sobre os passeios/calçadas destinados a pedestres, com preferência absoluta sobre eles.",
+        "Sobre os passeios/calçadas destinados a pedestres, com preferência absoluta sobre eles e sobre os veículos automotores da via.",
         "Nos bordos da pista de rolamento, no mesmo sentido de circulação regulamentado para a via, com preferência sobre os veículos automotores.",
-        "Nos bordos da pista de rolamento, em sentido contrário ao fluxo dos veículos automotores (na contramão).",
-        "Pelo eixo central da faixa da esquerda destinada a ultrapassagens rápidas.",
-        "Exclusivamente empurrada a pé, sendo proibida a condução montada na pista."
+        "Nos bordos da pista de rolamento, em sentido contrário ao fluxo dos veículos automotores (na contramão), de frente para o tráfego.",
+        "Pelo eixo central da faixa da esquerda destinada a ultrapassagens rápidas, acompanhando o fluxo dos veículos mais velozes da via.",
+        "Exclusivamente empurrada a pé, sendo proibida a condução montada na pista de rolamento em qualquer hipótese prevista no Código."
       ],
       "answer": 1,
       "explanation": "O art. 58 do CTB determina que, nas vias urbanas e rurais de pista dupla, a circulação de bicicletas deverá ocorrer, quando não houver ciclovia, ciclofaixa ou acostamento, nos **bordos da pista de rolamento**, no **mesmo sentido de circulação** regulamentado para a via, com **preferência sobre os veículos automotores**.",
@@ -4554,11 +4554,11 @@
       "difficulty": "medium",
       "statement": "Um veículo é encontrado estacionado na vaga reservada exclusivamente a pessoas com deficiência (PcD) sem a credencial obrigatória exibida no painel. Conforme o art. 181, inciso XX, do CTB, a natureza da infração e a medida administrativa aplicável são:",
       "options": [
-        "Infração leve e advertência verbal apenas.",
-        "Infração média e retenção do veículo no local.",
-        "Infração grave e recolhimento da CNH do proprietário.",
+        "Infração leve e advertência verbal apenas, sem multa e sem remoção do veículo do local.",
+        "Infração média e retenção do veículo no local até a apresentação da credencial pelo condutor.",
+        "Infração grave e recolhimento da CNH do proprietário, sem remoção do veículo estacionado na vaga.",
         "Infração gravíssima, penalidade de multa e medida administrativa de remoção do veículo.",
-        "Infração gravíssima sem medida administrativa de remoção."
+        "Infração gravíssima sem medida administrativa de remoção, cabendo apenas a multa ao condutor."
       ],
       "answer": 3,
       "explanation": "O art. 181, inciso XX, do CTB tipifica estacionar nas vagas reservadas às pessoas com deficiência ou idosos sem credencial que comprove tal condição como infração **gravíssima**, punida com multa e sujeita à medida administrativa de **remoção do veículo**.",
@@ -4835,11 +4835,11 @@
       "difficulty": "medium",
       "statement": "Sobre a Permissão para Dirigir (PPD), válida por 1 (um) ano após aprovação nos exames de habilitação, segundo o art. 148, § 3º, do CTB, a CNH definitiva só será conferida ao término desse período se o permissionário NÃO tiver cometido:",
       "options": [
-        "Nenhuma infração leve ou média durante o ano.",
+        "Nenhuma infração leve ou média durante o ano, sob pena de reiniciar todo o processo de habilitação.",
         "Nenhuma infração de natureza grave ou gravíssima, nem for reincidente em infração média.",
-        "Mais de duas infrações leves ou uma infração média apenas.",
-        "Nenhuma advertência verbal registrada pelo município.",
-        "Qualquer infração de trânsito, mesmo uma única infração leve isolada."
+        "Mais de duas infrações leves ou uma infração média apenas, isoladamente consideradas no período.",
+        "Nenhuma advertência verbal registrada pelo município ou pelo órgão executivo de trânsito estadual.",
+        "Qualquer infração de trânsito, mesmo uma única infração leve isolada cometida durante o ano."
       ],
       "answer": 1,
       "explanation": "O art. 148, § 3º, do CTB estabelece que a CNH definitiva será conferida ao término de 1 ano da PPD desde que o condutor **não tenha cometido nenhuma infração de natureza grave ou gravíssima, nem seja reincidente em infração média**. Infrações leves ou uma única média não impedem a CNH definitiva.",
@@ -5683,11 +5683,11 @@
       "difficulty": "hard",
       "statement": "Segundo o art. 144, § 4º e § 5º, da Constituição Federal, a apuração das infrações penais (exceto as militares) e o policiamento ostensivo estadual cabem, respectivamente:",
       "options": [
-        "Às Polícias Militares e aos Corpos de Bombeiros Militares.",
+        "Às Polícias Militares e aos Corpos de Bombeiros Militares dos estados.",
         "Às Polícias Civis (ressalvada a competência da União) e às Polícias Militares.",
-        "Às Guardas Municipais e às Polícias Penais.",
-        "À Polícia Rodoviária Federal e às Polícias Civis.",
-        "À Polícia Federal e às Guardas Municipais exclusivamente."
+        "Às Guardas Municipais, no âmbito local, e às Polícias Penais estaduais.",
+        "À Polícia Rodoviária Federal e às Polícias Civis dos estados e do DF.",
+        "À Polícia Federal e às Guardas Municipais exclusivamente, sem atuação estadual."
       ],
       "answer": 1,
       "explanation": "Pelo art. 144, § 4º, às **Polícias Civis**, dirigidas por delegados de polícia de carreira, incumbem, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, exceto as militares. Pelo § 5º, às **Polícias Militares** cabem a polícia ostensiva e a preservação da ordem pública.",
@@ -6527,10 +6527,10 @@
       "statement": "Segundo o art. 129 do Código Penal, resulta em **lesão corporal de natureza GRAVÍSSIMA** (art. 129, § 2º — pena de reclusão de 2 a 8 anos) quando da agressão decorre:",
       "options": [
         "Incapacidade para as ocupações habituais por mais de trinta dias.",
-        "Perigo de vida apenas.",
-        "Debilidade permanente de membro, sentido ou função.",
+        "Perigo de vida apenas, sem sequela permanente para a vítima.",
+        "Debilidade permanente de membro, sentido ou função da vítima atingida.",
         "Deformidade permanente ou incapacidade permanente para o trabalho.",
-        "Aceleração de parto com nascimento com vida."
+        "Aceleração de parto com nascimento com vida do recém-nascido."
       ],
       "answer": 3,
       "explanation": "No art. 129 do CP: são **graves** (§ 1º, 1 a 5 anos): incapacidade > 30 dias, perigo de vida, debilidade permanente de membro/sentido/função e aceleração de parto. São **gravíssimas** (§ 2º, 2 a 8 anos, mnemônico **PE-I-D-E-A**): incapacidade Permanente para o trabalho, Enfermidade incurável, Inutilização/perda de membro/sentido/função, Deformidade permanente e Aborto.",
@@ -6899,11 +6899,11 @@
       "difficulty": "medium",
       "statement": "Um agente público lavra um auto de infração no exercício de suas funções, descrevendo fatos ocorridos na via pública. Quanto à presunção de legitimidade e veracidade desse ato administrativo, é CORRETO afirmar que ela:",
       "options": [
-        "É absoluta (jure et de jure), não admitindo prova em contrário pelo cidadão.",
+        "É absoluta (jure et de jure), não admitindo prova em contrário pelo cidadão autuado.",
         "É relativa (juris tantum), invertendo o ônus da prova para quem alega a invalidade ou falsidade.",
-        "Depende de confirmação judicial prévia para começar a produzir efeitos.",
-        "Aplica-se apenas a decretos assinados pelo Chefe do Poder Executivo.",
-        "Impede a revisão do ato pela própria Administração mediante autotutela."
+        "Depende de confirmação judicial prévia para começar a produzir efeitos perante o administrado.",
+        "Aplica-se apenas a decretos assinados pelo Chefe do Poder Executivo municipal ou estadual.",
+        "Impede a revisão do ato pela própria Administração mediante autotutela, mesmo se ilegal."
       ],
       "answer": 1,
       "explanation": "Todos os atos administrativos gozam de presunção **relativa** (*juris tantum*) de legitimidade e veracidade: presumem-se verdadeiros e legais até que o interessado produza prova em contrário (invertendo o ônus da prova, sem impedir o controle judicial nem a autotutela).",
@@ -7181,11 +7181,11 @@
       "difficulty": "medium",
       "statement": "Quando a Administração Pública anula seus próprios atos eivados de vício de ilegalidade, ou os revoga por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos, exerce o princípio da:",
       "options": [
-        "Inafastabilidade da jurisdição",
+        "Inafastabilidade da jurisdição do Poder Judiciário",
         "Autotutela administrativa (Súmula 473 do STF)",
-        "Indisponibilidade absoluta da forma",
-        "Reserva legal tributária",
-        "Moralidade privada"
+        "Indisponibilidade absoluta da forma dos atos",
+        "Reserva legal tributária em matéria fiscal",
+        "Moralidade privada dos agentes públicos"
       ],
       "answer": 1,
       "explanation": "Pela **Súmula 473 do STF**, a Administração pode anular seus próprios atos, quando eivados de vícios que os tornam ilegais, porque deles não se originam direitos; ou revogá-los, por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos, e ressalvada, em todos os casos, a apreciação judicial. Isso concretiza o princípio da **Autotutela**.",
@@ -7647,11 +7647,11 @@
       "difficulty": "easy",
       "statement": "Segundo o art. 3º da Lei nº 13.022/2014 (Estatuto Geral das Guardas Municipais), qual é o PRIMEIRO princípio mínimo de atuação enumerado para as guardas municipais?",
       "options": [
-        "Emprego prioritário de armamento letal em todas as rondas.",
+        "Emprego prioritário de armamento letal em todas as rondas realizadas pela guarda municipal.",
         "Proteção dos direitos humanos fundamentais, do exercício da cidadania e das liberdades públicas.",
-        "Subordinação disciplinar direta às Forças Armadas.",
-        "Repressão criminal investigativa com dispensa de mandado judicial.",
-        "Sigilo total das operações perante a ouvidoria municipal."
+        "Subordinação disciplinar direta às Forças Armadas e ao comando do Exército Brasileiro.",
+        "Repressão criminal investigativa com dispensa de mandado judicial nas operações municipais.",
+        "Sigilo total das operações perante a ouvidoria municipal e os órgãos de controle externo."
       ],
       "answer": 1,
       "explanation": "O art. 3º da Lei nº 13.022/2014 estabelece cinco princípios mínimos de atuação das guardas municipais, colocando em **inciso I**: \"proteção dos direitos humanos fundamentais, do exercício da cidadania e das liberdades públicas\" (seguidos de preservação da vida/redução do sofrimento, patrulhamento preventivo, compromisso com evolução social e uso progressivo da força).",
@@ -8491,11 +8491,11 @@
       "difficulty": "medium",
       "statement": "Na frase \"Os agentes não apenas orientaram os motoristas, mas também reorganizaram o tráfego na avenida principal\", a locução correlativa \"não apenas... mas também\" introduz ideia de:",
       "options": [
-        "Oposição excludente",
+        "Oposição excludente entre ideias",
         "Adição com ênfase argumentativa",
-        "Concessão condicional",
-        "Alternância de hipóteses",
-        "Explicação causal"
+        "Concessão condicional dos fatos",
+        "Alternância de hipóteses possíveis",
+        "Explicação causal do resultado"
       ],
       "answer": 1,
       "explanation": "A correlação \"não só... mas também\" / \"não apenas... mas também\" tem valor **aditivo** (soma duas ações realizadas pelos agentes), dando ainda realce argumentativo ao segundo elemento.",
@@ -9339,8 +9339,8 @@
       "options": [
         "Primeira dimensão (liberdade) e segunda dimensão (igualdade material).",
         "Segunda dimensão e terceira dimensão (fraternidade/solidariedade).",
-        "Terceira dimensão e primeira dimensão.",
-        "Quarta dimensão e segunda dimensão.",
+        "Terceira dimensão (fraternidade) e primeira dimensão (liberdade).",
+        "Quarta dimensão (globalização) e segunda dimensão (igualdade).",
         "Primeira dimensão para ambos, pois surgiram juntos no século XVIII."
       ],
       "answer": 0,
@@ -10079,9 +10079,9 @@
       "options": [
         "De menor porte, os motorizados pelos não motorizados e, juntos, pela incolumidade dos pedestres.",
         "De menor porte apenas, não havendo dever especial em relação a ciclistas ou pedestres.",
-        "Pedestres apenas, sendo os ciclistas equiparados aos caminhões.",
-        "Veículos de emergência exclusivamente.",
-        "Veículos mais rápidos da faixa da esquerda."
+        "Pedestres apenas, sendo os ciclistas equiparados aos caminhões para fins de responsabilidade no trânsito.",
+        "Veículos de emergência exclusivamente, quando em deslocamento com sirenes e luzes de advertência acionadas.",
+        "Veículos mais rápidos da faixa da esquerda, por circularem em velocidade superior à dos demais veículos."
       ],
       "answer": 0,
       "explanation": "O art. 29, § 2º, do CTB consagra o princípio da proteção ao mais vulnerável: os veículos de **maior porte** serão sempre responsáveis pela segurança dos **menores**, os **motorizados** pelos **não motorizados** e, juntos, pela **incolumidade dos pedestres**.",
@@ -10449,11 +10449,11 @@
       "difficulty": "easy",
       "statement": "Nos termos do art. 167 do CTB, deixar o condutor ou passageiro de usar o cinto de segurança, conforme previsto no art. 65, configura:",
       "options": [
-        "Infração leve e retenção do veículo até colocação do cinto.",
-        "Infração média sem medida administrativa.",
+        "Infração leve e retenção do veículo até colocação do cinto pelo condutor ou passageiro.",
+        "Infração média sem medida administrativa, apenas com multa aplicada ao condutor do veículo.",
         "Infração grave, multa e retenção do veículo até colocação do cinto pelo infrator.",
-        "Infração gravíssima com remoção obrigatória ao pátio.",
-        "Infração apenas quando o passageiro estiver no banco dianteiro."
+        "Infração gravíssima com remoção obrigatória ao pátio do órgão executivo de trânsito.",
+        "Infração apenas quando o passageiro estiver no banco dianteiro, sem cinto de segurança."
       ],
       "answer": 2,
       "explanation": "Pelo art. 167 do CTB, deixar o condutor ou passageiro de usar o cinto de segurança é infração **grave** (5 pontos), com penalidade de multa e medida administrativa de **retenção do veículo até colocação do cinto pelo infrator** (aplicando-se tanto aos bancos dianteiros quanto aos traseiros!).",
@@ -14453,10 +14453,10 @@
       "statement": "Segundo o art. 67-C do CTB, em relação ao **tempo de direção** dos motoristas profissionais de transporte rodoviário de passageiros e de cargas, é vedado ao motorista dirigir por mais de _____ horas ininterruptas:",
       "options": [
         "3 horas e meia",
-        "4 horas",
+        "4 horas seguidas",
         "5 horas e meia",
-        "8 horas",
-        "10 horas"
+        "8 horas seguidas",
+        "10 horas direto"
       ],
       "answer": 2,
       "explanation": "Pelo art. 67-C do CTB (Lei nº 13.103/2015), é vedado ao motorista profissional dirigir por mais de **5 horas e meia ininterruptas** veículos de transporte rodoviário coletivo de passageiros ou de cargas (exigindo descanso de 30 minutos a cada 6 horas na condução de cargas ou 30 min a cada 4h em passageiros).",
@@ -14729,11 +14729,11 @@
       "difficulty": "easy",
       "statement": "Segundo o art. 297 do CTB, a **multa reparatória** nos crimes de trânsito consiste no pagamento, mediante depósito judicial em favor da vítima ou de seus sucessores, de quantia calculada com base no prejuízo material resultante do crime, e:",
       "options": [
-        "Substitui a pena privativa de liberdade em todos os casos.",
+        "Substitui a pena privativa de liberdade em todos os casos do CTB.",
         "Não poderá ser superior ao valor do prejuízo demonstrado no processo.",
         "Reverte integralmente para os cofres do órgão municipal de trânsito.",
-        "É fixada pelo agente de trânsito no momento da abordagem.",
-        "Dispensa prova do prejuízo material."
+        "É fixada pelo agente de trânsito no momento da abordagem do veículo.",
+        "Dispensa prova do prejuízo material sofrido pela vítima do crime de trânsito."
       ],
       "answer": 1,
       "explanation": "Nos termos do art. 297 do CTB, a multa reparatória é destinada à vítima/sucessores (não aos cofres públicos!), depende de prejuízo material resultante do crime, e **não poderá ser superior ao valor do prejuízo demonstrado no processo** (§ 1º).",
@@ -16122,11 +16122,11 @@
       "difficulty": "easy",
       "statement": "Nos termos do art. 14, § 1º, da Constituição Federal, o alistamento eleitoral e o voto são **facultativos** para:",
       "options": [
-        "Os maiores de 18 e menores de 70 anos alfabetizados.",
+        "Os maiores de 18 e menores de 70 anos alfabetizados, residentes no país.",
         "Os analfabetos, os maiores de 70 anos e os maiores de 16 e menores de 18 anos.",
-        "Os conscritos durante o serviço militar obrigatório.",
-        "Os estrangeiros residentes há mais de 2 anos no Brasil.",
-        "Apenas os servidores públicos civis."
+        "Os conscritos durante o serviço militar obrigatório prestado às Forças Armadas.",
+        "Os estrangeiros residentes há mais de 2 anos no Brasil, com visto permanente.",
+        "Apenas os servidores públicos civis ocupantes de cargo efetivo na Administração."
       ],
       "answer": 1,
       "explanation": "Pelo art. 14, § 1º, da CF/88: o voto é **obrigatório** para os maiores de 18 anos e **facultativo** para: a) analfabetos; b) maiores de 70 anos; c) maiores de 16 e menores de 18 anos. Já estrangeiros e conscritos (durante o serviço militar obrigatório) são **inalistáveis** (§ 2º).",
@@ -17242,11 +17242,11 @@
       "difficulty": "medium",
       "statement": "Conforme o art. 144, § 6º, da Constituição Federal, as **polícias militares** e os **corpos de bombeiros militares**, forças auxiliares e reserva do Exército, subordinam-se, juntamente com as **polícias civis** e as **polícias penais estaduais e distrital**:",
       "options": [
-        "Aos Prefeitos Municipais.",
+        "Aos Prefeitos Municipais de cada cidade onde atuam as corporações estaduais.",
         "Aos Governadores dos Estados, do Distrito Federal e dos Territórios.",
-        "Diretamente ao Presidente do Supremo Tribunal Federal.",
-        "Exclusivamente ao Comandante do Exército em tempo de paz.",
-        "Ao Ministério Público Estadual."
+        "Diretamente ao Presidente do Supremo Tribunal Federal, em Brasília.",
+        "Exclusivamente ao Comandante do Exército em tempo de paz e guerra.",
+        "Ao Ministério Público Estadual, por meio do Procurador-Geral de Justiça."
       ],
       "answer": 1,
       "explanation": "O art. 144, § 6º, da CF/88 (atualizado pela EC nº 104/2019) estabelece que PM, CBM (forças auxiliares e reserva do Exército), Polícia Civil e Polícias Penais estaduais e distrital **subordinam-se aos Governadores dos Estados, do Distrito Federal e dos Territórios**.",
@@ -19014,9 +19014,9 @@
       "options": [
         "O edital foi publicado a duas semanas, e a prova acontecerá há quatro meses.",
         "O edital foi publicado há duas semanas, e a prova acontecerá daqui a quatro meses.",
-        "Fazem duas semanas que as inscrições abriram, há contar de segunda.",
-        "A cerimônia ocorreu a três dias atrás na prefeitura.",
-        "Estamos há poucos metros do cruzamento principal."
+        "Fazem duas semanas que as inscrições abriram, há contar de segunda pela manhã.",
+        "A cerimônia ocorreu a três dias atrás na prefeitura municipal de Parnaíba.",
+        "Estamos há poucos metros do cruzamento principal da avenida central da cidade."
       ],
       "answer": 1,
       "explanation": "Usa-se **há** (verbo haver) para tempo **passado/decorrido** (= faz), e **a** (preposição) para tempo **futuro** ou distância espacial (\"daqui a quatro meses\", \"a poucos metros\"). Além disso, não se deve usar \"há... atrás\" juntos (pleonasmo vicioso).",
@@ -19105,10 +19105,10 @@
       "statement": "Assinale a alternativa em que há crase obrigatória antes de pronome demonstrativo (\"àquele\", \"àquela\", \"àquilo\"):",
       "options": [
         "O agente entregou o protocolo àquele servidor responsável pelo setor.",
-        "Aquela viatura passou por manutenção preventiva ontem.",
-        "Conhecemos aquele bairro desde a infância.",
-        "O cidadão elogiou aquela equipe pelo atendimento rápido.",
-        "Visitaram aquele monumento histórico no centro."
+        "Aquela viatura passou por manutenção preventiva ontem no pátio da corporação.",
+        "Conhecemos aquele bairro desde a infância e suas ruas principais.",
+        "O cidadão elogiou aquela equipe pelo atendimento rápido no posto.",
+        "Visitaram aquele monumento histórico no centro da cidade durante a excursão."
       ],
       "answer": 0,
       "explanation": "Em \"entregou o protocolo àquele servidor\", o verbo \"entregar\" exige preposição **a** (entregar algo **a** alguém) + o **a** inicial do pronome **aquele**, ocorrendo a crase (**àquele**). Nos demais casos, os verbos não exigem preposição \"a\" ou o pronome é sujeito.",
@@ -19198,11 +19198,11 @@
       "difficulty": "hard",
       "statement": "Considerando o emprego da crase antes de nomes de lugares (topônimos) e das palavras \"casa\" e \"terra\", assinale a alternativa CORRETA:",
       "options": [
-        "A equipe viajou à Teresina para o curso de capacitação.",
+        "A equipe viajou à Teresina para o curso de capacitação anual.",
         "Os guardas retornaram à casa cansados após o plantão de doze horas.",
-        "O navio chegou à terra firme depois da travessia no Delta.",
+        "O navio chegou à terra firme depois da travessia no Delta do Parnaíba.",
         "O grupo seguiu à Parnaíba histórica para conhecer o Porto das Barcas.",
-        "Ele voltou à Brasília na semana passada."
+        "Ele voltou à Brasília na semana passada para participar de reunião oficial."
       ],
       "answer": 3,
       "explanation": "1) Topônimos: \"Volto DE Teresina / Parnaíba / Brasília → crase NÃO há!\". Porém, quando o topônimo vem **especificado/modificado** (\"Parnaíba histórica\"), passa a admitir artigo definido feminino, tornando a crase obrigatória (\"à Parnaíba histórica\")! 2) \"Casa\" (no sentido de próprio lar, sem especificação) e \"terra\" (chão firme em oposição a bordo) não levam crase.",
@@ -19385,11 +19385,11 @@
       "difficulty": "medium",
       "statement": "Assinale a alternativa em que a palavra **\"que\"** funciona morfologicamente como **pronome relativo** (retomando um antecedente):",
       "options": [
-        "O comando informou que a escala foi publicada.",
-        "É necessário que todos cumpram o regulamento.",
+        "O comando informou que a escala foi publicada ontem.",
+        "É necessário que todos cumpram o regulamento da guarda.",
         "A viatura que patrulhava o porto recebeu novas sirenes.",
-        "Que belo trabalho realizou a equipe hoje!",
-        "Estudou tanto que alcançou a aprovação."
+        "Que belo trabalho realizou a equipe de plantão hoje!",
+        "Estudou tanto que alcançou a aprovação no concurso."
       ],
       "answer": 2,
       "explanation": "Em C, **\"que\"** retoma o substantivo antecedente \"A viatura\" e pode ser substituído por **\"a qual\"** (\"A viatura A QUAL patrulhava o porto\"), provando tratar-se de **pronome relativo**. Em A e B é conjunção integrante (\"isso\"); em D é advérbio/pronome exclamativo; em E é conjunção consecutiva.",
@@ -21055,11 +21055,11 @@
       "difficulty": "easy",
       "statement": "Indique a opção em que a concordância do verbo **ser** indicando **horas, datas ou distâncias** está CORRETA:",
       "options": [
-        "São uma hora da tarde quando o plantão começa.",
-        "É duas horas da madrugada na escala noturna.",
+        "São uma hora da tarde quando o plantão começa na sede da Guarda.",
+        "É duas horas da madrugada na escala noturna do posto de serviço.",
         "Hoje é dia quinze de dezembro, ou são quinze de dezembro.",
-        "Da sede até a praça é cinco quilômetros.",
-        "Já deu sete horas no relógio da guarita."
+        "Da sede até a praça é cinco quilômetros pelo centro da cidade.",
+        "Já deu sete horas no relógio da guarita do prédio da prefeitura."
       ],
       "answer": 2,
       "explanation": "Em datas: **\"Hoje é dia 15\"** (concordando com a palavra \"dia\") ou **\"Hoje são 15\"** (concordando com o numeral plural). Em horas/distâncias, o verbo **ser** concorda com o numeral (\"É uma hora\", \"São duas horas\", \"São cinco quilômetros\"). Já o verbo **dar/bater/soar** concorda com as horas se não houver sujeito expresso (\"Já deram sete horas\") ou com \"o relógio\" se sujeito claro (\"O relógio deu sete horas\").",
@@ -21240,11 +21240,11 @@
       "difficulty": "medium",
       "statement": "Assinale a opção em que a regência dos verbos **esquecer** e **lembrar** está rigorosamente CORRETA:",
       "options": [
-        "O motorista esqueceu do documento em casa.",
-        "O agente lembrou-se o número da placa rapidamente.",
+        "O motorista esqueceu do documento em casa antes de sair para o trabalho.",
+        "O agente lembrou-se o número da placa rapidamente na abordagem.",
         "O motorista esqueceu-se do documento em casa (ou esqueceu o documento).",
-        "Não me esqueci o prazo de inscrição do concurso.",
-        "Eles lembraram do artigo exato do CTB sem pronome."
+        "Não me esqueci o prazo de inscrição do concurso da Guarda Civil.",
+        "Eles lembraram do artigo exato do CTB sem pronome durante a prova."
       ],
       "answer": 2,
       "explanation": "Os verbos **esquecer** e **lembrar** obedecem a uma regra simétrica: **sem pronome** são VTD (não usam \"de\": *esqueceu o documento*); **com pronome** (*esquecer-se*, *lembrar-se*) são VTI e exigem a preposição **\"de\"** (*esqueceu-se do documento*).",
@@ -21427,11 +21427,11 @@
       "difficulty": "medium",
       "statement": "Indique a frase em que o uso do **ponto e vírgula (;)** está plenamente adequado segundo a norma-padrão:",
       "options": [
-        "Os agentes; chegaram cedo ao posto central.",
+        "Os agentes; chegaram cedo ao posto central para assumir o turno da manhã.",
         "Uns guardas patrulham as praças; outros fiscalizam o trânsito urbano.",
-        "O comandante pediu; que todos mantivessem a postura.",
-        "A equipe levou; lanterna, apito, rádio e colete.",
-        "Quando o sinal abrir; avance com cuidado."
+        "O comandante pediu; que todos mantivessem a postura durante a formatura.",
+        "A equipe levou; lanterna, apito, rádio e colete para o patrulhamento noturno.",
+        "Quando o sinal abrir; avance com cuidado pela faixa de pedestres da avenida."
       ],
       "answer": 1,
       "explanation": "O **ponto e vírgula (;)** é usado corretamente para separar orações coordenadas que já possuem contraste/paralelismo ou pausas internas (como em B: \"Uns...; outros...\"), além de separar itens enumerados e anteceder conjunções adversativas/conclusivas deslocadas. Nunca separa sujeito de verbo, verbo de complemento ou oração adverbial curta anteposta.",
@@ -21800,11 +21800,11 @@
       "difficulty": "hard",
       "statement": "Na frase \"O comando **não só** aprovou o novo plano, **mas também** elogiou a iniciativa\", substituindo-se o verbo \"aprovar\" por \"concordar\" e mantendo-se o mesmo sentido lógico, qual reescrita respeita integralmente a **regência verbal**?",
       "options": [
-        "O comando não só concordou o novo plano, mas também elogiou a iniciativa.",
+        "O comando não só concordou o novo plano, mas também elogiou a iniciativa apresentada.",
         "O comando não só concordou com o novo plano, mas também o elogiou (ou elogiou a iniciativa).",
-        "O comando concordou e elogiou o novo plano.",
-        "O comando não só concordou ao novo plano, mas também elogiou-lhe.",
-        "O comando concordou-se do novo plano e elogiou-o."
+        "O comando concordou e elogiou o novo plano de segurança apresentado para o município.",
+        "O comando não só concordou ao novo plano, mas também elogiou-lhe pela iniciativa de ontem.",
+        "O comando concordou-se do novo plano e elogiou-o perante todos os agentes reunidos no pátio."
       ],
       "answer": 1,
       "explanation": "Quem concorda, concorda **COM** algo (VTI com preposição \"com\"); quem elogia, elogia algo (VTD, sem preposição). Não se pode dar o mesmo complemento sem preposição a dois verbos de regências diferentes (\"concordou e elogiou o plano\" é erro de regência em C!).",
@@ -22174,11 +22174,11 @@
       "difficulty": "medium",
       "statement": "Analisando a classificação do sujeito nas orações abaixo, assinale a única opção em que a frase apresenta **sujeito indeterminado**:",
       "options": [
-        "Choveu forte no litoral durante a madrugada.",
+        "Choveu forte no litoral durante toda a madrugada passada.",
         "Precisa-se de novos rádios digitais para o patrulhamento.",
         "Publicaram-se os nomes dos aprovados no Diário Oficial.",
-        "A equipe entregou os equipamentos ontem.",
-        "Havia muitos turistas no Porto das Barcas."
+        "A equipe entregou os equipamentos ontem ao final do plantão.",
+        "Havia muitos turistas no Porto das Barcas no fim de semana."
       ],
       "answer": 1,
       "explanation": "Em B, temos verbo transitivo indireto (**Precisa-se DE...**) + partícula **\"se\"** atuando como **índice de indeterminação do sujeito** (não se sabe quem precisa; verbo travado no singular). Em A e E temos orações sem sujeito (verbos impessoais); em C, sujeito paciente (\"os nomes dos aprovados\"); em D, sujeito simples (\"A equipe\").",
@@ -22269,10 +22269,10 @@
       "statement": "Leia as frases: (I) \"O agente procedeu ao registro da ocorrência.\" e (II) \"A denúncia procedia.\" Quanto à regência e ao sentido do verbo **proceder**, é CORRETO afirmar que:",
       "options": [
         "Em I, significa \"dar início / realizar\" (VTI com preposição \"a\"); em II, significa \"ter fundamento\" (intransitivo).",
-        "Em I, o verbo está errado por exigir objeto direto sem preposição (\"procedeu o registro\").",
-        "Em II, significa \"originar-se\" obrigatoriamente com preposição \"de\".",
-        "Em ambas as frases o verbo tem exatamente o mesmo sentido e transitividade.",
-        "Em I, a preposição \"a\" poderia ser trocada por \"para\" sem alterar a norma culta."
+        "Em I, o verbo está errado por exigir objeto direto sem preposição (\"procedeu o registro\") em qualquer contexto.",
+        "Em II, significa \"originar-se\" obrigatoriamente com preposição \"de\", indicando a procedência da denúncia apresentada.",
+        "Em ambas as frases o verbo tem exatamente o mesmo sentido e transitividade, sem qualquer diferença de regência.",
+        "Em I, a preposição \"a\" poderia ser trocada por \"para\" sem alterar a norma culta nem o sentido da frase original."
       ],
       "answer": 0,
       "explanation": "O verbo **proceder** muda de sentido conforme a regência: 1) **Proceder A** algo (VTI) = realizar, dar andamento (\"procedeu ao registro / ao inquérito\"); 2) **Proceder** (VI) = ter fundamento, ser procedente (\"a denúncia procedia\"); 3) **Proceder DE** (VTI) = vir, originar-se (\"o ônibus procede de Teresina\").",
@@ -22362,11 +22362,11 @@
       "difficulty": "easy",
       "statement": "Na frase \"O município investiu em segurança, **isto é**, adquiriu novas viaturas e câmeras\", a expressão destacada que introduz uma explicação ou retificação deve ser separada por:",
       "options": [
-        "Apenas ponto final.",
+        "Apenas ponto final, sem qualquer outra marca de pontuação.",
         "Vírgulas (antes e depois da expressão explicativa).",
         "Dois-pontos antes e ponto de interrogação depois.",
-        "Nenhuma pontuação.",
-        "Travessão só no final da frase."
+        "Nenhuma pontuação entre os termos da frase apresentada.",
+        "Travessão só no final da frase apresentada no enunciado."
       ],
       "answer": 1,
       "explanation": "Expressões explicativas ou retificativas intercaladas — como **isto é, ou seja, a saber, aliás, por exemplo** — devem vir isoladas por vírgulas (uma antes e outra depois).",
@@ -22830,11 +22830,11 @@
       "difficulty": "medium",
       "statement": "Assinale a opção em que o substantivo/adjetivo **complemento nominal** aparece corretamente diferenciado: em qual frase o termo destacado é **complemento nominal** (completa nome abstrato com sentido passivo)?",
       "options": [
-        "A decisão **do prefeito** foi publicada hoje.",
+        "A decisão **do prefeito** foi publicada hoje no Diário Oficial.",
         "A obediência **às leis de trânsito** garante a segurança viária.",
-        "A viatura **da corporação** passou pela praça.",
-        "O carro **de polícia** estacionou na esquina.",
-        "A casa **de madeira** fica próxima ao rio."
+        "A viatura **da corporação** passou pela praça central da cidade.",
+        "O carro **de polícia** estacionou na esquina da avenida principal.",
+        "A casa **de madeira** fica próxima ao rio, no bairro histórico da cidade."
       ],
       "answer": 1,
       "explanation": "Em B, \"obediência\" é substantivo abstrato e **\"às leis de trânsito\"** sofre a ação de ser obedecido (sentido **passivo** — as leis são obedecidas), sendo portanto **complemento nominal**. Em A (\"do prefeito\" = quem decidiu, sentido ativo) e em C, D, E (substantivos concretos: viatura, carro, casa), os termos são **adjuntos adnominais**.",
@@ -23200,11 +23200,11 @@
       "difficulty": "medium",
       "statement": "Indique a opção em que a palavra destacada apresenta sentido **conotativo** (figurado):",
       "options": [
-        "A viatura percorreu dez quilômetros na avenida principal.",
-        "O agente vestiu o colete balístico antes de sair.",
+        "A viatura percorreu dez quilômetros na avenida principal da cidade.",
+        "O agente vestiu o colete balístico antes de sair para o patrulhamento noturno.",
         "A transparência administrativa é o **farol** que guia a confiança pública.",
-        "O motorista apresentou a carteira de habilitação na blitz.",
-        "O semáforo da praça central foi substituído ontem."
+        "O motorista apresentou a carteira de habilitação na blitz da Guarda.",
+        "O semáforo da praça central foi substituído ontem pela equipe de manutenção viária."
       ],
       "answer": 2,
       "explanation": "Sentido **denotativo** é o literal/dicionarizado; sentido **conotativo** é o figurado/metafórico. Em C, \"farol\" não é uma lâmpada física, mas sim metáfora para \"referência/orientação moral\" — uso conotativo.",
@@ -23294,11 +23294,11 @@
       "difficulty": "hard",
       "statement": "Assinale a alternativa em que a **vírgula** altera o sentido por marcar uma **oração reduzida** ou **termo deslocado**, mantendo correção gramatical absoluta:",
       "options": [
-        "Os candidatos, estudaram muito para a prova.",
+        "Os candidatos, estudaram muito para a prova objetiva do concurso.",
         "Com calma e atenção, o candidato resolveu as questões de trânsito.",
-        "O edital prevê, sessenta questões objetivas.",
-        "A banca organizará; a aplicação em abril.",
-        "Todos os guardas, devem portar identificação."
+        "O edital prevê, sessenta questões objetivas para os candidatos inscritos.",
+        "A banca organizará; a aplicação em abril conforme o edital publicado.",
+        "Todos os guardas, devem portar identificação durante o serviço."
       ],
       "answer": 1,
       "explanation": "Em B, \"Com calma e atenção\" é adjunto adverbial de modo deslocado para o início da oração e corretamente isolado por vírgula. Todas as demais opções cometem erro grave ao separar sujeito de verbo (A, E), verbo de objeto (C) ou usar ponto e vírgula separando verbo de objeto (D).",
@@ -23851,11 +23851,11 @@
       "difficulty": "easy",
       "statement": "Conforme o art. 1º do Código Penal e o art. 5º, XXXIX, da Constituição Federal, não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal. Esse enunciado consagra os princípios da:",
       "options": [
-        "Insignificância e da fragmentariedade.",
+        "Insignificância e da fragmentariedade do Direito Penal brasileiro.",
         "Legalidade (reserva legal) e da anterioridade da lei penal.",
         "Extraterritorialidade e da analogia in malam partem.",
-        "Responsabilidade objetiva e da presunção de culpa.",
-        "Intranscendência e da ultratividade gravosa."
+        "Responsabilidade objetiva e da presunção de culpa do agente.",
+        "Intranscendência e da ultratividade gravosa da lei penal."
       ],
       "answer": 1,
       "explanation": "O art. 1º do CP (\"Não há crime sem lei anterior que o defina. Não há pena sem prévia cominação legal.\") consagra o princípio da **legalidade/reserva legal** (exige lei em sentido estrito, vedando medida provisória ou costume para criar crimes) e da **anterioridade** (a lei deve ser anterior ao fato praticado).",
@@ -24037,11 +24037,11 @@
       "difficulty": "medium",
       "statement": "Conforme o art. 14, inciso II e parágrafo único, do Código Penal, diz-se **tentado** o crime quando, iniciada a execução, não se consuma por circunstâncias alheias à vontade do agente. Salvo disposição em contrário, pune-se a tentativa com:",
       "options": [
-        "A mesma pena do crime consumado sem qualquer redução.",
+        "A mesma pena do crime consumado sem qualquer redução prevista em lei penal.",
         "A pena correspondente ao crime consumado, diminuída de um a dois terços.",
-        "Apenas pena de multa, extinguindo a privativa de liberdade.",
-        "A pena diminuída de metade em todos os casos.",
-        "Isenção total de pena em virtude de não haver resultado."
+        "Apenas pena de multa, extinguindo a privativa de liberdade do tipo penal.",
+        "A pena diminuída de metade em todos os casos previstos em lei.",
+        "Isenção total de pena em virtude de não haver resultado lesivo."
       ],
       "answer": 1,
       "explanation": "Pelo art. 14, parágrafo único, do Código Penal, salvo disposição em contrário (como nos chamados crimes de atentado/empreendimento), pune-se a tentativa com a pena correspondente ao crime consumado, **diminuída de um a dois terços** (1/3 a 2/3, conforme a maior ou menor proximidade da consumação).",
@@ -24412,11 +24412,11 @@
       "difficulty": "medium",
       "statement": "Segundo os arts. 26 a 28 do Código Penal (**imputabilidade penal**), sobre a **embriaguez** e a **emoção/paixão**, é CORRETO afirmar que:",
       "options": [
-        "A emoção e a paixão excluem sempre a imputabilidade penal.",
-        "A embriaguez voluntária ou culposa, pelo álcool ou substância de efeitos análogos, exclui a imputabilidade penal.",
+        "A emoção e a paixão excluem sempre a imputabilidade penal, ainda que o agente tenha agido com plena consciência da ilicitude da conduta praticada.",
+        "A embriaguez voluntária ou culposa, pelo álcool ou substância de efeitos análogos, exclui a imputabilidade penal e afasta qualquer responsabilidade pelo fato cometido.",
         "Não excluem a imputabilidade penal: a emoção ou a paixão, bem como a embriaguez, voluntária ou culposa, pelo álcool ou substância de efeitos análogos.",
-        "Os menores de 18 anos são penalmente imputáveis pelo Código Penal em crimes hediondos.",
-        "A embriaguez completa proveniente de caso fortuito ou força maior nunca isenta de pena."
+        "Os menores de 18 anos são penalmente imputáveis pelo Código Penal em crimes hediondos, respondendo como adultos perante a Justiça Criminal comum.",
+        "A embriaguez completa proveniente de caso fortuito ou força maior nunca isenta de pena, mesmo quando o agente era incapaz de entender o caráter ilícito do fato."
       ],
       "answer": 2,
       "explanation": "Pelo art. 28 do CP, **NÃO excluem a imputabilidade penal**: I – a **emoção ou a paixão**; II – a **embriaguez, voluntária ou culposa**, pelo álcool ou substância de efeitos análogos (teoria da *actio libera in causa*). Só isenta de pena a embriaguez **completa** proveniente de **caso fortuito ou força maior** que retire inteiramente a capacidade de entender/querer (art. 28, § 1º).",
@@ -26085,11 +26085,11 @@
       "difficulty": "easy",
       "statement": "Segundo o art. 146 do Código Penal, constranger alguém, mediante violência ou grave ameaça, ou depois de lhe haver reduzido, por qualquer outro meio, a capacidade de resistência, **a não fazer o que a lei permite, ou a fazer o que ela não manda**, configura:",
       "options": [
-        "Ameaça simples.",
+        "Ameaça simples à vítima.",
         "Constrangimento ilegal.",
         "Extorsão qualificada.",
-        "Sequestro.",
-        "Prevaricação."
+        "Sequestro da vítima.",
+        "Prevaricação do servidor."
       ],
       "answer": 1,
       "explanation": "Trata-se da definição literal do crime de **constrangimento ilegal** (art. 146 do Código Penal). (Se o constrangimento ilegal visasse vantagem econômica indevida, seria extorsão; se praticado por agente público com abuso funcional, pode configurar abuso de autoridade).",
@@ -26180,9 +26180,9 @@
       "options": [
         "Qualificadora que eleva a pena base para 2 a 8 anos.",
         "Causa de aumento de pena (aumenta a pena em um terço).",
-        "Causa de diminuição de pena.",
-        "Excludente de tipicidade.",
-        "Mera circunstância atenuante genérica."
+        "Causa de diminuição de pena aplicável ao furto.",
+        "Excludente de tipicidade da conduta furtiva praticada.",
+        "Mera circunstância atenuante genérica do crime de furto."
       ],
       "answer": 1,
       "explanation": "Pelo art. 155, § 1º, do CP, \"A pena aumenta-se de **um terço (1/3)**, se o crime é praticado durante o **repouso noturno**\". É causa de aumento de pena (majorante), diferente das qualificadoras do § 4º (rompimento de obstáculo, abuso de confiança, escalada/destreza, chave falsa, concurso de duas ou mais pessoas — que têm pena de 2 a 8 anos).",
@@ -26737,11 +26737,11 @@
       "difficulty": "easy",
       "statement": "Segundo o princípio administrativo da **Legalidade** (art. 37, caput, da CF/88), em contraste com o princípio aplicável ao particular (art. 5º, II, da CF/88), é CORRETO afirmar que:",
       "options": [
-        "O agente público pode fazer tudo o que a lei não proibir expressamente.",
+        "O agente público pode fazer tudo o que a lei não proibir expressamente, inclusive criar obrigações aos particulares sem autorização legal específica.",
         "A Administração Pública só pode fazer aquilo que a lei autoriza ou determina, enquanto ao particular é lícito fazer tudo o que a lei não proíbe.",
-        "Tanto o administrador público quanto o cidadão comum possuem exatamente a mesma liberdade de atuação sem previsão legal.",
-        "O agente público pode criar obrigações aos cidadãos por simples decreto sem base legal.",
-        "A legalidade administrativa dispensa motivação nos atos vinculados."
+        "Tanto o administrador público quanto o cidadão comum possuem exatamente a mesma liberdade de atuação sem previsão legal perante a ordem jurídica.",
+        "O agente público pode criar obrigações aos cidadãos por simples decreto sem base legal, desde que invoque o interesse público e a conveniência administrativa.",
+        "A legalidade administrativa dispensa motivação nos atos vinculados e permite ao gestor atuar segundo sua própria conveniência, mesmo sem previsão na legislação."
       ],
       "answer": 1,
       "explanation": "No Direito Privado (art. 5º, II, CF) vigora a autonomia da vontade: o particular pode fazer tudo o que a lei não proíbe. Já no Direito Público (art. 37, caput), pela **legalidade estrita**, a Administração Pública só pode agir conforme o que a lei autoriza ou determina.",
@@ -26924,11 +26924,11 @@
       "difficulty": "medium",
       "statement": "Sobre as entidades da Administração Indireta, assinale a associação CORRETA entre a entidade e seu regime jurídico de criação/personalidade:",
       "options": [
-        "Autarquia: pessoa jurídica de direito privado criada por contrato social.",
+        "Autarquia: pessoa jurídica de direito privado criada por contrato social, sem necessidade de lei específica para sua instituição.",
         "Autarquia: pessoa jurídica de direito público criada diretamente por lei específica para executar atividades típicas de Estado.",
-        "Empresa Pública: pessoa jurídica de direito público, com capital misto entre governo e acionistas da bolsa.",
-        "Sociedade de Economia Mista: pessoa jurídica de direito privado com 100% de capital exclusivamente público.",
-        "Fundação Pública: nunca possui personalidade jurídica própria."
+        "Empresa Pública: pessoa jurídica de direito público, com capital misto entre governo e acionistas da bolsa, criada por lei autorizativa.",
+        "Sociedade de Economia Mista: pessoa jurídica de direito privado com 100% de capital exclusivamente público, sem participação privada.",
+        "Fundação Pública: nunca possui personalidade jurídica própria, funcionando como órgão interno da Administração Direta, sem patrimônio."
       ],
       "answer": 1,
       "explanation": "**Autarquias** são pessoas jurídicas de **direito público**, criadas diretamente por **lei específica** (art. 37, XIX, CF). **Empresas Públicas** e **Sociedades de Economia Mista** são pessoas jurídicas de **direito privado**, autorizadas por lei (EP = capital 100% público, qualquer forma societária; SEM = capital misto público + privado com maioria votante pública, obrigatoriamente S/A).",
@@ -27763,11 +27763,11 @@
       "difficulty": "medium",
       "statement": "Quando um servidor público pratica um ato administrativo fora das suas atribuições legais (vício de **competência**) ou buscando atingir interesse particular/vingança em vez do interesse público (vício de **finalidade**), ocorrem, respectivamente, os seguintes vícios do abuso de poder:",
       "options": [
-        "Desvio de poder e excesso de poder.",
+        "Desvio de poder e excesso de poder, respectivamente nessa ordem.",
         "Excesso de poder e desvio de poder (desvio de finalidade).",
-        "Convalidação tácita e revogação.",
-        "Prevaricação administrativa e decadência.",
-        "Imperatividade e autoexecutoriedade."
+        "Convalidação tácita e revogação do ato administrativo praticado.",
+        "Prevaricação administrativa e decadência do direito de punir.",
+        "Imperatividade e autoexecutoriedade dos atos administrativos."
       ],
       "answer": 1,
       "explanation": "O gênero **Abuso de Poder** divide-se em duas espécies: 1) **Excesso de poder** = vício na **competência** (o agente vai além dos limites de sua atribuição legal); 2) **Desvio de poder (ou desvio de finalidade)** = vício na **finalidade** (o agente é competente, mas usa o ato para fim diverso do interesse público previsto em lei, como vingança ou perseguição).",
@@ -27948,11 +27948,11 @@
       "difficulty": "easy",
       "statement": "De acordo com o art. 4º da Lei nº 13.022/2014 (Estatuto Geral das Guardas Municipais), é competência geral das guardas municipais:",
       "options": [
-        "A investigação criminal exclusiva de homicídios estaduais.",
+        "A investigação criminal exclusiva de homicídios estaduais ocorridos no território do município.",
         "A proteção de bens, serviços, logradouros públicos municipais e instalações do Município.",
-        "O policiamento ostensivo das fronteiras internacionais do Brasil.",
-        "A decretação de prisão preventiva sem ordem judicial.",
-        "A edição de decretos regulamentando o Código Penal."
+        "O policiamento ostensivo das fronteiras internacionais do Brasil com os países vizinhos.",
+        "A decretação de prisão preventiva sem ordem judicial, por decisão do comandante da guarda.",
+        "A edição de decretos regulamentando o Código Penal e o processo penal brasileiro."
       ],
       "answer": 1,
       "explanation": "O art. 4º da Lei nº 13.022/2014 define a competência geral das guardas municipais: \"É competência geral das guardas municipais a proteção de **bens, serviços, logradouros públicos municipais e instalações do Município**\" (ampliando a menção do art. 144, § 8º CF com \"logradouros públicos municipais\").",
@@ -29167,11 +29167,11 @@
       "difficulty": "medium",
       "statement": "Conforme o art. 37, § 5º, da Constituição Federal, e a tese firmada pelo STF (Temas 666, 897 e 899), são **imprescritíveis** as ações de ressarcimento ao erário fundadas na prática de:",
       "options": [
-        "Qualquer ilícito civil comum de trânsito.",
+        "Qualquer ilícito civil comum de trânsito praticado por servidor público municipal.",
         "Ato doloso tipificado na Lei de Improbidade Administrativa (Tema 897 STF).",
-        "Multas administrativas simples do Tribunal de Contas.",
-        "Qualquer erro culposo sem má-fé do servidor.",
-        "Dívidas tributárias municipais comuns."
+        "Multas administrativas simples do Tribunal de Contas aplicadas ao gestor público.",
+        "Qualquer erro culposo sem má-fé do servidor no exercício de suas funções.",
+        "Dívidas tributárias municipais comuns cobradas pela Fazenda Pública do Município."
       ],
       "answer": 1,
       "explanation": "O STF pacificou o alcance do art. 37, § 5º, da CF em três temas: ilícitos civis comuns prescrevem em 3/5 anos (Tema 666); ressarcimento em acórdão de Tribunal de Contas prescreve em 5 anos (Tema 899); e são **imprescritíveis apenas as ações de ressarcimento ao erário fundadas em ato DOLOSO de improbidade administrativa** (Tema 897).",
@@ -29356,11 +29356,11 @@
       "difficulty": "easy",
       "statement": "Segundo o art. 6º da Lei nº 13.022/2014 (Estatuto Geral das Guardas Municipais), o Município pode criar, por lei, sua guarda municipal, sendo facultada a utilização de consórcio público para atuação conjunta em municípios:",
       "options": [
-        "Apenas de regiões metropolitanas com mais de 1 milhão de habitantes.",
+        "Apenas de regiões metropolitanas com mais de 1 milhão de habitantes, conforme o censo oficial.",
         "Limítrofes (mediante consórcio público, nos termos do art. 8º da Lei nº 13.022/2014).",
-        "Exclusivamente de estados diferentes sem lei autorizativa.",
-        "Sem qualquer convênio ou instrumento legal.",
-        "Apenas durante o período eleitoral."
+        "Exclusivamente de estados diferentes sem lei autorizativa dos respectivos municípios envolvidos.",
+        "Sem qualquer convênio ou instrumento legal que formalize a atuação conjunta das guardas.",
+        "Apenas durante o período eleitoral definido pelo calendário da Justiça Eleitoral brasileira."
       ],
       "answer": 1,
       "explanation": "O art. 8º da Lei nº 13.022/2014 faculta aos municípios **limítrofes** a utilização de órgão de segurança pública de maneira compartilhada, mediante **consórcio público**, para o cumprimento das competências da guarda municipal.",
@@ -30109,11 +30109,11 @@
       "difficulty": "easy",
       "statement": "Nos termos do art. 11 da Declaração Universal dos Direitos Humanos (DUDH), toda pessoa acusada de um ato delituoso tem o direito de ser presumida inocente até que:",
       "options": [
-        "A autoridade policial lavre o boletim de ocorrência no plantão.",
+        "A autoridade policial lavre o boletim de ocorrência no plantão da delegacia onde o fato foi registrado pela vítima.",
         "A sua culpabilidade tenha sido provada de acordo com a lei, em julgamento público com garantias de defesa.",
-        "O Ministério Público ofereça denúncia perante o juízo de primeira instância.",
-        "O suspeito preste declarações informais na delegacia sem advogado.",
-        "Haja representação administrativa da vítima junto ao órgão municipal."
+        "O Ministério Público ofereça denúncia perante o juízo de primeira instância competente para julgar o caso concreto.",
+        "O suspeito preste declarações informais na delegacia sem advogado, mesmo sem indiciamento formal da autoridade policial.",
+        "Haja representação administrativa da vítima junto ao órgão municipal responsável pela apuração dos fatos ocorridos."
       ],
       "answer": 1,
       "explanation": "O art. 11, item 1, da DUDH consagra a presunção de inocência até que a culpabilidade seja legalmente provada em julgamento público no qual tenham sido asseguradas à pessoa todas as garantias necessárias à sua defesa.",
@@ -30488,10 +30488,10 @@
       "statement": "O Pacto Internacional dos Direitos Civis e Políticos e o Pacto Internacional dos Direitos Econômicos, Sociais e Culturais (1966), somados à Declaração Universal de 1948, compõem o conjunto historicamente denominado:",
       "options": [
         "Carta Internacional dos Direitos Humanos (International Bill of Human Rights).",
-        "Estatuto de Roma do Tribunal Penal Permanente.",
-        "Protocolo Facultativo de Segurança Pública Municipal.",
-        "Convenção Americana de Direitos Sociais Locais.",
-        "Tratado de Extradição das Nações Americanas."
+        "Estatuto de Roma do Tribunal Penal Permanente Internacional de Haia.",
+        "Protocolo Facultativo de Segurança Pública Municipal dos Estados Partes.",
+        "Convenção Americana de Direitos Sociais Locais e Regionais do continente.",
+        "Tratado de Extradição das Nações Americanas para crimes comuns e políticos graves."
       ],
       "answer": 0,
       "explanation": "A Carta Internacional dos Direitos Humanos (International Bill of Human Rights) é composta pela DUDH (1948) e pelos dois Pactos Internacionais da ONU de 1966 (Direitos Civis e Políticos; Direitos Econômicos, Sociais e Culturais) e seus protocolos.",
@@ -30581,11 +30581,11 @@
       "difficulty": "medium",
       "statement": "Com relação à vedação constitucional do racismo e da tortura na Constituição Federal de 1988 (art. 5º, XLII e XLIII), assinale a alternativa que distingue corretamente os dois regimes constitucionais:",
       "options": [
-        "Ambos são prescritíveis, mas apenas o racismo admite fiança na fase policial.",
+        "Ambos são prescritíveis, mas apenas o racismo admite fiança na fase policial, e a tortura admite graça ou anistia legislativa.",
         "O racismo é crime inafiançável e imprescritível; a tortura é crime inafiançável e insuscetível de graça ou anistia.",
-        "A tortura é imprescritível e afiançável; o racismo admite anistia legislativa ordinária.",
-        "Tanto o racismo quanto a tortura sujeitam-se exclusivamente à pena de multa.",
-        "A Constituição remeteu integralmente a definição de inafiançabilidade à legislação municipal."
+        "A tortura é imprescritível e afiançável; o racismo admite anistia legislativa ordinária e prescrição nos prazos do Código Penal.",
+        "Tanto o racismo quanto a tortura sujeitam-se exclusivamente à pena de multa, sem possibilidade de prisão em qualquer hipótese.",
+        "A Constituição remeteu integralmente a definição de inafiançabilidade à legislação municipal, sem fixar regra própria sobre o tema."
       ],
       "answer": 1,
       "explanation": "Pela CF/88, art. 5º, XLII, a prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão. Já pelo art. 5º, XLIII, a tortura (além do tráfico, terrorismo e hediondos) é inafiançável e insuscetível de graça ou anistia.",
@@ -31053,11 +31053,11 @@
       "difficulty": "medium",
       "statement": "Sobre o direito à vida e a pena de morte no art. 4º do Pacto de São José da Costa Rica, nos países que NÃO a tenham abolido, a pena de morte:",
       "options": [
-        "Pode ser estendida livremente a novos delitos políticos criados por decreto.",
+        "Pode ser estendida livremente a novos delitos políticos criados por decreto do Poder Executivo, sem qualquer limitação.",
         "Só pode ser imposta pelos delitos mais graves, não podendo ser restabelecida nos Estados que a hajam abolido.",
-        "Deve ser aplicada obrigatoriamente a maiores de 70 anos em crimes patrimoniais.",
-        "Pode ser executada enquanto pendente pedido de anistia, indulto ou comutação.",
-        "É aplicável a menores de 18 anos no momento da perpetração do delito."
+        "Deve ser aplicada obrigatoriamente a maiores de 70 anos em crimes patrimoniais praticados contra o Estado.",
+        "Pode ser executada enquanto pendente pedido de anistia, indulto ou comutação apresentado pelo condenado.",
+        "É aplicável a menores de 18 anos no momento da perpetração do delito, desde que o crime seja especialmente grave."
       ],
       "answer": 1,
       "explanation": "O art. 4º do Pacto de São José proíbe o restabelecimento da pena de morte nos Estados que a aboliram, veda sua extensão a novos delitos e a crimes políticos, proíbe aplicá-la a menores de 18 anos, maiores de 70 anos ou mulheres grávidas, e impede a execução enquanto pender pedido de anistia, indulto ou comutação.",
@@ -31243,10 +31243,10 @@
       "statement": "No Sistema Interamericano de Direitos Humanos criado pela Convenção Americana (art. 33 e seguintes), são órgãos competentes para conhecer dos assuntos relacionados ao cumprimento dos compromissos assumidos pelos Estados Partes:",
       "options": [
         "A Comissão Interamericana de Direitos Humanos e a Corte Interamericana de Direitos Humanos.",
-        "O Conselho de Segurança da ONU e o Tribunal Penal Internacional.",
-        "A Corte Internacional de Justiça de Haia e o Parlamento Europeu.",
-        "O Supremo Tribunal Federal e o Superior Tribunal de Justiça de cada país.",
-        "O Conselho Nacional de Justiça e a Defensoria Pública da União."
+        "O Conselho de Segurança da ONU e o Tribunal Penal Internacional de Haia, na Holanda.",
+        "A Corte Internacional de Justiça de Haia e o Parlamento Europeu, órgão legislativo da União Europeia.",
+        "O Supremo Tribunal Federal e o Superior Tribunal de Justiça de cada país signatário.",
+        "O Conselho Nacional de Justiça e a Defensoria Pública da União, órgãos do sistema de justiça brasileiro."
       ],
       "answer": 0,
       "explanation": "Nos termos do art. 33 do Pacto de São José da Costa Rica, os dois órgãos competentes no Sistema Interamericano (OEA) são a Comissão Interamericana de Direitos Humanos (com sede em Washington) e a Corte Interamericana de Direitos Humanos (com sede em San José, Costa Rica).",
@@ -32469,10 +32469,10 @@
       "statement": "Conforme a Lei nº 10.741/2003 (Estatuto da Pessoa Idosa), é assegurada prioridade no atendimento à pessoa idosa, e entre as pessoas idosas tem prioridade especial:",
       "options": [
         "Aquela com idade igual ou superior a 80 anos, que terá preferência sobre os demais idosos, exceto em caso de emergência.",
-        "Apenas a pessoa idosa aposentada pelo regime próprio municipal.",
-        "Somente a pessoa idosa residente em instituição de longa permanência.",
-        "Exclusivamente quem tiver 65 anos completos e renda inferior a um salário mínimo.",
-        "A pessoa com idade entre 55 e 59 anos em situação de desemprego."
+        "Apenas a pessoa idosa aposentada pelo regime próprio municipal, desde que comprove residência no município há mais de cinco anos.",
+        "Somente a pessoa idosa residente em instituição de longa permanência devidamente cadastrada no órgão municipal de assistência social.",
+        "Exclusivamente quem tiver 65 anos completos e renda inferior a um salário mínimo, mediante comprovação perante o órgão de atendimento.",
+        "A pessoa com idade entre 55 e 59 anos em situação de desemprego comprovado e sem qualquer fonte de renda própria ou familiar."
       ],
       "answer": 0,
       "explanation": "O art. 3º, § 2º, do Estatuto da Pessoa Idosa (incluído pela Lei nº 13.466/2017) estabelece que, dentre os idosos (60 anos ou mais), é assegurada prioridade especial aos maiores de 80 anos, atendendo-se suas necessidades sempre preferencialmente em relação aos demais idosos, salvo em caso de emergência médica.",
@@ -33412,11 +33412,11 @@
       "difficulty": "medium",
       "statement": "Considere a proposição \"Ou o suspeito fugiu a pé ou embarcou na motocicleta\". Essa proposição será FALSA quando:",
       "options": [
-        "O suspeito fugiu a pé e não embarcou na motocicleta.",
-        "O suspeito não fugiu a pé e embarcou na motocicleta.",
+        "O suspeito fugiu a pé e não embarcou na motocicleta que estava estacionada na esquina.",
+        "O suspeito não fugiu a pé e embarcou na motocicleta, afastando-se rapidamente do local.",
         "O suspeito fugiu a pé e embarcou na motocicleta, ou não fez nenhuma das duas coisas.",
-        "Apenas uma das duas ações tiver ocorrido efetivamente.",
-        "Somente quando o suspeito não fugiu a pé e embarcou na motocicleta."
+        "Apenas uma das duas ações tiver ocorrido efetivamente durante a fuga do suspeito abordado.",
+        "Somente quando o suspeito não fugiu a pé e embarcou na motocicleta estacionada próximo ao local."
       ],
       "answer": 2,
       "explanation": "O conectivo \"Ou... ou...\" representa a disjunção exclusiva (P ⊻ Q), que só é VERDADEIRA quando as duas proposições têm valores lógicos DIFERENTES (V/F ou F/V). Portanto, é FALSA quando ambas têm valores IGUAIS: ambas V ou ambas F.",
@@ -36322,11 +36322,11 @@
       "difficulty": "medium",
       "statement": "No Excel ou Calc, qual é o resultado da fórmula =SE(A1>=7;\"Aprovado\";\"Reprovado\") quando a célula A1 contém o valor 6,5, e como funciona o operador de ponto e vírgula nessa função?",
       "options": [
-        "Exibe \"Aprovado\", pois 6,5 é arredondado automaticamente para 7 pela função SE.",
+        "Exibe \"Aprovado\", pois 6,5 é arredondado automaticamente para 7 pela função SE na planilha eletrônica.",
         "Exibe \"Reprovado\", sendo o primeiro ponto e vírgula o separador entre o teste lógico e o valor se verdadeiro.",
-        "Exibe erro #NOME?, porque o separador obrigatório no Brasil é a vírgula simples.",
-        "Exibe \"Aprovado;Reprovado\", concatenando as duas cadeias de texto.",
-        "Exibe 0, pois a função SE retorna apenas valores numéricos booleanos."
+        "Exibe erro #NOME?, porque o separador obrigatório no Brasil é a vírgula simples entre os argumentos da função.",
+        "Exibe \"Aprovado;Reprovado\", concatenando as duas cadeias de texto em uma única célula da planilha de cálculo.",
+        "Exibe 0, pois a função SE retorna apenas valores numéricos booleanos, nunca textos como \"Aprovado\" ou \"Reprovado\"."
       ],
       "answer": 1,
       "explanation": "A função SE possui três argumentos separados por ponto e vírgula (na configuração pt-BR): SE(teste_lógico; valor_se_verdadeiro; valor_se_falso). Como 6,5 >= 7 é FALSO, a função retorna o terceiro argumento: \"Reprovado\".",
@@ -38207,11 +38207,11 @@
       "difficulty": "hard",
       "statement": "Na criptografia assimétrica (de chaves públicas) aplicada à assinatura digital de documentos eletrônicos, para ASSINAR um documento e garantir autenticidade e não repúdio, o remetente utiliza:",
       "options": [
-        "A sua própria chave pública, enquanto o destinatário confere com a chave privada do remetente.",
+        "A sua própria chave pública, enquanto o destinatário confere com a chave privada do remetente, guardada em sigilo pelo titular.",
         "A sua própria chave privada, enquanto qualquer destinatário verifica a assinatura usando a chave pública do remetente.",
-        "A chave pública do destinatário para assinar e a chave privada do remetente para ler.",
-        "Uma única senha simétrica compartilhada em texto claro no assunto do e-mail.",
-        "O endereço MAC da placa de rede do servidor de e-mail."
+        "A chave pública do destinatário para assinar e a chave privada do remetente para ler o documento eletrônico recebido pela rede.",
+        "Uma única senha simétrica compartilhada em texto claro no assunto do e-mail enviado ao destinatário do documento eletrônico.",
+        "O endereço MAC da placa de rede do servidor de e-mail utilizado para o envio da mensagem eletrônica ao destinatário final."
       ],
       "answer": 1,
       "explanation": "Na assinatura digital: o remetente assina com a SUA chave PRIVADA (que só ele possui, garantindo autenticidade e não repúdio) e o destinatário valida usando a chave PÚBLICA do remetente. Já para sigilo (cifrar mensagem), cifra-se com a chave pública do destinatário e decifra-se com a privada dele.",
@@ -38489,11 +38489,11 @@
       "difficulty": "easy",
       "statement": "A autenticação em dois fatores (2FA) aumenta significativamente a segurança das contas corporativas porque exige a combinação de pelo menos dois fatores distintos entre:",
       "options": [
-        "Duas senhas diferentes digitadas na mesma linha de comando.",
+        "Duas senhas diferentes digitadas na mesma linha de comando, sem qualquer outro elemento de verificação de identidade.",
         "Algo que você sabe (senha), algo que você tem (token, celular, cartão) ou algo que você é (biometria).",
-        "O nome completo do usuário e o endereço residencial cadastrado.",
-        "O navegador Chrome aberto simultaneamente com o Mozilla Firefox.",
-        "A desativação prévia do antivírus e do firewall da máquina."
+        "O nome completo do usuário e o endereço residencial cadastrado no sistema corporativo da empresa empregadora.",
+        "O navegador Chrome aberto simultaneamente com o Mozilla Firefox no mesmo computador de trabalho do usuário.",
+        "A desativação prévia do antivírus e do firewall da máquina utilizada para o acesso remoto aos sistemas internos."
       ],
       "answer": 1,
       "explanation": "A autenticação multifator/dois fatores (2FA) combina elementos de categorias distintas: conhecimento (algo que você sabe: senha/PIN), posse (algo que você tem: celular/token TOTP/chave física) e inerência (algo que você é: digital/reconhecimento facial).",
@@ -38866,10 +38866,10 @@
       "statement": "Nos mecanismos de busca da Web (como o Google), qual operador permite pesquisar exatamente uma expressão com as palavras naquela ordem precisa, por exemplo ao buscar normas do município de Parnaíba?",
       "options": [
         "Colocar a expressão entre aspas duplas: \"Guarda Civil Municipal de Parnaíba\".",
-        "Colocar asteriscos duplos antes e depois sem espaço.",
+        "Colocar asteriscos duplos antes e depois da expressão buscada na web.",
         "Escrever toda a frase em letras maiúsculas com ponto de exclamação.",
-        "Utilizar o operador NOT antes de cada palavra da frase.",
-        "Substituir todos os espaços por barras invertidas."
+        "Utilizar o operador NOT antes de cada palavra da frase que se deseja localizar.",
+        "Substituir todos os espaços por barras invertidas na expressão buscada."
       ],
       "answer": 0,
       "explanation": "Nos motores de busca, o uso de aspas duplas (\"...\") força a pesquisa pela correspondência exata da frase na mesma ordem das palavras, filtrando resultados dispersos. Outros operadores úteis são site: (restringe domínio) e -termo (exclui palavra).",
@@ -39242,11 +39242,11 @@
       "difficulty": "easy",
       "statement": "Qual atividade econômica foi o grande motor do crescimento comercial, urbano e portuário de Parnaíba no século XVIII, dando origem aos armazéns históricos do Porto das Barcas?",
       "options": [
-        "A extração de ouro de aluvião em serras litorâneas.",
+        "A extração de ouro de aluvião em serras litorâneas do norte do estado do Piauí.",
         "O ciclo do charque (charqueadas e comércio fluvial de carne seca e couro).",
-        "A cafeicultura de altitude voltada ao mercado europeu.",
-        "A produção siderúrgica pesada de aço laminado.",
-        "A exploração de borracha amazônica nativa."
+        "A cafeicultura de altitude voltada ao mercado europeu e ao porto local.",
+        "A produção siderúrgica pesada de aço laminado para exportação pelo porto fluvial.",
+        "A exploração de borracha amazônica nativa destinada ao mercado externo."
       ],
       "answer": 1,
       "explanation": "Durante o século XVIII, o ciclo do charque (indústria das charqueadas ligada à pecuária sertaneja piauiense) transformou Parnaíba no principal entreposto comercial e portuário do Piauí, impulsionando a construção do Porto das Barcas às margens do Rio Igaraçu.",
@@ -39431,10 +39431,10 @@
       "statement": "Quem foi o ilustre comerciante, proprietário rural e líder político parnaibano do início do século XIX que comandou o movimento de adesão de Parnaíba à Independência do Brasil em 1822 e hoje dá nome à ponte que liga o centro à Ilha Grande de Santa Isabel?",
       "options": [
         "Simplício Dias da Silva.",
-        "Conselheiro Saraiva.",
-        "Barão de Mauá.",
-        "Duque de Caxias.",
-        "Petrônio Portella."
+        "Conselheiro Saraiva (PI).",
+        "Barão de Mauá, industrial.",
+        "Duque de Caxias, militar.",
+        "Petrônio Portella (PI)."
       ],
       "answer": 0,
       "explanation": "Simplício Dias da Silva foi o grande líder econômico e político de Parnaíba na transição do período colonial para o Império, articulando a adesão à Independência em 19/10/1822. Sua memória é preservada no Casarão de Simplício Dias e na Ponte Simplício Dias.",
@@ -39901,10 +39901,10 @@
       "statement": "Qual figura histórica e educacional parnaibana destacou-se nacionalmente na medicina, na literatura e na historiografia piauiense, tendo presidido a Academia Brasileira de Letras ou deixado obras fundamentais sobre o Piauí, enquanto o principal hospital regional de Parnaíba homenageia o governador:",
       "options": [
         "Hospital Estadual Dirceu Arcoverde (HEDA), homenagem ao ex-governador piauiense Dirceu Mendes Arcoverde.",
-        "Hospital Estadual Getúlio Vargas, localizado no centro histórico de Oeiras.",
-        "Hospital de Urgência de Teresina (HUT), sede da prefeitura parnaibana.",
-        "Hospital Regional Tibério Nunes, localizado no litoral da Pedra do Sal.",
-        "Santa Casa de Misericórdia de São Luís, administrada por Parnaíba."
+        "Hospital Estadual Getúlio Vargas, localizado no centro histórico de Oeiras, antiga capital do estado do Piauí.",
+        "Hospital de Urgência de Teresina (HUT), sede da prefeitura parnaibana e principal unidade hospitalar do litoral.",
+        "Hospital Regional Tibério Nunes, localizado no litoral da Pedra do Sal, em área de preservação ambiental costeira.",
+        "Santa Casa de Misericórdia de São Luís, administrada por Parnaíba e mantida com recursos do município piauiense."
       ],
       "answer": 0,
       "explanation": "O principal hospital público de média e alta complexidade da planície litorânea em Parnaíba é o Hospital Estadual Dirceu Arcoverde (HEDA), referência regional de saúde para toda a macrorregião norte do Piauí.",
@@ -39995,10 +39995,10 @@
       "statement": "Qual município foi criado mais recentemente por desmembramento territorial de Parnaíba (emancipado pela Lei Estadual nº 4.680/1994), passando a fazer divisa direta a leste/norte com a sede parnaibana?",
       "options": [
         "Ilha Grande.",
-        "Cocal.",
+        "Cocal (PI).",
         "Esperantina.",
-        "Barras.",
-        "União."
+        "Barras (PI).",
+        "União (PI)."
       ],
       "answer": 0,
       "explanation": "O município de Ilha Grande (antigo povoado/distrito na Ilha Grande de Santa Isabel) foi emancipado de Parnaíba em 1994, mantendo com Parnaíba íntima integração urbana, econômica e turística no acesso ao Porto dos Tatus (principal ponto de embarque para o Delta).",
@@ -40842,10 +40842,10 @@
       "statement": "No circuito turístico nacional conhecido como \"Rota das Emoções\", Parnaíba (com o Delta do Parnaíba) integra um roteiro interestadual que conecta três estados do Nordeste, ligando:",
       "options": [
         "Jericoacoara (CE), Delta do Parnaíba (PI) e Lençóis Maranhenses (MA).",
-        "Porto de Galinhas (PE), Maragogi (AL) e Salvador (BA).",
-        "Natal (RN), João Pessoa (PB) e Aracaju (SE).",
+        "Porto de Galinhas (PE), Maragogi (AL) e Salvador (BA), no litoral nordestino.",
+        "Natal (RN), João Pessoa (PB) e Aracaju (SE), capitais do litoral nordestino.",
         "Serra da Capivara (PI), Chapada Diamantina (BA) e Jalapão (TO).",
-        "Bonito (MS), Pantanal (MT) e Foz do Iguaçu (PR)."
+        "Bonito (MS), Pantanal (MT) e Foz do Iguaçu (PR), no Centro-Oeste e Sul."
       ],
       "answer": 0,
       "explanation": "A Rota das Emoções é um dos principais roteiros de ecoturismo do Brasil, integrando Ceará (Parque Nacional de Jericoacoara), Piauí (litoral e Delta do Parnaíba) e Maranhão (Parque Nacional dos Lençóis Maranhenses), conectados pela BR-402.",
@@ -41688,10 +41688,10 @@
       "statement": "Qual área aduaneira incentivada foi implantada em Parnaíba com o objetivo de atrair indústrias voltadas ao mercado externo por meio de incentivos tributários e cambiais federais?",
       "options": [
         "Zona de Processamento de Exportação (ZPE) de Parnaíba.",
-        "Zona Franca do Polo Naval de Rio Grande.",
-        "Distrito Industrial da Barra Funda.",
-        "Polo Petroquímico de Camaçari.",
-        "Área de Livre Comércio de Tabatinga."
+        "Zona Franca do Polo Naval de Rio Grande, no litoral gaúcho.",
+        "Distrito Industrial da Barra Funda, na capital paulista.",
+        "Polo Petroquímico de Camaçari, no estado da Bahia.",
+        "Área de Livre Comércio de Tabatinga, no Amazonas."
       ],
       "answer": 0,
       "explanation": "A Zona de Processamento de Exportação (ZPE) de Parnaíba é uma área de livre comércio com o exterior destinada à instalação de empresas produtoras de bens a serem comercializados no mercado externo, com regime tributário, cambial e administrativo especial.",
@@ -42251,11 +42251,11 @@
       "difficulty": "easy",
       "statement": "Qual modificação específica nos requisitos de ingresso na carreira da Guarda Civil Municipal de Parnaíba foi introduzida pela Lei Complementar Municipal nº 096/2025?",
       "options": [
-        "Fixou idade máxima rígida de 25 anos para inscrição no concurso.",
+        "Fixou idade máxima rígida de 25 anos para inscrição no concurso, sem qualquer exceção para candidatos já servidores públicos.",
         "Revogou o limite máximo de idade para ingresso na GCM de Parnaíba, mantendo a exigência de idade mínima de 18 anos.",
-        "Exigiu graduação exclusiva em Direito como escolaridade mínima para guarda municipal.",
-        "Dispensou a exigência de Carteira Nacional de Habilitação para qualquer cargo da guarda.",
-        "Tornou facultativa a realização de curso de formação profissional."
+        "Exigiu graduação exclusiva em Direito como escolaridade mínima para guarda municipal, vedando candidatos de outras áreas.",
+        "Dispensou a exigência de Carteira Nacional de Habilitação para qualquer cargo da guarda, inclusive condutores de viaturas oficiais.",
+        "Tornou facultativa a realização de curso de formação profissional para os aprovados no concurso da Guarda Municipal de Parnaíba."
       ],
       "answer": 1,
       "explanation": "A Lei Complementar Municipal nº 096/2025 revogou a previsão de limite máximo de idade para ingresso na GCM de Parnaíba, alinhando a legislação local à exigência apenas de idade mínima de 18 anos completos (além de ensino médio completo e CNH categorias AB ou superior).",
@@ -42441,9 +42441,9 @@
       "options": [
         "Assuntos de interesse local e suplementar a legislação federal e estadual no que couber.",
         "Direito Penal, Direito Processual Penal e Direito Eleitoral de forma privativa.",
-        "Organização das Forças Armadas e declaração de guerra nacional.",
-        "Emissão de moeda nacional e política cambial do Banco Central.",
-        "Normas gerais sobre serviço postal e telecomunicações em todo o país."
+        "Organização das Forças Armadas e declaração de guerra nacional, com comando municipal.",
+        "Emissão de moeda nacional e política cambial do Banco Central, por lei orgânica do próprio Município.",
+        "Normas gerais sobre serviço postal e telecomunicações em todo o país, inclusive concessões federais."
       ],
       "answer": 0,
       "explanation": "Nos termos do art. 30, I e II, da CF/88 (reproduzido na Lei Orgânica Municipal), compete aos Municípios legislar sobre assuntos de interesse local e suplementar a legislação federal e estadual no que couber. Matérias como Direito Penal, moeda, Forças Armadas e serviço postal são privativas da União (art. 22).",
@@ -43006,9 +43006,9 @@
       "options": [
         "Encaminhar ao delegado de polícia, diante de flagrante delito, o autor da infração, preservando o local do crime, quando possível e sempre que necessário.",
         "Lavrar o auto de prisão em flagrante definitivo e recolher o preso em cela da própria prefeitura sem comunicação ao delegado ou ao juiz.",
-        "Instaurar inquérito policial completo no quartel da guarda municipal.",
-        "Aplicar diretamente pena restritiva de liberdade por até 15 dias em sede administrativa.",
-        "Ignorar flagrante delito de crime contra o patrimônio municipal sob alegação de incompetência."
+        "Instaurar inquérito policial completo no quartel da guarda municipal, ouvindo testemunhas e indiciando o autor, sem remessa ao delegado.",
+        "Aplicar diretamente pena restritiva de liberdade por até 15 dias em sede administrativa, cumprida em dependência da própria guarda municipal, sem comunicação ao delegado.",
+        "Ignorar flagrante delito de crime contra o patrimônio municipal sob alegação de incompetência, limitando-se a registrar a ocorrência em livro interno da corporação."
       ],
       "answer": 0,
       "explanation": "Nos termos do art. 5º, XIV, da Lei nº 13.022/2014 (e art. 301 do CPP), diante de flagrante delito, a guarda municipal deve encaminhar o autor da infração ao delegado de polícia, preservando o local do crime quando possível e sempre que necessário — sem usurpar a função de polícia judiciária.",
@@ -43287,10 +43287,10 @@
       "statement": "Conforme o art. 14 da Lei nº 13.022/2014, para efeito de apuração de responsabilidade disciplinar, a guarda municipal possui código de conduta próprio conforme dispuser a lei municipal, sendo vedada expressamente a aplicação aos guardas municipais de:",
       "options": [
         "Regulamentos disciplinares militares (como prisão disciplinar administrativa típica de quartéis militares).",
-        "Advertência escrita e suspensão administrativa após contraditório e ampla defesa.",
-        "Demissão por falta grave apurada em processo administrativo disciplinar.",
-        "Sindicância administrativa prévia pela Corregedoria.",
-        "Responsabilização civil ou penal por danos causados com dolo ou culpa."
+        "Advertência escrita e suspensão administrativa após contraditório e ampla defesa, previstas no código de conduta.",
+        "Demissão por falta grave apurada em processo administrativo disciplinar, com garantia de ampla defesa ao guarda.",
+        "Sindicância administrativa prévia pela Corregedoria, instaurada para apurar autoria e materialidade da falta disciplinar.",
+        "Responsabilização civil ou penal por danos causados com dolo ou culpa, apurada nas esferas próprias."
       ],
       "answer": 0,
       "explanation": "O art. 14, parágrafo único, da Lei nº 13.022/2014 determina que as guardas municipais não podem ficar sujeitas a regulamentos disciplinares de natureza militar, justamente por possuírem caráter estritamente civil (art. 2º).",
@@ -47342,10 +47342,10 @@
       "statement": "Em uma via de trânsito rápido cujo limite máximo regulamentado é de 80 km/h, um motorista trafega a 35 km/h sem que haja condições adversas de tempo, tráfego ou defeito mecânico. À luz do **art. 62 combinado com o art. 219 do CTB**, essa conduta:",
       "options": [
         "Configura infração média por transitar em velocidade inferior à metade da máxima estabelecida (40 km/h).",
-        "É lícita, pois o CTB estabelece apenas limites máximos de velocidade, nunca mínimos.",
-        "Configura infração grave por obstruir o fluxo normal da via de trânsito rápido.",
-        "Configura infração leve, aplicável somente se o veículo estiver na faixa da esquerda.",
-        "É tolerada quando não ultrapassar 10 km/h abaixo da metade da máxima."
+        "É lícita, pois o CTB estabelece apenas limites máximos de velocidade, nunca mínimos, ainda que retarde o fluxo.",
+        "Configura infração grave por obstruir o fluxo normal da via de trânsito rápido, com retenção do veículo.",
+        "Configura infração leve, aplicável somente se o veículo estiver na faixa da esquerda, recusando passagem aos demais.",
+        "É tolerada quando não ultrapassar 10 km/h abaixo da metade da máxima, com mera orientação do agente."
       ],
       "answer": 0,
       "explanation": "O art. 62 do CTB dispõe que a velocidade mínima não poderá ser inferior à metade da máxima estabelecida, respeitadas as condições operacionais. Na via de 80 km/h, a mínima é 40 km/h. Trafegar a 35 km/h sem justificativa viola o art. 219 (infração média), salvo na faixa da direita quando houver condição adversa.",
@@ -47625,10 +47625,10 @@
       "statement": "Durante uma blitz educativa e de fiscalização da Guarda Civil Municipal de Parnaíba, um condutor de 54 anos apresenta sua CNH para renovação. Considerando a redação vigente do **art. 147, § 2º, do CTB (Lei nº 14.071/2020)**, o exame de aptidão física e mental desse condutor terá validade de:",
       "options": [
         "5 anos, regra aplicada aos condutores com idade igual ou superior a 50 anos e inferior a 70 anos.",
-        "10 anos, regra aplicada a todos os condutores até completarem 65 anos de idade.",
-        "3 anos, pois a partir dos 50 anos o exame passa a ser trienal.",
-        "5 anos, mas apenas se o condutor exercer atividade remunerada ao volante.",
-        "2 anos, por se tratar de faixa etária intermediária de risco."
+        "10 anos, regra aplicada a todos os condutores até completarem 65 anos de idade, sem redução alguma de prazo.",
+        "3 anos, pois a partir dos 50 anos o exame passa a ser trienal, remunerados ou não, sem exceção.",
+        "5 anos, mas apenas se o condutor exercer atividade remunerada ao volante; aos demais, dez anos.",
+        "2 anos, por se tratar de faixa etária intermediária de risco, exigindo reavaliação bienal da aptidão."
       ],
       "answer": 0,
       "explanation": "De acordo com o art. 147, § 2º, do CTB (alterado pela Lei 14.071/2020), a validade do exame de aptidão física e mental é de 10 anos para condutores com menos de 50 anos; de 5 anos para condutores com idade igual ou superior a 50 anos e inferior a 70 anos; e de 3 anos para condutores com 70 anos ou mais.",
@@ -47719,10 +47719,10 @@
       "statement": "O **art. 269 do CTB** lista as medidas administrativas que a autoridade de trânsito ou seus agentes podem adotar no local da infração. Assinale a alternativa que contém **apenas medidas administrativas** (e não penalidades do art. 256):",
       "options": [
         "Retenção do veículo, remoção do veículo e recolhimento do documento de habilitação.",
-        "Suspensão do direito de dirigir, multa e remoção do veículo.",
-        "Cassação da CNH, advertência por escrito e retenção do veículo.",
-        "Frequência obrigatória em curso de reciclagem e recolhimento do CRLV.",
-        "Multa, cassação da Permissão para Dirigir e apreensão do veículo."
+        "Suspensão do direito de dirigir, multa e remoção do veículo, com recolhimento da CNH.",
+        "Cassação da CNH, advertência por escrito e retenção do veículo, até vir condutor habilitado.",
+        "Frequência obrigatória em curso de reciclagem e recolhimento do CRLV do veículo abordado.",
+        "Multa, cassação da Permissão para Dirigir e apreensão do veículo, com remoção ao pátio."
       ],
       "answer": 0,
       "explanation": "As medidas administrativas previstas no art. 269 começam majoritariamente com 'R' ou 'T' (retenção, remoção, recolhimento de CNH/PPD/CRV/CRLV, transbordo de excesso de carga, realização de teste de alcoolemia). Multa, advertência, suspensão, cassação e curso de reciclagem são penalidades do art. 256.",
@@ -48096,10 +48096,10 @@
       "statement": "Abordado em operação de trânsito, um condutor recusa-se a realizar o teste do etilômetro (bafômetro), sem apresentar sinais notórios de alteração da capacidade psicomotora. Segundo o **art. 165-A do CTB**, essa recusa gera:",
       "options": [
         "Infração gravíssima com multa multiplicada por 10, suspensão do direito de dirigir por 12 meses, recolhimento da CNH e retenção do veículo.",
-        "Apenas advertência administrativa, pois ninguém é obrigado a produzir prova contra si mesmo na esfera administrativa.",
-        "Infração grave com multa simples e liberação imediata do veículo sem retenção.",
-        "Crime de trânsito imediato, com prisão em flagrante inafiançável.",
-        "Infração gravíssima com multa simples (sem fator multiplicador) e suspensão por 6 meses."
+        "Apenas advertência administrativa, pois ninguém é obrigado a produzir prova contra si mesmo na esfera administrativa, vedada multa pela recusa.",
+        "Infração grave com multa simples e liberação imediata do veículo sem retenção, por ser mera recusa, sem álcool comprovado.",
+        "Crime de trânsito imediato, com prisão em flagrante inafiançável, ainda que sem sinais de alteração psicomotora, com recolhimento imediato.",
+        "Infração gravíssima com multa simples (sem fator multiplicador) e suspensão por 6 meses, além de recolhimento da CNH e retenção."
       ],
       "answer": 0,
       "explanation": "O art. 165-A do CTB (declarado constitucional pelo STF) pune a recusa ao teste, exame clínico ou perícia para certificar influência de álcool com infração gravíssima, multa agravada (10 vezes), suspensão do direito de dirigir por 12 meses, além das medidas administrativas de recolhimento do documento de habilitação e retenção do veículo.",
@@ -48379,10 +48379,10 @@
       "statement": "No que se refere à **sinalização vertical de regulamentação**, as placas possuem em regra formato circular, fundo branco e borda vermelha, impondo obrigações, proibições ou restrições. Constituem as **duas exceções de formato** dentro dessa categoria:",
       "options": [
         "Parada Obrigatória (R-1), com formato octogonal, e Dê a Preferência (R-2), com formato triangular invertido.",
-        "Sentido Proibido e Proibido Estacionar, ambas com formato quadrado.",
-        "Velocidade Máxima Permitida e Siga em Frente, com formato losangular.",
-        "Parada Obrigatória (R-1), com formato losangular, e Alfândega, com formato retangular.",
-        "Passagem Obrigatória e Área Escolar, com formato pentagonal."
+        "Sentido Proibido e Proibido Estacionar, ambas com formato quadrado, de fundo branco e símbolos pretos.",
+        "Velocidade Máxima Permitida e Siga em Frente, com formato losangular, de fundo amarelo e símbolo preto.",
+        "Parada Obrigatória (R-1), com formato losangular, e Alfândega (R-12), retangular, de fundo branco.",
+        "Passagem Obrigatória e Área Escolar, com formato pentagonal, de fundo amarelo e símbolo preto."
       ],
       "answer": 0,
       "explanation": "Na sinalização vertical de regulamentação (Anexo II do CTB), todas as placas são circulares, exceto duas: R-1 (Parada Obrigatória — octogonal, fundo vermelho, letras brancas) e R-2 (Dê a Preferência — triângulo equilátero com vértice para baixo).",
@@ -48663,10 +48663,10 @@
       "statement": "Sobre as **placas de sinalização de advertência** previstas no CTB, que têm por finalidade alertar os usuários da via para condições potencialmente perigosas, assinale a característica correta quanto ao seu padrão visual e efeito jurídico:",
       "options": [
         "Possuem em regra formato quadrado com uma das diagonais na vertical (losango), fundo amarelo e símbolos pretos, não gerando multa por si sós.",
-        "Possuem formato circular, fundo branco e borda vermelha, impondo proibição imediata sob pena de multa.",
-        "Possuem formato retangular com fundo azul ou verde, destinando-se apenas à orientação turística.",
-        "Possuem fundo laranja permanente em qualquer rodovia federal pavimentada.",
-        "Prevalecem hierarquicamente sobre as ordens emitidas pelo agente de trânsito."
+        "Possuem formato circular, fundo branco e borda vermelha, impondo proibição imediata sob pena de multa ao condutor infrator.",
+        "Possuem formato retangular com fundo azul ou verde, destinando-se apenas à orientação turística, indicando destinos e distâncias.",
+        "Possuem fundo laranja permanente em qualquer rodovia federal pavimentada, independentemente de obras, desvios ou situações temporárias existentes.",
+        "Prevalecem hierarquicamente sobre as ordens emitidas pelo agente de trânsito, mesmo diante de comando presencial do agente."
       ],
       "answer": 0,
       "explanation": "As placas de advertência têm formato quadrado rotacionado (losango), fundo amarelo e símbolos/orla pretos (exceções: Cruz de Santo André e sentido único/duplo). Seu caráter é preventivo e educativo, alertando sobre perigos, razão pela qual não constituem imposição punitiva direta como as de regulamentação.",
@@ -48852,10 +48852,10 @@
       "statement": "Leia o período: \"O **silêncio ensurdecedor** da madrugada na praça central alertou a guarnição de plantão.\" A figura de linguagem presente na expressão destacada denomina-se:",
       "options": [
         "Paradoxo (ou oxímoro), pois reúne ideias logicamente contraditórias em um mesmo conceito.",
-        "Metonímia, pois substitui o efeito pela causa imediata do som.",
+        "Metonímia, pois substitui o efeito pela causa imediata do som, trocando o nome da coisa.",
         "Pleonasmo, pois reforça a intensidade do ruído noturno com palavras sinônimas.",
         "Catacrese, por suprir a falta de um termo específico para a ausência de barulho.",
-        "Aliteração, pela repetição sistemática de consoantes nasais."
+        "Aliteração, pela repetição sistemática de consoantes nasais, produzindo efeito sonoro."
       ],
       "answer": 0,
       "explanation": "O paradoxo (ou oxímoro, quando em termos contíguos) consiste na fusão de conceitos logicamente opostos e aparentemente incompatíveis na mesma expressão, como 'silêncio' (ausência de som) e 'ensurdecedor' (som extremo).",
@@ -49135,10 +49135,10 @@
       "statement": "Em relatórios operacionais de segurança pública, a **coesão referencial** evita repetições desnecessárias. No enunciado: \"O agente lavrou o auto de infração e entregou**-o** ao condutor\", o termo destacado funciona como elemento coesivo que retoma:",
       "options": [
         "O substantivo masculino singular 'o auto de infração' (objeto direto).",
-        "O sujeito da oração 'O agente'.",
-        "O termo preposicionado 'ao condutor' (objeto indireto).",
-        "A ação verbal inteira de lavrar o documento.",
-        "O adjunto adverbial de lugar implícito na frase."
+        "O sujeito da oração 'O agente', autor do auto lavrado no local.",
+        "O termo preposicionado 'ao condutor' (objeto indireto), destinatário do auto.",
+        "A ação verbal inteira de lavrar o documento, retomada como objeto direto.",
+        "O adjunto adverbial de lugar implícito na frase, local da lavratura do auto."
       ],
       "answer": 0,
       "explanation": "O pronome pessoal oblíquo átono '-o' substitui objeto direto masculino singular na terceira pessoa. No contexto, quem foi entregue ao condutor foi 'o auto de infração'.",
@@ -50359,10 +50359,10 @@
       "statement": "O **art. 1º da Constituição Federal de 1988** enumera os fundamentos da República Federativa do Brasil. Assinale a alternativa que contém **exclusivamente fundamentos** da República (e não objetivos fundamentais do art. 3º):",
       "options": [
         "Soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político.",
-        "Erradicar a pobreza e a marginalização, reduzir as desigualdades sociais e promover o bem de todos.",
-        "Garantir o desenvolvimento nacional, soberania, autodeterminação dos povos e cooperação internacional.",
-        "Construir uma sociedade livre, justa e solidária, cidadania e defesa da paz.",
-        "Independência nacional, prevalência dos direitos humanos e solução pacífica dos conflitos."
+        "Erradicar a pobreza e a marginalização, reduzir as desigualdades sociais e promover o bem de todos, sem preconceitos.",
+        "Garantir o desenvolvimento nacional, soberania, autodeterminação dos povos e cooperação internacional, para progresso da humanidade.",
+        "Construir uma sociedade livre, justa e solidária, cidadania e defesa da paz, com prevalência dos direitos humanos.",
+        "Independência nacional, prevalência dos direitos humanos e solução pacífica dos conflitos, princípios das relações internacionais."
       ],
       "answer": 0,
       "explanation": "Os cinco fundamentos da República (art. 1º, I a V, da CF/88) são lembrados pelo mnemônico SO-CI-DI-VA-PLU: Soberania, Cidadania, Dignidade da pessoa humana, Valores sociais do trabalho e da livre iniciativa e Pluralismo político. Os verbos no infinitivo pertencem aos objetivos (art. 3º), e os princípios de política externa estão no art. 4º.",
@@ -51020,9 +51020,9 @@
       "options": [
         "Aos respectivos órgãos ou entidades executivos e seus agentes de trânsito, estruturados em carreira, na forma da lei.",
         "Exclusivamente à Polícia Militar e à Polícia Rodoviária Federal, vedada a atuação de servidores civis.",
-        "Apenas às empresas concessionárias de pedágio e transporte coletivo urbano.",
-        "Unicamente ao Departamento Nacional de Infraestrutura de Transportes (DNIT).",
-        "Às Forças Armadas em apoio subsidiário permanente nas vias municipais."
+        "Apenas às empresas concessionárias de pedágio e transporte coletivo urbano, delegatárias da fiscalização viária nos municípios.",
+        "Unicamente ao Departamento Nacional de Infraestrutura de Transportes (DNIT), órgão federal da segurança viária.",
+        "Às Forças Armadas em apoio subsidiário permanente nas vias municipais, fiscalizando o trânsito municipal."
       ],
       "answer": 0,
       "explanation": "O art. 144, § 10, II, da CF/88 dispõe que a segurança viária compete, no âmbito dos Estados, do DF e dos Municípios, aos respectivos órgãos ou entidades executivos e seus agentes de trânsito, estruturados em carreira, na forma da lei.",
@@ -51395,10 +51395,10 @@
       "statement": "O **art. 23 do Código Penal** elenca as causas de **exclusão da ilicitude** (antijuridicidade), impedindo que o fato típico seja considerado crime. Assinale a alternativa que apresenta **exclusivamente** excludentes de ilicitude previstas nesse artigo:",
       "options": [
         "Estado de necessidade, legítima defesa, estrito cumprimento de dever legal e exercício regular de direito.",
-        "Legítima defesa, inimputabilidade por doença mental e coação moral irresistível.",
-        "Estado de necessidade, erro de proibição inevitável e obediência hierárquica.",
-        "Estrito cumprimento de dever legal, menoridade penal e arrependimento eficaz.",
-        "Exercício regular de direito, desistência voluntária e crime impossível."
+        "Legítima defesa, inimputabilidade por doença mental e coação moral irresistível, excludentes da culpabilidade.",
+        "Estado de necessidade, erro de proibição inevitável e obediência hierárquica, hipóteses que excluem a ilicitude.",
+        "Estrito cumprimento de dever legal, menoridade penal e arrependimento eficaz, impeditivas da punição penal.",
+        "Exercício regular de direito, desistência voluntária e crime impossível, sem configuração de crime."
       ],
       "answer": 0,
       "explanation": "O art. 23 do Código Penal lista exatamente quatro excludentes de ilicitude: I - estado de necessidade; II - legítima defesa; III - estrito cumprimento de dever legal ou exercício regular de direito. Inimputabilidade, coação moral irresistível, obediência hierárquica e erro de proibição excluem a culpabilidade; desistência voluntária e arrependimento eficaz excluem a tipicidade da tentativa.",
@@ -52525,10 +52525,10 @@
       "statement": "São cinco os elementos (requisitos de validade) do ato administrativo: **competência, finalidade, forma, motivo e objeto** (CO-FI-FO-MO-OB). Em relação à vinculação ou discricionariedade desses elementos, a doutrina administrativa majoritária afirma que:",
       "options": [
         "Competência, finalidade e forma são em regra vinculados; motivo e objeto admitem discricionariedade nos atos discricionários.",
-        "Todos os cinco elementos são sempre discricionários nos atos de polícia.",
-        "Objeto e motivo são sempre vinculados, enquanto a competência é livremente discricionária.",
-        "A finalidade pode ser livremente escolhida pelo agente público conforme a conveniência local.",
-        "A competência pode ser renunciada pelo agente público por termo escrito."
+        "Todos os cinco elementos são sempre discricionários nos atos de polícia, a critério livre do agente público.",
+        "Objeto e motivo são sempre vinculados, enquanto a competência é livremente discricionária, exercível por qualquer agente.",
+        "A finalidade pode ser livremente escolhida pelo agente público conforme a conveniência local, por decisão livre da autoridade.",
+        "A competência pode ser renunciada pelo agente público por termo escrito, transferindo-se a atribuição a outro servidor do órgão."
       ],
       "answer": 0,
       "explanation": "Nos atos administrativos, competência, finalidade (interesse público) e forma são elementos vinculados à lei. O mérito administrativo (juízo de conveniência e oportunidade) reside exatamente no motivo e no objeto dos atos discricionários.",
@@ -53278,10 +53278,10 @@
       "statement": "Considerando a evolução normativa da Guarda Civil Municipal de Parnaíba, a **Lei Complementar Municipal nº 096/2025** promoveu importante atualização nos requisitos de ingresso na carreira previstos anteriormente na Lei nº 1.989/2003 ao:",
       "options": [
         "Suprimir o limite máximo de idade para ingresso no cargo, mantendo a exigência de idade mínima de 18 anos.",
-        "Reduzir o limite máximo de idade para 25 anos na data da inscrição no concurso.",
-        "Dispensar a exigência de Carteira Nacional de Habilitação para todos os candidatos.",
-        "Transformar o regime jurídico dos guardas civis em vínculo militar estadual.",
-        "Exigir diploma de bacharel em Direito como escolaridade mínima obrigatória."
+        "Reduzir o limite máximo de idade para 25 anos na data da inscrição no concurso, barrando candidatos mais velhos.",
+        "Dispensar a exigência de Carteira Nacional de Habilitação para todos os candidatos, sem exceção alguma prevista.",
+        "Transformar o regime jurídico dos guardas civis em vínculo militar estadual, subordinados à Polícia Militar.",
+        "Exigir diploma de bacharel em Direito como escolaridade mínima obrigatória, para ingresso na carreira municipal."
       ],
       "answer": 0,
       "explanation": "A Lei Complementar Municipal nº 096/2025 revogou a exigência de idade máxima para ingresso na Guarda Civil Municipal de Parnaíba, alinhando o certame (Edital nº 001/2026) à exigência apenas da idade mínima de 18 anos, além dos demais requisitos legais (como CNH categorias AB ou superior e ensino médio completo).",
@@ -54127,10 +54127,10 @@
       "statement": "A **Lei nº 13.060/2014** disciplina o uso dos **instrumentos de menor potencial ofensivo** pelos agentes de segurança pública em todo o território nacional. Segundo o art. 2º, parágrafo único, dessa lei, **não é legítimo o uso de arma de fogo** contra:",
       "options": [
         "Pessoa em fuga que esteja desarmada ou que não represente risco imediato de morte ou de lesão aos agentes de segurança pública ou a terceiros.",
-        "Agressor armado que efetue disparos contra a guarnição em serviço.",
-        "Indivíduo que mantenha refém sob grave ameaça iminente de morte com arma letal.",
-        "Motorista que lance deliberadamente veículo contra barreira policial colocando agentes em risco mortal imediato.",
-        "Assaltante que aponte arma de fogo em direção a transeuntes em via pública."
+        "Agressor armado que efetue disparos contra a guarnição em serviço, colocando em risco imediato a vida dos agentes de segurança pública presentes no local.",
+        "Indivíduo que mantenha refém sob grave ameaça iminente de morte com arma letal, apontada contra a vítima durante a negociação.",
+        "Motorista que lance deliberadamente veículo contra barreira policial colocando agentes em risco mortal imediato, em via pública movimentada.",
+        "Assaltante que aponte arma de fogo em direção a transeuntes em via pública, ameaçando disparar contra as pessoas que passam pelo local da ocorrência."
       ],
       "answer": 0,
       "explanation": "O art. 2º, parágrafo único, inciso I, da Lei nº 13.060/2014 veda expressamente o uso de arma de fogo contra pessoa em fuga que esteja desarmada ou que não represente risco imediato de morte ou de lesão aos agentes de segurança pública ou a terceiros (e o inciso II veda também contra veículo que desrespeite bloqueio policial em via pública, salvo se representar risco de morte ou lesão).",
@@ -54316,10 +54316,10 @@
       "statement": "Segundo a **Lei de Abuso de Autoridade (Lei nº 13.869/2019)**, os crimes nela previstos exigem, além da conduta típica praticada no exercício da função ou a pretexto de exercê-la, um **elemento subjetivo específico (dolo específico)** consistente na finalidade de:",
       "options": [
         "Prejudicar outrem ou beneficiar a si mesmo ou a terceiro, ou ainda agir por mero capricho ou satisfação pessoal.",
-        "Atuar com simples negligência ou imprudência na interpretação razoável de norma jurídica.",
-        "Cumprir estritamente ordem judicial escrita dentro do horário diurno.",
-        "Divergir tecnicamente de jurisprudência não vinculante de tribunal local.",
-        "Realizar abordagem preventiva fundada em suspeita concreta e documentada."
+        "Atuar com simples negligência ou imprudência na interpretação razoável de norma jurídica, sem finalidade específica alguma.",
+        "Cumprir estritamente ordem judicial escrita dentro do horário diurno, com registro em ata da diligência realizada.",
+        "Divergir tecnicamente de jurisprudência não vinculante de tribunal local, adotando interpretação fundamentada diversa.",
+        "Realizar abordagem preventiva fundada em suspeita concreta e documentada, com registro das circunstâncias."
       ],
       "answer": 0,
       "explanation": "O art. 1º, § 1º, da Lei nº 13.869/2019 exige que as condutas sejam praticadas pelo agente com a finalidade específica de prejudicar outrem ou beneficiar a si mesmo ou a terceiro, ou, ainda, por mero capricho ou satisfação pessoal. O § 2º afasta expressamente o crime de hermenêutica (divergência na interpretação da lei ou avaliação de fatos/provas).",
@@ -55465,10 +55465,10 @@
       "statement": "No **Microsoft Word** em português, o usuário seleciona um parágrafo inteiro de um ofício e pressiona o atalho **`Ctrl + S`**. A formatação aplicada ao texto será:",
       "options": [
         "Sublinhado (enquanto para Salvar o documento no Word PT-BR utiliza-se Ctrl + B).",
-        "Salvar imediatamente o arquivo na pasta Documentos.",
-        "Sobrescrito em todas as palavras selecionadas.",
-        "Substituição automática de palavras repetidas.",
-        "Centralização do parágrafo na página."
+        "Salvar imediatamente o arquivo na pasta Documentos, gravando as alterações feitas.",
+        "Sobrescrito em todas as palavras selecionadas, elevando o texto da linha de base.",
+        "Substituição automática de palavras repetidas, com correção ortográfica simultânea.",
+        "Centralização do parágrafo na página, alinhando o texto ao centro das margens."
       ],
       "answer": 0,
       "explanation": "No Microsoft Word em português, `Ctrl + S` aplica sublinhado (e não salva o documento!). Para Salvar no Word em português utiliza-se `Ctrl + B`, enquanto `Ctrl + N` aplica negrito e `Ctrl + I` aplica itálico.",
@@ -55937,10 +55937,10 @@
       "statement": "Em **19 de outubro de 1822**, sob a liderança de **Simplício Dias da Silva**, a então Vila de São João da Parnaíba destacou-se na história do Brasil e do Piauí ao:",
       "options": [
         "Proclamar pioneiramente a adesão do Piauí à Independência do Brasil, data que hoje celebra o Dia do Piauí.",
-        "Ser elevada à categoria de cidade pela Lei Provincial nº 166.",
-        "Transferir definitivamente a capital da província de Oeiras para o litoral.",
-        "Assinar o tratado de limites territoriais entre o Piauí e o Ceará na Serra Grande.",
-        "Inaugurar a primeira ferrovia ligando Parnaíba a Teresina."
+        "Ser elevada à categoria de cidade pela Lei Provincial nº 166, deixando a condição de vila colonial.",
+        "Transferir definitivamente a capital da província de Oeiras para o litoral, com instalação do governo provincial.",
+        "Assinar o tratado de limites territoriais entre o Piauí e o Ceará na Serra Grande, encerrando a disputa territorial.",
+        "Inaugurar a primeira ferrovia ligando Parnaíba a Teresina, marco do transporte ferroviário no Piauí."
       ],
       "answer": 0,
       "explanation": "Em 19 de outubro de 1822, Parnaíba aderiu pioneiramente à Independência do Brasil sob liderança de Simplício Dias da Silva, motivo pelo qual a data é comemorada como o Dia do Piauí. A elevação à categoria de cidade ocorreu posteriormente, em 14 de agosto de 1844 (aniversário de Parnaíba).",

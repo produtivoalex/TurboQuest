@@ -412,10 +412,10 @@
       "statement": "Na organização atual do Conselho Monetário Nacional (CMN), definida pela legislação vigente, quais autoridades compõem esse colegiado normativo?",
       "options": [
         "Ministro da Fazenda (presidente), Ministro do Planejamento e Orçamento e Presidente do Banco Central do Brasil.",
-        "Presidente da República, Presidente da CVM e dez diretores de bancos privados.",
-        "Presidente do BACEN, Presidente do Banco do Brasil e Presidente da Caixa.",
-        "Ministro da Justiça, Procurador-Geral da República e Presidente da B3.",
-        "Cinco representantes de cooperativas de crédito eleitos pelo Congresso."
+        "Presidente da República, Presidente da CVM e dez diretores de bancos privados, com mandato fixo de quatro anos não coincidente.",
+        "Presidente do BACEN, Presidente do Banco do Brasil e Presidente da Caixa, sob presidência da Fazenda.",
+        "Ministro da Justiça, Procurador-Geral da República e Presidente da B3, com participação consultiva.",
+        "Cinco representantes de cooperativas de crédito eleitos pelo Congresso, das cooperativas centrais de crédito."
       ],
       "answer": 0,
       "explanation": "O CMN é integrado atualmente por três membros: o Ministro da Fazenda (que o preside), o Ministro do Planejamento e Orçamento e o Presidente do Banco Central do Brasil.",
@@ -805,11 +805,11 @@
       "difficulty": "easy",
       "statement": "Um cliente pessoa física possui R$ 200.000,00 aplicados em CDB e R$ 100.000,00 em poupança no mesmo banco (total de R$ 300.000,00). Caso ocorra a liquidação extrajudicial desse banco, qual valor máximo o Fundo Garantidor de Créditos (FGC) indenizará a esse CPF nessa instituição?",
       "options": [
-        "R$ 300.000,00 integrais, sem limite por instituição.",
+        "R$ 300.000,00 integrais, sem limite por instituição, com rendimentos até a liquidação.",
         "R$ 250.000,00, respeitando o teto por CPF/CNPJ e por instituição financeira ou conglomerado.",
-        "R$ 100.000,00, pois o CDB não possui cobertura do FGC.",
-        "R$ 200.000,00, pois a caderneta de poupança é excluída do FGC.",
-        "Zero, visto que apenas títulos públicos do Tesouro Direto têm FGC."
+        "R$ 100.000,00, pois o CDB não possui cobertura do FGC, por se tratar de título de renda fixa bancária.",
+        "R$ 200.000,00, pois a caderneta de poupança é excluída do FGC, por não ser depósito à vista.",
+        "Zero, visto que apenas títulos públicos do Tesouro Direto têm FGC, garantidos pelo Tesouro Nacional."
       ],
       "answer": 1,
       "explanation": "O FGC garante até R$ 250.000,00 por CPF/CNPJ e por conglomerado financeiro (com teto global de R$ 1.000.000,00 a cada 4 anos), somando depósitos elegíveis (poupança, conta corrente, CDB, RDB, LCI, LCA). Como o total no mesmo banco é R$ 300 mil, recebe até R$ 250.000,00.",
@@ -1003,10 +1003,10 @@
       "statement": "Qual é a principal diferença jurídica e operacional entre o Certificado de Depósito Bancário (CDB) e o Recibo de Depósito Bancário (RDB)?",
       "options": [
         "O CDB é título transferível por endosso e negociável no mercado secundário; o RDB é intransferível e inegociável.",
-        "O RDB é isento de Imposto de Renda para pessoa física; o CDB sofre IOF permanente de 50%.",
-        "O CDB não possui proteção do FGC; o RDB é garantido exclusivamente pela CVM.",
-        "O RDB só pode ser emitido em dólar norte-americano para exportadores.",
-        "O CDB é exclusivo de cooperativas de crédito e nunca pode ser resgatado antecipadamente."
+        "O RDB é isento de Imposto de Renda para pessoa física; o CDB sofre IOF permanente de 50%, em qualquer prazo.",
+        "O CDB não possui proteção do FGC; o RDB é garantido exclusivamente pela CVM, sem limite de valor por investidor.",
+        "O RDB só pode ser emitido em dólar norte-americano para exportadores, com resgate apenas no vencimento do título.",
+        "O CDB é exclusivo de cooperativas de crédito e nunca pode ser resgatado antecipadamente, sem liquidez diária."
       ],
       "answer": 0,
       "explanation": "Tanto o CDB quanto o RDB são títulos de renda fixa emitidos por instituições financeiras para captação a prazo, ambos tributados por IR regressivo e cobertos pelo FGC. A diferença fundamental está na negociabilidade: o CDB pode ser transferido por endosso (negociável antes do vencimento no mercado secundário), enquanto o RDB é inegociável e intransferível.",
@@ -1781,10 +1781,10 @@
       "statement": "Na prevenção à lavagem de dinheiro (Lei nº 9.613/1998), o processo criminoso divide-se classicamente em três etapas independentes ou simultâneas. A fase em que o criminoso realiza múltiplas transferências, compras de ativos e empresas de fachada para dificultar o rastreamento da origem ilícita chama-se:",
       "options": [
         "Ocultação (ou estratificação / layering).",
-        "Colocação (ou placement).",
-        "Integração (ou integration).",
-        "Compensação interbancária.",
-        "Securitização de recebíveis."
+        "Colocação (ou placement), inserção inicial.",
+        "Integração (ou integration), retorno lícito.",
+        "Compensação interbancária, liquidação diária.",
+        "Securitização de recebíveis, cessão a fundos."
       ],
       "answer": 0,
       "explanation": "As três fases da lavagem de dinheiro são: 1) Colocação (inserir o dinheiro ilícito no sistema financeiro/econômico); 2) Ocultação/Estratificação (multiplicar camadas e transações para quebrar a trilha contábil e esconder a origem); 3) Integração (reintroduzir o capital com aparência formal lícita na economia).",
@@ -1878,10 +1878,10 @@
       "statement": "Conforme a Lei nº 9.613/1998, ao identificar uma operação suspeita de lavagem de dinheiro realizada por cliente na agência, qual deve ser a conduta legal do banco e de seus empregados quanto à comunicação ao COAF?",
       "options": [
         "Comunicar ao COAF no prazo legal, mantendo sigilo absoluto perante o cliente e sem dar-lhe ciência de tal comunicação.",
-        "Chamar o cliente à gerência para avisá-lo formalmente de que seu nome foi reportado ao COAF.",
-        "Aguardar condenação penal transitada em julgado antes de registrar qualquer aviso ao COAF.",
-        "Publicar a operação suspeita no mural da agência e em diário oficial local.",
-        "Devolver o dinheiro em espécie ao cliente sem manter registro cadastral."
+        "Chamar o cliente à gerência para avisá-lo formalmente de que seu nome foi reportado ao COAF, com dez dias para justificativas.",
+        "Aguardar condenação penal transitada em julgado antes de registrar qualquer aviso ao COAF, ressalvadas comunicações em espécie.",
+        "Publicar a operação suspeita no mural da agência e em diário oficial local, para alertar clientes e instituições da praça.",
+        "Devolver o dinheiro em espécie ao cliente sem manter registro cadastral, encerrando a conta sem comunicar órgão de fiscalização."
       ],
       "answer": 0,
       "explanation": "O art. 11, inciso II, da Lei nº 9.613/1998 determina que a comunicação de operação suspeita ao COAF deve ser feita abstendo-se a instituição de dar ciência de tal ato a qualquer pessoa, inclusive àquela à qual se refira a informação (sigilo absoluto), ficando o comunicante de boa-fé isento de responsabilidade civil ou administrativa.",
@@ -2378,10 +2378,10 @@
       "statement": "Quando o Comitê de Política Monetária (Copom) do Banco Central decide ELEVAR a taxa básica de juros (Selic Meta) em cenário de pressão inflacionária, trata-se de uma política monetária:",
       "options": [
         "Contracionista (restritiva), que encarece o crédito e desestimula o consumo agregado para conter a inflação.",
-        "Expansionista, visando injetar mais moeda em circulação e acelerar o consumo imediato.",
-        "Fiscal tributária, pois altera diretamente as alíquotas do Imposto de Renda.",
-        "Cambial de câmbio fixo absoluto decretada pelo Congresso.",
-        "Neutra, sem qualquer impacto sobre o custo do dinheiro na economia."
+        "Expansionista, visando injetar mais moeda em circulação e acelerar o consumo imediato, com crédito mais barato.",
+        "Fiscal tributária, pois altera diretamente as alíquotas do Imposto de Renda, com Selic fixada em lei orçamentária.",
+        "Cambial de câmbio fixo absoluto decretada pelo Congresso, com paridade fixa entre real e dólar.",
+        "Neutra, sem qualquer impacto sobre o custo do dinheiro na economia, pois não influencia as demais taxas de juros."
       ],
       "answer": 0,
       "explanation": "Elevar a taxa Selic encarece empréstimos e torna mais atrativa a renda fixa, reduzindo consumo e investimento no curto prazo para ancorar expectativas e conter a inflação — característica clássica da política monetária contracionista (restritiva).",
@@ -2962,10 +2962,10 @@
       "statement": "Qual instituição financeira pública federal funciona como principal banco de fomento de longo prazo no Brasil para grandes projetos de infraestrutura, indústria, inovação e transição energética?",
       "options": [
         "Banco Nacional de Desenvolvimento Econômico e Social (BNDES).",
-        "Comissão de Valores Mobiliários (CVM).",
-        "Fundo Garantidor de Créditos (FGC).",
-        "Conselho Nacional de Seguros Privados (CNSP).",
-        "Superintendência de Seguros Privados (SUSEP)."
+        "Comissão de Valores Mobiliários (CVM), do mercado de capitais.",
+        "Fundo Garantidor de Créditos (FGC), de depósitos bancários.",
+        "Conselho Nacional de Seguros Privados (CNSP), dos seguros privados.",
+        "Superintendência de Seguros Privados (SUSEP), das seguradoras."
       ],
       "answer": 0,
       "explanation": "O BNDES é empresa pública federal que atua como principal instrumento de financiamento de longo prazo e fomento ao desenvolvimento econômico, industrial, de infraestrutura e social no país, integrando o subsistema operador do SFN.",
@@ -4111,10 +4111,10 @@
       "statement": "Além do FGTS e do financiamento habitacional popular (como o Minha Casa, Minha Vida), qual atribuição exclusiva entre os bancos brasileiros a Caixa Econômica Federal detém historicamente por força de lei federal?",
       "options": [
         "A execução exclusiva das Loterias Federais e o monopólio do penhor civil de joias e objetos preciosos.",
-        "A emissão exclusiva de papel-moeda em substituição ao Banco Central.",
-        "A regulação e fiscalização de todas as seguradoras privadas no lugar da SUSEP.",
-        "O monopólio das operações de câmbio de exportação agrícola.",
-        "A guarda exclusiva das reservas internacionais em ouro da União."
+        "A emissão exclusiva de papel-moeda em substituição ao Banco Central, mediante autorização do CMN.",
+        "A regulação e fiscalização de todas as seguradoras privadas no lugar da SUSEP, fiscalizando também fundos de pensão.",
+        "O monopólio das operações de câmbio de exportação agrícola, inclusive nas importações de estatais.",
+        "A guarda exclusiva das reservas internacionais em ouro da União, em conjunto com o Tesouro Nacional."
       ],
       "answer": 0,
       "explanation": "Por força do Decreto-Lei nº 759/1969 e legislação correlata, a Caixa Econômica Federal detém com exclusividade a operação das Loterias Federais da União e o monopólio das operações de penhor civil permanente (penhor de joias/objetos preciosos), além de seu papel central em habitação e programas sociais.",
@@ -6674,10 +6674,10 @@
       "statement": "Um cliente solicita financiamento imobiliário ou empréstimo pessoal na agência e o atendente afirma que o crédito só será aprovado se ele contratar também um título de capitalização e um seguro residencial. Essa conduta configura:",
       "options": [
         "Venda casada, prática abusiva expressamente proibida pelo Código de Defesa do Consumidor (art. 39, I, do CDC).",
-        "Cross-selling consultivo lícito e obrigatório pelas normas do Banco Central.",
-        "Up-selling ético recomendado pelos órgãos de defesa do consumidor.",
-        "Direito potestativo da instituição financeira amparado pela Súmula 297 do STJ.",
-        "Operação de hedge cambial vinculada ao crédito."
+        "Cross-selling consultivo lícito e obrigatório pelas normas do Banco Central, conforme normas do Banco Central.",
+        "Up-selling ético recomendado pelos órgãos de defesa do consumidor, para proteger o cliente de riscos.",
+        "Direito potestativo da instituição financeira amparado pela Súmula 297 do STJ, permitindo condicionar o crédito.",
+        "Operação de hedge cambial vinculada ao crédito, contra variação cambial e de juros do contrato de financiamento."
       ],
       "answer": 0,
       "explanation": "Nos termos do art. 39, inciso I, do CDC (aplicável aos bancos conforme a Súmula 297 do STJ), é vedado condicionar o fornecimento de produto ou serviço ao fornecimento de outro produto ou serviço (venda casada). Oferta opcional é lícita; imposição condicional é ilegal.",
@@ -6770,10 +6770,10 @@
       "statement": "Durante o atendimento, após o cliente contratar uma conta corrente digital, o gerente identifica a necessidade de proteção familiar e oferece de forma opcional um seguro de vida complementar. Essa estratégia comercial denomina-se:",
       "options": [
         "Cross-selling (venda cruzada).",
-        "Up-selling coercitivo.",
-        "Venda casada obrigatória.",
-        "Dumping bancário.",
-        "Churn involuntário."
+        "Up-selling coercitivo ao cliente.",
+        "Venda casada obrigatória imposta.",
+        "Dumping bancário predatório.",
+        "Churn involuntário de clientes."
       ],
       "answer": 0,
       "explanation": "Cross-selling (venda cruzada) consiste em ofertar produtos ou serviços complementares àquele que o cliente já está adquirindo (ex.: conta + seguro ou cartão), sem imposição abusiva. Já Up-selling oferece uma versão superior/mais completa do mesmo produto.",
@@ -7537,9 +7537,9 @@
       "options": [
         "Redução proporcional dos juros e demais acréscimos correspondentes ao período antecipado.",
         "Pagar todos os juros futuros até a última parcela como se não tivesse antecipado.",
-        "Pagar uma multa punitiva adicional de 20% por quitar antes do vencimento.",
-        "Perder o bem financiado caso pague mais de três parcelas juntas.",
-        "Solicitar a devolução de todas as parcelas já pagas anteriormente."
+        "Pagar uma multa punitiva adicional de 20% por quitar antes do vencimento, como penalidade.",
+        "Perder o bem financiado caso pague mais de três parcelas juntas, em caso de antecipação excessiva.",
+        "Solicitar a devolução de todas as parcelas já pagas anteriormente, incluídas as parcelas já vencidas."
       ],
       "answer": 0,
       "explanation": "O art. 52, § 2º, do CDC assegura ao consumidor a liquidação antecipada do débito, total ou parcialmente, mediante redução proporcional dos juros e demais acréscimos.",
@@ -7631,10 +7631,10 @@
       "statement": "Na ética profissional e nas normas de compliance dos bancos públicos, qual conduta do empregado configura grave conflito de interesses e infração ética?",
       "options": [
         "Aceitar presentes caros, comissões ou viagens pagas por cliente ou fornecedor em troca de priorizar ou aprovar uma operação de crédito ou licitação.",
-        "Tratar todos os clientes com cortesia, impessoalidade e sigilo cadastral.",
-        "Recusar brindes acima do limite simbólico institucional e reportar tentativa de suborno ao canal de compliance.",
-        "Documentar formalmente as etapas da análise de crédito no sistema corporativo.",
-        "Explicar claramente os riscos de um investimento antes da aplicação."
+        "Tratar todos os clientes com cortesia, impessoalidade e sigilo cadastral, mantendo sigilo sobre dados e operações dos clientes atendidos na agência bancária.",
+        "Recusar brindes acima do limite simbólico institucional e reportar tentativa de suborno ao canal de compliance, comunicando a tentativa ao canal de ética.",
+        "Documentar formalmente as etapas da análise de crédito no sistema corporativo, registrando garantias e etapas no sistema corporativo da instituição financeira.",
+        "Explicar claramente os riscos de um investimento antes da aplicação, apresentando riscos, prazos e condições de resgate antes da contratação pelo cliente."
       ],
       "answer": 0,
       "explanation": "Os Códigos de Ética das instituições financeiras públicas proíbem receber vantagens pessoais, presentes acima de valor simbólico, comissões ou favores de clientes/fornecedores que comprometam a imparcialidade e a moralidade administrativa.",
@@ -8773,10 +8773,10 @@
       "statement": "Em bancos de dados relacionais (SQL) utilizados por instituições financeiras, qual comando da linguagem SQL é usado para CONSULTAR/SELECIONAR registros de uma tabela de clientes, e qual é a função de uma Chave Primária (Primary Key)?",
       "options": [
         "Comando SELECT; a Chave Primária identifica de forma única e não nula cada registro (tupla) da tabela.",
-        "Comando DELETE; a Chave Primária permite duplicar CPFs infinitamente na mesma tabela.",
-        "Comando DROP TABLE; a Chave Primária apaga todas as colunas automaticamente.",
-        "Comando TRUNCATE; a Chave Primária ordena strings em ordem alfabética inversa.",
-        "Comando COMMIT; a Chave Primária armazena apenas imagens binárias."
+        "Comando DELETE; a Chave Primária permite duplicar CPFs infinitamente na mesma tabela, sem unicidade de registros.",
+        "Comando DROP TABLE; a Chave Primária apaga todas as colunas automaticamente, eliminando as tabelas relacionadas.",
+        "Comando TRUNCATE; a Chave Primária ordena strings em ordem alfabética inversa, em ordem decrescente de cadastro.",
+        "Comando COMMIT; a Chave Primária armazena apenas imagens binárias, restringindo a tabela a imagens."
       ],
       "answer": 0,
       "explanation": "Em SQL, SELECT realiza consultas (DQL/DML de leitura). A Chave Primária (PK) garante integridade de entidade: seus valores são únicos (sem repetição) e obrigatórios (NOT NULL) para identificar cada linha da tabela.",
@@ -9059,10 +9059,10 @@
       "statement": "Na criptografia assimétrica utilizada na assinatura digital de contratos bancários eletrônicos (ICP-Brasil), qual chave o signatário utiliza para ASSINAR o documento e qual chave o destinatário usa para VALIDAR essa assinatura?",
       "options": [
         "Assina com a própria chave PRIVADA; qualquer destinatário valida com a chave PÚBLICA do signatário.",
-        "Assina com a chave pública e valida com a chave privada do destinatário.",
-        "Assina e valida com a mesma senha simétrica escrita no rodapé do PDF.",
-        "Assina com a chave pública do banco concorrente.",
-        "Não utiliza chaves criptográficas, apenas imagem escaneada."
+        "Assina com a chave pública e valida com a chave privada do destinatário, para só o destinatário abrir.",
+        "Assina e valida com a mesma senha simétrica escrita no rodapé do PDF, dispensando certificado digital.",
+        "Assina com a chave pública do banco concorrente, para o concorrente validar a assinatura.",
+        "Não utiliza chaves criptográficas, apenas imagem escaneada, bastando a assinatura escaneada."
       ],
       "answer": 0,
       "explanation": "Na assinatura digital: para garantir autenticidade e não repúdio, o autor assina com SUA chave PRIVADA (que só ele detém), e qualquer verificador confere com a chave PÚBLICA do autor (vinculada ao certificado digital).",
@@ -9250,10 +9250,10 @@
       "statement": "Nos protocolos de rede e correio eletrônico, qual protocolo é utilizado para ENVIO de e-mails e qual protocolo mantém pastas e mensagens sincronizadas diretamente no servidor para acesso em múltiplos dispositivos?",
       "options": [
         "SMTP (envio) e IMAP (recebimento sincronizado no servidor).",
-        "POP3 (envio) e SMTP (recebimento sincronizado).",
-        "DNS (envio) e FTP (leitura de e-mails).",
-        "HTTP (envio) e DHCP (recebimento).",
-        "SSH (envio) e ICMP (leitura)."
+        "POP3 (envio) e SMTP (recebimento sincronizado), com sincronização.",
+        "DNS (envio) e FTP (leitura de e-mails), traduzindo domínios.",
+        "HTTP (envio) e DHCP (recebimento), navegando e atribuindo IPs.",
+        "SSH (envio) e ICMP (leitura), acessando e testando a rede."
       ],
       "answer": 0,
       "explanation": "SMTP (Simple Mail Transfer Protocol) envia mensagens de e-mail. Para recebimento, IMAP sincroniza pastas e mensagens no servidor (ideal para celular + PC), enquanto POP3 tradicionalmente baixa as mensagens para o cliente local.",
@@ -10483,10 +10483,10 @@
       "statement": "In a credit risk document: \"Borrowers who fail to pay their installments on time may go into default.\" In banking terminology, the word \"default\" means:",
       "options": [
         "Inadimplência / descumprimento de pagamento.",
-        "Lucro extraordinário.",
-        "Isenção tributária permanente.",
-        "Portabilidade salarial automática.",
-        "Renovação de senha eletrônica."
+        "Lucro extraordinário, com a venda de ativos.",
+        "Isenção tributária permanente, pelo governo.",
+        "Portabilidade salarial automática, do cliente.",
+        "Renovação de senha eletrônica, por segurança."
       ],
       "answer": 0,
       "explanation": "No contexto financeiro e bancário, \"default\" significa inadimplência ou calote (deixar de honrar uma obrigação financeira no vencimento), e \"borrower\" é o tomador do empréstimo.",
@@ -10866,10 +10866,10 @@
       "statement": "Com relação à composição atual do Conselho Monetário Nacional (CMN), assinale a alternativa CORRETA sobre seus membros integrantes.",
       "options": [
         "Ministro da Fazenda, Ministro do Planejamento e Orçamento e Presidente do Banco Central do Brasil.",
-        "Ministro da Fazenda, Presidente da CVM e Presidente do Banco do Brasil.",
-        "Ministro da Economia, Presidente da Caixa Econômica Federal e Presidente do BNDES.",
+        "Ministro da Fazenda, Presidente da CVM e Presidente do Banco do Brasil, sob presidência da Fazenda.",
+        "Ministro da Economia, Presidente da Caixa Econômica Federal e Presidente do BNDES, de mandato coincidente.",
         "Presidente da República, Ministro da Fazenda e Presidente do Tribunal de Contas da União.",
-        "Presidente do Banco Central, Presidente da SUSEP e Ministro da Justiça."
+        "Presidente do Banco Central, Presidente da SUSEP e Ministro da Justiça, nomeados pelo Presidente."
       ],
       "answer": 0,
       "explanation": "Pela Lei nº 14.600/2023 e Lei nº 9.069/1995, o CMN é composto por três membros: Ministro de Estado da Fazenda (presidente), Ministro de Estado do Planejamento e Orçamento e Presidente do Banco Central do Brasil.",
@@ -11268,9 +11268,9 @@
       "options": [
         "No prazo de 24 horas, abstendo-se de dar ciência de tal ato a qualquer pessoa, inclusive ao cliente envolvido.",
         "No prazo de 30 dias úteis, após notificar formalmente o cliente para que apresente defesa prévia.",
-        "Somente após autorização judicial expressa para quebra de sigilo bancário.",
-        "Apenas quando o valor da transação superar R$ 100.000,00 em espécie.",
-        "Diretamente à Polícia Federal, sem envio prévio ao COAF."
+        "Somente após autorização judicial expressa para quebra de sigilo bancário, após inquérito policial sobre a operação.",
+        "Apenas quando o valor da transação superar R$ 100.000,00 em espécie, somados valores de contas de mesma titularidade.",
+        "Diretamente à Polícia Federal, sem envio prévio ao COAF, que decidirá sobre comunicar ao órgão de inteligência financeira."
       ],
       "answer": 0,
       "explanation": "O art. 11, II, da Lei nº 9.613/1998 determina a comunicação ao COAF no prazo de 24 horas, sob sigilo absoluto, proibindo expressamente dar ciência ao cliente ou a terceiros (proibição de tipping-off).",
@@ -11368,10 +11368,10 @@
       "statement": "No processo clássico de lavagem de dinheiro, a etapa em que o criminoso busca dissociar o dinheiro ilícito de sua origem por meio de múltiplas transferências, empresas de fachada e movimentações complexas denomina-se:",
       "options": [
         "Ocultação (ou estratificação / layering).",
-        "Colocação (placement).",
-        "Integração (integration).",
-        "Capitalização compulsória.",
-        "Securitização primária."
+        "Colocação (placement), inserção inicial.",
+        "Integração (integration), retorno lícito.",
+        "Capitalização compulsória, reforço de capital.",
+        "Securitização primária, emissão de títulos."
       ],
       "answer": 0,
       "explanation": "As três fases da lavagem são: 1) Colocação (inserir no sistema); 2) Ocultação/Estratificação (embaralhar o rastro com múltiplas camadas); 3) Integração (reinserir na economia formal com aparência lícita).",
@@ -11466,10 +11466,10 @@
       "statement": "Para conter pressões inflacionárias e reduzir a liquidez na economia por meio da política monetária restritiva, o Banco Central pode adotar qual conjunto de medidas?",
       "options": [
         "Elevar a taxa Selic-meta, aumentar o recolhimento compulsório e vender títulos públicos no mercado aberto.",
-        "Reduzir a taxa Selic-meta, diminuir o compulsório e comprar títulos públicos.",
-        "Zerar a alíquota do compulsório e ampliar as linhas de redesconto subsidiado.",
-        "Comprar dólares no mercado à vista para injetar reais sem esterilização.",
-        "Reduzir a taxa de redesconto para estimular o crédito bancário imediato."
+        "Reduzir a taxa Selic-meta, diminuir o compulsório e comprar títulos públicos, barateando crédito, consumo e investimento.",
+        "Zerar a alíquota do compulsório e ampliar as linhas de redesconto subsidiado, liberando liquidez para empréstimos.",
+        "Comprar dólares no mercado à vista para injetar reais sem esterilização, sem venda de títulos públicos.",
+        "Reduzir a taxa de redesconto para estimular o crédito bancário imediato, reduzindo o custo final do crédito."
       ],
       "answer": 0,
       "explanation": "Política monetária contracionista (restritiva) retira moeda de circulação e encarece o crédito: sobe a Selic, sobe o compulsório e o BC vende títulos (recebendo reais em troca).",
@@ -11759,10 +11759,10 @@
       "statement": "No âmbito do microcrédito produtivo orientado operado pelo Banco do Nordeste (BNB), os programas Crediamigo e Agroamigo utilizam frequentemente qual mecanismo para viabilizar crédito a empreendedores sem garantias reais tradicionais?",
       "options": [
         "Aval solidário em grupo de empreendedores com acompanhamento de agente de microcrédito.",
-        "Alienação fiduciária obrigatória de imóvel urbano registrado em cartório.",
-        "Depósito caução equivalente a 100% do valor financiado.",
-        "Exigência de balanço patrimonial auditado por firma independente.",
-        "Hipoteca naval como garantia mínima."
+        "Alienação fiduciária obrigatória de imóvel urbano registrado em cartório, com avaliação prévia.",
+        "Depósito caução equivalente a 100% do valor financiado, mantido em conta vinculada.",
+        "Exigência de balanço patrimonial auditado por firma independente, de três exercícios.",
+        "Hipoteca naval como garantia mínima, registrada na Capitania dos Portos e renovada a cada ano."
       ],
       "answer": 0,
       "explanation": "O Crediamigo (microcrédito urbano) e o Agroamigo (rural/Pronaf B) destacam-se pela metodologia do aval solidário e orientação presencial pelo agente de crédito.",
@@ -12053,9 +12053,9 @@
       "options": [
         "A posse direta do imóvel, transferindo a propriedade resolúvel ao credor fiduciário até a quitação da dívida.",
         "A propriedade plena e irrevogável desde a assinatura do contrato, sem direito de retomada pelo banco.",
-        "Apenas o direito de alugar o bem sem nele residir.",
-        "A obrigação de entregar as chaves ao banco até pagar a última parcela.",
-        "Isenção de IPTU durante todo o financiamento."
+        "Apenas o direito de alugar o bem sem nele residir, durante todo o prazo do financiamento contratado.",
+        "A obrigação de entregar as chaves ao banco até pagar a última parcela, como garantia ao credor fiduciário.",
+        "Isenção de IPTU durante todo o financiamento, por determinação da legislação tributária municipal vigente."
       ],
       "answer": 0,
       "explanation": "Na alienação fiduciária (Lei nº 9.514/1997), há desdobramento da posse e propriedade: o banco (credor fiduciário) fica com a propriedade resolúvel (posse indireta) e o comprador (devedor fiduciante) fica com a posse direta.",
@@ -12151,10 +12151,10 @@
       "statement": "Sobre o Open Finance no Brasil, regulamentado pelo Banco Central e pelo CMN, é CORRETO afirmar que:",
       "options": [
         "O compartilhamento de dados e serviços financeiros depende de consentimento prévio, expresso e revogável do cliente.",
-        "Os bancos compartilham automaticamente os dados de todos os clientes sem autorização prévia.",
-        "Apenas bancos públicos federais podem participar do ecossistema.",
-        "O cliente precisa pagar tarifa mensal obrigatória ao BACEN para compartilhar seus dados.",
-        "O Open Finance substitui a necessidade de senha ou autenticação forte no aplicativo."
+        "Os bancos compartilham automaticamente os dados de todos os clientes sem autorização prévia, para análise de crédito e ofertas.",
+        "Apenas bancos públicos federais podem participar do ecossistema, por guardarem as contas de pagamento.",
+        "O cliente precisa pagar tarifa mensal obrigatória ao BACEN para compartilhar seus dados, como condição para manter a conta.",
+        "O Open Finance substitui a necessidade de senha ou autenticação forte no aplicativo, bastando o consentimento inicial."
       ],
       "answer": 0,
       "explanation": "No Open Finance, o cliente é o titular dos dados: qualquer compartilhamento exige consentimento livre, informado, prévio, com finalidade e prazo determinados, podendo ser revogado a qualquer tempo sem custo.",
@@ -12249,10 +12249,10 @@
       "statement": "Assinale a opção em que o acento indicativo de crase está empregado de acordo com a norma-padrão da Língua Portuguesa.",
       "options": [
         "O atendimento prioritário destina-se àquela cliente que chegou primeiro.",
-        "A agência bancária passou à atender em horário estendido.",
-        "Entregamos os contratos à todas as empresas conveniadas.",
-        "O gerente referiu-se à um cliente antigo da carteira.",
-        "Daqui à duas semanas será divulgado o resultado."
+        "A agência bancária passou à atender em horário estendido, pois exigiria crase.",
+        "Entregamos os contratos à todas as empresas conveniadas, pois admitiria artigo.",
+        "O gerente referiu-se à um cliente antigo da carteira, pois levaria crase.",
+        "Daqui à duas semanas será divulgado o resultado, por indicar prazo determinado."
       ],
       "answer": 0,
       "explanation": "Ocorre crase em \"àquela\" porque o verbo \"destinar-se\" exige preposição \"a\" e o pronome demonstrativo \"aquela\" inicia-se por \"a\" (a + aquela = àquela).",
@@ -12643,9 +12643,9 @@
       "statement": "Assinale a frase em que a pontuação está inteiramente CORRETA segundo a norma-padrão.",
       "options": [
         "Os analistas, após longa reunião, aprovaram o novo limite de crédito.",
-        "Os analistas aprovaram, o novo limite de crédito.",
-        "O diretor financeiro disse, que a meta foi batida.",
-        "Embora estivesse chovendo o cliente, foi à agência.",
+        "Os analistas aprovaram, o novo limite de crédito, separando verbo e objeto.",
+        "O diretor financeiro disse, que a meta foi batida, pois pediria vírgula.",
+        "Embora estivesse chovendo o cliente, foi à agência, isolando o sujeito.",
         "Todos os documentos exigidos pelo banco, foram digitalizados."
       ],
       "answer": 0,
@@ -12939,9 +12939,9 @@
       "options": [
         "Anafórica, pois retoma o termo \"dados bancários\" já mencionado anteriormente.",
         "Catafórica, pois antecipa uma informação que ainda aparecerá no fim da frase.",
-        "Dêitica espacial, indicando posição física fora do texto.",
-        "De elipse verbal, omitindo o sujeito da oração.",
-        "Exclusivamente conotativa."
+        "Dêitica espacial, indicando posição física fora do texto, por apontar posição no espaço.",
+        "De elipse verbal, omitindo o sujeito da oração, por omitir termo da oração.",
+        "Exclusivamente conotativa, sem retomar termo algum do texto anterior."
       ],
       "answer": 0,
       "explanation": "Anáfora é a retomada de um referente já citado no texto (\"dados bancários\" → \"eles\"). Catáfora ocorre quando o termo aponta para algo que ainda será dito.",
@@ -13645,9 +13645,9 @@
       "options": [
         "O Valor Presente Líquido (VPL) é positivo e o projeto é economicamente viável.",
         "O Valor Presente Líquido (VPL) é negativo e o projeto deve ser rejeitado.",
-        "O VPL é exatamente igual a zero.",
-        "O payback descontado é infinito.",
-        "O projeto gera prejuízo operacional certo."
+        "O VPL é exatamente igual a zero, pois a TIR igualaria fluxos e investimento inicial.",
+        "O payback descontado é infinito, pois o capital nunca seria recuperado pelo projeto.",
+        "O projeto gera prejuízo operacional certo, pois ficaria abaixo do custo de capital."
       ],
       "answer": 0,
       "explanation": "A TIR é a taxa que zera o VPL. Se a rentabilidade do projeto (TIR) supera o custo de oportunidade/taxa exigida (TMA), então descontando à TMA o VPL será positivo (> 0) e o projeto é viável.",
@@ -13845,9 +13845,9 @@
       "options": [
         "Venda casada, prática abusiva expressamente vedada pelo art. 39, I, do CDC.",
         "Cross-selling legítimo e obrigatório para redução de risco bancário.",
-        "Fidelização permitida sempre que o cliente assinar o contrato.",
-        "Direito básico do fornecedor para cobrir custos operacionais.",
-        "Garantia real acessória regulada pelo Copom."
+        "Fidelização permitida sempre que o cliente assinar o contrato, com cláusula expressa.",
+        "Direito básico do fornecedor para cobrir custos operacionais, em favor do fornecedor.",
+        "Garantia real acessória regulada pelo Copom, definida pelo Copom."
       ],
       "answer": 0,
       "explanation": "O art. 39, I, do CDC proíbe condicionar o fornecimento de produto ou serviço ao fornecimento de outro produto ou serviço (venda casada). Ofertar adicionalmente (cross-selling) é permitido, mas condicionar/impor é ilegal.",
@@ -13941,10 +13941,10 @@
       "statement": "Na venda consultiva bancária, antes de apresentar um produto financeiro ao cliente, qual etapa é fundamental para alinhar a solução às reais necessidades e ao perfil de risco do consumidor?",
       "options": [
         "Sondagem (levantamento de necessidades, objetivos, horizonte e perfil do cliente).",
-        "Fechamento imediato por pressão de meta antes de ouvir o cliente.",
-        "Envio automático de boleto sem aceite prévio.",
-        "Comparação pejorativa com bancos concorrentes.",
-        "Omissão das taxas de administração e carências."
+        "Fechamento imediato por pressão de meta antes de ouvir o cliente, para cumprir a meta do mês.",
+        "Envio automático de boleto sem aceite prévio, presumindo aceite pelo silêncio.",
+        "Comparação pejorativa com bancos concorrentes, destacando defeitos da concorrência.",
+        "Omissão das taxas de administração e carências, para não desestimular o cliente."
       ],
       "answer": 0,
       "explanation": "A venda consultiva baseia-se em escuta ativa e sondagem (perguntas abertas e fechadas) para diagnosticar o momento de vida e adequar o produto (suitability), gerando confiança sustentável.",
@@ -14134,9 +14134,9 @@
       "options": [
         "Violação ética e tratamento irregular de dados pessoais, sujeito a sanções disciplinares e legais.",
         "Ato regular de exercício da função, pois todo empregado pode consultar qualquer CPF.",
-        "Procedimento de auditoria preventiva válido sem registro.",
-        "Compartilhamento permitido pelo Open Finance.",
-        "Acesso isento de responsabilidade por não envolver transferência financeira."
+        "Procedimento de auditoria preventiva válido sem registro, para verificar a qualidade do atendimento prestado.",
+        "Compartilhamento permitido pelo Open Finance, que autorizaria compartilhar dados entre bancos.",
+        "Acesso isento de responsabilidade por não envolver transferência financeira, por não haver divulgação externa."
       ],
       "answer": 0,
       "explanation": "Pelo princípio da finalidade e necessidade da LGPD, além dos códigos de ética bancários, o acesso a dados de clientes só é legítimo quando vinculado a estrita necessidade de serviço e finalidade específica.",
@@ -14519,10 +14519,10 @@
       "statement": "Na segurança da informação aplicada a ambientes bancários, a tríade básica formada por Confidencialidade, Integridade e Disponibilidade (CID) garante, respectivamente, que a informação:",
       "options": [
         "Só seja acessada por pessoas autorizadas, não seja alterada indevidamente e esteja acessível quando necessária.",
-        "Seja pública a todos, possa ser editada livremente e fique offline à noite.",
-        "Tenha cópia em papel, use senha simples e seja apagada após 24 horas.",
-        "Seja criptografada sem chave, duplicada sem controle e bloqueada aos usuários legítimos.",
-        "Dispense autenticação, ignore backups e evite registro de logs."
+        "Seja pública a todos, possa ser editada livremente e fique offline à noite, sem restrição de acesso ou de edição.",
+        "Tenha cópia em papel, use senha simples e seja apagada após 24 horas, com cópia física e eliminação automática.",
+        "Seja criptografada sem chave, duplicada sem controle e bloqueada aos usuários legítimos, dispensando controle de chaves.",
+        "Dispense autenticação, ignore backups e evite registro de logs, sem autenticação nem cópias de segurança."
       ],
       "answer": 0,
       "explanation": "Confidencialidade protege contra acesso não autorizado; Integridade garante que os dados não sejam adulterados; Disponibilidade assegura acesso contínuo aos usuários autorizados.",
@@ -14615,10 +14615,10 @@
       "statement": "Em computação em nuvem, quando um banco contrata servidores virtuais, armazenamento e rede sob demanda, mantendo sob sua própria responsabilidade o sistema operacional e as aplicações bancárias, esse modelo é classificado como:",
       "options": [
         "IaaS (Infrastructure as a Service / Infraestrutura como Serviço).",
-        "SaaS (Software as a Service / Software como Serviço).",
-        "PaaS (Platform as a Service / Plataforma como Serviço).",
-        "DaaS (Desktop as a Service) exclusivamente local.",
-        "Rede peer-to-peer doméstica."
+        "SaaS (Software as a Service / Software como Serviço), pronto para uso.",
+        "PaaS (Platform as a Service / Plataforma como Serviço) hospedada.",
+        "DaaS (Desktop as a Service) exclusivamente local, restrito ao banco.",
+        "Rede peer-to-peer doméstica, sem servidor central definido."
       ],
       "answer": 0,
       "explanation": "No modelo IaaS, o provedor entrega infraestrutura básica (VMs, disco, rede) e o contratante gerencia SO, middleware e aplicações. Em PaaS o provedor gerencia o SO/runtime; em SaaS entrega o software pronto.",
@@ -15189,10 +15189,10 @@
       "statement": "In banking reports, the sentence \"The central bank decided to raise the benchmark interest rate to curb inflation\" means that the institution decided to:",
       "options": [
         "Elevar a taxa básica de juros para conter (frear) a inflação.",
-        "Reduzir os impostos sobre importações agrícolas.",
-        "Cancelar todas as operações de crédito imobiliário.",
-        "Imprimir novas cédulas para estimular o consumo.",
-        "Zerar a taxa básica de juros imediatamente."
+        "Reduzir os impostos sobre importações agrícolas, para exportações.",
+        "Cancelar todas as operações de crédito imobiliário, por inadimplência.",
+        "Imprimir novas cédulas para estimular o consumo, para ampliar a moeda.",
+        "Zerar a taxa básica de juros imediatamente, para incentivar crédito."
       ],
       "answer": 0,
       "explanation": "\"Raise\" = elevar/aumentar; \"benchmark interest rate\" = taxa básica de juros (referência); \"to curb inflation\" = conter/frear a inflação.",
@@ -15285,10 +15285,10 @@
       "statement": "In the clause \"Although digital transactions surged last year, branch visits remained steady\", the linking word **Although** introduces an idea of:",
       "options": [
         "Concessão / contraste (embora).",
-        "Causa (porque).",
-        "Consequência (portanto).",
-        "Finalidade (a fim de).",
-        "Condição (desde que)."
+        "Causa (porque), indicando o motivo.",
+        "Consequência (portanto) do fato.",
+        "Finalidade (a fim de) do ato.",
+        "Condição (desde que) do fato."
       ],
       "answer": 0,
       "explanation": "\"Although\" equivale a \"embora / ainda que\" (conjunção concessiva), indicando contraste entre o salto nas transações digitais e a estabilidade das visitas às agências.",
@@ -15675,10 +15675,10 @@
       "statement": "De acordo com a Lei Complementar nº 179/2021, que estabeleceu a autonomia do Banco Central do Brasil, o mandato do Presidente e dos Diretores do BACEN tem duração de:",
       "options": [
         "4 anos, não coincidente com o mandato do Presidente da República, permitida uma recondução.",
-        "2 anos, coincidente com o mandato presidencial, sem recondução.",
-        "8 anos, vitalício após aprovação pelo Senado.",
-        "1 ano, renovável livremente pelo Ministro da Fazenda.",
-        "5 anos, sem necessidade de aprovação pelo Senado Federal."
+        "2 anos, coincidente com o mandato presidencial, sem recondução, com início junto ao presidencial.",
+        "8 anos, vitalício após aprovação pelo Senado, após sabatina e aprovação por maioria absoluta do Senado.",
+        "1 ano, renovável livremente pelo Ministro da Fazenda, sem sabatina do Senado Federal.",
+        "5 anos, sem necessidade de aprovação pelo Senado Federal, bastando nomeação presidencial direta."
       ],
       "answer": 0,
       "explanation": "Pela LC nº 179/2021, o Presidente e os Diretores do BACEN têm mandato fixo de 4 anos, não coincidente com o do Presidente da República, após sabatina no Senado, admitida uma recondução.",
@@ -16269,9 +16269,9 @@
       "options": [
         "Letra de Crédito Imobiliário (LCI) e Letra de Crédito do Agronegócio (LCA).",
         "Certificado de Depósito Bancário (CDB) e Recibo de Depósito Bancário (RDB).",
-        "Debênture comum emitida por empresa não financeira.",
-        "Tesouro Selic (LFT) emitido pelo Tesouro Nacional.",
-        "Fundo de Renda Fixa de curto prazo."
+        "Debênture comum emitida por empresa não financeira, negociada em mercado.",
+        "Tesouro Selic (LFT) emitido pelo Tesouro Nacional, com liquidez diária.",
+        "Fundo de Renda Fixa de curto prazo, administrado por instituição."
       ],
       "answer": 0,
       "explanation": "LCI e LCA são emitidas por instituições financeiras, têm isenção de IR para Pessoa Física e cobertura do FGC até R$ 250 mil. CDB/RDB pagam IR regressivo; Debênture não tem FGC; Tesouro Direto tem garantia do Tesouro Nacional, não do FGC.",
@@ -16367,10 +16367,10 @@
       "statement": "Qual produto financeiro **NÃO** possui cobertura do Fundo Garantidor de Créditos (FGC) em caso de falência da instituição emissora ou administradora?",
       "options": [
         "Fundo de Investimento (como Fundo DI ou Multimercado).",
-        "Caderneta de Poupança.",
-        "Certificado de Depósito Bancário (CDB).",
-        "Letra de Crédito Imobiliário (LCI).",
-        "Saldo em conta corrente (depósito à vista)."
+        "Caderneta de Poupança, em instituição autorizada.",
+        "Certificado de Depósito Bancário (CDB), emitido por banco.",
+        "Letra de Crédito Imobiliário (LCI), lastreada em créditos.",
+        "Saldo em conta corrente (depósito à vista), de clientes."
       ],
       "answer": 0,
       "explanation": "Fundos de investimento possuem CNPJ próprio (patrimônio separado do banco administrador) e não são passivos bancários; portanto, NÃO têm cobertura do FGC.",
@@ -17158,9 +17158,9 @@
       "options": [
         "Durante o exercício do cargo/função pública relevante e nos 5 anos seguintes ao término do exercício.",
         "Apenas enquanto a pessoa estiver no exercício ativo do mandato, cessando no dia da exoneração.",
-        "Por apenas 6 meses após deixar o cargo.",
-        "Exclusivamente para estrangeiros residentes fora do Brasil.",
-        "Apenas para servidores que movimentam mais de R$ 10 milhões por mês."
+        "Por apenas 6 meses após deixar o cargo, prorrogável uma vez por igual período, com justificativa.",
+        "Exclusivamente para estrangeiros residentes fora do Brasil, ainda que ocupem cargos públicos relevantes no exterior.",
+        "Apenas para servidores que movimentam mais de R$ 10 milhões por mês, apurado pela média mensal das contas."
       ],
       "answer": 0,
       "explanation": "Pela Circular BCB nº 3.978/2020, considera-se PEP quem desempenha ou tenha desempenhado nos últimos 5 anos cargos, empregos ou funções públicas relevantes no Brasil ou no exterior (além de representantes/familiares/estreitos colaboradores para fins de monitoramento).",
@@ -18526,9 +18526,9 @@
       "statement": "Qual é o percentual mensal obrigatório de depósito no FGTS que o empregador deve recolher em conta vinculada para empregados celetistas em geral (exceto menor aprendiz, que é 2%)?",
       "options": [
         "8% sobre a remuneração paga ou devida no mês anterior.",
-        "15% sobre o salário líquido.",
-        "2% para todos os trabalhadores urbanos.",
-        "20% apenas sobre horas extras.",
+        "15% sobre o salário líquido, após os descontos legais.",
+        "2% para todos os trabalhadores urbanos, sem prazo determinado.",
+        "20% apenas sobre horas extras, sem incidir no salário.",
         "5% descontados diretamente do salário do empregado."
       ],
       "answer": 0,
@@ -18626,10 +18626,10 @@
       "statement": "Qual título público federal negociado no **Tesouro Direto** possui rentabilidade atrelada à variação da **taxa Selic** (pós-fixada), apresentando baixa volatilidade e alta liquidez?",
       "options": [
         "Tesouro Selic (LFT — Letra Financeira do Tesouro).",
-        "Tesouro Prefixado (LTN).",
-        "Tesouro IPCA+ (NTN-B Principal).",
-        "Tesouro Renda+ com carência de 20 anos.",
-        "Debênture Incentivada."
+        "Tesouro Prefixado (LTN), com taxa fixa na compra.",
+        "Tesouro IPCA+ (NTN-B Principal), corrigido pela inflação.",
+        "Tesouro Renda+ com carência de 20 anos, programada.",
+        "Debênture Incentivada, de infraestrutura nacional."
       ],
       "answer": 0,
       "explanation": "O Tesouro Selic (LFT) acompanha diariamente a taxa básica de juros (Selic), sendo o título mais indicado para reserva de emergência pela baixa marcação a mercado.",
@@ -19019,10 +19019,10 @@
       "statement": "No contexto das provas da banca Cesgranrio para carreiras bancárias (Conhecimentos Bancários), analise a seguinte situação: no crédito bancário com garantia real, a **Hipoteca** diferencia-se do **Penhor** principalmente porque:",
       "options": [
         "A hipoteca recai em regra sobre bens imóveis (e navios/aeronaves), enquanto o penhor recai sobre bens móveis.",
-        "O penhor exige transferência definitiva da propriedade ao banco sem devolução.",
-        "A hipoteca só pode garantir empréstimos pessoais sem registro em cartório.",
-        "O penhor aplica-se exclusivamente a terrenos rurais.",
-        "Não há diferença jurídica entre hipoteca e penhor."
+        "O penhor exige transferência definitiva da propriedade ao banco sem devolução, sem possibilidade de restituição ao devedor.",
+        "A hipoteca só pode garantir empréstimos pessoais sem registro em cartório, dispensado qualquer registro público da garantia.",
+        "O penhor aplica-se exclusivamente a terrenos rurais, com registro obrigatório no cartório de imóveis competente.",
+        "Não há diferença jurídica entre hipoteca e penhor, pois ambos recaem sempre sobre bens imóveis urbanos."
       ],
       "answer": 0,
       "explanation": "Na hipoteca (bens imóveis), o devedor mantém a posse do imóvel gravado em registro. No penhor (bens móveis, como joias na Caixa ou safra/equipamentos), em regra há tradição (entrega) do bem móvel, salvo penhor rural/mercantil.",
@@ -19509,10 +19509,10 @@
       "statement": "No programa habitacional **Minha Casa, Minha Vida (MCMV)**, operado com destaque pela Caixa Econômica Federal, o atendimento às famílias de menor renda (Faixa 1) conta tipicamente com:",
       "options": [
         "Subsídios elevados do Orçamento Geral da União / FAR / FDS e taxas de juros fortemente reduzidas.",
-        "Taxas de juros superiores às do cheque especial rotativo.",
-        "Exigência de entrada mínima de 80% do valor do imóvel à vista.",
-        "Proibição de uso do saldo do FGTS como entrada ou amortização.",
-        "Atendimento restrito a imóveis comerciais de luxo."
+        "Taxas de juros superiores às do cheque especial rotativo, acima do rotativo do cartão de crédito.",
+        "Exigência de entrada mínima de 80% do valor do imóvel à vista, como condição de aprovação do financiamento.",
+        "Proibição de uso do saldo do FGTS como entrada ou amortização, impedindo amortização com o fundo.",
+        "Atendimento restrito a imóveis comerciais de luxo, com subsídio a imóveis de alto padrão."
       ],
       "answer": 0,
       "explanation": "O MCMV garante função social à moradia: na Faixa 1, há subsídios significativos e juros subsidiados (muito abaixo do mercado), além da possibilidade de uso do FGTS conforme enquadramento.",
@@ -20887,10 +20887,10 @@
       "statement": "No período \"Conquanto a taxa Selic tenha recuado, o crédito imobiliário manteve procura firme\", a conjunção **Conquanto** equivale semanticamente a:",
       "options": [
         "Embora / Apesar de que (concessão).",
-        "Portanto / Logo (conclusão).",
-        "Porque / Visto que (causa).",
-        "Desde que / Caso (condição).",
-        "À medida que (proporção)."
+        "Portanto / Logo (conclusão) lógica.",
+        "Porque / Visto que (causa) do fato.",
+        "Desde que / Caso (condição) imposta.",
+        "À medida que (proporção) entre fatos."
       ],
       "answer": 0,
       "explanation": "\"Conquanto\" é conjunção subordinativa concessiva clássica, sinônima de \"embora\", \"ainda que\", \"apesar de que\", \"posto que\". Na análise das alternativas, confirma-se que conquanto = embora (concessiva). Regra-chave para a prova: CONQUANTO = Embora (Concessão) · CONTANTO QUE = Desde que (Condição) · PORQUANTO = Porque.",
@@ -21868,9 +21868,9 @@
       "options": [
         "Os investimentos, que possuem liquidez diária, atendem à reserva de emergência.",
         "Os investimentos que possuem liquidez diária atendem à reserva de emergência.",
-        "Os investimentos possuem, liquidez diária.",
+        "Os investimentos possuem, liquidez diária, separando o verbo do complemento direto.",
         "Atendem à reserva de emergência os investimentos que, possuem liquidez.",
-        "Liquidez diária, os investimentos possuem."
+        "Liquidez diária, os investimentos possuem, invertendo a ordem direta dos termos."
       ],
       "answer": 0,
       "explanation": "Oração subordinada adjetiva **explicativa** vem isolada por vírgulas e generaliza (todos os investimentos citados têm liquidez). Sem vírgulas, é **restritiva** (apenas os que têm liquidez).",
@@ -22356,10 +22356,10 @@
       "statement": "No contexto das provas da banca Cesgranrio para carreiras bancárias (Língua Portuguesa), analise a seguinte situação: assinale a alternativa em que a palavra destacada foi empregada **INCORRETAMENTE** segundo a norma-padrão.",
       "options": [
         "O cliente pagou a fatura **através de** boleto vencido há dois meses (no sentido de \"por meio de\").",
-        "O sistema envia o código **por meio de** mensagem criptografada.",
-        "O parecer encontra-se **em anexo** ao processo digital.",
-        "Há **cerca de** duzentos clientes cadastrados nesta carteira.",
-        "O encontro ocorrerá **daqui a** três dias úteis."
+        "O sistema envia o código **por meio de** mensagem criptografada, forma incorreta para indicar instrumento.",
+        "O parecer encontra-se **em anexo** ao processo digital, expressão rejeitada pela norma-padrão.",
+        "Há **cerca de** duzentos clientes cadastrados nesta carteira, locução inadequada para quantidade aproximada.",
+        "O encontro ocorrerá **daqui a** três dias úteis, construção incorreta para tempo futuro."
       ],
       "answer": 0,
       "explanation": "Na norma culta exigida em bancas rigorosas, \"através de\" indica travessia física (\"através da janela\") ou temporal (\"através dos séculos\"). Para indicar instrumento/meio, prefere-se \"por meio de\" ou \"mediante\".",
@@ -22553,10 +22553,10 @@
       "statement": "Em \"O contrato foi redigido **sob** rigorosas normas jurídicas\", o emprego de **sob** (em vez de **sobre**) está:",
       "options": [
         "Correto, pois \"sob\" indica sujeição/subordinação ou posição inferior (\"debaixo de\").",
-        "Incorreto, pois deveria ser \"sobre\" para indicar submissão.",
-        "Incorreto, pois \"sob\" só se usa para temperatura.",
-        "Correto apenas se seguido de artigo definido.",
-        "Incorreto por ser advérbio de tempo."
+        "Incorreto, pois deveria ser \"sobre\" para indicar submissão, pois 'sobre' indicaria subordinação.",
+        "Incorreto, pois \"sob\" só se usa para temperatura, restrito a temperaturas negativas.",
+        "Correto apenas se seguido de artigo definido, sem o qual perderia o sentido.",
+        "Incorreto por ser advérbio de tempo, por não introduzir complemento nominal."
       ],
       "answer": 0,
       "explanation": "\"Sob\" = debaixo de, sujeito a (\"sob normas\", \"sob pena de\"). \"Sobre\" = em cima de, acerca de (\"sobre o assunto\"). Na análise das alternativas, confirma-se que \"sob\" expressa subordinação às normas. Regra-chave para a prova: SOB = Debaixo / Sujeito a · SOBRE = Em cima / Acerca de.",
@@ -23459,10 +23459,10 @@
       "statement": "Em Raciocínio Lógico, qual é a **negação lógica** correta da proposição \"Todos os clientes desta agência usam PIX\"?",
       "options": [
         "Existe pelo menos um cliente desta agência que não usa PIX.",
-        "Nenhum cliente desta agência usa PIX.",
-        "Todos os clientes desta agência não usam PIX.",
-        "Apenas um cliente desta agência usa PIX.",
-        "Se o cliente é desta agência, então não usa PIX."
+        "Nenhum cliente desta agência usa PIX, negando o uso por todos.",
+        "Todos os clientes desta agência não usam PIX, mantendo o 'todos'.",
+        "Apenas um cliente desta agência usa PIX, com um único usuário.",
+        "Se o cliente é desta agência, então não usa PIX, como condicional."
       ],
       "answer": 0,
       "explanation": "A negação do quantificador universal (\"Todo A é B\") faz-se com o existencial (\"Algum / Existe pelo menos um / Pelo menos um A NÃO é B\"). Nunca se nega \"Todo\" com \"Nenhum\"!",
@@ -23759,9 +23759,9 @@
       "statement": "Em uma **Tabela Price** (Sistema Francês de Amortização) com parcelas fixas de R$ 1.000,00, se os juros da 1ª parcela forem R$ 400,00, na 2ª parcela os juros serão:",
       "options": [
         "Menores que R$ 400,00, e a cota de amortização será maior que R$ 600,00.",
-        "Maiores que R$ 400,00.",
-        "Exatamente iguais a R$ 400,00 até o fim do contrato.",
-        "Zeros a partir do 2º mês.",
+        "Maiores que R$ 400,00, pois o saldo devedor aumentaria após a primeira parcela.",
+        "Exatamente iguais a R$ 400,00 até o fim do contrato, mantendo a proporção.",
+        "Zeros a partir do 2º mês, pois os juros seriam cobrados só na primeira parcela.",
         "Menores que R$ 400,00, reduzindo também o valor total da prestação."
       ],
       "answer": 0,
@@ -24444,10 +24444,10 @@
       "statement": "Pela **LGPD (Lei nº 13.709/2018)**, dados como origem racial ou étnica, convicção religiosa, opinião política, dado referente à saúde ou biométrico são classificados como:",
       "options": [
         "Dados pessoais sensíveis, que exigem proteção e bases legais ainda mais restritas.",
-        "Dados públicos irrestritos de livre divulgação comercial.",
-        "Dados anônimos sem qualquer proteção legal.",
-        "Metadados exclusivamente bancários sem titular.",
-        "Informações comerciais comuns de livre venda a terceiros."
+        "Dados públicos irrestritos de livre divulgação comercial, com fins comerciais e publicitários.",
+        "Dados anônimos sem qualquer proteção legal, por não identificarem o titular.",
+        "Metadados exclusivamente bancários sem titular, pertencentes só à instituição coletora.",
+        "Informações comerciais comuns de livre venda a terceiros, negociáveis sem consentimento."
       ],
       "answer": 0,
       "explanation": "O art. 5º, II, da LGPD define esses dados (inclusive biometria facial/digital usada em apps bancários!) como dados pessoais sensíveis, sujeitos a maior rigor no tratamento.",
@@ -26677,10 +26677,10 @@
       "statement": "Na metodologia **SPIN Selling** aplicada a vendas consultivas bancárias, as letras S, P, I e N referem-se a perguntas de:",
       "options": [
         "Situação, Problema, Implicação e Necessidade de solução.",
-        "Salário, Preço, Interesse e Negócio.",
-        "Sistema, Produto, Investimento e Nível.",
-        "Saque, Poupança, IOF e Nota.",
-        "Sigilo, Prazo, Inflação e Norma."
+        "Salário, Preço, Interesse e Negócio, de salário a negócio.",
+        "Sistema, Produto, Investimento e Nível, de sistema a nível.",
+        "Saque, Poupança, IOF e Nota, de saque, poupança a nota.",
+        "Sigilo, Prazo, Inflação e Norma, de sigilo a norma."
       ],
       "answer": 0,
       "explanation": "SPIN Selling (Neil Rackham): Situação → Problema → Implicação → Necessidade de solução, guiando o cliente a perceber o valor do produto. Na análise das alternativas, confirma-se que siglas oficiais do SPIN Selling. Regra-chave para a prova: SPIN = Situação · Problema · Implicação · Necessidade de solução.",
@@ -26772,10 +26772,10 @@
       "statement": "No contexto das provas da banca Cesgranrio para carreiras bancárias (Atendimento, Vendas e Ética Bancária), analise a seguinte situação: no CDC, a prática de enviar cartão de crédito ao consumidor **sem solicitação prévia** é considerada:",
       "options": [
         "Prática abusiva equiparada a amostra grátis, vedada pelo art. 39, III, do CDC.",
-        "Contrato válido que obriga o cliente a pagar anuidade.",
-        "Direito automático do banco após abertura de conta.",
-        "Serviço obrigatório de segurança.",
-        "Ato regular se enviado pelos Correios."
+        "Contrato válido que obriga o cliente a pagar anuidade, obrigando ao pagamento.",
+        "Direito automático do banco após abertura de conta, após a abertura da conta.",
+        "Serviço obrigatório de segurança, para proteger contra fraudes presenciais.",
+        "Ato regular se enviado pelos Correios, mediante envio postal registrado."
       ],
       "answer": 0,
       "explanation": "Súmula 532 do STJ e art. 39, III, CDC: constitui prática comercial abusiva o envio de cartão de crédito sem prévia e expressa solicitação do consumidor.",
@@ -28623,11 +28623,11 @@
       "difficulty": "medium",
       "statement": "As **Sociedades de Arrendamento Mercantil (Leasing)** integram o subsistema operador do **Sistema Financeiro Nacional**. Uma característica operacional típica dessas sociedades, quando comparadas aos bancos comerciais, é que elas:",
       "options": [
-        "Atuam sob supervisão exclusiva da SUSEP, por se tratar de operação de seguro.",
-        "Exigem que o bem arrendado seja transferido ao cliente no ato da assinatura do contrato.",
+        "Atuam sob supervisão exclusiva da SUSEP, por se tratar de operação de seguro, sem fiscalização do Banco Central.",
+        "Exigem que o bem arrendado seja transferido ao cliente no ato da assinatura do contrato, de imediato.",
         "Não podem captar depósitos à vista do público, financiando-se principalmente por debêntures e empréstimos.",
-        "São as únicas autorizadas a emitir papel-moeda para operações de crédito rural.",
-        "Operam exclusivamente com crédito imobiliário habitacional financiado pelo FGTS."
+        "São as únicas autorizadas a emitir papel-moeda para operações de crédito rural, com autorização do CMN.",
+        "Operam exclusivamente com crédito imobiliário habitacional financiado pelo FGTS, com recursos de poupança."
       ],
       "answer": 2,
       "explanation": "As Sociedades de Arrendamento Mercantil são instituições financeiras reguladas e fiscalizadas pelo BACEN que não podem captar depósitos à vista do público. Elas captam recursos por meio de emissão de debêntures, empréstimos e repasses, e mantêm a propriedade do bem até o final do contrato, quando o arrendatário pode optar pela compra, devolução ou renovação.",
@@ -28923,10 +28923,10 @@
       "statement": "Qual é a principal função das **Sociedades Corretoras de Títulos e Valores Mobiliários (CTVM)** no âmbito do mercado financeiro e de capitais brasileiro?",
       "options": [
         "Intermediar a compra e venda de títulos e valores mobiliários em bolsas de valores e administrar carteiras e fundos.",
-        "Captar depósitos à vista e conceder empréstimos de curto prazo para capital de giro.",
-        "Emitir moeda escritural por meio do multiplicador bancário de reservas.",
-        "Fiscalizar companhias abertas e aplicar multas por uso de informação privilegiada.",
-        "Garantir depósitos bancários de até R$ 250 mil por CPF em caso de falência."
+        "Captar depósitos à vista e conceder empréstimos de curto prazo para capital de giro, com recursos captados junto ao público em geral.",
+        "Emitir moeda escritural por meio do multiplicador bancário de reservas, sem necessidade de recolhimento compulsório ao Banco Central.",
+        "Fiscalizar companhias abertas e aplicar multas por uso de informação privilegiada, por delegação da CVM.",
+        "Garantir depósitos bancários de até R$ 250 mil por CPF em caso de falência, em caso de liquidação extrajudicial da instituição."
       ],
       "answer": 0,
       "explanation": "As CTVMs são instituições financeiras autorizadas pelo BACEN e supervisionadas também pela CVM no mercado de capitais. Sua função típica é executar ordens de compra e venda de valores mobiliários em ambientes de bolsa (como a B3), além de poderem administrar carteiras, atuar no mercado de câmbio e intermediar ofertas públicas.",
@@ -29020,11 +29020,11 @@
       "difficulty": "hard",
       "statement": "De acordo com a **Lei Complementar nº 179/2021**, os dirigentes do **Banco Central do Brasil** possuem mandato fixo de quatro anos, não coincidente com o do Presidente da República. Em qual hipótese legal um diretor ou o presidente do BACEN **pode ser exonerado** pelo Presidente da República por **comprovado e recorrente desempenho insuficiente**?",
       "options": [
-        "Por votação dos presidentes dos bancos públicos federais reunidos no Copom.",
+        "Por votação dos presidentes dos bancos públicos federais reunidos no Copom, em sessão extraordinária convocada pelo Ministro da Fazenda.",
         "Somente mediante submissão do pedido pelo Presidente da República e aprovação prévia pelo Senado Federal por maioria absoluta.",
-        "Por decisão unilateral e imediata do Presidente da República, sem oitiva do Poder Legislativo.",
-        "Por decisão conjunta do Conselho Monetário Nacional e da Câmara dos Deputados.",
-        "Apenas por determinação direta do Supremo Tribunal Federal após processo criminal."
+        "Por decisão unilateral e imediata do Presidente da República, sem oitiva do Poder Legislativo, sem justificativa ao Senado.",
+        "Por decisão conjunta do Conselho Monetário Nacional e da Câmara dos Deputados, mediante resolução aprovada em votação conjunta das duas casas.",
+        "Apenas por determinação direta do Supremo Tribunal Federal após processo criminal, após condenação definitiva por crime de responsabilidade."
       ],
       "answer": 1,
       "explanation": "Pelo art. 5º, inciso IV e § 1º da Lei Complementar nº 179/2021, a exoneração por comprovado e recorrente desempenho insuficiente para o alcance dos objetivos do BACEN exige proposta do Presidente da República submetida ao Senado Federal, que deve aprová-la por maioria absoluta.",
@@ -29121,11 +29121,11 @@
       "difficulty": "medium",
       "statement": "No contexto da **regulação prudencial** e dos **Acordos de Basileia**, por que o **Banco Central do Brasil** exige que as instituições financeiras mantenham um **Patrimônio de Referência (PR)** proporcional aos seus **Ativos Ponderados pelo Risco (RWA)**?",
       "options": [
-        "Para substituir a cobertura do Fundo Garantidor de Créditos em aplicações de renda variável.",
-        "Para padronizar as tarifas bancárias cobradas de clientes pessoa física em todo o território nacional.",
+        "Para substituir a cobertura do Fundo Garantidor de Créditos em aplicações de renda variável, dispensando a manutenção de capital próprio mínimo.",
+        "Para padronizar as tarifas bancárias cobradas de clientes pessoa física em todo o território nacional, conforme tabela do CMN.",
         "Para garantir que o banco tenha capital próprio suficiente para absorver perdas inesperadas sem quebrar e proteger os depositantes.",
-        "Para obrigar os bancos a manterem 100% dos depósitos à vista guardados em espécie no cofre da agência.",
-        "Para transferir automaticamente o controle acionário dos bancos privados para o Tesouro Nacional."
+        "Para obrigar os bancos a manterem 100% dos depósitos à vista guardados em espécie no cofre da agência, sem aplicação em títulos.",
+        "Para transferir automaticamente o controle acionário dos bancos privados para o Tesouro Nacional, por descumprimento prudencial."
       ],
       "answer": 2,
       "explanation": "Os Acordos de Basileia (implementados no Brasil pelo CMN e BACEN) estabelecem requerimentos mínimos de capital (como o Índice de Basileia) para assegurar que as instituições financeiras possuam capital próprio (Patrimônio de Referência) compatível com os riscos de crédito, mercado e operacional assumidos (RWA), promovendo solvência e estabilidade do SFN.",
@@ -29714,11 +29714,11 @@
       "difficulty": "hard",
       "statement": "Em um conglomerado financeiro que administra simultaneamente **recursos próprios** e **fundos de investimento de terceiros**, as normas da **CVM** e do **BACEN** exigem a adoção da prática conhecida como **Chinese Wall** (muralha da China). Qual é a finalidade dessa exigência?",
       "options": [
-        "Bloquear o acesso de auditores do Banco Central às informações contábeis da matriz.",
-        "Substituir o dever de enviar comunicações de operações suspeitas ao COAF.",
-        "Unificar todas as decisões de compra e venda da tesouraria do banco com as dos fundos de clientes.",
+        "Bloquear o acesso de auditores do Banco Central às informações contábeis da matriz, em nome do sigilo bancário das operações próprias realizadas.",
+        "Substituir o dever de enviar comunicações de operações suspeitas ao COAF, transferindo essa obrigação exclusivamente aos clientes investidores do fundo.",
+        "Unificar todas as decisões de compra e venda da tesouraria do banco com as dos fundos de clientes, sob comando do diretor de tesouraria da instituição.",
         "Segregar física e operacionalmente as áreas de gestão de recursos de terceiros e de tesouraria própria, evitando conflitos de interesse.",
-        "Impedir que clientes estrangeiros apliquem em títulos públicos brasileiros."
+        "Impedir que clientes estrangeiros apliquem em títulos públicos brasileiros, salvo autorização expressa da Comissão de Valores Mobiliários."
       ],
       "answer": 3,
       "explanation": "A regra de Chinese Wall (segregação de atividades) determina a separação administrativa, física e informacional entre a gestão de recursos de terceiros (asset management) e as demais atividades do banco (como tesouraria própria e crédito), prevenindo conflitos de interesse e uso indevido de informações privilegiadas.",
@@ -30502,11 +30502,11 @@
       "difficulty": "medium",
       "statement": "Entre os títulos de renda fixa emitidos por instituições financeiras no Brasil, a **Letra Financeira (LF)** destaca-se por seu perfil de longo prazo. Sobre as características da **Letra Financeira**, é **CORRETO** afirmar que ela:",
       "options": [
-        "É emitida exclusivamente pelo Tesouro Nacional para financiar a dívida pública.",
+        "É emitida exclusivamente pelo Tesouro Nacional para financiar a dívida pública, negociada pelo Tesouro Direto.",
         "Possui prazo mínimo de vencimento de 24 meses, não permite resgate antecipado e não conta com cobertura do FGC.",
-        "Tem liquidez diária garantida pelo banco emissor e cobertura do FGC até R$ 250 mil.",
-        "É isenta de Imposto de Renda para pessoas físicas, assim como a LCI e a LCA.",
-        "Pode ser emitida com prazo de 30 dias para substituir o depósito à vista."
+        "Tem liquidez diária garantida pelo banco emissor e cobertura do FGC até R$ 250 mil, com resgate antecipado livre e garantido.",
+        "É isenta de Imposto de Renda para pessoas físicas, assim como a LCI e a LCA, qualquer que seja o prazo escolhido.",
+        "Pode ser emitida com prazo de 30 dias para substituir o depósito à vista, com liquidez diária e garantia do FGC."
       ],
       "answer": 1,
       "explanation": "A Letra Financeira (LF) foi criada para alongar o perfil de captação dos bancos: possui prazo mínimo de 24 meses (vedado o resgate total ou parcial antes do vencimento), valor unitário elevado, incidência de Imposto de Renda pela tabela regressiva e NÃO possui garantia do FGC.",
@@ -30699,11 +30699,11 @@
       "difficulty": "medium",
       "statement": "Um cliente aplicou R$ 50.000,00 em um **CDB de liquidez diária** e precisou resgatar o valor **15 dias após a aplicação**. Nessa situação, além do Imposto de Renda sobre o rendimento, incidirá sobre os rendimentos o **IOF (Imposto sobre Operações Financeiras)**, pois:",
       "options": [
-        "O IOF é cobrado mensalmente como 'come-cotas' em todos os CDBs bancários.",
-        "O IOF incide sobre o valor principal aplicado, mesmo que não haja lucro.",
-        "O IOF é isento para CDBs e cobrado apenas na caderneta de poupança.",
+        "O IOF é cobrado mensalmente como 'come-cotas' em todos os CDBs bancários, com alíquota fixa semestral sobre o saldo aplicado.",
+        "O IOF incide sobre o valor principal aplicado, mesmo que não haja lucro, ainda que haja prejuízo por marcação a mercado.",
+        "O IOF é isento para CDBs e cobrado apenas na caderneta de poupança, por ser isenta de tributação federal.",
         "O IOF regressivo incide sobre os rendimentos de aplicações de renda fixa resgatadas em prazo inferior a 30 dias.",
-        "O IOF incide em qualquer resgate de CDB realizado antes de 180 dias."
+        "O IOF incide em qualquer resgate de CDB realizado antes de 180 dias, com alíquota decrescente conforme o prazo decorrido."
       ],
       "answer": 3,
       "explanation": "Em aplicações de renda fixa (como CDB, RDB, Tesouro Direto e fundos de renda fixa), há incidência de IOF regressivo sobre o rendimento caso o resgate ocorra nos primeiros 29 dias (de 96% no 1º dia até 3% no 29º dia). A partir do 30º dia, a alíquota de IOF cai a zero.",
@@ -31488,11 +31488,11 @@
       "difficulty": "medium",
       "statement": "Em uma operação de crédito bancário garantida por **fiança** (sem renúncia expressa em contrato), o devedor principal deixa de pagar as parcelas. Ao acionar o fiador, este invoca o chamado **benefício de ordem**. O que significa esse direito na fiança?",
       "options": [
-        "A transferência automática da garantia real de hipoteca para o nome do fiador.",
+        "A transferência automática da garantia real de hipoteca para o nome do fiador, independentemente de registro ou anuência do credor.",
         "O direito do fiador de exigir que primeiro sejam executados os bens do devedor principal antes dos seus próprios bens.",
-        "O direito do fiador de anular a dívida caso o banco cobre juros compostos.",
-        "A obrigação do banco de perdoar 50% do saldo devedor antes de cobrar do fiador.",
-        "A impossibilidade absoluta de o fiador ser cobrado em qualquer contrato bancário."
+        "O direito do fiador de anular a dívida caso o banco cobre juros compostos, ainda que previstos expressamente no contrato assinado.",
+        "A obrigação do banco de perdoar 50% do saldo devedor antes de cobrar do fiador, como condição prévia a qualquer cobrança judicial.",
+        "A impossibilidade absoluta de o fiador ser cobrado em qualquer contrato bancário, mesmo após o vencimento antecipado da dívida."
       ],
       "answer": 1,
       "explanation": "Pelo Código Civil (art. 827), o fiador tem o benefício de ordem (ou benefício de excussão), podendo exigir que primeiro sejam executados os bens do devedor principal (salvo se houver renúncia expressa ao benefício de ordem ou solidariedade prevista no contrato, o que é comum na prática bancária). No aval, ao contrário, não existe benefício de ordem.",
@@ -31883,10 +31883,10 @@
       "statement": "Pela **Resolução CMN nº 3.919/2010**, toda instituição financeira que oferece **conta de depósitos à vista (conta-corrente)** a pessoas físicas é obrigada a disponibilizar gratuitamente o chamado **Pacote de Serviços Essenciais**. Esse pacote garante ao cliente, sem cobrança de tarifa mensal:",
       "options": [
         "Cartão de débito, até 4 saques por mês, até 2 transferências entre contas da mesma instituição e até 2 extratos mensais.",
-        "Talão de cheques ilimitado, 20 saques mensais e transferências TED gratuitas ilimitadas.",
-        "Isenção automática de juros no cheque especial durante os primeiros 30 dias de uso.",
-        "Seguro de vida, título de capitalização e anuidade gratuita em cartão de crédito black.",
-        "Acesso gratuito apenas para clientes com renda mensal superior a dez salários mínimos."
+        "Talão de cheques ilimitado, 20 saques mensais e transferências TED gratuitas ilimitadas, sem limite mensal de utilização pelo cliente.",
+        "Isenção automática de juros no cheque especial durante os primeiros 30 dias de uso, renovável a cada mês de movimentação da conta.",
+        "Seguro de vida, título de capitalização e anuidade gratuita em cartão de crédito black, para todos os correntistas pessoa física do banco.",
+        "Acesso gratuito apenas para clientes com renda mensal superior a dez salários mínimos, comprovada por declaração anual de rendimentos."
       ],
       "answer": 0,
       "explanation": "A Resolução CMN nº 3.919/2010 assegura a qualquer pessoa física titular de conta-corrente o pacote gratuito de Serviços Essenciais, que inclui cartão com função débito, 4 saques mensais, 2 transferências entre contas da mesma instituição, 2 extratos mensais, 10 folhas de cheque por mês (se o cliente atender aos requisitos) e consultas ilimitadas pela internet.",
@@ -32681,11 +32681,11 @@
       "difficulty": "easy",
       "statement": "Quando um banco emite um **cheque administrativo** (ou cheque bancário) a pedido de um cliente para pagamento de imóvel ou veículo, qual é a principal segurança adicional desse instrumento em relação ao **cheque comum**?",
       "options": [
-        "O cheque administrativo dispensa apresentação para compensação bancária.",
-        "O cheque administrativo rende juros equivalentes à taxa Selic enquanto não for sacado.",
-        "O cheque administrativo só pode ser utilizado em transações internacionais em dólar.",
+        "O cheque administrativo dispensa apresentação para compensação bancária, sendo pago diretamente no caixa da agência emissora.",
+        "O cheque administrativo rende juros equivalentes à taxa Selic enquanto não for sacado, com crédito mensal na conta do beneficiário.",
+        "O cheque administrativo só pode ser utilizado em transações internacionais em dólar, mediante autorização prévia do Banco Central.",
         "O emitente é o próprio banco (sacador e sacado), garantindo a existência de fundos líquidos no momento da emissão.",
-        "O cheque administrativo pode ser emitido sem provisão de fundos para pagamento em 90 dias."
+        "O cheque administrativo pode ser emitido sem provisão de fundos para pagamento em 90 dias, sem saldo prévio."
       ],
       "answer": 3,
       "explanation": "O cheque administrativo é emitido pelo próprio banco contra si mesmo, após debitar previamente o valor da conta do cliente solicitante (ou receber os recursos). Por isso, oferece altíssima segurança ao beneficiário quanto à liquidez e existência de fundos, pois quem garante o pagamento é a instituição financeira.",
@@ -33076,11 +33076,11 @@
       "difficulty": "medium",
       "statement": "Na **Prevenção à Lavagem de Dinheiro (PLD/FT)**, um criminoso obtém recursos provenientes de tráfico e realiza diversas transferências fracionadas entre contas de laranjas, compras de criptoativos e remessas para paraísos fiscais com o objetivo de **dificultar o rastreamento contábil** da origem ilícita. Qual fase da lavagem de dinheiro está sendo executada?",
       "options": [
-        "Internalização fiscal.",
-        "Capitalização primária.",
+        "Internalização fiscal, retorno ao país.",
+        "Capitalização primária, formação inicial.",
         "Ocultação (ou estratificação / layering).",
-        "Colocação (placement).",
-        "Integração (integration)."
+        "Colocação (placement), inserção inicial.",
+        "Integração (integration), uso lícito."
       ],
       "answer": 2,
       "explanation": "A segunda etapa da lavagem de dinheiro é a Ocultação (estratificação/layering), caracterizada pela realização de múltiplas transações financeiras, fracionamentos e movimentações complexas para quebrar a trilha de auditoria e afastar o recurso de sua origem ilícita.",
@@ -33174,11 +33174,11 @@
       "difficulty": "medium",
       "statement": "Com a alteração promovida pela **Lei nº 12.683/2012** na **Lei nº 9.613/1998** (Lei de Lavagem de Dinheiro), houve uma mudança fundamental quanto aos **crimes antecedentes** capazes de configurar o delito de lavagem de dinheiro no Brasil. Segundo o texto legal vigente:",
       "options": [
-        "Contravenções penais, como jogo do bicho, são expressamente excluídas como antecedentes.",
-        "Somente crimes cometidos fora do território nacional podem gerar lavagem de dinheiro.",
-        "É necessária condenação prévia transitada em julgado do crime antecedente para instaurar processo por lavagem.",
+        "Contravenções penais, como jogo do bicho, são expressamente excluídas como antecedentes, ainda que ocultados por empresas de fachada no exterior.",
+        "Somente crimes cometidos fora do território nacional podem gerar lavagem de dinheiro, desde que praticados por organização criminosa transnacional.",
+        "É necessária condenação prévia transitada em julgado do crime antecedente para instaurar processo por lavagem, ressalvado o autor do delito.",
         "Qualquer infração penal (crime ou contravenção penal) pode figurar como infração antecedente da lavagem de dinheiro, não havendo mais rol taxativo.",
-        "Apenas crimes contra o Sistema Financeiro Nacional e tráfico de drogas configuram lavagem de dinheiro."
+        "Apenas crimes contra o Sistema Financeiro Nacional e tráfico de drogas configuram lavagem de dinheiro, rol taxativo mantido pela reforma de 2012."
       ],
       "answer": 3,
       "explanation": "A Lei nº 12.683/2012 aboliu o antigo rol taxativo de crimes antecedentes da Lei nº 9.613/1998. Atualmente, a ocultação ou dissimulação de bens, direitos ou valores provenientes, direta ou indiretamente, de QUALQUER infração penal (crime ou contravenção penal) configura lavagem de dinheiro, e o processo independe de condenação prévia pelo delito antecedente.",
@@ -34075,11 +34075,11 @@
       "difficulty": "medium",
       "statement": "Sobre a **Lei nº 12.846/2013 (Lei Anticorrupção Empresarial)** aplicada a instituições financeiras e empresas que se relacionam com o poder público, qual é a **natureza da responsabilidade** da pessoa jurídica pelos atos lesivos previstos na lei?",
       "options": [
-        "Isenção total de responsabilidade caso a empresa possua código de ética publicado no site.",
-        "Responsabilidade transferida integralmente ao Banco Central do Brasil.",
+        "Isenção total de responsabilidade caso a empresa possua código de ética publicado no site, desde que auditado anualmente.",
+        "Responsabilidade transferida integralmente ao Banco Central do Brasil, que responderá solidariamente por seus fiscalizados.",
         "Responsabilidade objetiva, nos âmbitos administrativo e civil, independentemente da comprovação de culpa ou dolo da empresa.",
-        "Responsabilidade exclusivamente subjetiva, exigindo prova de dolo de todos os acionistas.",
-        "Responsabilidade apenas penal, com pena de prisão para a pessoa jurídica."
+        "Responsabilidade exclusivamente subjetiva, exigindo prova de dolo de todos os acionistas, demonstrado por decisão colegiada da administração.",
+        "Responsabilidade apenas penal, com pena de prisão para a pessoa jurídica, aplicável aos dirigentes participantes da conduta lesiva apurada."
       ],
       "answer": 2,
       "explanation": "Pelo art. 2º da Lei nº 12.846/2013, as pessoas jurídicas serão responsabilizadas OBJETIVAMENTE, nos âmbitos administrativo e civil, pelos atos lesivos praticados em seu interesse ou benefício, exclusivo ou não. A existência de programa de integridade (compliance) efetivo não isenta a responsabilidade, mas funciona como atenuante na dosimetria da multa.",
@@ -34175,9 +34175,9 @@
       "difficulty": "hard",
       "statement": "A **Lei nº 13.810/2019** dispõe sobre o cumprimento de sanções impostas por resoluções do **Conselho de Segurança das Nações Unidas (CSNU)** relativas ao **terrorismo e à proliferação de armas de destruição em massa**. Quando uma pessoa ou entidade é incluída nessas listas sancionatórias, como deve agir a instituição financeira brasileira?",
       "options": [
-        "Notificar o cliente sancionado com 15 dias de antecedência para que saque seus recursos.",
-        "Converter todos os saldos em criptomoedas e transferir ao exterior.",
-        "Ignorar a resolução do CSNU caso o cliente possua renda declarada no Brasil.",
+        "Notificar o cliente sancionado com 15 dias de antecedência para que saque seus recursos, para regularização documental prévia.",
+        "Converter todos os saldos em criptomoedas e transferir ao exterior, preservado o sigilo bancário até decisão definitiva da autoridade monetária competente.",
+        "Ignorar a resolução do CSNU caso o cliente possua renda declarada no Brasil, desde que comprovada a origem lícita dos recursos em atividade nacional.",
         "Cumprir imediatamente a indisponibilidade de ativos (bloqueio de bens, direitos e valores), sem demora e sem aviso prévio ao sancionado.",
         "Aguardar decisão judicial transitada em julgado no Supremo Tribunal Federal em até 180 dias antes de qualquer bloqueio."
       ],
@@ -35173,11 +35173,11 @@
       "difficulty": "medium",
       "statement": "Em cenário de **desaceleração econômica e desemprego elevado**, com a inflação controlada abaixo da meta, o Banco Central decide adotar uma **política monetária expansionista**. Quais medidas combinadas são coerentes com essa política?",
       "options": [
-        "Aumentar a taxa de redesconto punitivo e restringir o crédito bancário.",
-        "Proibir saques em conta-corrente e aumentar os tributos sobre consumo.",
-        "Vender títulos públicos federais para enxugar a liquidez dos bancos comerciais.",
+        "Aumentar a taxa de redesconto punitivo e restringir o crédito bancário, elevando também as exigências de capital para operações de crédito ao consumo.",
+        "Proibir saques em conta-corrente e aumentar os tributos sobre consumo, contendo a demanda agregada e preservando reservas internacionais.",
+        "Vender títulos públicos federais para enxugar a liquidez dos bancos comerciais, reduzindo a base monetária e encarecendo a captação.",
         "Reduzir a meta da taxa Selic, reduzir as alíquotas do depósito compulsório e comprar títulos públicos no mercado aberto (open market).",
-        "Elevar a meta da taxa Selic, aumentar o depósito compulsório e vender títulos públicos no mercado aberto."
+        "Elevar a meta da taxa Selic, aumentar o depósito compulsório e vender títulos públicos no mercado aberto, em aperto monetário coordenado."
       ],
       "answer": 3,
       "explanation": "Na política monetária expansionista (para estimular a economia e aumentar a liquidez), o BC: (1) reduz a taxa Selic (barateando o crédito); (2) reduz o compulsório (liberando mais dinheiro para os bancos emprestarem); e (3) compra títulos públicos no open market (injetando reais na economia em troca dos títulos).",
@@ -35665,11 +35665,11 @@
       "difficulty": "hard",
       "statement": "Uma empresa exportadora brasileira fechou um pedido de venda para a Europa, mas só receberá o pagamento em moeda estrangeira após o embarque da mercadoria. Para **antecipar recursos em reais** destinados à produção dos bens antes mesmo do embarque, qual linha bancária de câmbio ela contrata?",
       "options": [
-        "Swap Cambial Reverso.",
+        "Swap Cambial Reverso, em banco autorizado.",
         "Depósito Compulsório em Moeda Estrangeira.",
         "Crédito Rotativo do Cartão Corporativo.",
         "Adiantamento sobre Contrato de Câmbio (ACC).",
-        "Financiamento à Importação (FINIMP)."
+        "Financiamento à Importação (FINIMP) (exterior)."
       ],
       "answer": 3,
       "explanation": "O ACC (Adiantamento sobre Contrato de Câmbio) é uma antecipação parcial ou total de recursos em reais concedida por um banco ao exportador na fase pré-embarque, tendo como base um contrato de câmbio futuro de exportação. Após o embarque, a operação converte-se em ACE (Adiantamento sobre Cambiais Entregues).",
@@ -37044,11 +37044,11 @@
       "difficulty": "medium",
       "statement": "De acordo com a **Constituição Federal (art. 159, I, 'c')** e a **Lei nº 7.827/1989**, qual é a principal fonte de recursos tributários da União destinada ao **Fundo Constitucional de Financiamento do Nordeste (FNE)**, administrado pelo **Banco do Nordeste (BNB)**?",
       "options": [
-        "1,5% dos depósitos compulsórios retidos pelos bancos privados no Banco Central.",
-        "100% da arrecadação das loterias federais administradas pela Caixa Econômica Federal.",
+        "1,5% dos depósitos compulsórios retidos pelos bancos privados no Banco Central, recolhidos mensalmente pela rede bancária autorizada.",
+        "100% da arrecadação das loterias federais administradas pela Caixa Econômica Federal, deduzida a parcela destinada ao Fundo Nacional de Saúde.",
         "1,8% do produto da arrecadação dos impostos sobre renda e proventos de qualquer natureza (IR) e sobre produtos industrializados (IPI).",
-        "10% da arrecadação total do ICMS cobrado pelos governos dos nove estados do Nordeste.",
-        "5% da arrecadação exclusiva do Imposto Predial e Territorial Urbano (IPTU) das capitais nordestinas."
+        "10% da arrecadação total do ICMS cobrado pelos governos dos nove estados do Nordeste, apurada em operações internas e interestaduais dos estados.",
+        "5% da arrecadação exclusiva do Imposto Predial e Territorial Urbano (IPTU) das capitais nordestinas, transferido pelas prefeituras ao BNB."
       ],
       "answer": 2,
       "explanation": "Pelo art. 159, inciso I, alínea 'c' da Constituição Federal, a União entrega 3% do produto da arrecadação do IR e do IPI para aplicação em programas de financiamento ao setor produtivo das regiões Norte, Nordeste e Centro-Oeste. Desses 3%, cabem 1,8% ao FNE (Nordeste), 0,6% ao FNO (Norte) e 0,6% ao FCO (Centro-Oeste).",
@@ -37140,9 +37140,9 @@
       "difficulty": "medium",
       "statement": "Sobre a **região geográfica de atuação** do **Banco do Nordeste (BNB)** e de aplicação dos recursos do **FNE**, conforme a **Lei nº 7.827/1989** e a área de abrangência da **SUDENE**, é **CORRETO** afirmar que ela compreende:",
       "options": [
-        "Apenas os municípios localizados na faixa litorânea entre a Bahia e o Maranhão.",
-        "Todos os estados das regiões Nordeste, Norte e Centro-Oeste do Brasil.",
-        "Somente o Estado do Ceará, onde fica a sede administrativa do banco.",
+        "Apenas os municípios localizados na faixa litorânea entre a Bahia e o Maranhão, restrita a empreendimentos turísticos e de comércio exterior instalados na faixa costeira nordestina.",
+        "Todos os estados das regiões Nordeste, Norte e Centro-Oeste do Brasil, incluindo municípios do Tocantins situados na Amazônia Legal, sem qualquer restrição setorial ou territorial.",
+        "Somente o Estado do Ceará, onde fica a sede administrativa do banco, por ser o único estado abrangido pelo estatuto social vigente da instituição financeira.",
         "Os nove estados da Região Nordeste, além do norte do Estado de Minas Gerais e do norte do Estado do Espírito Santo (municípios integrantes da área da SUDENE).",
         "Exclusivamente os nove estados da Região Nordeste, sendo vedado o financiamento em qualquer município de Minas Gerais ou Espírito Santo."
       ],
@@ -37336,10 +37336,10 @@
       "statement": "A **Lei nº 7.827/1989** estabelece uma reserva mínima obrigatória de recursos do **FNE** para o **Semiárido nordestino**, reconhecendo as vulnerabilidades climáticas e econômicas dessa sub-região. Qual é esse percentual mínimo previsto em lei?",
       "options": [
         "Metade (50%) dos recursos do FNE destinados à Região Nordeste deve ser aplicada no Semiárido.",
-        "Apenas 5% dos recursos do FNE podem ser destinados ao Semiárido.",
-        "100% dos recursos do FNE são proibidos de ser aplicados no Semiárido.",
-        "10% dos recursos são reservados ao Semiárido, apenas em anos de seca decretada.",
-        "Não existe nenhuma previsão legal de percentual mínimo para o Semiárido."
+        "Apenas 5% dos recursos do FNE podem ser destinados ao Semiárido, teto para custeio rural.",
+        "100% dos recursos do FNE são proibidos de ser aplicados no Semiárido, inclusive para irrigação.",
+        "10% dos recursos são reservados ao Semiárido, apenas em anos de seca decretada, por decreto estadual.",
+        "Não existe nenhuma previsão legal de percentual mínimo para o Semiárido, definido anualmente pelo BNB."
       ],
       "answer": 0,
       "explanation": "Conforme a Lei nº 7.827/1989 (art. 9º / disposições sobre o FNE), pelo menos metade (50%) dos recursos do FNE destinados à Região Nordeste deve ser aplicada na região do Semiárido, assegurando prioridade à convivência com a seca, irrigação, agricultura familiar e pequenos empreendimentos.",
@@ -38998,11 +38998,11 @@
       "difficulty": "medium",
       "statement": "Nos contratos de financiamento habitacional celebrados no âmbito do **Sistema Financeiro da Habitação (SFH)** pela Caixa ou outros bancos, a legislação exige a contratação de dois seguros habitacionais obrigatórios que compõem a prestação mensal do mutuário. Quais são eles?",
       "options": [
-        "Título de Capitalização Habitacional e Seguro de Crédito Exportação.",
-        "Seguro de Vida Empresarial e Seguro Rural de Safra.",
+        "Título de Capitalização Habitacional e Seguro de Crédito Exportação, para cobertura do imóvel.",
+        "Seguro de Vida Empresarial e Seguro Rural de Safra, para empresa e safra do mutuário.",
         "Seguro de Morte e Invalidez Permanente (MIP) e Seguro de Danos Físicos ao Imóvel (DFI).",
         "Seguro Desemprego Privado e Seguro de Responsabilidade Civil Automotiva (DPVAT).",
-        "Seguro de Viagem Internacional e Seguro Garantia de Licitação."
+        "Seguro de Viagem Internacional e Seguro Garantia de Licitação, para viagens e licitações públicas."
       ],
       "answer": 2,
       "explanation": "No SFH, são obrigatórios por lei dois seguros: o MIP (Morte e Invalidez Permanente), que quita o saldo devedor proporcionalmente em caso de falecimento ou invalidez do mutuário, e o DFI (Danos Físicos ao Imóvel), que cobre danos estruturais causados por incêndio, explosão, alagamento ou desmoronamento.",
@@ -39193,10 +39193,10 @@
       "difficulty": "medium",
       "statement": "Com a implementação do **FGTS Digital** (Lei nº 14.438/2022), houve alteração no **prazo mensal de vencimento** para que os empregadores recolham os depósitos de 8% (ou 2% para aprendiz) do FGTS de seus empregados. Qual passou a ser a data limite mensal?",
       "options": [
-        "Até o último dia útil do próprio mês trabalhado.",
-        "Até o dia 7 (sete) do mês seguinte ao da competência.",
-        "Uma única vez por ano, no mês de dezembro.",
-        "Até o dia 30 (trinta) de março do ano subsequente.",
+        "Até o último dia útil do próprio mês trabalhado, mesmo em feriado bancário.",
+        "Até o dia 7 (sete) do mês seguinte ao da competência, prazo anterior.",
+        "Uma única vez por ano, no mês de dezembro, concentrando os depósitos.",
+        "Até o dia 30 (trinta) de março do ano subsequente, com a declaração anual.",
         "Até o dia 20 (vinte) do mês seguinte ao da competência trabalhada."
       ],
       "answer": 4,
@@ -40080,11 +40080,11 @@
       "difficulty": "medium",
       "statement": "Leia a frase: *\"O banco **já** oferece crédito sustentável para pequenos produtores rurais.\"* Na análise semântica e pragmática de textos, o advérbio destacado **já** aciona o seguinte **pressuposto**:",
       "options": [
-        "Os pequenos produtores rurais recusam qualquer tipo de financiamento bancário.",
-        "Nenhum outro banco brasileiro oferece crédito sustentável atualmente.",
-        "O crédito sustentável é mais caro do que o crédito rotativo convencional.",
+        "Os pequenos produtores rurais recusam qualquer tipo de financiamento bancário, como indica o advérbio.",
+        "Nenhum outro banco brasileiro oferece crédito sustentável atualmente, como sugere a frase do enunciado.",
+        "O crédito sustentável é mais caro do que o crédito rotativo convencional, motivo da recusa dos produtores.",
         "Antes desse momento, o banco não oferecia crédito sustentável para pequenos produtores rurais.",
-        "O banco pretende encerrar a linha de crédito sustentável no próximo mês."
+        "O banco pretende encerrar a linha de crédito sustentável no próximo mês, ao fim do próximo trimestre."
       ],
       "answer": 3,
       "explanation": "Em semântica textual, certos marcadores linguísticos (como 'já', 'ainda', 'deixar de', 'continuar') ativam pressupostos — informações implícitas decorrentes da própria estrutura linguística. Dizer que o banco 'já' oferece algo pressupõe que, em um momento anterior, não oferecia.",
@@ -40278,10 +40278,10 @@
       "statement": "Leia o aviso afixado em uma cooperativa de crédito: *\"Para sua comodidade, evite horários de pico; utilize nossos canais digitais disponíveis 24 horas.\"* Quanto à **função da linguagem** predominante e à **intenção comunicativa** do enunciado, trata-se de texto predominantemente:",
       "options": [
         "Injuntivo/apelativo, pois busca orientar e persuadir o leitor a adotar determinado comportamento prático.",
-        "Poético, pois prioriza o ritmo sonoro e as metáforas em detrimento da mensagem objetiva.",
-        "Metalinguístico, pois explica as regras gramaticais da língua portuguesa.",
-        "Fático, pois tem como único objetivo testar se o leitor está ouvindo o locutor.",
-        "Narrativo literário, pois relata acontecimentos fictícios do passado."
+        "Poético, pois prioriza o ritmo sonoro e as metáforas em detrimento da mensagem objetiva, em detrimento da informação.",
+        "Metalinguístico, pois explica as regras gramaticais da língua portuguesa, detalhando classes de palavras.",
+        "Fático, pois tem como único objetivo testar se o leitor está ouvindo o locutor, apenas para manter contato.",
+        "Narrativo literário, pois relata acontecimentos fictícios do passado, com personagens e enredo fictício."
       ],
       "answer": 0,
       "explanation": "O texto emprega verbos no imperativo ('evite', 'utilize') e dirige-se diretamente ao interlocutor ('Para sua comodidade'), caracterizando a função apelativa (ou conativa) da linguagem e a tipologia injuntiva/instrucional, voltada a orientar a ação do cliente.",
@@ -40375,11 +40375,11 @@
       "difficulty": "medium",
       "statement": "Leia o trecho: *\"Ao afirmar que a economia crescerá apenas se houver segurança jurídica, o economista **condiciona** a expansão econômica à estabilidade institucional.\"* Caso substituíssemos **apenas se** por **contanto que**, o sentido original do período seria:",
       "options": [
-        "Transformado em uma relação temporal de simultaneidade.",
+        "Transformado em uma relação temporal de simultaneidade, entre os fatos do período.",
         "Mantido, pois ambas as expressões introduzem uma relação de condição necessária.",
-        "Alterado para uma relação de oposição/adversidade.",
-        "Alterado para uma relação de consequência inevitável.",
-        "Alterado para uma relação de finalidade."
+        "Alterado para uma relação de oposição/adversidade, entre expansão e segurança jurídica.",
+        "Alterado para uma relação de consequência inevitável, da estabilidade institucional exigida.",
+        "Alterado para uma relação de finalidade, pretendido pelo economista citado."
       ],
       "answer": 1,
       "explanation": "'Contanto que', 'desde que', 'caso' e 'se' (ou 'apenas se') são conectivos tipicamente condicionais. Ao substituir 'apenas se' por 'contanto que' (ajustando o verbo para o subjuntivo, como já está em 'houver'/'haja'), preserva-se a relação lógica de condicionalidade.",
@@ -40473,11 +40473,11 @@
       "difficulty": "medium",
       "statement": "Analise o período: *\"O novo aplicativo promete transparência absoluta; **todavia**, as letras miúdas do contrato ainda escondem tarifas inesperadas.\"* Se o autor substituísse **todavia** por **porquanto**, mantendo o restante da frase inalterado, haveria:",
       "options": [
-        "Transformação da frase em uma oração concessiva equivalente a 'embora'.",
-        "Correção de erro de regência verbal inexistente.",
+        "Transformação da frase em uma oração concessiva equivalente a 'embora', sem preservar o contraste original do período.",
+        "Correção de erro de regência verbal inexistente, pois a regência verbal exigiria conectivo causal.",
         "Prejuízo à coerência lógica, pois 'todavia' expressa oposição/contraste e 'porquanto' expressa causa ou explicação.",
-        "Manutenção integral do sentido, já que ambos são conectivos adversativos.",
-        "Melhoria gramatical, pois 'todavia' não pode ser usado após ponto e vírgula."
+        "Manutenção integral do sentido, já que ambos são conectivos adversativos, pois ambos introduziriam oposição entre as ideias.",
+        "Melhoria gramatical, pois 'todavia' não pode ser usado após ponto e vírgula, porque o ponto e vírgula vedaria adversativas."
       ],
       "answer": 2,
       "explanation": "'Todavia' é conjunção coordenativa adversativa (contraste entre a promessa de transparência e a existência de tarifas escondidas). Já 'porquanto' é conjunção explicativa/causal (equivalente a 'porque', 'visto que'). A troca quebraria a lógica argumentativa do período.",
@@ -40671,10 +40671,10 @@
       "statement": "Em qual frase o emprego do **acento indicativo de crase** está **INTEIRAMENTE CORRETO** de acordo com a norma-padrão da Língua Portuguesa?",
       "options": [
         "À medida que os juros caem, aumenta a procura por financiamentos imobiliários.",
-        "O gerente encaminhou a proposta à Vossa Senhoria com urgência.",
-        "Os clientes ficaram frente à frente com o diretor da agência.",
-        "O contrato foi redigido à lápis antes da digitação final.",
-        "O atendimento presencial começa à partir das dez horas."
+        "O gerente encaminhou a proposta à Vossa Senhoria com urgência, pois pediria artigo.",
+        "Os clientes ficaram frente à frente com o diretor da agência, pois pediria crase.",
+        "O contrato foi redigido à lápis antes da digitação final, por ser instrumento.",
+        "O atendimento presencial começa à partir das dez horas, pois haveria artigo definido."
       ],
       "answer": 0,
       "explanation": "'À medida que' é locução conjuntiva proporcional formada por palavra feminina ('medida'), exigindo crase obrigatória. Nas demais: não há crase antes de pronome de tratamento ('Vossa Senhoria'), entre palavras repetidas ('frente a frente'), antes de palavra masculina ('a lápis') nem antes de verbo ('a partir').",
@@ -42150,10 +42150,10 @@
       "statement": "Assinale a alternativa em que o emprego do **acento indicativo de crase** antes de **pronome relativo** está **CORRETO**:",
       "options": [
         "Esta é a agência bancária à qual o diretor se referiu durante a entrevista.",
-        "O documento à que você aludiu já foi arquivado no sistema.",
-        "A funcionária à quem entregamos os comprovantes já saiu.",
-        "A proposta à cuja aprovação dependíamos foi adiada.",
-        "O sistema à qual todos elogiaram recebeu atualização."
+        "O documento à que você aludiu já foi arquivado no sistema, pois regeria 'a'.",
+        "A funcionária à quem entregamos os comprovantes já saiu, pois pediria indireto.",
+        "A proposta à cuja aprovação dependíamos foi adiada, pois pediria complemento.",
+        "O sistema à qual todos elogiaram recebeu atualização, pois seria indireto."
       ],
       "answer": 0,
       "explanation": "Ocorre crase antes do pronome relativo 'a qual' (ou 'as quais') sempre que o termo regente exigir a preposição 'a' ('se referiu a' + 'a qual' = 'à qual'). Já antes de 'que', 'quem' e 'cuja' não ocorre crase (porque não há artigo 'a' antes desses pronomes!). Na E, 'elogiar' é transitivo direto (não pede preposição 'a') e 'sistema' é masculino ('o qual').",
@@ -42248,10 +42248,10 @@
       "statement": "Leia o trecho: *\"Embora os bancos tenham investido bilhões em cibersegurança, o fator humano continua sendo o elo mais frágil da proteção de dados.\"* Qual é a **ideia central** sustentada pelo período?",
       "options": [
         "Mesmo com elevados investimentos tecnológicos dos bancos, a vulnerabilidade humana segue como o ponto mais sensível na segurança dos dados.",
-        "Os investimentos bilionários em cibersegurança tornaram os sistemas bancários totalmente invulneráveis a golpes.",
-        "Os clientes devem parar de usar bancos digitais porque a tecnologia não funciona.",
-        "Os bancos deveriam demitir seus funcionários e investir apenas em softwares.",
-        "A cibersegurança é irrelevante quando comparada ao atendimento presencial."
+        "Os investimentos bilionários em cibersegurança tornaram os sistemas bancários totalmente invulneráveis a golpes, eliminando riscos de senhas fracas.",
+        "Os clientes devem parar de usar bancos digitais porque a tecnologia não funciona, pois a tecnologia não protegeria os dados dos correntistas.",
+        "Os bancos deveriam demitir seus funcionários e investir apenas em softwares, pois o erro humano viria só dos empregados das agências.",
+        "A cibersegurança é irrelevante quando comparada ao atendimento presencial, por ser o canal presencial o único realmente seguro."
       ],
       "answer": 0,
       "explanation": "O período contrapõe (via 'Embora') o alto investimento tecnológico dos bancos ('investido bilhões em cibersegurança') à persistência da vulnerabilidade ligada ao comportamento humano ('o elo mais frágil'). A alternativa A parafraseia fielmente essa síntese sem extrapolar.",
@@ -42737,11 +42737,11 @@
       "difficulty": "medium",
       "statement": "Na frase *\"**Poucos** recursos **foram alocados** ao projeto, mas o resultado superou as expectativas\"*, caso substituíssemos **Poucos recursos** por **Um grupo de analistas**, mantendo-se a norma-padrão, a concordância verbal correta seria:",
       "options": [
-        "Apenas 'foram alocada', concordando com 'expectativas'.",
+        "Apenas 'foram alocada', concordando com 'expectativas', ao concordar com 'expectativas'.",
         "'Um grupo de analistas foi alocado' (ou, facultativamente, 'foram alocados').",
-        "Obrigatoriamente apenas 'foram alocado', no masculino plural.",
-        "Obrigatoriamente 'fomos alocados', na primeira pessoa.",
-        "Invariavelmente no infinitivo 'ser alocado'."
+        "Obrigatoriamente apenas 'foram alocado', no masculino plural, pois imporia plural.",
+        "Obrigatoriamente 'fomos alocados', na primeira pessoa, pois incluiria o enunciador.",
+        "Invariavelmente no infinitivo 'ser alocado', por haver sujeito indeterminado na oração."
       ],
       "answer": 1,
       "explanation": "'Um grupo de analistas' é expressão coletiva partitiva seguida de substantivo no plural ('de analistas'). Assim como 'a maioria de', admite a concordância rigorosa com o núcleo singular ('foi alocado') ou a concordância atrativa no plural com o especificador ('foram alocados').",
@@ -43622,10 +43622,10 @@
       "statement": "Assinale a alternativa em que a substituição do termo destacado pelo pronome **lhe** ou **lhes** está **CORRETA** segundo a norma-padrão:",
       "options": [
         "O banco concedeu **aos agricultores** uma linha de crédito especial. -> O banco concedeu-lhes uma linha de crédito especial.",
-        "O analista revisou **o contrato** cuidadosamente. -> O analista revisou-lhe cuidadosamente.",
-        "A diretoria aprovou **as novas metas** ontem. -> A diretoria aprovou-lhes ontem.",
-        "O caixa atendeu **a cliente idosa** com prioridade. -> O caixa atendeu-lhe com prioridade.",
-        "O cliente pagou **o boleto bancário** no prazo. -> O cliente pagou-lhe no prazo."
+        "O analista revisou **o contrato** cuidadosamente. -> O analista revisou-lhe cuidadosamente, pois 'lhe' substituiria objeto direto.",
+        "A diretoria aprovou **as novas metas** ontem. -> A diretoria aprovou-lhes ontem, pois 'lhes' retomaria objeto direto plural.",
+        "O caixa atendeu **a cliente idosa** com prioridade. -> O caixa atendeu-lhe com prioridade, pois atender seria sempre indireto.",
+        "O cliente pagou **o boleto bancário** no prazo. -> O cliente pagou-lhe no prazo, pois pagar regeria objeto indireto."
       ],
       "answer": 0,
       "explanation": "O pronome 'lhe/lhes' substitui exclusivamente objetos indiretos (ou complementos com preposição 'a/para' referidos a pessoas). Em 'concedeu aos agricultores', 'aos agricultores' é objeto indireto -> 'concedeu-lhes'. Nas demais, 'o contrato', 'as novas metas', 'a cliente' (atender no sentido de recepcionar/servir pessoa costuma ser VTD) e 'o boleto' (coisa) são objetos diretos e pedem 'o/a/os/as'.",
@@ -43819,9 +43819,9 @@
       "statement": "Os verbos derivados seguem a conjugação de seus verbos primitivos (como *ter*, *vir* e *pôr*). Assinale a alternativa em que **TODAS** as formas verbais derivadas estão conjugadas **CORRETAMENTE**:",
       "options": [
         "Se o banco manter os juros e o supervisor intervir na negociação, todos disporão de melhores condições.",
-        "Quando o cliente deter a senha e o gerente propor o acordo, resolveremos tudo.",
-        "Caso o analista reter os documentos, ele conterá a fraude a tempo.",
-        "Se a cooperativa provir os recursos, os produtores manterão a safra.",
+        "Quando o cliente deter a senha e o gerente propor o acordo, resolveremos tudo, no futuro do subjuntivo.",
+        "Caso o analista reter os documentos, ele conterá a fraude a tempo, segundo a conjugação de ter e conter.",
+        "Se a cooperativa provir os recursos, os produtores manterão a safra, conforme a conjugação de vir e ter.",
         "Se o banco mantiver os juros e o supervisor intervier na negociação, todos disporão de melhores condições."
       ],
       "answer": 4,
@@ -44605,10 +44605,10 @@
       "statement": "Assinale a alternativa em que o emprego de **onde** ou **aonde** está **CORRETO** segundo a norma-padrão:",
       "options": [
         "Não sabemos aonde o crescimento desordenado das dívidas pode levar as famílias.",
-        "A reunião onde participamos ontem tratou das metas do trimestre.",
-        "O contrato onde constam as taxas de juros está com o gerente.",
-        "A crise financeira foi um momento onde todos precisaram economizar.",
-        "O banco onde enviamos o processo respondeu rapidamente."
+        "A reunião onde participamos ontem tratou das metas do trimestre, pois exigiria 'em'.",
+        "O contrato onde constam as taxas de juros está com o gerente, pois retomaria substantivo.",
+        "A crise financeira foi um momento onde todos precisaram economizar, pois indicaria tempo.",
+        "O banco onde enviamos o processo respondeu rapidamente, pois pediria lugar."
       ],
       "answer": 0,
       "explanation": "'Onde' indica lugar fixo (com verbos que pedem 'em', como 'estar em', 'morar em'). 'Aonde' indica movimento/destino (com verbos que pedem 'a', como 'ir a', 'chegar a', 'levar a'). Na A, 'levar a' pede 'aonde'. Nas demais: B ('participamos de' -> 'de que'/'da qual'), C ('constam em' -> 'no qual' ou 'em que'; 'onde' exige lugar físico/geográfico real, embora em 'contrato' seja preferível 'no qual'), D ('momento' é tempo, não lugar -> 'em que'/'quando'), E ('enviamos a/para' -> 'ao qual'/'aonde').",
@@ -45095,11 +45095,11 @@
       "difficulty": "medium",
       "statement": "Leia a frase: *\"A comissão decidiu **discriminar** todas as tarifas cobradas na fatura para evitar **descriminar** condutas irregulares sem apuração.\"* O emprego dos parônimos **discriminar** e **descriminar** no texto indica, respectivamente:",
       "options": [
-        "Ambos os verbos são sinônimos perfeitos de 'punir'.",
+        "Ambos os verbos são sinônimos perfeitos de 'punir', no sentido de punir condutas.",
         "Especificar/detalhar (separar por itens) e inocentar/absolver de crime.",
-        "Inocentar de crime e especificar/detalhar.",
-        "Proibir por lei e cobrar juros compostos.",
-        "Esconder informações e divulgar publicamente."
+        "Inocentar de crime e especificar/detalhar, invertendo a ordem dos sentidos.",
+        "Proibir por lei e cobrar juros compostos, com proibição legal expressa.",
+        "Esconder informações e divulgar publicamente, ocultando e depois divulgando."
       ],
       "answer": 1,
       "explanation": "'Discriminar' (com I) significa distinguir, especificar, relacionar item por item (ou segregar). 'Descriminar' (com E) significa absolver de crime, retirar a culpa ou descriminalizar. A frase usa ambos com precisão.",
@@ -45291,11 +45291,11 @@
       "difficulty": "medium",
       "statement": "Leia o período: *\"O aplicativo bancário travou **justamente** quando o cliente precisava confirmar o pagamento do boleto.\"* Na oração, a palavra **justamente** atua com valor semântico de:",
       "options": [
-        "Dúvida ou incerteza sobre o horário.",
-        "Oposição equivalente a 'entretanto'.",
-        "Concessão equivalente a 'apesar de'.",
+        "Dúvida ou incerteza sobre o horário, quanto ao momento do travamento.",
+        "Oposição equivalente a 'entretanto', entre travamento e pagamento.",
+        "Concessão equivalente a 'apesar de', apesar da urgência do cliente.",
         "Precisão/exatidão temporal ('exatamente no momento em que').",
-        "Justiça social ou imparcialidade jurídica."
+        "Justiça social ou imparcialidade jurídica, em sentido equitativo."
       ],
       "answer": 3,
       "explanation": "Embora derivado de 'justo', o advérbio 'justamente' diante de expressão temporal ('justamente quando') assume sentido de exatidão, coincidência precisa ('exatamente naquele momento'), não tendo sentido moral/jurídico de 'com justiça'.",
@@ -45488,10 +45488,10 @@
       "statement": "Assinale a alternativa em que o emprego do sinal de **dois-pontos (:)** ou **ponto e vírgula (;)** está **CORRETO** e devidamente justificado na pontuação formal:",
       "options": [
         "O sucesso da agência depende de três pilares: atendimento humanizado, segurança digital e educação financeira.",
-        "O gerente explicou que: as taxas de juros serão reduzidas na próxima segunda-feira.",
-        "Os clientes solicitaram: que o aplicativo seja atualizado com urgência.",
-        "A equipe cumpriu todas as metas; porque trabalhou com planejamento estratégico.",
-        "Precisamos de: agilidade, clareza e transparência no atendimento."
+        "O gerente explicou que: as taxas de juros serão reduzidas na próxima segunda-feira, pois separariam verbo e complemento.",
+        "Os clientes solicitaram: que o aplicativo seja atualizado com urgência, pois solicitar exigiria dois-pontos.",
+        "A equipe cumpriu todas as metas; porque trabalhou com planejamento estratégico, pois ponto e vírgula introduziria causa.",
+        "Precisamos de: agilidade, clareza e transparência no atendimento, pois 'de' pediria dois-pontos."
       ],
       "answer": 0,
       "explanation": "Na alternativa A, os dois-pontos anunciam corretamente uma enumeração explicativa ('três pilares: ...'). Nas alternativas B, C e E, há erro grave ao colocar dois-pontos após conjunção integrante ('que:') ou preposição ('de:'), quebrando a continuidade sintática. Na D, o ponto e vírgula antes de 'porque' corta indevidamente uma oração subordinada causal curta.",
@@ -45781,11 +45781,11 @@
       "difficulty": "medium",
       "statement": "Leia o período final de um parecer técnico: *\"Diante dos dados expostos, **infere-se** que a diversificação de receitas reduz a vulnerabilidade financeira da instituição.\"* O verbo **infere-se** significa que a conclusão apresentada:",
       "options": [
-        "Refere-se a uma ordem judicial impositiva do Banco Central.",
-        "Deve ser descartada por falta de fundamentação técnica.",
+        "Refere-se a uma ordem judicial impositiva do Banco Central, por ordem do Banco Central.",
+        "Deve ser descartada por falta de fundamentação técnica, por ausência de fundamentação.",
         "É deduzida logicamente a partir das evidências e dados analisados anteriormente.",
         "Foi inventada aleatoriamente sem qualquer relação com os dados expostos.",
-        "Contradiz frontalmente os números apresentados no parecer."
+        "Contradiz frontalmente os números apresentados no parecer, negando as evidências do parecer."
       ],
       "answer": 2,
       "explanation": "'Inferir' significa deduzir, concluir por meio de raciocínio lógico a partir de fatos, indícios ou premissas apresentados. Em textos da Cesgranrio, expressões como 'infere-se do texto' ou 'depreende-se' pedem exatamente uma conclusão lógica baseada nas informações fornecidas.",
@@ -48315,11 +48315,11 @@
       "difficulty": "medium",
       "statement": "Sabendo que a proposição composta **\"Se o cliente quitou a dívida, então seu nome foi retirado do cadastro\"** é **FALSA**, e que **\"O cliente quitou a dívida ou pediu parcelamento\"** é **VERDADEIRA**, pode-se concluir necessariamente que:",
       "options": [
-        "o cliente não quitou a dívida e seu nome foi retirado do cadastro.",
-        "o cliente não quitou a dívida e pediu parcelamento.",
-        "o cliente quitou a dívida, seu nome foi retirado do cadastro e pediu parcelamento.",
+        "o cliente não quitou a dívida e seu nome foi retirado do cadastro, pois a condicional falsa exigiria isso.",
+        "o cliente não quitou a dívida e pediu parcelamento, pois a disjunção imporia essa negação.",
+        "o cliente quitou a dívida, seu nome foi retirado do cadastro e pediu parcelamento, pois ambas seriam verdadeiras.",
         "o cliente quitou a dívida, seu nome não foi retirado do cadastro e não se sabe se pediu parcelamento.",
-        "o cliente não pediu parcelamento e seu nome foi retirado do cadastro."
+        "o cliente não pediu parcelamento e seu nome foi retirado do cadastro, pois a condicional definiria o parcelamento."
       ],
       "answer": 3,
       "explanation": "Uma condicional (P → Q) só é FALSA quando P é Verdadeiro e Q é Falso (Vera Fischer). Logo, 'quitou a dívida' é V e 'nome foi retirado' é F. Como P é V, a disjunção (P ∨ R) já é verdadeira independentemente de R ('pediu parcelamento') ser V ou F.",
@@ -51466,11 +51466,11 @@
       "difficulty": "medium",
       "statement": "Na lógica proposicional, a proposição bicondicional **\"A conta será reativada se, e somente se, o titular apresentar documento válido\"** é considerada **VERDADEIRA** quando:",
       "options": [
-        "apenas a primeira proposição simples é verdadeira.",
+        "apenas a primeira proposição simples é verdadeira, qualquer que seja a segunda.",
         "ambas as proposições simples têm o mesmo valor lógico (ambas V ou ambas F).",
-        "apenas a segunda proposição simples é verdadeira.",
-        "as duas proposições simples têm valores lógicos opostos.",
-        "pelo menos uma das proposições simples é verdadeira."
+        "apenas a segunda proposição simples é verdadeira, ainda que a primeira seja falsa.",
+        "as duas proposições simples têm valores lógicos opostos, como na disjunção exclusiva.",
+        "pelo menos uma das proposições simples é verdadeira, bastando uma parcela verdadeira."
       ],
       "answer": 1,
       "explanation": "A tabela-verdade da bicondicional (P ↔ Q) assume valor VERDADEIRO exatamente quando P e Q possuem o mesmo valor lógico (V ↔ V = V e F ↔ F = V). Quando têm valores distintos, a bicondicional é falsa.",
@@ -52453,11 +52453,11 @@
       "difficulty": "medium",
       "statement": "Um cliente contratou um **seguro residencial** inteiramente pelo **aplicativo do banco (canal digital)**, fora da agência física. Conforme o art. 49 do **Código de Defesa do Consumidor**, o prazo para exercer o **direito de arrependimento** com devolução integral de valores eventualmente pagos é de:",
       "options": [
-        "48 horas a contar da aprovação da proposta.",
+        "48 horas a contar da aprovação da proposta, contadas da aprovação.",
         "7 dias a contar da assinatura ou do recebimento do produto/serviço.",
-        "5 dias úteis a contar da emissão da apólice.",
-        "15 dias corridos a contar do primeiro débito em conta.",
-        "30 dias a contar da contratação digital."
+        "5 dias úteis a contar da emissão da apólice, contados da emissão.",
+        "15 dias corridos a contar do primeiro débito em conta, contados do débito.",
+        "30 dias a contar da contratação digital, contados da contratação."
       ],
       "answer": 1,
       "explanation": "Pelo art. 49 do CDC, sempre que a contratação ocorrer fora do estabelecimento comercial (telefone, internet, aplicativo), o consumidor pode desistir no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço, sem necessidade de justificativa.",
@@ -52746,10 +52746,10 @@
       "statement": "Conforme a **Resolução CVM nº 30** (dever de verificação de adequação dos produtos ao perfil do cliente — **Suitability**), o banco deve analisar, no mínimo, três dimensões do investidor antes de recomendar aplicações financeiras, que são:",
       "options": [
         "objetivos de investimento, situação financeira e conhecimento/experiência em investimentos.",
-        "renda bruta, estado civil e histórico de crédito no Serasa.",
-        "idade, escolaridade e quantidade de dependentes financeiros.",
-        "patrimônio imobiliário, limite do cartão de crédito e saldo em poupança.",
-        "apenas o prazo desejado para o resgate e a rentabilidade esperada."
+        "renda bruta, estado civil e histórico de crédito no Serasa, incluindo pontuação de crédito.",
+        "idade, escolaridade e quantidade de dependentes financeiros, considerando escolaridade e dependentes.",
+        "patrimônio imobiliário, limite do cartão de crédito e saldo em poupança, abrangendo cartão e poupança.",
+        "apenas o prazo desejado para o resgate e a rentabilidade esperada, sem avaliar experiência prévia."
       ],
       "answer": 0,
       "explanation": "Pela Resolução CVM nº 30, a verificação de suitability exige avaliar: (1) objetivos de investimento do cliente (horizonte, finalidade, tolerância a risco), (2) situação financeira (receitas, patrimônio, necessidades de liquidez) e (3) conhecimento e experiência do cliente em investimentos.",
@@ -52841,11 +52841,11 @@
       "difficulty": "hard",
       "statement": "Um cliente classificado como **conservador** na Análise de Perfil do Investidor (API) exige aplicar parte de sua reserva em um **fundo multimercado alavancado de alto risco**, incompatível com seu perfil. De acordo com as regras de **Suitability (Resolução CVM nº 30)**, o banco:",
       "options": [
-        "está absolutamente proibido de executar a ordem em qualquer hipótese.",
-        "deve reclassificar automaticamente o cliente como agressivo sem consultá-lo.",
-        "deve bloquear a conta de investimentos por tentativa de fraude.",
+        "está absolutamente proibido de executar a ordem em qualquer hipótese, mesmo com declaração de ciência dos riscos.",
+        "deve reclassificar automaticamente o cliente como agressivo sem consultá-lo, ajustando o perfil ao produto escolhido.",
+        "deve bloquear a conta de investimentos por tentativa de fraude, por violar a adequação ao perfil.",
         "pode acatar a ordem, desde que alerte o cliente sobre a inadequação e obtenha declaração expressa de ciência.",
-        "pode executar a ordem normalmente sem necessidade de registro ou alerta."
+        "pode executar a ordem normalmente sem necessidade de registro ou alerta, dispensando alerta ao cliente conservador."
       ],
       "answer": 3,
       "explanation": "A Resolução CVM nº 30 permite que o cliente contrate produto desenquadrado do seu perfil apenas se a instituição alertá-lo expressamente sobre a inadequação (ou ausência de perfil) e obtiver declaração expressa do cliente atestando ciência do risco.",
@@ -52938,11 +52938,11 @@
       "difficulty": "medium",
       "statement": "De acordo com a **Resolução CMN nº 4.860/2020**, que regulamenta a **Ouvidoria** das instituições financeiras, qual é o papel e o prazo máximo regulamentar de resposta dessa instância?",
       "options": [
-        "Atuar como primeiro canal de vendas e responder em até 30 dias corridos.",
+        "Atuar como primeiro canal de vendas e responder em até 30 dias corridos, recebendo demandas iniciais de clientes e prospects.",
         "Atuar como última instância interna de atendimento (após SAC/demais canais) e responder em até 10 dias úteis.",
-        "Substituir o Procon e o Banco Central, respondendo em até 48 horas.",
-        "Atender exclusivamente clientes de alta renda no prazo de 5 dias corridos.",
-        "Resolver apenas reclamações judiciais no prazo de 15 dias úteis."
+        "Substituir o Procon e o Banco Central, respondendo em até 48 horas, decidindo em última instância administrativa.",
+        "Atender exclusivamente clientes de alta renda no prazo de 5 dias corridos, restrito ao segmento de alta renda.",
+        "Resolver apenas reclamações judiciais no prazo de 15 dias úteis, só após ação judicial do cliente."
       ],
       "answer": 1,
       "explanation": "A Ouvidoria atua como canal de última instância interna da instituição financeira para demandas não solucionadas nos canais habituais (SAC, agência, digital), devendo fornecer resposta conclusiva ao demandante em até 10 dias úteis (prorrogável excepcionalmente uma vez, por igual período, com justificativa).",
@@ -53328,11 +53328,11 @@
       "difficulty": "medium",
       "statement": "Na estrutura da **LGPD (Lei nº 13.709/2018)**, o banco que toma as decisões referentes ao tratamento dos dados pessoais de seus correntistas é denominado __________, enquanto a pessoa indicada pelo banco para atuar como canal de comunicação entre o controlador, os titulares e a ANPD é o __________.",
       "options": [
-        "Operador; Controlador.",
-        "Encarregado; Operador.",
-        "Controlador; Operador.",
+        "Operador; Controlador da LGPD.",
+        "Encarregado; Operador da LGPD.",
+        "Controlador; Operador da LGPD.",
         "Controlador; Encarregado (DPO).",
-        "Titular; Encarregado."
+        "Titular; Encarregado da LGPD."
       ],
       "answer": 3,
       "explanation": "Segundo o art. 5º da LGPD, o Controlador é a quem competem as decisões sobre o tratamento; o Operador realiza o tratamento em nome do controlador; e o Encarregado (DPO) atua como canal de comunicação entre o controlador, os titulares dos dados e a Autoridade Nacional de Proteção de Dados (ANPD).",
@@ -53618,11 +53618,11 @@
       "difficulty": "medium",
       "statement": "Um cliente inicia a simulação de um financiamento habitacional no **aplicativo do banco**, interrompe o processo por dúvida documental e, ao chegar à **agência física**, o atendente já visualiza exatamente a etapa em que ele parou, concluindo a operação sem pedir os dados novamente. Esse modelo exemplifica o atendimento:",
       "options": [
-        "multicanal isolado.",
-        "telemarketing receptivo.",
+        "multicanal isolado entre canais.",
+        "telemarketing receptivo passivo.",
         "omnichannel (omnicanalidade).",
         "autoatendimento exclusivo.",
-        "segmentação geográfica."
+        "segmentação geográfica regional."
       ],
       "answer": 2,
       "explanation": "Enquanto o modelo multicanal apenas oferece vários canais que funcionam de forma isolada, o modelo omnichannel integra todos os canais (app, agência, WhatsApp, central), garantindo continuidade da jornada e histórico único do cliente.",
@@ -53810,11 +53810,11 @@
       "difficulty": "easy",
       "statement": "No relacionamento bancário, o acompanhamento realizado após a contratação de um produto — como verificar se o cliente conseguiu ativar o cartão, usar o aplicativo e tirar dúvidas sobre a primeira fatura — integra a etapa de **pós-venda**, cujo principal objetivo estratégico é:",
       "options": [
-        "aumentar o custo operacional das agências físicas.",
-        "impedir que o cliente exerça o direito de portabilidade de crédito.",
-        "substituir a atuação da Ouvidoria em casos de fraude.",
+        "aumentar o custo operacional das agências físicas, ao exigir contatos frequentes com os clientes após a venda.",
+        "impedir que o cliente exerça o direito de portabilidade de crédito, mantendo o cliente vinculado ao banco.",
+        "substituir a atuação da Ouvidoria em casos de fraude, assumindo reclamações e fraudes do cliente.",
         "reduzir a taxa de cancelamento (churn), elevar a satisfação e gerar fidelização e novas oportunidades.",
-        "encerrar o contato com o cliente após o pagamento da primeira comissão."
+        "encerrar o contato com o cliente após o pagamento da primeira comissão, após a comissão do gerente vendedor."
       ],
       "answer": 3,
       "explanation": "O pós-venda fortalece a confiança, reduz o atrito inicial (onboarding), diminui o churn (evasão de clientes), eleva o NPS e abre espaço natural para novas recomendações e vendas futuras.",
@@ -54197,10 +54197,10 @@
       "statement": "De acordo com a **Lei Brasileira de Inclusão da Pessoa com Deficiência (Lei nº 13.146/2015)**, no atendimento bancário presencial e digital, as instituições financeiras devem:",
       "options": [
         "garantir acessibilidade nos canais físicos e digitais, vedando qualquer recusa ou cobrança de taxa adicional em razão da deficiência.",
-        "exigir que o cliente com deficiência auditiva compareça sempre acompanhado de intérprete pago por ele.",
-        "direcionar clientes com deficiência exclusivamente para canais telefônicos.",
-        "aplicar juros mais altos em financiamentos para compensar eventual risco.",
-        "dispensar a leitura de contratos quando o cliente tiver deficiência visual."
+        "exigir que o cliente com deficiência auditiva compareça sempre acompanhado de intérprete pago por ele, como condição para abrir conta na agência.",
+        "direcionar clientes com deficiência exclusivamente para canais telefônicos, por serem os únicos canais adaptados a esse público.",
+        "aplicar juros mais altos em financiamentos para compensar eventual risco, pelo maior risco atribuído a esse segmento.",
+        "dispensar a leitura de contratos quando o cliente tiver deficiência visual, bastando a assinatura no contrato apresentado."
       ],
       "answer": 0,
       "explanation": "A Lei nº 13.146/2015 assegura acessibilidade plena em instalações, terminais e sites/aplicativos, proíbe qualquer discriminação ou cobrança diferenciada em razão da deficiência e prevê atendimento acessível (incluindo recursos de tecnologia assistiva, Libras ou formato acessível).",
@@ -54390,11 +54390,11 @@
       "difficulty": "hard",
       "statement": "Um cliente solicita ao banco a **exclusão imediata** de todos os seus dados cadastrais e históricos de movimentação financeira com base na LGPD, embora **ainda possua um financiamento ativo** e haja normas do Banco Central exigindo guarda documental. Nessa situação, o banco:",
       "options": [
-        "deve apagar todos os dados em 24 horas, pois o consentimento prevalece sobre qualquer contrato.",
+        "deve apagar todos os dados em 24 horas, pois o consentimento prevalece sobre qualquer contrato, prevalecendo a revogação sobre a lei.",
         "pode negar a exclusão imediata dos dados necessários à execução do contrato ativo e ao cumprimento de obrigação legal/regulatória.",
-        "deve cancelar unilateralmente o financiamento para poder excluir os dados.",
-        "só pode manter os dados se o cliente pagar uma multa rescisória.",
-        "precisa obter autorização judicial prévia para manter o cadastro de um contrato vigente."
+        "deve cancelar unilateralmente o financiamento para poder excluir os dados, para eliminar todo o histórico financeiro.",
+        "só pode manter os dados se o cliente pagar uma multa rescisória, pelos custos de guarda documental exigidos pela regulação.",
+        "precisa obter autorização judicial prévia para manter o cadastro de um contrato vigente, mesmo havendo contrato vigente."
       ],
       "answer": 1,
       "explanation": "Na LGPD (arts. 7º e 16), o consentimento é apenas uma das bases legais. O tratamento e a conservação dos dados continuam autorizados quando necessários para execução de contrato vigente ou cumprimento de obrigação legal ou regulatória (como normas do BACEN e prevenção à lavagem de dinheiro).",
@@ -54487,10 +54487,10 @@
       "difficulty": "easy",
       "statement": "No ambiente de uma agência bancária, a **exposição reiterada** de um empregado a situações humilhantes, constrangimentos públicos diante da equipe por não atingir metas e ameaças constantes de punição configuram:",
       "options": [
-        "exercício regular do poder diretivo da chefia.",
-        "técnica legítima de feedback corretivo de alta performance.",
-        "meritocracia competitiva estimulada pelo Código de Defesa do Consumidor.",
-        "infração exclusiva do cliente que presenciou a cena.",
+        "exercício regular do poder diretivo da chefia, no exercício da chefia imediata.",
+        "técnica legítima de feedback corretivo de alta performance, para elevar o desempenho da equipe.",
+        "meritocracia competitiva estimulada pelo Código de Defesa do Consumidor, por competição interna.",
+        "infração exclusiva do cliente que presenciou a cena, por presenciar sem comunicar à ouvidoria.",
         "assédio moral no trabalho, conduta incompatível com a ética e a dignidade profissional."
       ],
       "answer": 4,
@@ -54583,11 +54583,11 @@
       "difficulty": "easy",
       "statement": "Qual característica distingue fundamentalmente a **venda consultiva** da **venda puramente transacional (empurrão de produto)** no varejo bancário?",
       "options": [
-        "A venda consultiva dispensa conhecer o perfil do cliente para acelerar o fechamento.",
-        "A venda transacional exige mais etapas de pós-venda e acompanhamento contínuo.",
+        "A venda consultiva dispensa conhecer o perfil do cliente para acelerar o fechamento, priorizando o fechamento rápido da venda.",
+        "A venda transacional exige mais etapas de pós-venda e acompanhamento contínuo, voltada ao relacionamento duradouro.",
         "A venda consultiva foca no diagnóstico prévio das necessidades do cliente e na construção de relacionamento de longo prazo.",
-        "Na venda consultiva, o gerente escolhe o produto de maior comissão independentemente da demanda.",
-        "A venda consultiva ocorre apenas em operações acima de R$ 1 milhão."
+        "Na venda consultiva, o gerente escolhe o produto de maior comissão independentemente da demanda, escolhendo pela rentabilidade para o banco.",
+        "A venda consultiva ocorre apenas em operações acima de R$ 1 milhão, reservada a clientes de alta renda do banco."
       ],
       "answer": 2,
       "explanation": "Na venda consultiva, o profissional atua como um conselheiro: ouve, diagnostica a realidade financeira do cliente e recomenda soluções adequadas ao seu momento, gerando confiança e relacionamento duradouro.",
@@ -55843,11 +55843,11 @@
       "difficulty": "medium",
       "statement": "Antes de apresentar uma linha de crédito empresarial de alto valor, o gerente verifica se a empresa possui **necessidade real**, **capacidade de pagamento**, **poder de decisão** do interlocutor e **prazo desejado** para liberação. Essa etapa prévia do processo de vendas é conhecida como:",
       "options": [
-        "prospecção fria.",
+        "prospecção fria, sem conhecimento prévio.",
         "qualificação do cliente (ou do lead).",
-        "fechamento por escassez.",
-        "pós-venda corretivo.",
-        "liquidação de carteira."
+        "fechamento por escassez, com prazo curto.",
+        "pós-venda corretivo, após a contratação.",
+        "liquidação de carteira, de inadimplidos."
       ],
       "answer": 1,
       "explanation": "A qualificação (muitas vezes estruturada por critérios como BANT — Budget, Authority, Need, Timing) avalia se o cliente em potencial tem perfil, necessidade, orçamento e autonomia decisória antes de investir tempo em propostas complexas.",
@@ -55940,9 +55940,9 @@
       "statement": "Na cobrança de débitos bancários em atraso, o **art. 42 do CDC** determina que o consumidor inadimplente:",
       "options": [
         "pode ser exposto a constrangimento no local de trabalho para acelerar o pagamento.",
-        "perde o direito à repetição do indébito caso pague valor cobrado a maior.",
-        "deve receber ligações de cobrança inclusive durante a madrugada.",
-        "pode ter seu nome divulgado em mural da agência bancária.",
+        "perde o direito à repetição do indébito caso pague valor cobrado a maior, mesmo se indevida.",
+        "deve receber ligações de cobrança inclusive durante a madrugada, para pressionar o pagamento.",
+        "pode ter seu nome divulgado em mural da agência bancária, para conhecimento dos demais clientes.",
         "não será exposto a ridículo, nem submetido a qualquer tipo de constrangimento ou ameaça."
       ],
       "answer": 4,
@@ -56035,11 +56035,11 @@
       "difficulty": "easy",
       "statement": "Um cidadão comparece a uma agência bancária vestindo roupas simples para abrir uma conta corrente básica. Um funcionário sugere que ele \"procure outro banco\" por julgar que sua **aparência não combina** com o público da agência. Essa atitude viola diretamente:",
       "options": [
-        "apenas a meta de vendas de seguros da unidade.",
-        "somente a política de vestimenta interna dos funcionários.",
+        "apenas a meta de vendas de seguros da unidade, relacionada às metas da agência.",
+        "somente a política de vestimenta interna dos funcionários, aplicável só aos empregados da agência.",
         "os princípios éticos de impessoalidade, urbanidade, inclusão financeira e não discriminação.",
-        "exclusivamente as normas de segurança patrimonial.",
-        "nenhuma norma, pois agências escolhem livremente quem atender pela aparência."
+        "exclusivamente as normas de segurança patrimonial, voltadas à prevenção de fraudes.",
+        "nenhuma norma, pois agências escolhem livremente quem atender pela aparência, por selecionar a clientela."
       ],
       "answer": 2,
       "explanation": "O atendimento bancário — especialmente em instituições públicas — rege-se pelos princípios da dignidade, igualdade, urbanidade, impessoalidade e não discriminação. Recusar ou desestimular atendimento pela aparência ou condição social fere gravemente a ética e o CDC.",
@@ -56520,10 +56520,10 @@
       "difficulty": "medium",
       "statement": "Para assinar digitalmente um documento eletrônico utilizando criptografia assimétrica (padrão **ICP-Brasil**), garantindo autenticidade, integridade e não-repúdio, o **remetente** utiliza:",
       "options": [
-        "a chave pública do destinatário para cifrar todo o documento.",
-        "a própria chave pública para cifrar o documento inteiro.",
+        "a chave pública do destinatário para cifrar todo o documento, para só o destinatário ler.",
+        "a própria chave pública para cifrar o documento inteiro, permitindo verificar a origem.",
         "a própria chave privada para cifrar o resumo criptográfico (hash) do documento.",
-        "uma chave simétrica compartilhada previamente por SMS.",
+        "uma chave simétrica compartilhada previamente por SMS, enviada por mensagem.",
         "a chave privada da Autoridade Certificadora para decifrar o arquivo."
       ],
       "answer": 2,
@@ -56618,10 +56618,10 @@
       "statement": "Em sistemas bancários, algoritmos como **SHA-256** são utilizados para gerar resumos criptográficos (**hashes**) de arquivos e senhas. Uma característica fundamental de uma função **hash criptográfica** é que ela:",
       "options": [
         "gera saídas de tamanho fixo a partir de entradas de tamanho variável e é unidirecional (irreversível).",
-        "permite reverter facilmente o resumo para recuperar a senha original.",
-        "utiliza a mesma chave secreta para cifrar e decifrar grandes volumes de texto.",
-        "substitui a necessidade de firewall na rede corporativa.",
-        "produz o mesmo código hash sempre que uma única letra do arquivo é alterada."
+        "permite reverter facilmente o resumo para recuperar a senha original, recuperando a entrada original do resumo.",
+        "utiliza a mesma chave secreta para cifrar e decifrar grandes volumes de texto, em grandes volumes de dados.",
+        "substitui a necessidade de firewall na rede corporativa, dispensando barreiras contra acessos indevidos à rede.",
+        "produz o mesmo código hash sempre que uma única letra do arquivo é alterada, mantendo o resumo após alterações."
       ],
       "answer": 0,
       "explanation": "Funções hash como SHA-256 são unidirecionais (não permitem recuperar o dado original), produzem saída de tamanho fixo (256 bits) e possuem efeito avalanche: qualquer mínima alteração na entrada gera um hash completamente diferente, garantindo verificação de integridade.",
@@ -56713,11 +56713,11 @@
       "difficulty": "easy",
       "statement": "Por que protocolos seguros como o **TLS (HTTPS)** utilizam **criptografia assimétrica** apenas na negociação inicial da sessão e passam a usar **criptografia simétrica** (como AES) para trafegar os dados da navegação bancária?",
       "options": [
-        "Porque a criptografia assimétrica não funciona em navegadores web.",
-        "Porque a criptografia simétrica possui duas chaves diferentes e dispensa autenticação.",
-        "Porque a criptografia assimétrica é proibida pelo Banco Central para dados em trânsito.",
+        "Porque a criptografia assimétrica não funciona em navegadores web, por incompatibilidade com os navegadores web.",
+        "Porque a criptografia simétrica possui duas chaves diferentes e dispensa autenticação, dispensando segredo compartilhado.",
+        "Porque a criptografia assimétrica é proibida pelo Banco Central para dados em trânsito, por norma da autoridade monetária.",
         "Porque a criptografia simétrica é muito mais rápida e eficiente computacionalmente para grandes volumes de dados.",
-        "Porque a criptografia simétrica não exige que ambas as partes conheçam o segredo."
+        "Porque a criptografia simétrica não exige que ambas as partes conheçam o segredo, dispensando segredo entre as partes."
       ],
       "answer": 3,
       "explanation": "A criptografia assimétrica (RSA/ECC) resolve o problema da troca segura de chaves, mas é matematicamente pesada e lenta. Já a criptografia simétrica (AES) é ordens de grandeza mais rápida, sendo ideal para cifrar todo o tráfego após a troca segura da chave de sessão.",
@@ -56809,11 +56809,11 @@
       "difficulty": "medium",
       "statement": "Um diretor financeiro de uma empresa recebe um **e-mail altamente personalizado**, contendo seu nome completo, cargo, referência a um contrato real do fornecedor e um link malicioso simulando o portal corporativo do banco. Esse ataque direcionado é classificado como:",
       "options": [
-        "ransomware.",
+        "ransomware ativo.",
         "spear phishing.",
-        "ataque DDoS.",
+        "ataque de DDoS.",
         "worm de rede.",
-        "adware."
+        "adware invasivo."
       ],
       "answer": 1,
       "explanation": "Enquanto o phishing tradicional dispara mensagens genéricas em massa, o spear phishing é um ataque altamente direcionado a um alvo específico (pessoa ou cargo estratégico), usando informações reais da vítima para aumentar a credibilidade da fraude.",
@@ -56906,9 +56906,9 @@
       "statement": "Em um formulário de consulta de saldo na web que **concatena diretamente a entrada do usuário** em uma instrução de banco de dados sem validação, um atacante digita `' OR '1'='1` para burlar a autenticação e extrair registros de outros clientes. Essa vulnerabilidade é conhecida como:",
       "options": [
         "Cross-Site Scripting (XSS).",
-        "Denial of Service (DoS).",
-        "Brute Force (Força Bruta).",
-        "Phishing.",
+        "Denial of Service (DoS) em rede.",
+        "Brute Force (Força Bruta) online.",
+        "Phishing por e-mail em massa.",
         "SQL Injection (Injeção de SQL)."
       ],
       "answer": 4,
@@ -57673,11 +57673,11 @@
       "difficulty": "medium",
       "statement": "Um analista executa em um banco de dados relacional o seguinte comando SQL: `UPDATE clientes SET limite_credito = 5000;` **sem incluir a cláusula `WHERE`**. Qual será o efeito imediato dessa instrução?",
       "options": [
-        "O sistema retornará erro de sintaxe obrigatório e não alterará nada.",
-        "Apenas o primeiro registro da tabela será atualizado para 5.000.",
-        "A tabela `clientes` será excluída permanentemente do banco.",
+        "O sistema retornará erro de sintaxe obrigatório e não alterará nenhum registro da tabela.",
+        "Apenas o primeiro registro da tabela será atualizado para 5.000, permanecendo os demais inalterados.",
+        "A tabela `clientes` será excluída permanentemente do banco de dados, apagando todos os seus registros.",
         "Todos os registros da tabela `clientes` terão o campo `limite_credito` alterado para 5000.",
-        "Somente os clientes com limite nulo serão atualizados."
+        "Somente os clientes com limite nulo serão atualizados para 5.000, mantidos os valores dos demais."
       ],
       "answer": 3,
       "explanation": "Na linguagem SQL, a cláusula WHERE no comando UPDATE (e no DELETE) é sintaticamente opcional. Quando omitida, a operação é aplicada indistintamente a **todas as linhas** da tabela.",
@@ -59021,9 +59021,9 @@
       "options": [
         "Autoridade Certificadora (AC).",
         "Provedor de Internet (ISP).",
-        "Servidor DNS público.",
-        "Firewall de borda.",
-        "Roteador de núcleo."
+        "Servidor DNS público da rede.",
+        "Firewall de borda perimetral.",
+        "Roteador de núcleo da operadora."
       ],
       "answer": 0,
       "explanation": "Na hierarquia da ICP-Brasil, a Autoridade Certificadora (AC) é a entidade pública ou privada credenciada responsável por emitir, expedir, distribuir, revogar e gerenciar os certificados digitais, com apoio das Autoridades de Registro (AR) na validação presencial/remota da identidade.",
@@ -59403,11 +59403,11 @@
       "difficulty": "medium",
       "statement": "Ao utilizar um **Grande Modelo de Linguagem (LLM)** de Inteligência Artificial Generativa para resumir normas internas, o modelo gera uma resposta fluentemente redigida, porém **inventa um número de resolução do Banco Central que não existe**. Na literatura de IA, essa falha é denominada:",
       "options": [
-        "overclocking.",
-        "tokenização binária.",
+        "overclocking do processador.",
+        "tokenização binária dos dados.",
         "alucinação (hallucination).",
         "clustering hierárquico.",
-        "compilação JIT."
+        "compilação JIT do código-fonte."
       ],
       "answer": 2,
       "explanation": "Alucinação em LLMs ocorre quando o modelo probabilístico gera afirmações plausíveis na forma linguística, mas factualmente falsas ou inventadas. Em ambientes bancários, mitiga-se esse risco com RAG (Retrieval-Augmented Generation) e validação humana.",
@@ -60459,10 +60459,10 @@
       "statement": "No ecossistema do **Open Finance** e do **Pix**, a instituição autorizada pelo Banco Central que permite ao usuário **iniciar um pagamento diretamente de um aplicativo terceiro** (como um e-commerce ou gestor financeiro), sem precisar acessar o app do seu banco e sem reter os recursos da transação em conta própria, é chamada de:",
       "options": [
         "Iniciador de Transação de Pagamento (ITP).",
-        "Sociedade de Crédito Direto (SCD).",
-        "Câmara de Compensação de Cheques.",
-        "Banco de Desenvolvimento Regional.",
-        "Corretora de Valores Mobiliários."
+        "Sociedade de Crédito Direto (SCD) autorizada.",
+        "Câmara de Compensação de Cheques interbancária.",
+        "Banco de Desenvolvimento Regional público.",
+        "Corretora de Valores Mobiliários autorizada."
       ],
       "answer": 0,
       "explanation": "O Iniciador de Transação de Pagamento (ITP) presta serviço de iniciação de transação de pagamento sem gerenciar conta de pagamento e sem deter em momento algum os fundos transferidos na prestação do serviço, simplificando pagamentos via Pix no Open Finance.",
@@ -61794,11 +61794,11 @@
       "difficulty": "medium",
       "statement": "In a corporate loan contract: **\"The borrower must provide real estate as collateral, and the bond will reach maturity in five years.\"** In this context, the bolded terms **collateral** and **maturity** mean, respectively:",
       "options": [
-        "juros compostos e carência.",
-        "inadimplência e liquidez.",
+        "juros compostos e carência do financiamento.",
+        "inadimplência contratual e liquidez do ativo.",
         "garantia real (caução/colateral) e vencimento.",
-        "parcela mensal e amortização.",
-        "tarifa bancária e renovação."
+        "parcela mensal fixa e amortização programada.",
+        "tarifa bancária anual e renovação do vínculo."
       ],
       "answer": 2,
       "explanation": "In banking English, 'collateral' refers to an asset pledged as security/guarantee for a loan (garantia real), and 'maturity' refers to the date on which a financial instrument or loan becomes due for final payment (vencimento).",
@@ -62083,11 +62083,11 @@
       "difficulty": "medium",
       "statement": "Read the excerpt: **\"When the auditors reviewed the branch's accounts, they realized that the former manager had pretended to authorize the transfers.\"** The bolded verbs **realized** and **pretended** mean, respectively:",
       "options": [
-        "realizaram e pretenderam.",
+        "realizaram e pretenderam de fato.",
         "perceberam (deram-se conta) e fingiu.",
-        "executaram e planejaram.",
-        "lucraram e prometeram.",
-        "cancelaram e recusaram."
+        "executaram o serviço e planejaram a ação.",
+        "lucraram e prometeram transferir.",
+        "cancelaram as contas e recusaram tudo."
       ],
       "answer": 1,
       "explanation": "Both 'realize' and 'pretend' are classic false cognates in Cesgranrio exams. 'Realize' means to become aware / notice (perceber, dar-se conta), while 'pretend' means to act as if something were true / fake (fingir).",
@@ -62469,11 +62469,11 @@
       "difficulty": "easy",
       "statement": "Read the sentence: **\"Inflation showed signs of cooling in the third quarter; nevertheless, the Central Bank kept the benchmark rate unchanged.\"** The connector **nevertheless** expresses:",
       "options": [
-        "explicação causal (pois, porque).",
-        "exemplificação (por exemplo).",
-        "finalidade (a fim de que).",
+        "explicação causal (pois, porque) dos fatos.",
+        "exemplificação (por exemplo) do fato anterior.",
+        "finalidade (a fim de que) da medida adotada.",
         "concessão/contraste (no entanto, todavia).",
-        "alternância (ou)."
+        "alternância (ou) entre opções opostas."
       ],
       "answer": 3,
       "explanation": "'Nevertheless' (like 'however', 'nonetheless', 'yet') is an adversative/contrastive connector meaning 'no entanto', 'todavia', 'apesar disso'.",
@@ -62565,11 +62565,11 @@
       "difficulty": "medium",
       "statement": "In a board announcement: **\"Due to market turbulence, the bank decided to put off the initial public offering until next year, rather than call it off permanently.\"** In this context, **put off** and **call off** mean, respectively:",
       "options": [
-        "cancelar e aprovar.",
+        "cancelar e aprovar a operação.",
         "adiar (postergar) e cancelar.",
-        "antecipar e divulgar.",
-        "vender e comprar.",
-        "iniciar e encerrar."
+        "antecipar e divulgar a oferta.",
+        "vender as ações e comprar outras.",
+        "iniciar a oferta e encerrar."
       ],
       "answer": 1,
       "explanation": "In business English, 'put off' means to postpone/delay to a later date (adiar), whereas 'call off' means to cancel something altogether (cancelar).",
@@ -62855,10 +62855,10 @@
       "statement": "Read the passage: **\"When fintechs introduced zero-fee digital accounts, traditional banks initially underestimated their impact, which forced them to accelerate mobile investments later.\"** In this sentence, the pronouns **their** and **them** refer, respectively, to:",
       "options": [
         "zero-fee digital accounts (or fintechs); traditional banks.",
-        "traditional banks; fintechs.",
-        "mobile investments; customers.",
-        "fintechs; mobile investments.",
-        "traditional banks; zero-fee digital accounts."
+        "the traditional banks; the new fintechs mentioned first.",
+        "mobile investments made later; customers of digital accounts.",
+        "fintechs that introduced the accounts; mobile investments.",
+        "traditional banks; zero-fee digital accounts offered by fintechs."
       ],
       "answer": 0,
       "explanation": "Analysing the logical flow: traditional banks underestimated the impact of fintechs/zero-fee digital accounts ('their impact'), and this situation forced traditional banks ('them') to accelerate mobile investments.",
@@ -63144,8 +63144,8 @@
       "options": [
         "compreensivo (tolerante) e taxa de juros.",
         "confidencial e tarifa de manutenção.",
-        "resumido e lucro líquido.",
-        "duvidoso e empréstimo.",
+        "resumido e lucro líquido apurado no período.",
+        "duvidoso e empréstimo tomado pelo cliente.",
         "abrangente (completo) e imposto (tributo)."
       ],
       "answer": 4,
@@ -63431,11 +63431,11 @@
       "difficulty": "medium",
       "statement": "Read the excerpt: **\"Rising household debt has prompted commercial banks to tighten credit underwriting standards, prioritizing secured loans over unsecured personal credit lines.\"** Based strictly on the text, it can be inferred that commercial banks:",
       "options": [
-        "eliminated all secured loans from their portfolio.",
-        "reduced interest rates on unsecured personal credit lines to zero.",
-        "stopped lending to households altogether.",
+        "eliminated all secured loans from their portfolio after the rise in household debt.",
+        "reduced interest rates on unsecured personal credit lines to zero for household borrowers.",
+        "stopped lending to households altogether, regardless of guarantees or income verification.",
         "became more selective when approving credit, favoring loans backed by guarantees.",
-        "encouraged borrowers to take on higher unsecured debt."
+        "encouraged borrowers to take on higher unsecured debt despite rising household debt levels."
       ],
       "answer": 3,
       "explanation": "To 'tighten credit underwriting standards' means to become stricter/more selective in credit analysis, and 'prioritizing secured loans over unsecured' means favoring loans backed by collateral/guarantees over loans without guarantees.",
