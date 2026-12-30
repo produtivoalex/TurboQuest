@@ -452,7 +452,28 @@
         const eps = E.getProductState(state, entry.id);
         const started = Boolean((eps.done || 0) > 0 || (eps.campaignIndex || 0) > 0 || eps.activeSession);
         $('#productStart').disabled = false;
-        $('#productStart').textContent = started ? '▶ Continuar de onde parei' : '⚡ Estudar →';
+        $('#productStart').textContent = eps.activeSession ? '▶ Continuar missão pausada' : started ? '▶ Continuar de onde parei' : '⚡ Estudar →';
+        let restartBtn = $('#productRestartPaused');
+        if (eps.activeSession) {
+          if (!restartBtn) {
+            restartBtn = document.createElement('button');
+            restartBtn.id = 'productRestartPaused';
+            restartBtn.type = 'button';
+            restartBtn.className = 'outline';
+            restartBtn.style.cssText = 'width:100%;padding:11px;font-size:14px;margin-top:8px';
+            restartBtn.textContent = '↺ Recomeçar a missão do zero';
+            $('#productStart').after(restartBtn);
+            restartBtn.addEventListener('click', () => {
+              const ps2 = pState();
+              ps2.activeSession = null;
+              save();
+              restartBtn.remove();
+              $('#productStart').textContent = '▶ Continuar de onde parei';
+              renderTrailMap();
+              show('study');
+            });
+          }
+        } else if (restartBtn) restartBtn.remove();
       }
       show('product');
     });
@@ -491,11 +512,7 @@
       if (inStudyingNow && !isSoon) selectProduct(entry.id, true);
       else openOpportunityDetails(entry, isSoon);
     };
-    const handlePlay = () => {
-      sfx()?.click();
-      if (startedCard) selectProduct(entry.id, true);
-      else openOpportunityDetails(entry, isSoon);
-    };
+    const handlePlay = handleOpen;
 
     if (isSoon) {
       const lockOv = document.createElement('div');
@@ -597,12 +614,35 @@
         btn.type = 'button';
         btn.className = 'continue-bar';
         if (idx === 0) btn.id = 'continueMissionBar';
-        btn.innerHTML = `<b>Continue sua missão</b><span class="continue-ico" aria-hidden="true">${ico}</span>`;
+        const metaInfo = CONTEST_POSTER_META[entry.id] || {};
+        const pausedAt = eps.activeSession ? Math.min(eps.activeSession.queueIds?.length || 0, (eps.activeSession.at || 0) + 1) : 0;
+        btn.innerHTML = `<b>${eps.activeSession ? `▶ Continuar ${escapeSvgTxt(metaInfo.title || entry.title)} · questão ${pausedAt}` : 'Continue sua missão'}</b><span class="continue-ico" aria-hidden="true">${ico}</span>`;
         btn.addEventListener('click', async () => {
           sfx()?.click();
           await selectProduct(entry.id, !eps.activeSession);
           if (eps.activeSession) resume();
         });
+        if (eps.activeSession) {
+          const wrap = document.createElement('div');
+          wrap.style.cssText = 'display:flex;gap:8px;align-items:stretch';
+          btn.style.flex = '1';
+          const restartBtn = document.createElement('button');
+          restartBtn.type = 'button';
+          restartBtn.className = 'outline';
+          restartBtn.textContent = '↺ Recomeçar';
+          restartBtn.addEventListener('click', async () => {
+            sfx()?.click();
+            await selectProduct(entry.id, false);
+            const ps2 = pState();
+            ps2.activeSession = null;
+            save();
+            renderTrailMap();
+            show('study');
+            renderHome();
+          });
+          wrap.append(btn, restartBtn);
+          return wrap;
+        }
         return btn;
       }));
     }
@@ -4582,7 +4622,7 @@
   if ($('#navHome')) $('#navHome').addEventListener('click', () => { sfx()?.click(); if (session) pause(); show('home'); });
   if ($('#openProduct')) $('#openProduct').addEventListener('click', () => { renderProductDetails(); show('product'); });
   $('#productBack').addEventListener('click', () => show('home'));
-  $('#productStart').addEventListener('click', () => { renderTrailMap(); show('study'); });
+  $('#productStart').addEventListener('click', () => { if (pState().activeSession) { resume(); return; } renderTrailMap(); show('study'); });
   if ($('#oppPrev')) $('#oppPrev').addEventListener('click', () => scrollCarousel('#libraryCards', -1));
   if ($('#oppNext')) $('#oppNext').addEventListener('click', () => scrollCarousel('#libraryCards', 1));
   if ($('#studPrev')) $('#studPrev').addEventListener('click', () => scrollCarousel('#studyingNowCards', -1));
