@@ -345,6 +345,37 @@
     @keyframes wingFlap{from{transform:rotate(0)}to{transform:rotate(-38deg)}}
     @keyframes wingFlapR{from{transform:rotate(0)}to{transform:rotate(38deg)}}
     @media (prefers-reduced-motion: reduce){.seg-next,.trail-sparkle,.duo-node.just-unlocked,.walk-fly .owl-wing-l,.walk-fly .owl-wing-r{animation:none}}
+
+    /* Upgrade visual trilha v128: sprite 3D, nós gloss, caminho luminoso */
+    .trail-hud-chips{display:inline-flex;gap:6px;margin-left:auto}
+    .trail-hud-chip{background:rgba(8,12,24,.72);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(6px);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:900;color:#f8fafc}
+    .owl-figure{display:block;line-height:0}
+    .owl-sprite{height:104px;width:auto;display:block;animation:owlFloat 2.8s ease-in-out infinite;filter:drop-shadow(0 12px 16px rgba(2,6,23,.75)) drop-shadow(0 0 16px rgba(251,191,36,.45))}
+    .trail-inline-owl .owl-speech{font-size:10.5px;max-width:130px;background:rgba(8,12,24,.82);backdrop-filter:blur(6px)}
+    .trail-walker-owl{width:auto;height:auto}
+    .trail-walker-owl .owl-sprite{height:96px;animation:none}
+    .duo-node{width:88px;height:88px;font-size:36px;border:3px solid rgba(255,255,255,.35);background:radial-gradient(circle at 32% 24%,#475569,#1e293b 55%,#0f172a);box-shadow:0 9px 0 #070d1a,0 18px 30px rgba(2,6,23,.65),inset 0 -10px 16px rgba(0,0,0,.45)}
+    .duo-node::after{content:"";position:absolute;left:12%;right:12%;top:6%;height:42%;border-radius:50%;background:linear-gradient(180deg,rgba(255,255,255,.5),rgba(255,255,255,.05));pointer-events:none;z-index:2}
+    .duo-icon{position:relative;z-index:1;filter:drop-shadow(0 3px 5px rgba(0,0,0,.55))}
+    .duo-node:active:not(:disabled){transform:translateY(5px);box-shadow:0 4px 0 #070d1a,0 10px 18px rgba(2,6,23,.6),inset 0 -8px 14px rgba(0,0,0,.45)}
+    .duo-node.is-done{background:radial-gradient(circle at 32% 24%,#6ee7b7,#10b981 52%,#047857);border-color:#a7f3d0;box-shadow:0 9px 0 #064e3b,0 18px 30px rgba(16,185,129,.45),inset 0 -10px 16px rgba(0,0,0,.35)}
+    .duo-node.is-active{background:radial-gradient(circle at 32% 24%,#fde68a,#f59e0b 50%,#ea580c);border-color:#fef08a;box-shadow:0 9px 0 #9a3412,0 0 44px rgba(245,158,11,.8),inset 0 -10px 16px rgba(0,0,0,.3)}
+    .duo-node.is-active::before{content:"";position:absolute;inset:-16px;border-radius:50%;background:conic-gradient(from 0deg,transparent 0 12deg,rgba(253,224,71,.55) 12deg 20deg,transparent 20deg 45deg,rgba(253,224,71,.55) 45deg 53deg,transparent 53deg 90deg,rgba(253,224,71,.55) 90deg 98deg,transparent 98deg 135deg,rgba(253,224,71,.55) 135deg 143deg,transparent 143deg 180deg,rgba(253,224,71,.55) 180deg 188deg,transparent 188deg 225deg,rgba(253,224,71,.55) 225deg 233deg,transparent 233deg 270deg,rgba(253,224,71,.55) 270deg 278deg,transparent 278deg 315deg,rgba(253,224,71,.55) 315deg 323deg,transparent 323deg 360deg);-webkit-mask:radial-gradient(circle,transparent 58%,#000 60%);mask:radial-gradient(circle,transparent 58%,#000 60%);animation:raysSpin 14s linear infinite;pointer-events:none;z-index:0}
+    @keyframes raysSpin{to{transform:rotate(360deg)}}
+    .duo-node.is-boss{width:102px;height:102px;font-size:44px}
+    .duo-node.is-boss.is-active{background:radial-gradient(circle at 32% 24%,#f9a8d4,#ec4899 50%,#9333ea);border-color:#fbcfe8;box-shadow:0 10px 0 #6b21a8,0 0 48px rgba(236,72,153,.8),inset 0 -10px 16px rgba(0,0,0,.3)}
+    .duo-node.is-locked{opacity:.55;filter:grayscale(.35) brightness(.85)}
+    .duo-stars{font-size:18px;letter-spacing:2px;min-height:24px;filter:drop-shadow(0 3px 6px rgba(0,0,0,.8)) drop-shadow(0 0 8px rgba(251,191,36,.65))}
+    .duo-bubble{top:-48px;z-index:4;font-size:13px;padding:6px 14px;box-shadow:0 8px 20px rgba(0,0,0,.55)}
+    .duo-label{margin-top:10px;background:rgba(8,12,24,.68);backdrop-filter:blur(7px);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:5px 14px;max-width:230px;box-shadow:0 8px 18px rgba(0,0,0,.45)}
+    .duo-label b{font-size:13px}
+    .duo-label small{font-size:11.5px;color:#bfdbfe}
+    .trail-phase-banner{background:rgba(8,12,24,.68);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.2);padding:7px 18px;font-size:12.5px;box-shadow:0 10px 24px rgba(0,0,0,.5)}
+    .world-scene-shade{background:radial-gradient(ellipse at 50% 42%,rgba(5,8,16,.16) 0%,rgba(5,8,16,.34) 55%,rgba(5,8,16,.72) 100%),linear-gradient(180deg,rgba(5,8,16,.45),transparent 30%,transparent 70%,rgba(5,8,16,.6))}
+    .seg-done{filter:drop-shadow(0 0 7px rgba(251,191,36,.9))}
+    .seg-next{filter:drop-shadow(0 0 9px rgba(253,224,71,1))}
+    .seg-walk-lit{stroke-width:11}
+    @media (prefers-reduced-motion: reduce){.owl-sprite,.duo-node.is-active::before{animation:none}}
     .trail-phase-banner{position:relative;z-index:2;display:inline-flex;align-items:center;gap:6px;background:rgba(8,10,16,0.65);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,0.14);border-radius:999px;padding:5px 14px;font-size:11.5px;font-weight:850;color:#f8fafc;margin:0 auto 10px}
     .chalkboard{background:radial-gradient(circle at 25% 15%,rgba(255,255,255,0.045),transparent 60%),#09110d;border:0!important;border-radius:18px;padding:13px 14px 12px;margin-top:10px;box-shadow:0 20px 46px rgba(0,0,0,0.78);font-family:"Patrick Hand","Plus Jakarta Sans",sans-serif;color:#f3f4ef}
     .post-answer-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:10px;padding:10px 12px;border-radius:14px;background:rgba(15,23,42,0.88);border:1px solid rgba(59,130,246,0.28);animation:chalkWrite .24s ease}
@@ -671,6 +702,7 @@
     <div class="trail-wrap" id="trailMapCard">
       <div class="trail-head">
         <b id="phaseTitle">🗺️ Fase 1 · Portões da Banca</b>
+        <span class="trail-hud-chips"><span class="trail-hud-chip" id="trailHudStreak">🔥 0</span><span class="trail-hud-chip" id="trailHudCoins">🪙 0</span><span class="trail-hud-chip" id="trailHudShields">🛡️ 0</span></span>
         <small id="trailProgressText">0 / 5 missões</small>
       </div>
       <div class="blitz-bar" id="weeklyBlitzBar">
@@ -964,8 +996,8 @@
 </div>
 <div class="fx-overlay" id="fxOverlay" aria-hidden="true"></div>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
-<script src="/sfx.js?v=20261230trilha" defer></script>
-<script src="/engine.js?v=20261230trilha" defer></script>
+<script src="/sfx.js?v=20261230coruja3d" defer></script>
+<script src="/engine.js?v=20261230coruja3d" defer></script>
 <script src="/app.js?v=20261230continua" defer></script>
 </body>
 </html>

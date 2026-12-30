@@ -793,6 +793,10 @@
     const role = $('#role')?.value || manifest?.roles?.[0]?.id || '';
     const phase = E.getCampaignPhaseState(bank, manifest, role, ps, state, viewPhaseIdx);
     if ($('#phaseTitle')) $('#phaseTitle').textContent = `🗺️ Fase ${phase.phaseNumber} · ${phase.phaseTitle}`;
+    const hudNow = computePlayerHud();
+    if ($('#trailHudStreak')) $('#trailHudStreak').textContent = `🔥 ${hudNow.streak}`;
+    if ($('#trailHudCoins')) $('#trailHudCoins').textContent = `🪙 ${state.coins || 0}`;
+    if ($('#trailHudShields')) $('#trailHudShields').textContent = `🛡️ ${state.shields || 0}`;
     if ($('#trailProgressText')) $('#trailProgressText').textContent = `${phase.completedMissions}/${phase.totalMissions} missões`;
     const avatarIcon = (E.AVATARS?.find(a => a.id === state.avatar)?.icon) || (activeProductId === 'gcm-parnaiba-2026' ? '🧑‍✈️' : '🏦');
 
@@ -862,11 +866,38 @@
         </svg>
         ${o.prop ? `<span class="owl-prop" aria-hidden="true">${o.prop}</span>` : ''}`;
     }
+    const OWL_SPRITES = {
+      guarda: '/assets/owl-guarda.png',
+      prf: '/assets/owl-guarda.png',
+      presidiaria: '/assets/owl-presidiaria.png',
+      banqueira: '/assets/owl-banqueira.png',
+      transito: '/assets/owl-transito.png',
+      agente: '/assets/owl-transito.png'
+    };
+    function owlFigure(outfit) {
+      const holder = document.createElement('span');
+      holder.className = 'owl-figure';
+      const img = document.createElement('img');
+      img.className = 'owl-sprite';
+      img.src = OWL_SPRITES[outfit] || OWL_SPRITES.guarda;
+      img.alt = '';
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      img.addEventListener('error', () => { holder.innerHTML = owlSvg(outfit); }, { once: true });
+      holder.append(img);
+      return holder;
+    }
     function createInlineOwl(speech, outfit) {
       const wrap = document.createElement('div');
       wrap.className = 'trail-inline-owl';
       wrap.setAttribute('aria-hidden', 'true');
-      wrap.innerHTML = `${owlSvg(outfit)}${speech ? `<div class="owl-speech">${speech}</div>` : ''}`;
+      wrap.append(owlFigure(outfit));
+      if (speech) {
+        const sp = document.createElement('div');
+        sp.className = 'owl-speech';
+        sp.textContent = speech;
+        wrap.append(sp);
+      }
       return wrap;
     }
 
@@ -1066,14 +1097,28 @@
         const isPausedHere = savedMission && savedMission.globalIdx === m.globalIdx;
         btn.innerHTML = `
           ${m.status === 'active' ? `<span class="duo-bubble">${isPausedHere ? 'CONTINUAR!' : 'COMEÇAR!'}</span>` : ''}
-          <span>${m.status === 'done' ? '✓' : m.status === 'locked' ? '🔒' : m.icon}</span>
+          <span class="duo-icon">${m.status === 'done' ? '✓' : m.status === 'locked' ? '🔒' : m.icon}</span>
         `;
         if (m.status !== 'locked') {
           btn.addEventListener('click', () => startTrailNode(m));
         }
+        btn.title = `${m.title} · ${m.condLabel}`;
         const lbl = document.createElement('div');
         lbl.className = 'duo-label';
-        lbl.innerHTML = `<b>${m.title}</b><small>${m.condLabel}</small>`;
+        const shortSubj = String(m.subject || '')
+          .replace('Língua Portuguesa', 'Português')
+          .replace('Raciocínio Lógico-Matemático', 'Raciocínio Lógico')
+          .replace('Matemática Financeira e RLM', 'Mat. Financeira')
+          .replace('Matemática e Raciocínio Lógico', 'Matemática')
+          .replace('Conhecimentos Bancários', 'Bancários')
+          .replace('Legislação de Trânsito', 'Trânsito')
+          .replace('Direito Constitucional', 'Constitucional')
+          .replace('Direito Administrativo', 'Administrativo')
+          .replace('Direito Penal', 'Penal')
+          .replace('Legislação Municipal', 'Leg. Municipal')
+          .replace('Conhecimentos Regionais', 'Regionais')
+          .replace('Tecnologia da Informação', 'Informática');
+        lbl.innerHTML = `<b>${m.isBoss ? '👑 Chefão' : m.title}</b>${shortSubj ? `<small>${escapeSvgTxt(shortSubj)}</small>` : ''}`;
         row.append(btn, lbl);
         pathCol.append(row);
       }
@@ -1109,14 +1154,14 @@
           const from = p.list[i]?.status, to = p.list[i + 1]?.status;
           if (to === 'done' || (from === 'done' && to === 'locked')) {
             // Concluído: dourado brilhando (halo + núcleo).
-            paths += `<path d="${d}" fill="none" stroke="#f59e0b" stroke-width="13" stroke-linecap="round" opacity=".28"/>`
-              + `<path class="seg-done" d="${d}" fill="none" stroke="#fbbf24" stroke-width="6" stroke-linecap="round"/>`;
+            paths += `<path d="${d}" fill="none" stroke="#f59e0b" stroke-width="17" stroke-linecap="round" opacity=".30"/>`
+              + `<path class="seg-done" d="${d}" fill="none" stroke="#fcd34d" stroke-width="9" stroke-linecap="round" stroke-dasharray="0.1 16"/>`;
           } else if (from === 'done' && to === 'active') {
             // Até a missão atual: pontinhos dourados pulsando em sequência.
-            paths += `<path d="${d}" fill="none" stroke="#475569" stroke-width="5" stroke-linecap="round" stroke-dasharray="0.1 13" opacity=".55"/>`
-              + `<path class="seg-next" d="${d}" fill="none" stroke="#fde047" stroke-width="7" stroke-linecap="round" stroke-dasharray="0.1 13"/>`;
+            paths += `<path d="${d}" fill="none" stroke="#64748b" stroke-width="7" stroke-linecap="round" stroke-dasharray="0.1 16" opacity=".5"/>`
+              + `<path class="seg-next" d="${d}" fill="none" stroke="#fde047" stroke-width="10" stroke-linecap="round" stroke-dasharray="0.1 16"/>`;
           } else {
-            paths += `<path d="${d}" fill="none" stroke="#475569" stroke-width="5" stroke-linecap="round" stroke-dasharray="0.1 13" opacity=".6"/>`;
+            paths += `<path d="${d}" fill="none" stroke="#64748b" stroke-width="7" stroke-linecap="round" stroke-dasharray="0.1 16" opacity=".45"/>`;
           }
         }
         p.svg.innerHTML = paths;
@@ -1130,7 +1175,7 @@
         if (pts[anchorIdx]) {
           const pt = pts[anchorIdx];
           const side = pt.x <= sRect.width / 2 ? 1 : -1;
-          const owlX = Math.max(38, Math.min(sRect.width - 38, pt.x + side * 86));
+          const owlX = Math.max(52, Math.min(sRect.width - 52, pt.x + side * 104));
           p.inlineOwl.style.left = `${owlX}px`;
           p.inlineOwl.style.top = `${pt.y}px`;
           p.inlineOwl.dataset.anchorIdx = String(p.list[anchorIdx].globalIdx);
@@ -1151,13 +1196,13 @@
             seg.svg.append(lit);
             const len = lit.getTotalLength ? lit.getTotalLength() : 0;
             if (len) {
-              lit.style.strokeDasharray = `0.1 13`;
+              lit.style.strokeDasharray = `0.1 16`;
               lit.style.strokeDashoffset = String(len);
             }
             const walker = document.createElement('div');
             walker.className = `trail-walker-owl walk-${mode}`;
             walker.setAttribute('aria-hidden', 'true');
-            walker.innerHTML = owlSvg(seg.world?.outfit);
+            walker.append(owlFigure(seg.world?.outfit));
             walker.style.left = `${seg.a.x}px`;
             walker.style.top = `${seg.a.y}px`;
             seg.stage.append(walker);
