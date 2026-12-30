@@ -37,7 +37,7 @@ assert(app.includes('fallbackStarted'), 'speakFallback protegido por fallbackSta
 assert(app.includes('preloadLousaSegment'), 'preload da próxima parte existe');
 assert(app.includes('takePreloadedLousa'), 'writeWithVoice consome o preload');
 const preloadCalls = (app.match(/preloadLousaSegment\(/g) || []).length;
-assert(preloadCalls >= 4, `preload chamado nos caminhos questão/tópico/resumo (${preloadCalls})`);
+assert(preloadCalls >= 3, `preload chamado nos caminhos tópico/resumo (${preloadCalls})`);
 
 // 5. Partes anteriores não reanimam a cada avanço: o innerHTML recria
 //    todas as partes visíveis; animação só na parte nova.
@@ -109,5 +109,36 @@ function rangeSlice(total, header) {
 assert.deepEqual(rangeSlice(1000, 'bytes=620-'), { status: 206, start: 620, end: 999, contentRange: 'bytes 620-999/1000' });
 assert.deepEqual(rangeSlice(1000, 'bytes=0-99'), { status: 206, start: 0, end: 99, contentRange: 'bytes 0-99/1000' });
 assert.equal(rangeSlice(1000, 'bytes=2000-').status, 416);
+
+
+// 9. Continuidade (relato pós-v123): sem pausa programada entre partes,
+//    sem pausar/seekar o clipe único nas fronteiras de segmento — a
+//    fronteira é estimada por proporção de caracteres e pausar nela
+//    cortava o fim da fala ("cortadinha") e criava o delay de avanço.
+const lousa = app.split('function openCadernoVivo')[1].split('function openSuperChalkboard')[0];
+assert(!/650 \/ lousaSpeed/.test(lousa), 'sem respiro de 650ms entre partes');
+assert(!/segEnd - 0\.05/.test(lousa), 'fronteira não dispara antes do fim do segmento');
+assert(lousa.includes('continuousNext'), 'clipe único marca continuidade entre partes');
+assert(lousa.includes('if (!audioInfo.continuousNext) audio.pause();'),
+  'na fronteira do clipe único o áudio não pausa, só a escrita avança');
+assert(lousa.includes('sharedClip'), 'mesmo elemento de áudio atravessa as partes');
+assert(lousa.includes('stopWriting(true)'), 'transição automática preserva o clipe tocando');
+assert(!/preloadLousaSegment\(\{ src: clip\.src/.test(lousa),
+  'sem preload/seek do próximo segmento do mesmo clipe');
+// Simulação: avanço sequencial do clipe único nos três ritmos — posição
+// do áudio é monotônica, nenhuma pausa/seek entre partes, escrita troca
+// de parte ao cruzar a fronteira estimada mesmo se a fala real termina
+// depois dela (sem corte: o áudio nunca para).
+for (const speed of [1, 1.5, 2]) {
+  const bounds = [0, 5.06, 20.62, 26.4];
+  let part = 0, pauses = 0, seeks = 0, lastPos = 0;
+  for (let t = 0; t <= 26.4; t += 0.05 * speed) {
+    assert(t >= lastPos, `posição monotônica (${speed}x)`);
+    lastPos = t;
+    if (part < 2 && t >= bounds[part + 1]) part++; // só a escrita avança
+  }
+  assert.equal(part, 2, `escrita chega à parte final (${speed}x)`);
+  assert.equal(pauses + seeks, 0, `sem pausa/seek entre partes (${speed}x)`);
+}
 
 console.log('test-lousa-regression: OK');

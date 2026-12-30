@@ -2449,18 +2449,35 @@
       return entry.audio;
     }
 
-    function stopWriting() {
+    // Clipe único da questão tocando de forma contínua entre as partes:
+    // o mesmo elemento de áudio atravessa as fronteiras de segmento sem
+    // pausar nem seekar — só a escrita avança. Pausar/seekar em cada
+    // fronteira (estimada por proporção de caracteres) cortava o fim da
+    // fala e criava o delay entre partes (relato de 30/12/2026, pós-v123).
+    let sharedClip = null; // { src, audio }
+    function stopSharedClip() {
+      if (!sharedClip) return;
+      try { sharedClip.audio.pause(); sharedClip.audio.removeAttribute('src'); } catch {}
+      sharedClip = null;
+    }
+    function stopWriting(keepSharedClip = false) {
       clearTimeout(autoTimer);
       writePending = false;
       pauseOnStart = false;
       if (writing) { writing.cancel(); writing = null; }
+      if (!keepSharedClip) stopSharedClip();
     }
 
     // Escreve as palavras progressivamente com o lápis acompanhando o ponto
     // exato da escrita, sincronizado com o áudio neural ou com a voz do
     // navegador. onDone roda quando a escrita termina.
     function writeWithVoice(rootEl, text, audioInfo, onDone, spokenPrefix = '') {
-      stopWriting();
+      // keepSharedClip: na transição automática entre partes do clipe
+      // único, o áudio NÃO para — a próxima parte reaproveita o elemento
+      // já tocando. Fechar/trocar de explicação chama stopWriting() sem
+      // o flag e encerra o clipe.
+      stopWriting(true);
+      if (sharedClip && sharedClip.src !== audioInfo?.src) stopSharedClip();
       const sheet = body.querySelector('.cv-sheet');
       const { words, total } = tokenizeLousaWords(rootEl);
       const pencil = document.createElement('div');
@@ -2606,9 +2623,12 @@
 
       function playVoiceOnly(t, info) {
         if (info?.src) {
-          audio = takePreloadedLousa(info) || new Audio(info.src);
+          const reuse = info.continuous && sharedClip?.src === info.src && !sharedClip.audio.ended
+            ? sharedClip.audio : null;
+          audio = reuse || takePreloadedLousa(info) || new Audio(info.src);
+          if (info.continuous) sharedClip = { src: info.src, audio };
           applyAudioSpeed();
-          if (info.segEnd > info.segStart) {
+          if (info.segEnd > info.segStart && !info.continuousNext) {
             audio.addEventListener('timeupdate', () => { if (audio && audio.currentTime >= info.segEnd) audio.pause(); });
           }
           const playOnce = () => {
@@ -2619,7 +2639,7 @@
           // Segmento: só toca depois de o seek confirmar a posição.
           // Tocar antes fazia o clipe recomeçar do início; se o seek
           // não confirmar, cai para a voz de reserva — nunca toca do 0.
-          if (info.segStart > 0 && Math.abs(audio.currentTime - info.segStart) > 0.75) {
+          if (!reuse && info.segStart > 0 && Math.abs(audio.currentTime - info.segStart) > 0.75) {
             let attempts = 0;
             const doSeek = () => {
               if (finished || !audio || playbackStarted) return;
@@ -2680,7 +2700,10 @@
       if (cadernoVoiceOn && audioInfo?.src) {
         // Reaproveita o elemento pré-carregado e já posicionado no
         // segmento durante a parte anterior, quando houver.
-        audio = takePreloadedLousa(audioInfo) || new Audio(audioInfo.src);
+        const reuseClip = audioInfo.continuous && sharedClip?.src === audioInfo.src && !sharedClip.audio.ended
+          ? sharedClip.audio : null;
+        audio = reuseClip || takePreloadedLousa(audioInfo) || new Audio(audioInfo.src);
+        if (audioInfo.continuous) sharedClip = { src: audioInfo.src, audio };
         audio.preload = 'auto';
         applyAudioSpeed();
         // Clipe em segmentos (explicação da questão): toca só o trecho
@@ -2694,8 +2717,8 @@
             estDur = segEnd > segStart ? segEnd - segStart : audio.duration;
           }
         });
-        audio.addEventListener('ended', () => { if (playbackStarted) setProgress(1); });
-        audio.addEventListener('error', () => { if (finished) return; audio = null; speakFallback(plain); });
+        audio.addEventListener('ended', () => { if (playbackStarted && !finished) setProgress(1); });
+        audio.addEventListener('error', () => { if (finished) return; if (sharedClip?.audio === audio) sharedClip = null; audio = null; speakFallback(plain); });
         let lastAudioTime = -1;
         let lastAdvanceAt = performance.now();
         const audioLoop = () => {
@@ -2704,8 +2727,12 @@
           if (paused) { lastAdvanceAt = performance.now(); raf = requestAnimationFrame(audioLoop); return; }
           const now = performance.now();
           if (audio.currentTime !== lastAudioTime) { lastAudioTime = audio.currentTime; lastAdvanceAt = now; }
-          if (segEnd > segStart && audio.currentTime >= segEnd - 0.05) {
-            audio.pause();
+          if (segEnd > segStart && audio.currentTime >= segEnd) {
+            // Fronteira de segmento do clipe único: a escrita avança,
+            // mas o áudio segue tocando direto para a próxima parte —
+            // sem pausa, sem seek, sem cortar o fim da fala (a
+            // fronteira é estimada; pausar nela cortava a frase).
+            if (!audioInfo.continuousNext) audio.pause();
             loopRunning = false;
             setProgress(1);
             return;
@@ -2746,7 +2773,7 @@
           audio.play().then(() => { if (!loopRunning) audioLoop(); })
             .catch(() => { if (finished || paused) return; audio = null; speakFallback(plain); });
         };
-        if (segStart > 0 && Math.abs(audio.currentTime - segStart) > 0.75) {
+        if (!reuseClip && segStart > 0 && Math.abs(audio.currentTime - segStart) > 0.75) {
           let seekAttempts = 0;
           const confirmSeek = () => {
             if (seekDone || finished || !audio) return;
@@ -2905,12 +2932,10 @@
           body.querySelector('.cv-footer')?.scrollIntoView?.({ block: 'end', behavior: 'smooth' });
           return;
         }
-        if (tapBtn) { tapBtn.classList.remove('is-writing'); tapBtn.innerHTML = '<span class="cv-tap-dot"></span> Toque para avançar'; }
-        autoTimer = setTimeout(() => {
-          if (gen !== renderGen || modal.hidden || mode !== 'pencil') return;
-          partIdx = partAtRender + 1;
-          renderModal('newPart');
-        }, 650 / lousaSpeed);
+        // Sem respiro programado: a próxima parte entra na hora, como
+        // um áudio completo. Pausa só se ele tocar na tela.
+        partIdx = partAtRender + 1;
+        renderModal('newPart');
       };
       const startWriting = (el, text, info, onDone, prefix) => {
         writePending = false;
@@ -2943,12 +2968,16 @@
             let segInfo = null;
             if (clip?.seg && clip.dur) {
               const bounds = [0, clip.seg[0], clip.seg[1], 1];
-              segInfo = { src: clip.src, dur: clip.dur, segStart: bounds[partAtRender] * clip.dur, segEnd: bounds[partAtRender + 1] * clip.dur };
-              // Próximo segmento já baixa e posiciona durante esta
-              // parte: a transição não pausa esperando seek.
-              if (partAtRender + 1 < bounds.length - 1) {
-                preloadLousaSegment({ src: clip.src, dur: clip.dur, segStart: bounds[partAtRender + 1] * clip.dur, segEnd: bounds[partAtRender + 2] * clip.dur });
-              }
+              segInfo = {
+                src: clip.src, dur: clip.dur,
+                segStart: bounds[partAtRender] * clip.dur,
+                segEnd: bounds[partAtRender + 1] * clip.dur,
+                // Um clipe só, tocando direto do início ao fim: as
+                // partes reaproveitam o mesmo elemento e a fronteira
+                // só avança a escrita, sem pausar nem seekar o áudio.
+                continuous: true,
+                continuousNext: partAtRender + 1 < bounds.length - 1,
+              };
             }
             startWriting(newPartEl, curExpl.audioSegs[partAtRender], segInfo, onPartDone(tapBtn), partAtRender === 0 ? `${curExpl.title}. ` : '');
             return;
