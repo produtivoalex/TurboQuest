@@ -2,14 +2,25 @@ const PIN_RE = /^\d{4}$/;
 
 // Limite simples por IP: freia força bruta sobre os 10 mil PINs sem
 // atrapalhar o uso normal (sync a cada 25s fica bem abaixo do teto).
-async function rateLimited(request, env) {
-  if (!env?.TQ_SYNC) return false;
+// O contador fica em memória do isolate, NUNCA no KV: o plano gratuito
+// só permite 1.000 escritas de KV por dia, e gravar o contador a cada
+// requisição (pull a cada 25s + push a cada resposta) consumia metade
+// da cota diária antes do meio-dia (alerta Cloudflare de 30/12/2026).
+// Isolates diferentes contam separado, então o teto é aproximado —
+// suficiente para frear força bruta sem gastar escrita de KV.
+const rlBuckets = new Map();
+function rateLimited(request) {
   const ip = request.headers.get('cf-connecting-ip') || 'unknown';
   const bucket = Math.floor(Date.now() / 60000);
-  const key = `rl:${ip}:${bucket}`;
-  const count = Number(await env.TQ_SYNC.get(key)) || 0;
+  const key = `${ip}:${bucket}`;
+  const count = rlBuckets.get(key) || 0;
   if (count >= 120) return true;
-  await env.TQ_SYNC.put(key, String(count + 1), { expirationTtl: 120 });
+  rlBuckets.set(key, count + 1);
+  if (rlBuckets.size > 1000) {
+    for (const k of rlBuckets.keys()) {
+      if (!k.endsWith(`:${bucket}`)) rlBuckets.delete(k);
+    }
+  }
   return false;
 }
 
@@ -28,7 +39,7 @@ export async function onRequestGet({ request, env }) {
   if (!env?.TQ_SYNC) {
     return Response.json({ ok: false, reason: 'kv_not_configured' }, { status: 501 });
   }
-  if (await rateLimited(request, env)) {
+  if (rateLimited(request)) {
     return Response.json({ ok: false, error: 'Muitas tentativas. Aguarde um minuto.' }, { status: 429 });
   }
   const raw = await env.TQ_SYNC.get(`pin:${pin}`);
@@ -52,7 +63,7 @@ export async function onRequestPost({ request, env }) {
   if (!env?.TQ_SYNC) {
     return Response.json({ ok: false, reason: 'kv_not_configured' }, { status: 501 });
   }
-  if (await rateLimited(request, env)) {
+  if (rateLimited(request)) {
     return Response.json({ ok: false, error: 'Muitas tentativas. Aguarde um minuto.' }, { status: 429 });
   }
   await env.TQ_SYNC.put(`pin:${pin}`, JSON.stringify(body.payload));
