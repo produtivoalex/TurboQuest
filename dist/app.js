@@ -347,18 +347,6 @@
       forecast: 'Previsão: 2026/2027',
       subjects: 'Seguridade Social, Português, Ética, Constitucional, Administrativo, RLM e Informática'
     },
-    'soon-prf': {
-      title: 'PRF',
-      badge: 'Em breve',
-      accent: '#ef4444',
-      font: "'Bebas Neue', sans-serif",
-      bg: '/assets/bg-prf.webp',
-      lockupAlign: 'left',
-      lockupHtml: `<span style="font-size:8.5px;font-weight:900;letter-spacing:.18em;color:#ef4444">OPERAÇÃO RODOVIA</span><span style="font-family:'Bebas Neue',sans-serif;font-size:36px;letter-spacing:.08em;line-height:.9;color:#fff">PRF</span>`,
-      salary: 'R$ 10.790,87 inicial',
-      forecast: 'Previsão: 2026/2027',
-      subjects: 'Leg. de Trânsito, Português, RLM, Informática, Física, Direito Penal, Processo Penal e Const.'
-    },
     'soon-bb': {
       title: 'Banco do Brasil',
       badge: 'Em breve',
@@ -399,7 +387,6 @@
 
   const COMING_SOON_OPPORTUNITIES = [
     { id: 'soon-inss', title: 'INSS · Técnico do Seguro Social', isPre: true },
-    { id: 'soon-prf', title: 'PRF · Policial Rodoviário Federal', isPre: false },
     { id: 'soon-bb', title: 'Banco do Brasil · Escriturário', isPre: true },
     { id: 'soon-caixa', title: 'Caixa Econômica Federal', isPre: true },
     { id: 'soon-petrobras', title: 'Petrobras · Técnico / Analista', isPre: false }
@@ -412,7 +399,6 @@
     'carreiras-bancarias-2026': 'Combo BNB, BB e Caixa · Escriturário / Técnico Bancário',
     'gcm-parnaiba-2026': 'Guarda Civil Municipal · Segurança e Trânsito Urbano',
     'soon-inss': 'INSS · Técnico do Seguro Social (Atendimento e Benefícios)',
-    'soon-prf': 'PRF · Policial Rodoviário Federal (Fiscalização e Patrulha)',
     'soon-bb': 'Banco do Brasil · Escriturário (Agente Comercial e TI)',
     'soon-caixa': 'Caixa Econômica Federal · Técnico Bancário Novo',
     'bnb-analista-bancario-2027': 'Banco do Nordeste · Analista Bancário · FGV',
@@ -1682,7 +1668,7 @@
   // Explicação da própria questão no modelo dos packs: título com analogia
   // do cotidiano, dúvida do Caio na ilustração da questão, explicação com
   // exemplo da vida real e o segredo da banca com o gabarito — 3 partes
-  // com "Toque na tela" e clipe gravado em 3 segmentos na voz dos packs.
+  // com avanço automático e clipe gravado em 3 segmentos na voz dos packs.
   function questionLousaExplanation(q, authored, clipKey) {
     const cs = getQuestionChalkScene(q);
     const letter = String.fromCharCode(65 + (q.answer ?? 0));
@@ -2419,9 +2405,19 @@
     let mode = 'pencil'; // 'pencil' | 'schema'
     let partIdx = 0;
     let writing = null;
+    // Geração do render atual: continuações assíncronas (carregar manifesto
+    // de áudio) de um render antigo NÃO podem iniciar escrita no render
+    // novo — era uma das causas da lousa "voltar do início" ao tocar.
+    let renderGen = 0;
+    let autoTimer = 0;
+    let writePending = false;
+    let pauseOnStart = false;
     const reducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches;
 
     function stopWriting() {
+      clearTimeout(autoTimer);
+      writePending = false;
+      pauseOnStart = false;
       if (writing) { writing.cancel(); writing = null; }
     }
 
@@ -2441,6 +2437,15 @@
       let audio = null;
       let finished = false;
       let shown = 0;
+      // Pausa/retomada pelo toque: congela áudio, voz e temporizador no
+      // ponto exato, sem reiniciar a escrita nem o clipe.
+      let paused = false;
+      let pauseStartedAt = 0;
+      let pendingSpeech = null;
+      let audioLoopFn = null;
+      let loopRunning = false;
+      let playbackRequested = false;
+      const effectiveNow = () => (paused ? pauseStartedAt : performance.now());
 
       // A voz lê também o que não está escrito na parte (título da
       // explicação + fala do personagem). Sem descontar esse trecho, a
@@ -2487,7 +2492,8 @@
         pencil.remove();
         cancelAnimationFrame(raf);
         if (writing && writing.token === token) writing = null;
-        (body.querySelector('.cv-footer') || rootEl).scrollIntoView?.({ block: 'end', behavior: 'smooth' });
+        // Sem rolar para o rodapé aqui: quem decide a rolagem é o onDone
+        // (avanço automático rola para a parte nova; última parte, rodapé).
         onDone?.();
       }
 
@@ -2500,8 +2506,26 @@
         pencil.remove();
       }
 
+      function togglePause() {
+        if (finished) return false;
+        paused = !paused;
+        if (paused) {
+          pauseStartedAt = performance.now();
+          if (audio) audio.pause();
+          window.speechSynthesis?.pause?.();
+        } else {
+          startedAt += performance.now() - pauseStartedAt;
+          if (pendingSpeech) { const t = pendingSpeech; pendingSpeech = null; speakFallback(t); }
+          else if (audio && playbackRequested) {
+            audio.play().then(() => { if (audioLoopFn && !loopRunning) audioLoopFn(); }).catch(() => {});
+          }
+          window.speechSynthesis?.resume?.();
+        }
+        return paused;
+      }
+
       const token = {};
-      writing = { token, cancel: cancelAll, finish: () => { if (audio) audio.pause(); window.speechSynthesis?.cancel?.(); finish(); } };
+      writing = { token, cancel: cancelAll, togglePause, isPaused: () => paused, finish: () => { if (audio) audio.pause(); window.speechSynthesis?.cancel?.(); finish(); } };
 
       if (reducedMotion || words.length === 0) {
         setProgress(1);
@@ -2514,8 +2538,8 @@
       let estDur = Math.min(14, Math.max(1.2, plain.length / 14.5));
 
       function timerLoop(mapped = true) {
-        const p = (performance.now() - startedAt) / (estDur * 1000);
-        setProgress(p, mapped);
+        const p = (effectiveNow() - startedAt) / (estDur * 1000);
+        if (!paused) setProgress(p, mapped);
         if (!finished && p < 1) raf = requestAnimationFrame(() => timerLoop(mapped));
       }
 
@@ -2541,6 +2565,7 @@
       }
 
       function speakFallback(t) {
+        if (paused) { pendingSpeech = t; return; }
         if (!cadernoVoiceOn || !('speechSynthesis' in window) || !t) { timerLoop(); return; }
         window.speechSynthesis.cancel();
         const u = new SpeechSynthesisUtterance(t);
@@ -2582,11 +2607,14 @@
         let lastAudioTime = -1;
         let lastAdvanceAt = performance.now();
         const audioLoop = () => {
-          if (finished || !audio) return;
+          loopRunning = true;
+          if (finished || !audio) { loopRunning = false; return; }
+          if (paused) { lastAdvanceAt = performance.now(); raf = requestAnimationFrame(audioLoop); return; }
           const now = performance.now();
           if (audio.currentTime !== lastAudioTime) { lastAudioTime = audio.currentTime; lastAdvanceAt = now; }
           if (segEnd > segStart && audio.currentTime >= segEnd - 0.05) {
             audio.pause();
+            loopRunning = false;
             setProgress(1);
             return;
           }
@@ -2599,15 +2627,19 @@
             setProgress((now - startedAt) / (estDur * 1000));
           }
           if (!finished) raf = requestAnimationFrame(audioLoop);
+          else loopRunning = false;
         };
+        audioLoopFn = audioLoop;
         // Segmento de clipe: só toca depois de posicionar no trecho
         // certo. Tocar antes do seek fazia o áudio recomeçar do início
         // do clipe a cada toque na tela.
         const startPlayback = () => {
           if (finished || !audio) return;
+          playbackRequested = true;
           startedAt = performance.now();
           lastAdvanceAt = performance.now();
-          audio.play().then(() => audioLoop()).catch(() => { audio = null; speakFallback(plain); });
+          if (paused) { pauseStartedAt = performance.now(); return; }
+          audio.play().then(() => { if (!loopRunning) audioLoop(); }).catch(() => { audio = null; speakFallback(plain); });
         };
         if (segStart > 0) {
           const doSeek = () => {
@@ -2629,12 +2661,21 @@
       }
     }
 
-    function renderModal() {
+    // scroll: 'top' (abertura/troca de explicação), 'keep' (mesma parte)
+    // ou 'newPart' (avanço: rola para a parte nova, nunca para o início).
+    function renderModal(scroll = 'keep') {
+      const gen = ++renderGen;
+      clearTimeout(autoTimer);
       const expls = pack.explanations || [];
       const curExpl = expls[explIdx] || expls[0];
       const parts = curExpl?.parts || [];
       const totalParts = parts.length;
       const isLastPart = partIdx >= totalParts - 1;
+      const partAtRender = partIdx;
+      const explAtRender = explIdx;
+      const modeAtRender = mode;
+      writePending = mode === 'pencil';
+      pauseOnStart = false;
       const pct = mode === 'schema' ? 100 : Math.round(((partIdx + 1) / Math.max(1, totalParts)) * 100);
 
       let sheetHtml = '';
@@ -2665,10 +2706,11 @@
           <div class="cv-sheet">
             <div class="cv-h">${escapeSvgTxt(curExpl.title)}</div>
             ${visibleParts}
-            ${!isLastPart ? `<button class="cv-tap-btn" id="cvTapNextBtn" type="button"><span class="cv-tap-dot"></span> Toque na tela</button>` : ''}
+            <button class="cv-tap-btn is-writing" id="cvTapNextBtn" type="button"><span class="cv-tap-dot"></span> Escrevendo… toque para pausar</button>
           </div>`;
       }
 
+      const prevScrollTop = body.scrollTop;
       body.innerHTML = `
         <div class="cv-topbar">
           <div class="cv-topbar-info">
@@ -2698,46 +2740,82 @@
         </div>
       `;
 
+      // Trocar o innerHTML zera a rolagem do modal: sem restaurar, cada
+      // avanço jogava a tela de volta para o início da lousa. Restaurar a
+      // posição e, no avanço, rolar para a parte nova.
+      if (scroll === 'top') body.scrollTop = 0;
+      else if (scroll === 'keep') body.scrollTop = prevScrollTop;
+      if (scroll === 'newPart') {
+        body.scrollTop = prevScrollTop;
+        requestAnimationFrame(() => {
+          if (gen === renderGen) body.querySelector('.cv-part.is-new')?.scrollIntoView?.({ block: 'start', behavior: 'smooth' });
+        });
+      }
+
+      // Avanço automático: terminou de escrever a parte, a próxima entra
+      // sozinha. O toque nunca reinicia — pausa/retoma a escrita.
+      const onPartDone = tapBtn => () => {
+        if (gen !== renderGen || modal.hidden) return;
+        writePending = false;
+        if (isLastPart) {
+          if (tapBtn) { tapBtn.classList.remove('is-writing'); tapBtn.disabled = true; tapBtn.innerHTML = '✓ Lousa completa'; }
+          body.querySelector('.cv-footer')?.scrollIntoView?.({ block: 'end', behavior: 'smooth' });
+          return;
+        }
+        if (tapBtn) { tapBtn.classList.remove('is-writing'); tapBtn.innerHTML = '<span class="cv-tap-dot"></span> Toque para avançar'; }
+        autoTimer = setTimeout(() => {
+          if (gen !== renderGen || modal.hidden || mode !== 'pencil') return;
+          partIdx = partAtRender + 1;
+          renderModal('newPart');
+        }, 650);
+      };
+      const startWriting = (el, text, info, onDone, prefix) => {
+        writePending = false;
+        writeWithVoice(el, text, info, onDone, prefix);
+        if (pauseOnStart && writing) {
+          pauseOnStart = false;
+          writing.togglePause();
+          const tapBtn = body.querySelector('#cvTapNextBtn');
+          if (tapBtn) tapBtn.innerHTML = '<span class="cv-tap-dot"></span> Pausado · toque para continuar';
+        }
+      };
+
       // Escrita progressiva com lápis, sincronizada com a voz neural.
       (async () => {
         const manifest = await loadLousaAudio();
+        if (gen !== renderGen || modal.hidden) return;
         const packAudio = manifest[pack.id] || {};
-        if (modal.hidden) return;
-        if (mode === 'pencil') {
-          const curP = parts[partIdx];
+        if (modeAtRender === 'pencil') {
+          const curP = parts[partAtRender];
           const newPartEl = body.querySelector('.cv-part.is-new');
-          if (!curP || !newPartEl) return;
+          if (!curP || !newPartEl) { writePending = false; return; }
           const tapBtn = body.querySelector('#cvTapNextBtn');
-          if (tapBtn) { tapBtn.classList.add('is-writing'); tapBtn.innerHTML = '<span class="cv-tap-dot"></span> Escrevendo na lousa'; }
           if (curExpl.isQuestionExpl) {
             // Clipe gravado da própria questão em 3 segmentos, um por
             // parte, na mesma voz dos packs. Na parte 1, o título-frase
             // é falado antes da dúvida (que é escrita no balão).
             const qAudio = await loadQuestionAudio();
+            if (gen !== renderGen || modal.hidden) return;
             const clip = qAudio[curExpl.qid];
             let segInfo = null;
             if (clip?.seg && clip.dur) {
               const bounds = [0, clip.seg[0], clip.seg[1], 1];
-              segInfo = { src: clip.src, dur: clip.dur, segStart: bounds[partIdx] * clip.dur, segEnd: bounds[partIdx + 1] * clip.dur };
+              segInfo = { src: clip.src, dur: clip.dur, segStart: bounds[partAtRender] * clip.dur, segEnd: bounds[partAtRender + 1] * clip.dur };
             }
-            writeWithVoice(newPartEl, curExpl.audioSegs[partIdx], segInfo, () => {
-              if (tapBtn) { tapBtn.classList.remove('is-writing'); tapBtn.innerHTML = '<span class="cv-tap-dot"></span> Toque na tela'; }
-            }, partIdx === 0 ? `${curExpl.title}. ` : '');
+            startWriting(newPartEl, curExpl.audioSegs[partAtRender], segInfo, onPartDone(tapBtn), partAtRender === 0 ? `${curExpl.title}. ` : '');
             return;
           }
           // Só o título é falado sem estar escrito; a fala do Caio está
           // no balão e é escrita junto com a voz. Descontar a fala também
           // atrasava a escrita em relação ao áudio.
-          const spokenPrefix = partIdx === 0 ? `${curExpl.title}. ` : '';
+          const spokenPrefix = partAtRender === 0 ? `${curExpl.title}. ` : '';
           const text = `${spokenPrefix}${curP.speech || ''} ${curP.text || ''} ${(curP.bullets || []).join('. ')} ${curP.calloutText || ''}`;
           // As explicações do tópico usam o clipe da explicação original,
           // na ordem reordenada pela proximidade com a questão.
           const audioExplIdx = pack._qOffset
-            ? pack._audioOrder[explIdx - pack._qOffset]
-            : explIdx;
-          writeWithVoice(newPartEl, text, packAudio.parts?.[`${audioExplIdx}-${partIdx}`], () => {
-            if (tapBtn) { tapBtn.classList.remove('is-writing'); tapBtn.innerHTML = '<span class="cv-tap-dot"></span> Toque na tela'; }
-          }, spokenPrefix);
+            ? pack._audioOrder[explAtRender - pack._qOffset]
+            : explAtRender;
+          startWriting(newPartEl, text, packAudio.parts?.[`${audioExplIdx}-${partAtRender}`], onPartDone(tapBtn), spokenPrefix);
         } else {
           const items = [...body.querySelectorAll('.cv-sheet .cv-callout')];
           const scItems = pack.schema?.items || [];
@@ -2746,38 +2824,61 @@
           let chain = Promise.resolve();
           items.forEach((el, i) => {
             chain = chain.then(() => new Promise(resolve => {
-              if (modal.hidden) return resolve();
+              if (gen !== renderGen || modal.hidden) return resolve();
               const it = scItems[i] || {};
               const prefix = i === 0 ? `${pack.schema?.title || ''}. ` : '';
               writeWithVoice(el, `${prefix}${it.head || ''}. ${it.body || ''}`, packAudio.schema?.[i], resolve, prefix);
             }));
           });
+          chain.then(() => {
+            if (gen === renderGen && !modal.hidden) body.querySelector('.cv-footer')?.scrollIntoView?.({ block: 'end', behavior: 'smooth' });
+          });
         }
       })();
 
-      body.querySelector('#cvCloseBtn').onclick = () => { stopWriting(); window.speechSynthesis?.cancel?.(); modal.hidden = true; };
+      body.querySelector('#cvCloseBtn').onclick = () => { renderGen++; stopWriting(); window.speechSynthesis?.cancel?.(); modal.hidden = true; };
       body.querySelector('#cvVoiceBtn').onclick = () => {
         cadernoVoiceOn = !cadernoVoiceOn;
         stopWriting();
         if (!cadernoVoiceOn) window.speechSynthesis?.cancel?.();
-        renderModal();
+        renderModal('keep');
       };
-      body.querySelector('#cvTabPencil').onclick = () => { stopWriting(); mode = 'pencil'; partIdx = 0; renderModal(); };
-      body.querySelector('#cvTabSchema').onclick = () => { stopWriting(); mode = 'schema'; renderModal(); };
-      body.querySelector('#cvTapNextBtn')?.addEventListener('click', () => {
+      body.querySelector('#cvTabPencil').onclick = () => { stopWriting(); mode = 'pencil'; partIdx = 0; renderModal('top'); };
+      body.querySelector('#cvTabSchema').onclick = () => { stopWriting(); mode = 'schema'; renderModal('top'); };
+      // Toque NUNCA reinicia: escrevendo, pausa/retoma no ponto exato;
+      // parte terminada, avança na hora (o automático faria em seguida).
+      body.querySelector('#cvTapNextBtn')?.addEventListener('click', e => {
         sfx()?.click();
-        if (writing) { writing.finish(); return; }
-        partIdx++;
-        renderModal();
+        const btn = e.currentTarget;
+        if (writing) {
+          const nowPaused = writing.togglePause();
+          btn.innerHTML = nowPaused
+            ? '<span class="cv-tap-dot"></span> Pausado · toque para continuar'
+            : '<span class="cv-tap-dot"></span> Escrevendo… toque para pausar';
+          return;
+        }
+        if (writePending) {
+          pauseOnStart = !pauseOnStart;
+          btn.innerHTML = pauseOnStart
+            ? '<span class="cv-tap-dot"></span> Pausado · toque para continuar'
+            : '<span class="cv-tap-dot"></span> Escrevendo… toque para pausar';
+          return;
+        }
+        if (!isLastPart) {
+          clearTimeout(autoTimer);
+          partIdx = partAtRender + 1;
+          renderModal('newPart');
+        }
       });
       body.querySelector('#cvNextExplBtn')?.addEventListener('click', () => {
         sfx()?.click();
         stopWriting();
         explIdx = (explIdx + 1) % expls.length;
         partIdx = 0;
-        renderModal();
+        renderModal('top');
       });
       body.querySelector('#cvDoneBtn').onclick = () => {
+        renderGen++;
         stopWriting();
         window.speechSynthesis?.cancel?.();
         modal.hidden = true;
@@ -2795,7 +2896,7 @@
     }
 
     modal.hidden = false;
-    renderModal();
+    renderModal('top');
   }
 
   function openSuperChalkboard(q, ok) {
