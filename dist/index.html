@@ -290,10 +290,10 @@
     .blitz-bar{background:rgba(15,23,42,0.75);border:1px solid #26334d;border-radius:14px;padding:9px 12px;margin:0 14px 10px}
     .blitz-top{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;font-weight:800;color:#fde047;margin-bottom:5px}
     .trail-layout{display:block}
-    .trail-inline-owl{position:absolute;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:3px;pointer-events:none;z-index:2}
+    .trail-inline-owl{position:absolute;top:50%;left:50%;transform:translate(-50%,-88%);display:flex;flex-direction:column;align-items:center;gap:3px;pointer-events:none;z-index:3;transition:opacity .25s}
     .trail-inline-owl.on-right{right:4px}
     .trail-inline-owl.on-left{left:4px}
-    .trail-inline-owl .owl-svg{width:82px;height:82px;filter:drop-shadow(0 10px 18px rgba(2,6,23,0.72)) drop-shadow(0 0 14px rgba(56,189,248,0.28))}
+    .trail-inline-owl .owl-svg{width:64px;height:64px;filter:drop-shadow(0 10px 18px rgba(2,6,23,0.72)) drop-shadow(0 0 14px rgba(56,189,248,0.28))}
     .trail-inline-owl .owl-speech{background:rgba(15,23,42,0.88);border:1px solid rgba(96,165,250,0.45);border-radius:10px;padding:3px 7px;font-size:10px;font-weight:800;color:#e2e8f0;text-align:center;max-width:110px}
     .trail-stage{position:relative;max-width:360px;width:100%;margin:4px auto;padding:10px 0;z-index:2}
     .trail-svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
@@ -326,7 +326,25 @@
     @keyframes worldFloat{0%,100%{transform:translateY(0) translateX(0)}50%{transform:translateY(-14px) translateX(8px)}}
     @keyframes worldDrift{0%{transform:translateX(-25px)}50%{transform:translateX(28px)}100%{transform:translateX(-25px)}}
     @keyframes worldTwinkle{0%,100%{opacity:.18;transform:scale(.85)}50%{opacity:.65;transform:scale(1.15)}}
-    .trail-walker-owl{position:absolute;width:36px;height:36px;font-size:26px;display:grid;place-items:center;z-index:10;pointer-events:none;transform:translate(-50%,-50%);filter:drop-shadow(0 4px 12px rgba(0,0,0,0.9));transition:left .9s cubic-bezier(.34,1.15,.64,1),top .9s cubic-bezier(.34,1.15,.64,1)}
+    .trail-walker-owl{position:absolute;width:64px;height:64px;z-index:10;pointer-events:none;transform:translate(-50%,-88%);filter:drop-shadow(0 6px 14px rgba(0,0,0,0.85)) drop-shadow(0 0 12px rgba(253,224,71,0.45))}
+    .trail-walker-owl .owl-svg{width:64px;height:64px}
+    .owl-prop{position:absolute;right:-8px;bottom:14px;font-size:19px;filter:drop-shadow(0 3px 6px rgba(0,0,0,0.8))}
+    .trail-inline-owl .owl-prop{bottom:auto;top:34px}
+    .world-scene-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;pointer-events:none;z-index:0}
+    .world-scene-shade{position:absolute;inset:0;pointer-events:none;z-index:0;background:linear-gradient(180deg,rgba(5,8,16,0.62),rgba(5,8,16,0.38) 38%,rgba(5,8,16,0.55) 72%,rgba(5,8,16,0.78))}
+    .seg-done{filter:drop-shadow(0 0 5px rgba(251,191,36,0.75))}
+    .seg-next{filter:drop-shadow(0 0 6px rgba(253,224,71,0.9));animation:segPulse 1.15s linear infinite}
+    @keyframes segPulse{from{stroke-dashoffset:26.2}to{stroke-dashoffset:0}}
+    .seg-walk-lit{fill:none;stroke:#fde047;stroke-width:8;stroke-linecap:round;filter:drop-shadow(0 0 8px rgba(253,224,71,1))}
+    .trail-sparkle{position:absolute;z-index:9;pointer-events:none;font-size:15px;transform:translate(-50%,-50%);animation:sparklePop .75s ease-out forwards}
+    @keyframes sparklePop{0%{opacity:0;transform:translate(-50%,-50%) scale(.5)}35%{opacity:1}100%{opacity:0;transform:translate(-50%,-130%) scale(1.25) rotate(40deg)}}
+    .duo-node.just-unlocked{animation:justUnlocked 1.6s ease-out}
+    @keyframes justUnlocked{0%{box-shadow:0 7px 0 #9a3412,0 0 0 0 rgba(253,224,71,0.85)}100%{box-shadow:0 7px 0 #9a3412,0 0 0 34px rgba(253,224,71,0)}}
+    .walk-fly .owl-wing-l{transform-origin:27px 70px;animation:wingFlap .28s ease-in-out infinite alternate}
+    .walk-fly .owl-wing-r{transform-origin:93px 70px;animation:wingFlapR .28s ease-in-out infinite alternate}
+    @keyframes wingFlap{from{transform:rotate(0)}to{transform:rotate(-38deg)}}
+    @keyframes wingFlapR{from{transform:rotate(0)}to{transform:rotate(38deg)}}
+    @media (prefers-reduced-motion: reduce){.seg-next,.trail-sparkle,.duo-node.just-unlocked,.walk-fly .owl-wing-l,.walk-fly .owl-wing-r{animation:none}}
     .trail-phase-banner{position:relative;z-index:2;display:inline-flex;align-items:center;gap:6px;background:rgba(8,10,16,0.65);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,0.14);border-radius:999px;padding:5px 14px;font-size:11.5px;font-weight:850;color:#f8fafc;margin:0 auto 10px}
     .chalkboard{background:radial-gradient(circle at 25% 15%,rgba(255,255,255,0.045),transparent 60%),#09110d;border:0!important;border-radius:18px;padding:13px 14px 12px;margin-top:10px;box-shadow:0 20px 46px rgba(0,0,0,0.78);font-family:"Patrick Hand","Plus Jakarta Sans",sans-serif;color:#f3f4ef}
     .post-answer-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:10px;padding:10px 12px;border-radius:14px;background:rgba(15,23,42,0.88);border:1px solid rgba(59,130,246,0.28);animation:chalkWrite .24s ease}
@@ -946,8 +964,8 @@
 </div>
 <div class="fx-overlay" id="fxOverlay" aria-hidden="true"></div>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
-<script src="/sfx.js?v=20261230pausas" defer></script>
-<script src="/engine.js?v=20261230pausas" defer></script>
+<script src="/sfx.js?v=20261230trilha" defer></script>
+<script src="/engine.js?v=20261230trilha" defer></script>
 <script src="/app.js?v=20261230continua" defer></script>
 </body>
 </html>

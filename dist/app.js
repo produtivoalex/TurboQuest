@@ -823,29 +823,50 @@
     const activeMission = missions.find(x => x.status === 'active');
     const speechText = activeMission?.isBoss ? 'Hora do Chefão! 👑' : activeMission ? `${activeMission.title} te espera!` : 'Trilha dominada! 🌟';
 
-    function createInlineOwl(side, speech) {
-      const wrap = document.createElement('div');
-      wrap.className = `trail-inline-owl ${side === 'left' ? 'on-left' : 'on-right'}`;
-      wrap.setAttribute('aria-hidden', 'true');
-      wrap.innerHTML = `
+    // Figurinos da coruja por cenário: cor do corpo + detalhe no SVG
+    // (listras, gravata, colete) + objeto do cenário sobreposto.
+    const OWL_OUTFITS = {
+      guarda:      { body: '#1e40af', wing: '#172554', belly: '#334155', vest: '#0f172a', prop: '🔦' },
+      presidiaria: { body: '#9ca3af', wing: '#6b7280', belly: '#e5e7eb', stripes: true, prop: '⛓️' },
+      banqueira:   { body: '#1f2937', wing: '#030712', belly: '#f8fafc', tie: '#b91c1c', prop: '💼' },
+      transito:    { body: '#d97706', wing: '#92400e', belly: '#fde68a', vest: '#facc15', prop: '🚦' },
+      prf:         { body: '#1d4ed8', wing: '#1e3a8a', belly: '#fbbf24', vest: '#0f172a', prop: '🚔' },
+      agente:      { body: '#0f766e', wing: '#134e4a', belly: '#fde68a', vest: '#facc15', prop: '🛑' }
+    };
+    function owlSvg(outfit) {
+      const o = OWL_OUTFITS[outfit] || OWL_OUTFITS.guarda;
+      const extra = o.stripes
+        ? '<path d="M38 66 H82 M36 78 H84 M40 90 H80" stroke="#6b7280" stroke-width="5" stroke-linecap="round"/>'
+        : o.tie
+          ? `<path d="M60 62 L54 70 L60 96 L66 70 Z" fill="${o.tie}"/><circle cx="60" cy="62" r="4" fill="${o.tie}"/>`
+          : o.vest
+            ? `<path d="M40 58 L54 66 L54 100 L42 94 Z" fill="${o.vest}" opacity=".92"/><path d="M80 58 L66 66 L66 100 L78 94 Z" fill="${o.vest}" opacity=".92"/><path d="M41 76 L54 80 M79 76 L66 80" stroke="#e2e8f0" stroke-width="3"/>`
+            : '';
+      return `
         <svg class="owl-svg" viewBox="0 0 120 120">
           <g class="owl-body-anim">
-            <ellipse cx="60" cy="68" rx="34" ry="38" fill="#2563eb"/>
-            <path d="M30 42 L20 18 L46 34 Z" fill="#1d4ed8"/><path d="M90 42 L100 18 L74 34 Z" fill="#1d4ed8"/>
-            <ellipse cx="60" cy="78" rx="22" ry="24" fill="#fbbf24"/>
-            <ellipse class="owl-wing-l" cx="27" cy="70" rx="11" ry="22" fill="#1d4ed8"/>
-            <ellipse class="owl-wing-r" cx="93" cy="70" rx="11" ry="22" fill="#1d4ed8"/>
+            <ellipse cx="60" cy="68" rx="34" ry="38" fill="${o.body}"/>
+            <path d="M30 42 L20 18 L46 34 Z" fill="${o.wing}"/><path d="M90 42 L100 18 L74 34 Z" fill="${o.wing}"/>
+            <ellipse cx="60" cy="78" rx="22" ry="24" fill="${o.belly}"/>
+            ${extra}
+            <ellipse class="owl-wing-l" cx="27" cy="70" rx="11" ry="22" fill="${o.wing}"/>
+            <ellipse class="owl-wing-r" cx="93" cy="70" rx="11" ry="22" fill="${o.wing}"/>
             <circle cx="46" cy="50" r="14" fill="#fff"/><circle cx="74" cy="50" r="14" fill="#fff"/>
             <circle cx="47" cy="50" r="7.5" fill="#0f172a"/><circle cx="73" cy="50" r="7.5" fill="#0f172a"/>
             <circle cx="49.5" cy="47" r="3" fill="#fff"/><circle cx="75.5" cy="47" r="3" fill="#fff"/>
-            <rect class="owl-lid" x="32" y="36" width="28" height="28" rx="14" fill="#2563eb"/>
-            <rect class="owl-lid" x="60" y="36" width="28" height="28" rx="14" fill="#2563eb"/>
+            <rect class="owl-lid" x="32" y="36" width="28" height="28" rx="14" fill="${o.body}"/>
+            <rect class="owl-lid" x="60" y="36" width="28" height="28" rx="14" fill="${o.body}"/>
             <path d="M54 57 L66 57 L60 67 Z" fill="#f59e0b"/>
             <path d="M44 104 L52 108 L40 110 Z" fill="#f59e0b"/><path d="M76 104 L68 108 L80 110 Z" fill="#f59e0b"/>
           </g>
         </svg>
-        ${speech ? `<div class="owl-speech">${speech}</div>` : ''}
-      `;
+        ${o.prop ? `<span class="owl-prop" aria-hidden="true">${o.prop}</span>` : ''}`;
+    }
+    function createInlineOwl(speech, outfit) {
+      const wrap = document.createElement('div');
+      wrap.className = 'trail-inline-owl';
+      wrap.setAttribute('aria-hidden', 'true');
+      wrap.innerHTML = `${owlSvg(outfit)}${speech ? `<div class="owl-speech">${speech}</div>` : ''}`;
       return wrap;
     }
 
@@ -858,64 +879,55 @@
       window.__tqWalkTo = null;
     }
 
-    const TRAIL_WORLDS = [
-      { name: 'Deserto Dourado', arch: 'desert', top: '#1e1b2e', mid: '#7c2d12', bot: '#1c1410', acc: '#fbbf24', fx: ['🌵', '☀️', '💨', '✨', '🦂'] },
-      { name: 'Lua Silenciosa', arch: 'moon', top: '#050816', mid: '#1e293b', bot: '#090d16', acc: '#93c5fd', fx: ['🌙', '✨', '🛸', '✦', '🪨'] },
-      { name: 'Paraíso Tropical', arch: 'paradise', top: '#082f49', mid: '#0e7490', bot: '#064e3b', acc: '#34d399', fx: ['🌴', '🦜', '✨', '🐚', '☁️'] },
-      { name: 'Vulcão Ativo', arch: 'volcano', top: '#1a0b0e', mid: '#7f1d1d', bot: '#180c08', acc: '#fb923c', fx: ['🌋', '🔥', '💨', '✨', '🪨'] },
-      { name: 'Escritório Central', arch: 'office', top: '#0b132b', mid: '#1e3a8a', bot: '#0f172a', acc: '#60a5fa', fx: ['💼', '📊', '☕', '✦', '💡'] },
-      { name: 'Apocalipse Zumbi', arch: 'zombie', top: '#0b1510', mid: '#1f2937', bot: '#09110d', acc: '#84cc16', fx: ['🧟', '🌫️', '⚠️', '🦇', '🌙'] },
-      { name: 'Espaço Profundo', arch: 'space', top: '#030712', mid: '#312e81', bot: '#090b1a', acc: '#c084fc', fx: ['🪐', '🚀', '✨', '☄️', '🌟'] },
-      { name: 'Fundo do Mar', arch: 'ocean', top: '#041e30', mid: '#0369a1', bot: '#082f49', acc: '#22d3ee', fx: ['🐠', '🫧', '🐙', '🪸', '🫧'] },
-      { name: 'Cidade Cyberpunk', arch: 'cyber', top: '#0f0728', mid: '#4c1d95', bot: '#090d1e', acc: '#f472b6', fx: ['⚡', '🤖', '💠', '✨', '🌆'] },
-      { name: 'Castelo Medieval', arch: 'castle', top: '#111827', mid: '#3730a3', bot: '#141524', acc: '#fcd34d', fx: ['🏰', '🛡️', '⚔️', '🐉', '✨'] },
-      { name: 'Floresta Samurai', arch: 'bamboo', top: '#052e16', mid: '#15803d', bot: '#0b1f15', acc: '#f87171', fx: ['🎋', '🌸', '⛩️', '🍃', '✨'] },
-      { name: 'Pirâmides Antigas', arch: 'pyramid', top: '#271708', mid: '#92400e', bot: '#17110b', acc: '#fde047', fx: ['🔺', '🐪', '☀️', '✨', '🏺'] },
-      { name: 'Pico Nevado', arch: 'snow', top: '#0c1b33', mid: '#1d4ed8', bot: '#0f172a', acc: '#e0f2fe', fx: ['❄️', '🏔️', '🌨️', '✨', '🦌'] },
-      { name: 'Templo na Selva', arch: 'jungle', top: '#042f2e', mid: '#0f766e', bot: '#071c1b', acc: '#a3e635', fx: ['🌿', '🐒', '✨', '🦜', '🏛️'] },
-      { name: 'Enseada Pirata', arch: 'pirate', top: '#0c192c', mid: '#1e3a5f', bot: '#0a1420', acc: '#fbbf24', fx: ['🏴‍☠️', '⛵', '🪙', '🧭', '🌊'] },
-      { name: 'Caverna de Cristal', arch: 'crystal', top: '#1a0b2e', mid: '#6d28d9', bot: '#110820', acc: '#67e8f9', fx: ['💎', '✨', '🔮', '✦', '🦇'] },
-      { name: 'Marte Vermelho', arch: 'moon', top: '#1f0808', mid: '#991b1b', bot: '#160909', acc: '#fca5a5', fx: ['🔴', '🛸', '🚀', '✨', '🪨'] },
-      { name: 'Aurora Boreal', arch: 'snow', top: '#041c24', mid: '#0d9488', bot: '#071324', acc: '#5eead4', fx: ['🌌', '❄️', '✨', '🐺', '🌲'] },
-      { name: 'Fliperama Neon', arch: 'cyber', top: '#140826', mid: '#7e22ce', bot: '#0d091c', acc: '#38bdf8', fx: ['🕹️', '👾', '⚡', '✨', '🎮'] },
-      { name: 'Oásis Noturno', arch: 'desert', top: '#0a1026', mid: '#1e40af', bot: '#121826', acc: '#fde047', fx: ['🌴', '🌙', '✨', '🐪', '💧'] },
-      { name: 'Metrópole Chuvosa', arch: 'office', top: '#090d16', mid: '#334155', bot: '#0b101b', acc: '#38bdf8', fx: ['🌧️', '🏙️', '⚡', '🚕', '☂️'] },
-      { name: 'Laboratório Secreto', arch: 'zombie', top: '#071b18', mid: '#065f46', bot: '#081214', acc: '#34d399', fx: ['🧪', '🔬', '⚛️', '✨', '🧬'] },
-      { name: 'Estação Orbital', arch: 'space', top: '#020617', mid: '#1e3a8a', bot: '#090d1c', acc: '#60a5fa', fx: ['🛰️', '🌍', '✨', '👨‍🚀', '✦'] },
-      { name: 'Canyon Dourado', arch: 'desert', top: '#2b1205', mid: '#b45309', bot: '#1a0d06', acc: '#fdba74', fx: ['🏜️', '🦅', '☀️', '💨', '✨'] },
-      { name: 'Ilha Vulcânica', arch: 'volcano', top: '#180c18', mid: '#9f1239', bot: '#110a16', acc: '#fb7185', fx: ['🌋', '🔥', '🌴', '✨', '🌊'] },
-      { name: 'Biblioteca Mágica', arch: 'castle', top: '#191026', mid: '#5b21b6', bot: '#110b1c', acc: '#fde047', fx: ['📚', '🕯️', '✨', '🦉', '🪄'] },
-      { name: 'Jardim de Cerejeiras', arch: 'bamboo', top: '#260b1c', mid: '#9d174d', bot: '#170916', acc: '#fbcfe8', fx: ['🌸', '🏮', '🍃', '✨', '🦋'] },
-      { name: 'Cidade Submersa', arch: 'ocean', top: '#061830', mid: '#1d4ed8', bot: '#071226', acc: '#67e8f9', fx: ['🏛️', '🫧', '🐬', '✨', '🐚'] },
-      { name: 'Ruínas Maias', arch: 'pyramid', top: '#092218', mid: '#166534', bot: '#0a1712', acc: '#facc15', fx: ['🗿', '🌿', '☀️', '✨', '🐆'] },
-      { name: 'Dirigível Steampunk', arch: 'office', top: '#1f150c', mid: '#78350f', bot: '#140e0a', acc: '#f59e0b', fx: ['⚙️', '🎈', '☁️', '🧭', '✨'] },
-      { name: 'Savana ao Entardecer', arch: 'paradise', top: '#2c1008', mid: '#c2410c', bot: '#170d08', acc: '#fde047', fx: ['🦒', '🌳', '☀️', '✨', '🦁'] },
-      { name: 'Glaciar Azul', arch: 'snow', top: '#061a2e', mid: '#0284c7', bot: '#081426', acc: '#7dd3fc', fx: ['🧊', '❄️', '🐧', '✨', '🌊'] },
-      { name: 'Beco Neon', arch: 'cyber', top: '#081226', mid: '#0f766e', bot: '#090f1c', acc: '#2dd4bf', fx: ['🏮', '⚡', '🛵', '✨', '💠'] },
-      { name: 'Pantanal Vivo', arch: 'jungle', top: '#082018', mid: '#15803d', bot: '#081512', acc: '#bef264', fx: ['🐊', '🌿', '🐦', '💧', '✨'] },
-      { name: 'Farol da Tempestade', arch: 'pirate', top: '#070f20', mid: '#1e3a8a', bot: '#080e1a', acc: '#fde047', fx: ['🗼', '⚡', '🌊', '☁️', '⛵'] },
-      { name: 'Mina de Esmeraldas', arch: 'crystal', top: '#05221a', mid: '#047857', bot: '#061410', acc: '#6ee7b7', fx: ['💚', '⛏️', '✨', '💎', '🕯️'] },
-      { name: 'Nebulosa Violeta', arch: 'space', top: '#130726', mid: '#6b21a8', bot: '#0a0718', acc: '#e879f9', fx: ['🌌', '✨', '🪐', '☄️', '🌟'] },
-      { name: 'Sertão Estrelado', arch: 'desert', top: '#0c1026', mid: '#7c2d12', bot: '#0d0e1a', acc: '#fbbf24', fx: ['🌵', '⭐', '🌙', '✨', '🔥'] },
-      { name: 'Fábrica de Robôs', arch: 'office', top: '#0b1422', mid: '#1e40af', bot: '#0a101c', acc: '#38bdf8', fx: ['🤖', '⚙️', '⚡', '🔧', '✨'] },
-      { name: 'Cemitério Espectral', arch: 'zombie', top: '#0b0e1a', mid: '#312e81', bot: '#080a12', acc: '#a5b4fc', fx: ['👻', '🕯️', '🌙', '🦇', '🌫️'] },
-      { name: 'Ilhas Flutuantes', arch: 'paradise', top: '#0a1e38', mid: '#2563eb', bot: '#0b162c', acc: '#67e8f9', fx: ['🏝️', '☁️', '🦅', '✨', '🌈'] },
-      { name: 'Fornalha do Dragão', arch: 'volcano', top: '#1c070b', mid: '#991b1b', bot: '#12080a', acc: '#fbbf24', fx: ['🐉', '🔥', '🌋', '⚔️', '✨'] },
-      { name: 'Palácio de Gelo', arch: 'castle', top: '#071c30', mid: '#0369a1', bot: '#091426', acc: '#bae6fd', fx: ['🏰', '❄️', '💎', '✨', '👑'] },
-      { name: 'Bosque de Outono', arch: 'bamboo', top: '#241108', mid: '#b45309', bot: '#160c08', acc: '#fb923c', fx: ['🍁', '🍂', '🦊', '✨', '🌲'] },
-      { name: 'Vale dos Dinossauros', arch: 'jungle', top: '#0c2214', mid: '#3f6212', bot: '#0a160e', acc: '#fde047', fx: ['🦕', '🌋', '🌿', '✨', '🦴'] },
-      { name: 'Porto dos Tesouros', arch: 'pirate', top: '#10182b', mid: '#0f766e', bot: '#0a121f', acc: '#fcd34d', fx: ['🪙', '⚓', '⛵', '✨', '🗺️'] },
-      { name: 'Gruta de Rubis', arch: 'crystal', top: '#220714', mid: '#9f1239', bot: '#14080e', acc: '#fda4af', fx: ['♦️', '💎', '✨', '🕯️', '✦'] },
-      { name: 'Cratera Lunar', arch: 'moon', top: '#070b18', mid: '#334155', bot: '#090d16', acc: '#e2e8f0', fx: ['🌕', '👨‍🚀', '🚀', '✨', '🛰️'] },
-      { name: 'Tóquio Futurista', arch: 'cyber', top: '#090a24', mid: '#be185d', bot: '#0a0b1c', acc: '#f472b6', fx: ['🗼', '⚡', '🚝', '✨', '💠'] },
-      { name: 'Banco Central', arch: 'office', top: '#091428', mid: '#1e3a8a', bot: '#081020', acc: '#fbbf24', fx: ['🏛️', '💰', '📈', '✨', '🔐'] },
-      { name: 'Recife de Corais', arch: 'ocean', top: '#082032', mid: '#0e7490', bot: '#071726', acc: '#f472b6', fx: ['🪸', '🐠', '🫧', '🐢', '✨'] },
-      { name: 'Templo do Sol', arch: 'pyramid', top: '#261404', mid: '#d97706', bot: '#170d06', acc: '#fef08a', fx: ['☀️', '🏛️', '✨', '🦅', '🔥'] },
-      { name: 'Vila Alpina', arch: 'snow', top: '#0b182e', mid: '#1d4ed8', bot: '#0b1324', acc: '#93c5fd', fx: ['🏔️', '🏡', '❄️', '🌲', '✨'] },
-      { name: 'Cidade Abandonada', arch: 'zombie', top: '#0e1318', mid: '#374151', bot: '#090d12', acc: '#a3e635', fx: ['🏚️', '🌫️', '🧟', '⚠️', '🌙'] },
-      { name: 'Praia dos Coqueiros', arch: 'paradise', top: '#072438', mid: '#0284c7', bot: '#071926', acc: '#fde047', fx: ['🏖️', '🌴', '🦀', '🌊', '☀️'] },
-      { name: 'Cidadela das Estrelas', arch: 'space', top: '#04091e', mid: '#4338ca', bot: '#080c1c', acc: '#93c5fd', fx: ['🌟', '🏰', '✨', '🪐', '🚀'] }
-    ];
+    // Mundos temáticos por concurso: cada fase cicla cenários do tema
+    // do produto (nunca cenário sem referência), com fundo realista
+    // quando há imagem e figurino da coruja combinando com a cena.
+    const W = (name, arch, top, mid, bot, acc, fx, outfit, img) => ({ name, arch, top, mid, bot, acc, fx, outfit, img: img || null });
+    const THEME_WORLDS = {
+      'gcm-parnaiba-2026': [
+        W('Presídio Municipal', 'office', '#1a120b', '#7c2d12', '#140d08', '#fbbf24', ['🔐', '⛓️', '✨', '🗝️', '🌙'], 'presidiaria', '/assets/scene-presidio-presidiaria.webp'),
+        W('Patrulha Noturna', 'office', '#050816', '#1e3a8a', '#070d1a', '#60a5fa', ['🚔', '🔦', '✨', '🌙', '⭐'], 'guarda', '/assets/scene-patrulha-noturna.webp'),
+        W('Orla do Farol', 'pirate', '#082f49', '#0e7490', '#071926', '#fde047', ['🗼', '🌊', '✨', '⛵', '🐚'], 'guarda', '/assets/scene-orla-farol.webp'),
+        W('Cruzamento Central', 'office', '#0b132b', '#334155', '#0b101b', '#facc15', ['🚦', '🚗', '✨', '🛑', '🚸'], 'transito', '/assets/scene-cruzamento.webp'),
+        W('Portão do Presídio', 'office', '#1c1410', '#92400e', '#140d08', '#fb923c', ['🛡️', '🚔', '✨', '🔐', '🌇'], 'guarda', '/assets/scene-presidio-guarda.webp'),
+        W('Escola Municipal', 'office', '#0b1f15', '#166534', '#08150e', '#4ade80', ['🏫', '📚', '✨', '🎒', '✏️'], 'guarda'),
+        W('Centro da Cidade', 'office', '#0f172a', '#1e40af', '#0a101f', '#93c5fd', ['🏙️', '🚔', '✨', '🛍️', '💡'], 'guarda'),
+        W('Posto de Fiscalização', 'office', '#171208', '#854d0e', '#120d06', '#fde047', ['🛑', '📋', '✨', '🚧', '🔦'], 'transito')
+      ],
+      'carreiras-bancarias-2026': [
+        W('Cofre Central', 'office', '#071b18', '#065f46', '#061410', '#fbbf24', ['🔐', '💰', '✨', '🪙', '💎'], 'banqueira', '/assets/scene-cofre.webp'),
+        W('Mansão do Banqueiro', 'castle', '#191026', '#5b21b6', '#110b1c', '#fcd34d', ['🏰', '🥂', '✨', '💎', '🌙'], 'banqueira', '/assets/scene-mansao.webp'),
+        W('Agência Central', 'office', '#0b132b', '#1e3a8a', '#0f172a', '#60a5fa', ['🏦', '💼', '✨', '📊', '☕'], 'banqueira'),
+        W('Bolsa de Valores', 'office', '#04150e', '#047857', '#061410', '#34d399', ['📈', '💹', '✨', '🪙', '📊'], 'banqueira'),
+        W('Casa da Moeda', 'office', '#1a1405', '#854d0e', '#120d04', '#fde047', ['🪙', '💵', '✨', '🏛️', '🔐'], 'banqueira'),
+        W('Banco Central', 'office', '#091428', '#1e3a8a', '#081020', '#fbbf24', ['🏛️', '💰', '✨', '📈', '🔐'], 'banqueira')
+      ],
+      'bnb-analista-bancario-2027': [
+        W('Cofre do BNB', 'office', '#071b18', '#065f46', '#061410', '#fbbf24', ['🔐', '💰', '✨', '🪙', '🌵'], 'banqueira', '/assets/scene-cofre.webp'),
+        W('Mansão do Sertão', 'castle', '#261404', '#92400e', '#170d06', '#fcd34d', ['🏰', '🌵', '✨', '☀️', '💎'], 'banqueira', '/assets/scene-mansao.webp'),
+        W('Agência do Nordeste', 'office', '#0b1f2a', '#0e7490', '#08151c', '#67e8f9', ['🏦', '🌴', '✨', '📊', '☀️'], 'banqueira'),
+        W('Crédito Rural', 'paradise', '#0c2214', '#15803d', '#0a160e', '#a3e635', ['🌾', '🚜', '✨', '🐄', '☀️'], 'banqueira'),
+        W('Casa da Moeda', 'office', '#1a1405', '#854d0e', '#120d04', '#fde047', ['🪙', '💵', '✨', '🏛️', '🔐'], 'banqueira'),
+        W('Bolsa de Valores', 'office', '#04150e', '#047857', '#061410', '#34d399', ['📈', '💹', '✨', '🪙', '📊'], 'banqueira')
+      ],
+      'prf-agente-administrativo-2026': [
+        W('Rodovia Federal', 'office', '#0c1026', '#1e40af', '#0a0f1e', '#facc15', ['🛣️', '🚔', '✨', '🌙', '⭐'], 'prf', '/assets/scene-rodovia-prf.webp'),
+        W('Posto da PRF', 'office', '#0b132b', '#1d4ed8', '#0a101f', '#93c5fd', ['🚔', '🛡️', '✨', '📋', '🔦'], 'prf'),
+        W('Blitz na Estrada', 'office', '#171208', '#854d0e', '#120d06', '#fb923c', ['🚧', '🛑', '✨', '🔦', '🚗'], 'prf'),
+        W('Ponte sobre o Rio', 'pirate', '#082f49', '#0369a1', '#071926', '#67e8f9', ['🌉', '🌊', '✨', '🚔', '🌙'], 'prf'),
+        W('Cruzamento da BR', 'office', '#0f172a', '#334155', '#0b101b', '#facc15', ['🚦', '🚚', '✨', '🛑', '🛣️'], 'prf', '/assets/scene-cruzamento.webp'),
+        W('Central de Operações', 'office', '#050816', '#312e81', '#070a18', '#a5b4fc', ['📡', '🖥️', '✨', '🚔', '🗺️'], 'prf')
+      ],
+      'piracuruca-agente-transito-2027': [
+        W('Cruzamento Central', 'office', '#0b132b', '#334155', '#0b101b', '#facc15', ['🚦', '🚗', '✨', '🛑', '🚸'], 'agente', '/assets/scene-cruzamento.webp'),
+        W('Avenida Principal', 'office', '#0f172a', '#1e40af', '#0a101f', '#93c5fd', ['🏙️', '🚗', '✨', '🛍️', '💡'], 'agente'),
+        W('Rodovia de Acesso', 'office', '#0c1026', '#1e40af', '#0a0f1e', '#facc15', ['🛣️', '🚙', '✨', '🌙', '⭐'], 'agente', '/assets/scene-rodovia-prf.webp'),
+        W('Sinalização da Cidade', 'office', '#171208', '#854d0e', '#120d06', '#fb923c', ['🪧', '🚧', '✨', '🛑', '📋'], 'agente'),
+        W('Orla do Rio', 'pirate', '#082f49', '#0e7490', '#071926', '#67e8f9', ['🌊', '⛵', '✨', '🌴', '☀️'], 'agente'),
+        W('Posto de Fiscalização', 'office', '#0b1f15', '#166534', '#08150e', '#4ade80', ['🛑', '📋', '✨', '🚧', '🔦'], 'agente')
+      ]
+    };
+    const trailWorlds = THEME_WORLDS[activeProductId] || THEME_WORLDS['gcm-parnaiba-2026'];
 
     function buildWorldSceneSvg(w) {
       const a = w.acc, m = w.mid;
@@ -983,11 +995,25 @@
 
     const phaseBlocks = [];
     for (const [pIdx, pData] of phaseMap.entries()) {
-      const world = TRAIL_WORLDS[pIdx % TRAIL_WORLDS.length];
+      const world = trailWorlds[pIdx % trailWorlds.length];
       const block = document.createElement('div');
       block.className = 'trail-phase-block';
       block.style.background = world.bot;
-      block.insertAdjacentHTML('afterbegin', buildWorldSceneSvg(world));
+      if (world.img) {
+        const bgImg = document.createElement('img');
+        bgImg.className = 'world-scene-img';
+        bgImg.src = world.img;
+        bgImg.alt = '';
+        bgImg.loading = 'lazy';
+        bgImg.decoding = 'async';
+        bgImg.setAttribute('aria-hidden', 'true');
+        const shade = document.createElement('div');
+        shade.className = 'world-scene-shade';
+        shade.setAttribute('aria-hidden', 'true');
+        block.append(bgImg, shade);
+      } else {
+        block.insertAdjacentHTML('afterbegin', buildWorldSceneSvg(world));
+      }
 
       const fxLayer = document.createElement('div');
       fxLayer.className = 'world-fx-layer';
@@ -1053,16 +1079,17 @@
       }
 
       const hasActiveInPhase = pData.list.some(x => x.status === 'active');
-      const owlSide = pData.list.length >= 4 ? 'right' : 'left';
-      const inlineOwl = createInlineOwl(owlSide, hasActiveInPhase ? speechText : '');
+      const inlineOwl = createInlineOwl(hasActiveInPhase ? speechText : '', world.outfit);
 
       stage.append(svg, inlineOwl, pathCol);
       block.append(fxLayer, banner, stage);
-      phaseBlocks.push({ block, stage, svg, inlineOwl, list: pData.list });
+      phaseBlocks.push({ block, stage, svg, inlineOwl, list: pData.list, world });
     }
     mapEl.replaceChildren(...phaseBlocks.map(p => p.block));
 
+    const reducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches;
     requestAnimationFrame(() => {
+      const segPaths = new Map(); // globalIdx de origem -> {d, stage, world}
       for (const p of phaseBlocks) {
         const sRect = p.stage.getBoundingClientRect();
         if (!sRect.width || !sRect.height) continue;
@@ -1077,42 +1104,109 @@
         let paths = '';
         for (let i = 0; i < pts.length - 1; i++) {
           const a = pts[i], b = pts[i + 1], midY = (a.y + b.y) / 2;
-          const doneSeg = p.list[i]?.status === 'done';
-          paths += `<path d="M ${a.x} ${a.y} C ${a.x} ${midY}, ${b.x} ${midY}, ${b.x} ${b.y}" fill="none" stroke="${doneSeg ? '#34d399' : '#475569'}" stroke-width="6" stroke-linecap="round" ${doneSeg ? '' : 'stroke-dasharray="9 7"'} />`;
+          const d = `M ${a.x} ${a.y} C ${a.x} ${midY}, ${b.x} ${midY}, ${b.x} ${b.y}`;
+          segPaths.set(p.list[i].globalIdx, { d, a, b, stage: p.stage, world: p.world, svg: p.svg });
+          const from = p.list[i]?.status, to = p.list[i + 1]?.status;
+          if (to === 'done' || (from === 'done' && to === 'locked')) {
+            // Concluído: dourado brilhando (halo + núcleo).
+            paths += `<path d="${d}" fill="none" stroke="#f59e0b" stroke-width="13" stroke-linecap="round" opacity=".28"/>`
+              + `<path class="seg-done" d="${d}" fill="none" stroke="#fbbf24" stroke-width="6" stroke-linecap="round"/>`;
+          } else if (from === 'done' && to === 'active') {
+            // Até a missão atual: pontinhos dourados pulsando em sequência.
+            paths += `<path d="${d}" fill="none" stroke="#475569" stroke-width="5" stroke-linecap="round" stroke-dasharray="0.1 13" opacity=".55"/>`
+              + `<path class="seg-next" d="${d}" fill="none" stroke="#fde047" stroke-width="7" stroke-linecap="round" stroke-dasharray="0.1 13"/>`;
+          } else {
+            paths += `<path d="${d}" fill="none" stroke="#475569" stroke-width="5" stroke-linecap="round" stroke-dasharray="0.1 13" opacity=".6"/>`;
+          }
         }
         p.svg.innerHTML = paths;
-        const anchorIdx = pts.length >= 4 ? 3 : pts.length >= 2 ? 1 : 0;
+        // Coruja pequena junto ao nó ativo da fase (ou na fronteira
+        // concluído/bloqueado), do lado oposto ao deslocamento do nó.
+        let anchorIdx = p.list.findIndex(x => x.status === 'active');
+        if (anchorIdx < 0) {
+          const lastDone = p.list.map(x => x.status).lastIndexOf('done');
+          anchorIdx = lastDone >= 0 ? lastDone : 0;
+        }
         if (pts[anchorIdx]) {
-          p.inlineOwl.style.top = `${pts[anchorIdx].y}px`;
+          const pt = pts[anchorIdx];
+          const side = pt.x <= sRect.width / 2 ? 1 : -1;
+          const owlX = Math.max(38, Math.min(sRect.width - 38, pt.x + side * 86));
+          p.inlineOwl.style.left = `${owlX}px`;
+          p.inlineOwl.style.top = `${pt.y}px`;
+          p.inlineOwl.dataset.anchorIdx = String(p.list[anchorIdx].globalIdx);
         }
       }
       if ($('#study')?.classList.contains('active')) {
         if (justUnlockedFromIdx !== null && justUnlockedToIdx !== null) {
-          const fromBtn = mapEl.querySelector(`.duo-node[data-global-idx="${justUnlockedFromIdx}"]`);
           const toBtn = mapEl.querySelector(`.duo-node[data-global-idx="${justUnlockedToIdx}"]`);
-          if (fromBtn && toBtn && fromBtn.closest('.trail-stage') === toBtn.closest('.trail-stage')) {
-            const st = toBtn.closest('.trail-stage');
-            const sr = st.getBoundingClientRect();
-            const fr = fromBtn.getBoundingClientRect();
-            const tr = toBtn.getBoundingClientRect();
+          const seg = segPaths.get(justUnlockedFromIdx);
+          const glowNew = () => { toBtn?.classList.add('just-unlocked'); setTimeout(() => toBtn?.classList.remove('just-unlocked'), 1600); };
+          if (!reducedMotion && seg && toBtn && seg.stage === toBtn.closest('.trail-stage')) {
+            // Travessia: pontinhos acendem em sequência e a coruja
+            // atravessa andando, voando ou de cambalhota (alterna por missão).
+            const mode = ['hop', 'fly', 'flip'][justUnlockedToIdx % 3];
+            const lit = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+            lit.setAttribute('d', seg.d);
+            lit.setAttribute('class', 'seg-walk-lit');
+            seg.svg.append(lit);
+            const len = lit.getTotalLength ? lit.getTotalLength() : 0;
+            if (len) {
+              lit.style.strokeDasharray = `0.1 13`;
+              lit.style.strokeDashoffset = String(len);
+            }
             const walker = document.createElement('div');
-            walker.className = 'trail-walker-owl';
-            walker.textContent = '🦉';
-            walker.style.left = `${fr.left - sr.left + fr.width / 2}px`;
-            walker.style.top = `${fr.top - sr.top + fr.height / 2}px`;
-            st.append(walker);
-            requestAnimationFrame(() => {
-              walker.style.left = `${tr.left - sr.left + tr.width / 2}px`;
-              walker.style.top = `${tr.top - sr.top + tr.height / 2}px`;
-            });
-            setTimeout(() => {
-              walker.remove();
-              sfx()?.chestOpen?.();
-            }, 950);
+            walker.className = `trail-walker-owl walk-${mode}`;
+            walker.setAttribute('aria-hidden', 'true');
+            walker.innerHTML = owlSvg(seg.world?.outfit);
+            walker.style.left = `${seg.a.x}px`;
+            walker.style.top = `${seg.a.y}px`;
+            seg.stage.append(walker);
+            const inlineOwl = seg.stage.querySelector('.trail-inline-owl');
+            if (inlineOwl) inlineOwl.style.opacity = '0';
+            const DURATION = 1250;
+            const t0 = performance.now();
+            let lastSpark = 0;
+            const step = now => {
+              const t = Math.min(1, (now - t0) / DURATION);
+              const ease = t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+              const pt = len && lit.getPointAtLength
+                ? lit.getPointAtLength(len * ease)
+                : { x: seg.a.x + (seg.b.x - seg.a.x) * ease, y: seg.a.y + (seg.b.y - seg.a.y) * ease };
+              let lift = 0, rot = 0;
+              if (mode === 'hop') lift = Math.abs(Math.sin(t * Math.PI * 3)) * 16;
+              else if (mode === 'fly') lift = Math.sin(t * Math.PI) * 44;
+              else { lift = Math.sin(t * Math.PI) * 30; rot = ease * 360; }
+              walker.style.left = `${pt.x}px`;
+              walker.style.top = `${pt.y - lift}px`;
+              walker.style.transform = `translate(-50%,-88%) rotate(${rot}deg)`;
+              if (len) lit.style.strokeDashoffset = String(len * (1 - ease));
+              if (now - lastSpark > 90 && t < 1) {
+                lastSpark = now;
+                const sp = document.createElement('span');
+                sp.className = 'trail-sparkle';
+                sp.textContent = '✨';
+                sp.style.left = `${pt.x + (Math.random() * 26 - 13)}px`;
+                sp.style.top = `${pt.y - lift + (Math.random() * 18 - 9)}px`;
+                seg.stage.append(sp);
+                setTimeout(() => sp.remove(), 750);
+              }
+              if (t < 1) requestAnimationFrame(step);
+              else {
+                walker.remove();
+                lit.remove();
+                if (inlineOwl) inlineOwl.style.opacity = '';
+                glowNew();
+                sfx()?.chestOpen?.();
+              }
+            };
+            requestAnimationFrame(step);
+          } else {
+            // Fases diferentes ou movimento reduzido: só o brilho do nó novo.
+            glowNew();
           }
         }
         const activeBtn = mapEl.querySelector('.duo-node.is-active');
-        if (activeBtn) activeBtn.scrollIntoView({ block: 'center', behavior: 'smooth' });
+        if (activeBtn) activeBtn.scrollIntoView({ block: 'center', behavior: reducedMotion ? 'auto' : 'smooth' });
       }
     });
   }
