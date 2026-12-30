@@ -2419,6 +2419,36 @@
       ? parseFloat(localStorage.getItem('tq-lousa-speed')) : 1;
     const reducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches;
 
+    // Pré-carga da próxima parte: enquanto a parte atual é escrita, o
+    // áudio da seguinte já baixa e já fica posicionado no segmento dela.
+    // Sem isso, cada transição (saída da 1ª parte e chegada na parte
+    // "NA PROVA") esperava download + seek com a lousa pausada — e o
+    // seek lento fazia o clipe tocar do início (relato de 30/12/2026).
+    let preloadedLousa = null;
+    const lousaAudioKey = info => (info?.src ? `${info.src}|${info.segStart || 0}` : '');
+    function preloadLousaSegment(info) {
+      if (!info?.src) return;
+      const key = lousaAudioKey(info);
+      if (preloadedLousa?.key === key) return;
+      const el = new Audio(info.src);
+      el.preload = 'auto';
+      const entry = { key, audio: el, ready: !(info.segStart > 0) };
+      preloadedLousa = entry;
+      if (info.segStart > 0) {
+        el.addEventListener('seeked', () => { entry.ready = true; }, { once: true });
+        const seek = () => { try { el.currentTime = info.segStart; } catch {} };
+        if (el.readyState >= 1) seek();
+        else el.addEventListener('loadedmetadata', seek, { once: true });
+      }
+      try { el.load(); } catch {}
+    }
+    function takePreloadedLousa(info) {
+      if (!info?.src || preloadedLousa?.key !== lousaAudioKey(info)) return null;
+      const entry = preloadedLousa;
+      preloadedLousa = null;
+      return entry.audio;
+    }
+
     function stopWriting() {
       clearTimeout(autoTimer);
       writePending = false;
@@ -2450,6 +2480,11 @@
       let audioLoopFn = null;
       let loopRunning = false;
       let playbackRequested = false;
+      // Início único e fallback único: 'seeked' tardio, watchdog e erro
+      // do áudio não podem disparar a parte de novo do zero.
+      let playbackStarted = false;
+      let fallbackStarted = false;
+      let seekTimer = 0;
       // Tempo virtual da escrita (ms na velocidade 1x): trocar de
       // velocidade ou pausar só muda a taxa daqui pra frente, nunca
       // volta a posição — voz e escrita aceleram juntas, sem reiniciar.
@@ -2512,6 +2547,7 @@
       function finish() {
         if (finished) return;
         finished = true;
+        clearTimeout(seekTimer);
         for (const w of words) w.el.classList.add('is-on');
         pencil.remove();
         cancelAnimationFrame(raf);
@@ -2524,6 +2560,7 @@
       function cancelAll() {
         if (finished) return;
         finished = true;
+        clearTimeout(seekTimer);
         cancelAnimationFrame(raf);
         if (audio) { audio.pause(); audio.removeAttribute('src'); }
         window.speechSynthesis?.cancel?.();
@@ -2569,20 +2606,43 @@
 
       function playVoiceOnly(t, info) {
         if (info?.src) {
-          audio = new Audio(info.src);
+          audio = takePreloadedLousa(info) || new Audio(info.src);
           applyAudioSpeed();
           if (info.segEnd > info.segStart) {
-            audio.addEventListener('timeupdate', () => { if (audio.currentTime >= info.segEnd) audio.pause(); });
+            audio.addEventListener('timeupdate', () => { if (audio && audio.currentTime >= info.segEnd) audio.pause(); });
           }
-          // Segmento: posiciona antes de tocar, senão o áudio recomeça
-          // do início do clipe a cada toque na tela.
-          if (info.segStart > 0) {
-            audio.addEventListener('loadedmetadata', () => {
+          const playOnce = () => {
+            if (playbackStarted || finished || !audio) return;
+            playbackStarted = true;
+            audio.play().catch(() => { if (!finished) speakFallback(t); });
+          };
+          // Segmento: só toca depois de o seek confirmar a posição.
+          // Tocar antes fazia o clipe recomeçar do início; se o seek
+          // não confirmar, cai para a voz de reserva — nunca toca do 0.
+          if (info.segStart > 0 && Math.abs(audio.currentTime - info.segStart) > 0.75) {
+            let attempts = 0;
+            const doSeek = () => {
+              if (finished || !audio || playbackStarted) return;
+              attempts++;
               try { audio.currentTime = info.segStart; } catch {}
-              audio.addEventListener('seeked', () => audio.play().catch(() => speakFallback(t)), { once: true });
-            }, { once: true });
+              clearTimeout(seekTimer);
+              seekTimer = setTimeout(() => {
+                if (finished || !audio || playbackStarted) return;
+                if (Math.abs(audio.currentTime - info.segStart) <= 0.75) playOnce();
+                else if (attempts < 3) doSeek();
+                else speakFallback(t);
+              }, 2500);
+            };
+            audio.addEventListener('seeked', () => {
+              if (Math.abs(audio.currentTime - info.segStart) <= 0.75) { clearTimeout(seekTimer); playOnce(); }
+            });
+            if (audio.readyState >= 1) doSeek();
+            else {
+              audio.addEventListener('loadedmetadata', doSeek, { once: true });
+              seekTimer = setTimeout(() => { if (!playbackStarted && !finished) speakFallback(t); }, 6000);
+            }
           } else {
-            audio.play().catch(() => speakFallback(t));
+            playOnce();
           }
         } else {
           speakFallback(t);
@@ -2591,6 +2651,10 @@
 
       function speakFallback(t) {
         if (paused) { pendingSpeech = t; return; }
+        // Uma vez só: erro do áudio + rejeição do play() disparando a
+        // reserva duas vezes cancelava a fala e recomeçava do início.
+        if (fallbackStarted || finished) return;
+        fallbackStarted = true;
         if (!cadernoVoiceOn || !('speechSynthesis' in window) || !t) { timerLoop(); return; }
         window.speechSynthesis.cancel();
         const u = new SpeechSynthesisUtterance(t);
@@ -2614,7 +2678,9 @@
       }
 
       if (cadernoVoiceOn && audioInfo?.src) {
-        audio = new Audio(audioInfo.src);
+        // Reaproveita o elemento pré-carregado e já posicionado no
+        // segmento durante a parte anterior, quando houver.
+        audio = takePreloadedLousa(audioInfo) || new Audio(audioInfo.src);
         audio.preload = 'auto';
         applyAudioSpeed();
         // Clipe em segmentos (explicação da questão): toca só o trecho
@@ -2628,8 +2694,8 @@
             estDur = segEnd > segStart ? segEnd - segStart : audio.duration;
           }
         });
-        audio.addEventListener('ended', () => setProgress(1));
-        audio.addEventListener('error', () => { audio = null; speakFallback(plain); });
+        audio.addEventListener('ended', () => { if (playbackStarted) setProgress(1); });
+        audio.addEventListener('error', () => { if (finished) return; audio = null; speakFallback(plain); });
         let lastAudioTime = -1;
         let lastAdvanceAt = performance.now();
         const audioLoop = () => {
@@ -2644,40 +2710,85 @@
             setProgress(1);
             return;
           }
-          if (audio.duration && isFinite(audio.duration) && now - lastAdvanceAt < 1600) {
+          if (audio.duration && isFinite(audio.duration) && !(now - lastAdvanceAt > 4000 && audio.currentTime <= segStart + 0.05)) {
+            // A escrita segue a posição real do áudio, inclusive numa
+            // pausa de buffering: congela junto e retoma junto, sem
+            // correr na frente pelo relógio e sem voltar.
             setProgress(segEnd > segStart
               ? (audio.currentTime - segStart) / (segEnd - segStart)
               : audio.currentTime / audio.duration);
           } else {
-            // Áudio travado ou sem duração: o temporizador assume a escrita.
+            // Áudio que nunca andou ou sem duração: o temporizador
+            // assume a escrita para a lousa não travar.
             setProgress(virtualNow() / (estDur * 1000));
           }
           if (!finished) raf = requestAnimationFrame(audioLoop);
           else loopRunning = false;
         };
         audioLoopFn = audioLoop;
-        // Segmento de clipe: só toca depois de posicionar no trecho
-        // certo. Tocar antes do seek fazia o áudio recomeçar do início
-        // do clipe a cada toque na tela.
+        // Segmento de clipe: só toca depois de o seek CONFIRMAR a
+        // posição, e uma única vez. O defeito relatado em 30/12/2026
+        // (pausa e recomeço na saída da 1ª parte e na chegada da parte
+        // "NA PROVA" — as duas transições de segmento) vinha daqui:
+        // um timeout curto tocava o clipe ainda em 0, do início, e o
+        // 'seeked' tardio disparava o início de novo, zerando o
+        // relógio da escrita. Agora: sem posição confirmada, tenta o
+        // seek de novo; se não confirmar, voz de reserva. Nunca toca
+        // o segmento do início do clipe.
         const startPlayback = () => {
-          if (finished || !audio) return;
+          if (playbackStarted || finished || !audio) return;
+          playbackStarted = true;
           playbackRequested = true;
           virtualAtStamp = 0;
           speedStamp = performance.now();
           lastAdvanceAt = performance.now();
           if (paused) { pauseStartedAt = performance.now(); return; }
-          audio.play().then(() => { if (!loopRunning) audioLoop(); }).catch(() => { audio = null; speakFallback(plain); });
+          audio.play().then(() => { if (!loopRunning) audioLoop(); })
+            .catch(() => { if (finished || paused) return; audio = null; speakFallback(plain); });
         };
-        if (segStart > 0) {
-          const doSeek = () => {
-            try { audio.currentTime = segStart; } catch {}
-            audio.addEventListener('seeked', () => { seekDone = true; startPlayback(); }, { once: true });
-            // Se o seek não confirmar, toca mesmo assim após uma espera.
-            setTimeout(() => { if (!seekDone && !finished) { seekDone = true; startPlayback(); } }, 900);
+        if (segStart > 0 && Math.abs(audio.currentTime - segStart) > 0.75) {
+          let seekAttempts = 0;
+          const confirmSeek = () => {
+            if (seekDone || finished || !audio) return;
+            if (Math.abs(audio.currentTime - segStart) <= 0.75) {
+              seekDone = true;
+              clearTimeout(seekTimer);
+              startPlayback();
+            }
           };
+          const doSeek = () => {
+            if (seekDone || finished || !audio) return;
+            seekAttempts++;
+            try { audio.currentTime = segStart; } catch {}
+            clearTimeout(seekTimer);
+            seekTimer = setTimeout(() => {
+              if (seekDone || finished || !audio) return;
+              if (Math.abs(audio.currentTime - segStart) <= 0.75) confirmSeek();
+              else if (seekAttempts < 3) doSeek();
+              else {
+                const el = audio;
+                audio = null;
+                try { el.pause(); el.removeAttribute('src'); } catch {}
+                speakFallback(plain);
+              }
+            }, 2500);
+          };
+          audio.addEventListener('seeked', confirmSeek);
           if (audio.readyState >= 1) doSeek();
-          else audio.addEventListener('loadedmetadata', doSeek, { once: true });
+          else {
+            audio.addEventListener('loadedmetadata', doSeek, { once: true });
+            // Metadados que nunca chegam não podem travar a lousa
+            // pausada: watchdog geral cai para a voz de reserva.
+            seekTimer = setTimeout(() => {
+              if (seekDone || finished || !audio) return;
+              const el = audio;
+              audio = null;
+              try { el.pause(); el.removeAttribute('src'); } catch {}
+              speakFallback(plain);
+            }, 6000);
+          }
         } else {
+          seekDone = true;
           startPlayback();
         }
       } else if (cadernoVoiceOn) {
@@ -2833,6 +2944,11 @@
             if (clip?.seg && clip.dur) {
               const bounds = [0, clip.seg[0], clip.seg[1], 1];
               segInfo = { src: clip.src, dur: clip.dur, segStart: bounds[partAtRender] * clip.dur, segEnd: bounds[partAtRender + 1] * clip.dur };
+              // Próximo segmento já baixa e posiciona durante esta
+              // parte: a transição não pausa esperando seek.
+              if (partAtRender + 1 < bounds.length - 1) {
+                preloadLousaSegment({ src: clip.src, dur: clip.dur, segStart: bounds[partAtRender + 1] * clip.dur, segEnd: bounds[partAtRender + 2] * clip.dur });
+              }
             }
             startWriting(newPartEl, curExpl.audioSegs[partAtRender], segInfo, onPartDone(tapBtn), partAtRender === 0 ? `${curExpl.title}. ` : '');
             return;
@@ -2847,6 +2963,7 @@
           const audioExplIdx = pack._qOffset
             ? pack._audioOrder[explAtRender - pack._qOffset]
             : explAtRender;
+          preloadLousaSegment(packAudio.parts?.[`${audioExplIdx}-${partAtRender + 1}`]);
           startWriting(newPartEl, text, packAudio.parts?.[`${audioExplIdx}-${partAtRender}`], onPartDone(tapBtn), spokenPrefix);
         } else {
           const items = [...body.querySelectorAll('.cv-sheet .cv-callout')];
@@ -2859,6 +2976,7 @@
               if (gen !== renderGen || modal.hidden) return resolve();
               const it = scItems[i] || {};
               const prefix = i === 0 ? `${pack.schema?.title || ''}. ` : '';
+              preloadLousaSegment(packAudio.schema?.[i + 1]);
               writeWithVoice(el, `${prefix}${it.head || ''}. ${it.body || ''}`, packAudio.schema?.[i], resolve, prefix);
             }));
           });
