@@ -380,11 +380,14 @@
     .cv-mode-tabs{display:flex;gap:6px;font-family:"Plus Jakarta Sans",sans-serif}
     .cv-mode-tab{flex:1;padding:6px 8px;border-radius:10px;font-size:12px;font-weight:800;border:1px solid rgba(255,255,255,0.12);background:rgba(255,255,255,0.04);color:#94a3b8;cursor:pointer}
     .cv-mode-tab.is-active{background:rgba(59,130,246,0.24);border-color:#60a5fa;color:#fff}
+    .cv-speed-row{display:flex;align-items:center;gap:6px;font-family:"Plus Jakarta Sans",sans-serif;font-size:12px;font-weight:800;color:#93c5fd}
+    .cv-speed-btn{padding:5px 12px;border-radius:999px;border:1px solid rgba(255,255,255,0.16);background:rgba(255,255,255,0.06);color:#cbd5e1;font-size:12.5px;font-weight:800;cursor:pointer}
+    .cv-speed-btn.is-active{background:rgba(59,130,246,0.32);border-color:#60a5fa;color:#fff}
     .cv-prog-line{height:3px;background:rgba(255,255,255,0.1);border-radius:999px;overflow:hidden}
     .cv-prog-line i{display:block;height:100%;background:#f8fafc;transition:width .35s ease}
     .cv-sheet{background:#181b23;border-radius:16px;padding:14px 13px;display:grid;gap:11px;border:1px solid rgba(255,255,255,0.08)}
     .cv-h{font-size:21px;font-weight:700;color:#f8fafc;padding-bottom:4px;border-bottom:2.5px solid #f59e0b;width:fit-content}
-    .cv-part{display:grid;gap:9px;animation:chalkWrite .34s ease forwards;position:relative}
+    .cv-part{display:grid;gap:9px;animation:chalkWrite calc(.34s / var(--cv-speed,1)) ease forwards;position:relative}
     .cv-sheet{position:relative}
     .cv-w{opacity:0}
     .cv-w.is-on{opacity:1;transition:opacity .1s linear}
@@ -395,7 +398,7 @@
     @media (prefers-reduced-motion: reduce){.cv-w{opacity:1}.cv-pencil{display:none}}
     @keyframes pencilWrite{0%{transform:translate(-18px,-6px) rotate(-14deg);opacity:0}40%{opacity:1}100%{transform:translate(0,0) rotate(0deg);opacity:0}}
     .cv-svg{width:100%;height:auto;display:block}
-    .cv-svg .c-draw{stroke-dasharray:420;stroke-dashoffset:420;animation:chalkDraw .75s ease forwards}
+    .cv-svg .c-draw{stroke-dasharray:420;stroke-dashoffset:420;animation:chalkDraw calc(.75s / var(--cv-speed,1)) ease forwards}
     .cv-text{font-size:17.5px;line-height:1.32;color:#e5e7eb}
     .cv-hl{background:rgba(245,158,11,0.3);color:#fde68a;padding:0 5px;border-radius:4px;font-weight:700}
     .cv-hl.is-blue{background:rgba(59,130,246,0.3);color:#bfdbfe}
@@ -943,6 +946,6 @@
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 <script src="/sfx.js?v=20261230kvfix" defer></script>
 <script src="/engine.js?v=20261230kvfix" defer></script>
-<script src="/app.js?v=20261230lousa" defer></script>
+<script src="/app.js?v=20261230velocidade" defer></script>
 </body>
 </html>

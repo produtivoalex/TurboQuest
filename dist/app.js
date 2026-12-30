@@ -2412,6 +2412,11 @@
     let autoTimer = 0;
     let writePending = false;
     let pauseOnStart = false;
+    // Velocidade da lousa: 1x é o padrão dele (voz MAI_01 em 1.25x já
+    // gravada no clipe); 1.5x/2x aceleram a reprodução via playbackRate,
+    // sem gerar novos áudios, e a escrita acompanha pelo mesmo fator.
+    let lousaSpeed = [1, 1.5, 2].includes(parseFloat(localStorage.getItem('tq-lousa-speed')))
+      ? parseFloat(localStorage.getItem('tq-lousa-speed')) : 1;
     const reducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches;
 
     function stopWriting() {
@@ -2445,7 +2450,26 @@
       let audioLoopFn = null;
       let loopRunning = false;
       let playbackRequested = false;
-      const effectiveNow = () => (paused ? pauseStartedAt : performance.now());
+      // Tempo virtual da escrita (ms na velocidade 1x): trocar de
+      // velocidade ou pausar só muda a taxa daqui pra frente, nunca
+      // volta a posição — voz e escrita aceleram juntas, sem reiniciar.
+      let speed = lousaSpeed;
+      let virtualAtStamp = 0;
+      let speedStamp = performance.now();
+      const virtualNow = () => virtualAtStamp + (paused ? 0 : (performance.now() - speedStamp) * speed);
+      const freezeVirtual = () => { virtualAtStamp = virtualNow(); speedStamp = performance.now(); };
+      function applyAudioSpeed() {
+        if (!audio) return;
+        audio.playbackRate = speed;
+        audio.preservesPitch = true;
+        audio.webkitPreservesPitch = true;
+      }
+      function setSpeed(v) {
+        if (finished || v === speed) { speed = v; applyAudioSpeed(); return; }
+        freezeVirtual();
+        speed = v;
+        applyAudioSpeed();
+      }
 
       // A voz lê também o que não está escrito na parte (título da
       // explicação + fala do personagem). Sem descontar esse trecho, a
@@ -2508,13 +2532,14 @@
 
       function togglePause() {
         if (finished) return false;
+        freezeVirtual();
         paused = !paused;
         if (paused) {
           pauseStartedAt = performance.now();
           if (audio) audio.pause();
           window.speechSynthesis?.pause?.();
         } else {
-          startedAt += performance.now() - pauseStartedAt;
+          speedStamp = performance.now();
           if (pendingSpeech) { const t = pendingSpeech; pendingSpeech = null; speakFallback(t); }
           else if (audio && playbackRequested) {
             audio.play().then(() => { if (audioLoopFn && !loopRunning) audioLoopFn(); }).catch(() => {});
@@ -2525,7 +2550,7 @@
       }
 
       const token = {};
-      writing = { token, cancel: cancelAll, togglePause, isPaused: () => paused, finish: () => { if (audio) audio.pause(); window.speechSynthesis?.cancel?.(); finish(); } };
+      writing = { token, cancel: cancelAll, togglePause, setSpeed, isPaused: () => paused, finish: () => { if (audio) audio.pause(); window.speechSynthesis?.cancel?.(); finish(); } };
 
       if (reducedMotion || words.length === 0) {
         setProgress(1);
@@ -2534,11 +2559,10 @@
       }
 
       const plain = lousaPlain(text);
-      let startedAt = performance.now();
       let estDur = Math.min(14, Math.max(1.2, plain.length / 14.5));
 
       function timerLoop(mapped = true) {
-        const p = (effectiveNow() - startedAt) / (estDur * 1000);
+        const p = virtualNow() / (estDur * 1000);
         if (!paused) setProgress(p, mapped);
         if (!finished && p < 1) raf = requestAnimationFrame(() => timerLoop(mapped));
       }
@@ -2546,6 +2570,7 @@
       function playVoiceOnly(t, info) {
         if (info?.src) {
           audio = new Audio(info.src);
+          applyAudioSpeed();
           if (info.segEnd > info.segStart) {
             audio.addEventListener('timeupdate', () => { if (audio.currentTime >= info.segEnd) audio.pause(); });
           }
@@ -2572,7 +2597,7 @@
         const voice = pickLousaVoice();
         if (voice) u.voice = voice;
         u.lang = 'pt-BR';
-        u.rate = 1.22;
+        u.rate = 1.22 * speed;
         u.pitch = 1.0;
         let boundarySeen = false;
         u.onboundary = e => {
@@ -2591,6 +2616,7 @@
       if (cadernoVoiceOn && audioInfo?.src) {
         audio = new Audio(audioInfo.src);
         audio.preload = 'auto';
+        applyAudioSpeed();
         // Clipe em segmentos (explicação da questão): toca só o trecho
         // desta parte e para no fim dele, esperando o toque na tela.
         const segStart = audioInfo.segStart || 0;
@@ -2624,7 +2650,7 @@
               : audio.currentTime / audio.duration);
           } else {
             // Áudio travado ou sem duração: o temporizador assume a escrita.
-            setProgress((now - startedAt) / (estDur * 1000));
+            setProgress(virtualNow() / (estDur * 1000));
           }
           if (!finished) raf = requestAnimationFrame(audioLoop);
           else loopRunning = false;
@@ -2636,7 +2662,8 @@
         const startPlayback = () => {
           if (finished || !audio) return;
           playbackRequested = true;
-          startedAt = performance.now();
+          virtualAtStamp = 0;
+          speedStamp = performance.now();
           lastAdvanceAt = performance.now();
           if (paused) { pauseStartedAt = performance.now(); return; }
           audio.play().then(() => { if (!loopRunning) audioLoop(); }).catch(() => { audio = null; speakFallback(plain); });
@@ -2726,6 +2753,10 @@
           <button class="cv-mode-tab${mode === 'pencil' ? ' is-active' : ''}" id="cvTabPencil" type="button">✏️ Desenhado (${expls.length})</button>
           <button class="cv-mode-tab${mode === 'schema' ? ' is-active' : ''}" id="cvTabSchema" type="button">🗂️ Resumo</button>
         </div>
+        <div class="cv-speed-row">
+          <span>⏩ Velocidade</span>
+          ${[1, 1.5, 2].map(v => `<button class="cv-speed-btn${lousaSpeed === v ? ' is-active' : ''}" data-speed="${v}" type="button">${String(v).replace('.', ',')}x</button>`).join('')}
+        </div>
         <div class="cv-prog-line"><i style="width:${pct}%"></i></div>
         ${sheetHtml}
         <div class="cv-footer">
@@ -2743,6 +2774,7 @@
       // Trocar o innerHTML zera a rolagem do modal: sem restaurar, cada
       // avanço jogava a tela de volta para o início da lousa. Restaurar a
       // posição e, no avanço, rolar para a parte nova.
+      body.style.setProperty('--cv-speed', lousaSpeed);
       if (scroll === 'top') body.scrollTop = 0;
       else if (scroll === 'keep') body.scrollTop = prevScrollTop;
       if (scroll === 'newPart') {
@@ -2767,7 +2799,7 @@
           if (gen !== renderGen || modal.hidden || mode !== 'pencil') return;
           partIdx = partAtRender + 1;
           renderModal('newPart');
-        }, 650);
+        }, 650 / lousaSpeed);
       };
       const startWriting = (el, text, info, onDone, prefix) => {
         writePending = false;
@@ -2869,6 +2901,19 @@
           partIdx = partAtRender + 1;
           renderModal('newPart');
         }
+      });
+      // Trocar de velocidade no meio da explicação: só muda a taxa daqui
+      // pra frente (playbackRate + relógio virtual), sem re-render e sem
+      // reiniciar escrita nem áudio. A preferência fica salva.
+      body.querySelectorAll('.cv-speed-btn').forEach(btn => {
+        btn.onclick = () => {
+          sfx()?.click();
+          lousaSpeed = parseFloat(btn.dataset.speed) || 1;
+          try { localStorage.setItem('tq-lousa-speed', String(lousaSpeed)); } catch {}
+          body.style.setProperty('--cv-speed', lousaSpeed);
+          body.querySelectorAll('.cv-speed-btn').forEach(b => b.classList.toggle('is-active', b === btn));
+          writing?.setSpeed?.(lousaSpeed);
+        };
       });
       body.querySelector('#cvNextExplBtn')?.addEventListener('click', () => {
         sfx()?.click();
