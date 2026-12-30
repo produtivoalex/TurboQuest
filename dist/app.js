@@ -449,8 +449,10 @@
     selectProduct(entry.id, false).then(() => {
       renderProductDetails();
       if ($('#productStart')) {
+        const eps = E.getProductState(state, entry.id);
+        const started = Boolean((eps.done || 0) > 0 || (eps.campaignIndex || 0) > 0 || eps.activeSession);
         $('#productStart').disabled = false;
-        $('#productStart').textContent = '⚡ Estudar →';
+        $('#productStart').textContent = started ? '▶ Continuar de onde parei' : '⚡ Estudar →';
       }
       show('product');
     });
@@ -482,9 +484,16 @@
     lockup.className = `poster-lockup align-${metaInfo.lockupAlign || 'left'}`;
     lockup.innerHTML = `${metaInfo.lockupHtml || `<b>${metaInfo.title || entry.title}</b>`}<p class="poster-sub">${CONTEST_SHORT_DESC[entry.id] || entry.title}</p>`;
 
+    const epsCard = !isSoon ? E.getProductState(state, entry.id) : null;
+    const startedCard = Boolean(epsCard && ((epsCard.done || 0) > 0 || (epsCard.campaignIndex || 0) > 0 || epsCard.activeSession));
     const handleOpen = () => {
       sfx()?.click();
       if (inStudyingNow && !isSoon) selectProduct(entry.id, true);
+      else openOpportunityDetails(entry, isSoon);
+    };
+    const handlePlay = () => {
+      sfx()?.click();
+      if (startedCard) selectProduct(entry.id, true);
       else openOpportunityDetails(entry, isSoon);
     };
 
@@ -500,11 +509,11 @@
       const playBtn = document.createElement('button');
       playBtn.type = 'button';
       playBtn.className = 'nf-play-btn';
-      playBtn.setAttribute('aria-label', `Estudar ${metaInfo.title || entry.title}`);
+      playBtn.setAttribute('aria-label', `${startedCard ? 'Continuar' : 'Estudar'} ${metaInfo.title || entry.title}`);
       playBtn.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" style="margin-left:2px" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>';
       playBtn.addEventListener('click', e => {
         e.stopPropagation();
-        handleOpen();
+        handlePlay();
       });
       playOv.append(playBtn);
       card.append(cardBg, top, playOv, lockup);
