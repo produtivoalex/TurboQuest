@@ -330,7 +330,7 @@
     .trail-walker-owl .owl-svg{width:64px;height:64px}
     .owl-prop{position:absolute;right:-8px;bottom:14px;font-size:19px;filter:drop-shadow(0 3px 6px rgba(0,0,0,0.8))}
     .trail-inline-owl .owl-prop{bottom:auto;top:34px}
-    .world-scene-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;pointer-events:none;z-index:0}
+    .world-scene-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;pointer-events:none;z-index:0;transform:scale(1.06);will-change:transform}
     .world-scene-shade{position:absolute;inset:0;pointer-events:none;z-index:0;background:linear-gradient(180deg,rgba(5,8,16,0.62),rgba(5,8,16,0.38) 38%,rgba(5,8,16,0.55) 72%,rgba(5,8,16,0.78))}
     .seg-done{filter:drop-shadow(0 0 5px rgba(251,191,36,0.75))}
     .seg-next{filter:drop-shadow(0 0 6px rgba(253,224,71,0.9));animation:segPulse 1.15s linear infinite}
@@ -415,23 +415,15 @@
     @keyframes owlHopFlip{0%,100%{transform:translateY(0) rotate(0) scale(1,1)}22%{transform:translateY(2px) scale(1.1,.88)}55%{transform:translateY(-30px) rotate(360deg) scale(.94,1.08)}82%{transform:translateY(0) rotate(360deg) scale(1.1,.9)}}
     @keyframes owlShadowGesture{0%,100%{transform:translateX(-50%) scaleX(1);opacity:.58}45%,60%{transform:translateX(-50%) scaleX(.55);opacity:.32}82%{transform:translateX(-50%) scaleX(1.15);opacity:.68}}
     .trail-walker-owl .owl-idle{animation:none}
-    /* Parallax em camadas: foto base parada, céu/mar recortados da
-       própria foto e elementos transparentes vivos por cima */
+    /* Elementos transparentes sobre a foto limpa (sem faixa da própria foto) */
     .scene-parallax{position:absolute;inset:-6% 0;overflow:hidden;pointer-events:none;z-index:1}
     .px-layer{position:absolute;inset:0;pointer-events:none;will-change:transform}
-    .px-band{position:absolute;left:-4%;width:108%;background-size:cover;background-position:center 30%;pointer-events:none}
-    .px-sky{top:-2%;height:44%;-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 98%);mask-image:linear-gradient(180deg,#000 55%,transparent 98%)}
-    .trail-phase-block.is-live .px-sky{animation:pxSkyDrift 46s ease-in-out infinite alternate}
     @keyframes pxSkyDrift{from{transform:translateX(-1.6%)}to{transform:translateX(1.6%)}}
-    .px-sea{top:40%;height:36%;-webkit-mask-image:linear-gradient(180deg,transparent,#000 22%,#000 78%,transparent);mask-image:linear-gradient(180deg,transparent,#000 22%,#000 78%,transparent)}
-    .trail-phase-block.is-live .px-sea{animation:pxSeaWave 7s ease-in-out infinite}
     @keyframes pxSeaWave{0%,100%{transform:translateX(-1.1%) scaleY(1)}50%{transform:translateX(1.1%) scaleY(1.025)}}
-    .px-ground{top:56%;height:46%;-webkit-mask-image:linear-gradient(180deg,transparent,#000 30%);mask-image:linear-gradient(180deg,transparent,#000 30%)}
-    .trail-phase-block.is-live .px-ground{animation:pxGroundGlow 9s ease-in-out infinite alternate}
     @keyframes pxGroundGlow{from{filter:brightness(.96)}to{filter:brightness(1.07)}}
     .px-elem{position:absolute;pointer-events:none;user-select:none}
-    .px-clouds{top:-3%;left:-12%;width:88%;opacity:.85;filter:drop-shadow(0 10px 22px rgba(0,0,0,.35))}
-    .px-clouds.clouds-soft{opacity:.5}
+    .px-clouds{top:-3%;left:-12%;width:88%;opacity:.55;filter:drop-shadow(0 10px 22px rgba(0,0,0,.35))}
+    .px-clouds.clouds-soft{opacity:.4}
     .trail-phase-block.is-live .px-clouds{animation:pxCloudDrift 58s ease-in-out infinite alternate}
     @keyframes pxCloudDrift{from{transform:translateX(-4%)}to{transform:translateX(16%)}}
     .px-fronds{top:-4%;width:62%;filter:drop-shadow(0 8px 14px rgba(0,0,0,.5))}
@@ -456,7 +448,7 @@
     .owl-pose{display:block;height:104px;aspect-ratio:382/320;background-size:800% 100%;background-repeat:no-repeat;background-position:0% 0;filter:drop-shadow(0 12px 16px rgba(2,6,23,.75)) drop-shadow(0 0 16px rgba(251,191,36,.45))}
     .trail-walker-owl .owl-pose{height:96px}
     @media (prefers-reduced-motion: reduce){
-      .scene-parallax .px-band,.scene-parallax .px-elem,.scene-parallax .px-rain,.scene-parallax .px-headlight,.scene-parallax .px-glowsoft,.owl-figure .owl-idle,.owl-figure .owl-ground-shadow{animation:none!important}
+      .scene-parallax .px-elem,.scene-parallax .px-rain,.scene-parallax .px-headlight,.scene-parallax .px-glowsoft,.owl-figure .owl-idle,.owl-figure .owl-ground-shadow{animation:none!important}
     }
     .trail-phase-banner{position:relative;z-index:2;display:inline-flex;align-items:center;gap:6px;background:rgba(8,10,16,0.65);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,0.14);border-radius:999px;padding:5px 14px;font-size:11.5px;font-weight:850;color:#f8fafc;margin:0 auto 10px}
     .chalkboard{background:radial-gradient(circle at 25% 15%,rgba(255,255,255,0.045),transparent 60%),#09110d;border:0!important;border-radius:18px;padding:13px 14px 12px;margin-top:10px;box-shadow:0 20px 46px rgba(0,0,0,0.78);font-family:"Patrick Hand","Plus Jakarta Sans",sans-serif;color:#f3f4ef}
@@ -1078,8 +1070,8 @@
 </div>
 <div class="fx-overlay" id="fxOverlay" aria-hidden="true"></div>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
-<script src="/sfx.js?v=20261230parallax" defer></script>
-<script src="/engine.js?v=20261230parallax" defer></script>
+<script src="/sfx.js?v=20261230limpo" defer></script>
+<script src="/engine.js?v=20261230limpo" defer></script>
 <script src="/app.js?v=20261230continua" defer></script>
 </body>
 </html>

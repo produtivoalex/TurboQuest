@@ -1078,10 +1078,9 @@
         block.insertAdjacentHTML('afterbegin', buildWorldSceneSvg(world));
       }
 
-      // Parallax em camadas: a foto é a base parada; faixas recortadas
-      // da própria foto (céu, mar) e elementos transparentes (nuvens,
-      // folhas, espuma, chuva) se mexem em velocidades diferentes.
-      // Terra parada, onda e folha vivas — sem vídeo, sem efeito solto.
+      // Foto base única e limpa (sem faixa recortada dela mesma, que
+      // duplicava a cena). Por cima, só elementos transparentes
+      // gerados: nuvens, folhas, espuma, chuva e brilho sutil.
       if (world.img) {
         const pxKind = /orla/i.test(world.name) ? 'praia'
           : /patrulha noturna/i.test(world.name) ? 'chuva'
@@ -1090,12 +1089,10 @@
         const px = document.createElement('div');
         px.className = `scene-parallax px-${pxKind}`;
         px.setAttribute('aria-hidden', 'true');
-        const band = (cls, depth) => `<span class="px-layer" data-depth="${depth}"><span class="px-band ${cls}" style="background-image:url('${world.img}')"></span></span>`;
         const layerImg = (src, cls, depth) => `<span class="px-layer" data-depth="${depth}"><img class="px-elem ${cls}" src="${src}" alt="" loading="lazy" decoding="async"></span>`;
-        let pxHtml = band('px-sky', 0.045);
+        let pxHtml = '';
         if (pxKind === 'praia') {
-          pxHtml += band('px-sea', 0.02)
-            + layerImg('/assets/layer-nuvens.png', 'px-clouds', 0.06)
+          pxHtml += layerImg('/assets/layer-nuvens.png', 'px-clouds', 0.06)
             + layerImg('/assets/layer-folhas.png', 'px-fronds fronds-l', 0.09)
             + layerImg('/assets/layer-folhas.png', 'px-fronds fronds-r', 0.09)
             + layerImg('/assets/layer-espuma.png', 'px-foam', 0.015);
@@ -1103,8 +1100,7 @@
           pxHtml += '<span class="px-layer" data-depth="0.03"><span class="px-rain"></span></span>'
             + '<span class="px-layer" data-depth="0.01"><span class="px-headlight"></span></span>';
         } else if (pxKind === 'estrada') {
-          pxHtml += layerImg('/assets/layer-nuvens.png', 'px-clouds', 0.06)
-            + band('px-ground', 0.012);
+          pxHtml += layerImg('/assets/layer-nuvens.png', 'px-clouds', 0.06);
         } else {
           pxHtml += layerImg('/assets/layer-nuvens.png', 'px-clouds clouds-soft', 0.055)
             + '<span class="px-layer" data-depth="0.015"><span class="px-glowsoft"></span></span>';
@@ -1225,6 +1221,11 @@
             const r = block.getBoundingClientRect();
             if (!r.height || r.bottom < 0 || r.top > vh) continue;
             const off = (r.top + r.height / 2 - vh / 2);
+            const bg = block.querySelector('.world-scene-img');
+            if (bg) {
+              const bgOff = Math.max(-24, Math.min(24, -off * 0.03));
+              bg.style.transform = `scale(1.06) translateY(${bgOff.toFixed(1)}px)`;
+            }
             for (const layer of block.querySelectorAll('.px-layer')) {
               const depth = Number(layer.dataset.depth || 0);
               layer.style.transform = `translateY(${(-off * depth).toFixed(1)}px)`;
