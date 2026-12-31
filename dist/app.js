@@ -533,7 +533,25 @@
         handlePlay();
       });
       playOv.append(playBtn);
-      card.append(cardBg, top, playOv, lockup);
+      if (startedCard && !inStudyingNow) {
+        // Concurso iniciado em Oportunidades: um único botão Continuar,
+        // direto para a trilha de onde parou. O card continua abrindo
+        // os detalhes; o play central sai para não duplicar a ação.
+        const contBtn = document.createElement('button');
+        contBtn.type = 'button';
+        contBtn.className = 'card-continue-btn';
+        contBtn.textContent = '▶ Continuar';
+        contBtn.setAttribute('aria-label', `Continuar ${metaInfo.title || entry.title} na trilha`);
+        contBtn.addEventListener('click', e => {
+          e.stopPropagation();
+          sfx()?.click();
+          selectProduct(entry.id, true);
+        });
+        contBtn.addEventListener('keydown', e => e.stopPropagation());
+        card.append(cardBg, top, lockup, contBtn);
+      } else {
+        card.append(cardBg, top, playOv, lockup);
+      }
     }
 
     card.addEventListener('click', handleOpen);

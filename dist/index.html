@@ -661,6 +661,9 @@
     .nf-play-center{position:absolute;top:47%;left:50%;transform:translate(-50%,-50%);z-index:3;margin:0}
     .nf-play-btn{width:46px;height:46px;border-radius:50%;background:transparent!important;border:1px solid rgba(255,255,255,0.38)!important;padding:0;color:rgba(255,255,255,0.72);display:grid;place-items:center;filter:drop-shadow(0 4px 12px rgba(0,0,0,0.85));transition:transform .18s,color .18s,border-color .18s}
     .nf-play-btn:hover{transform:scale(1.1);color:rgba(255,255,255,0.95);border-color:rgba(255,255,255,0.75)!important}
+    .card-continue-btn{position:relative;z-index:3;margin-top:10px;width:100%;padding:10px 14px;border-radius:999px;border:1px solid rgba(147,197,253,0.65);background:linear-gradient(180deg,rgba(59,130,246,0.92),rgba(37,99,235,0.92));backdrop-filter:blur(8px);color:#fff;font-size:14px;font-weight:900;letter-spacing:.01em;cursor:pointer;box-shadow:0 8px 22px rgba(37,99,235,0.45);transition:transform .15s,box-shadow .15s}
+    .card-continue-btn:hover{transform:translateY(-1px);box-shadow:0 10px 26px rgba(37,99,235,0.6)}
+    .card-continue-btn:active{transform:translateY(1px)}
     .product-card.is-soon{opacity:.72;filter:grayscale(.65) brightness(.8);border-color:rgba(255,255,255,0.08)}
     .product-card.is-soon .card-bg{opacity:.65}
     .product-card.is-soon:hover{transform:none;border-color:rgba(255,255,255,0.16)}
@@ -1044,8 +1047,8 @@
 </div>
 <div class="fx-overlay" id="fxOverlay" aria-hidden="true"></div>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
-<script src="/sfx.js?v=20261230escuro" defer></script>
-<script src="/engine.js?v=20261230escuro" defer></script>
+<script src="/sfx.js?v=20261230continuarcard" defer></script>
+<script src="/engine.js?v=20261230continuarcard" defer></script>
 <script src="/app.js?v=20261230continua" defer></script>
 </body>
 </html>
