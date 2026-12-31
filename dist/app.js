@@ -874,6 +874,21 @@
       transito: '/assets/owl-transito.png',
       agente: '/assets/owl-transito.png'
     };
+    // Folhas de poses por figurino (8 frames: idle, aceno, pulo, pouso,
+    // andando, voando, cambalhota, comemorando). Figurinos sem folha
+    // usam o sprite único até ganharem a sua.
+    const OWL_POSE_SHEETS = {
+      guarda: { src: '/assets/owl-guarda-poses.png', frames: 8 },
+      prf: { src: '/assets/owl-guarda-poses.png', frames: 8 }
+    };
+    function setOwlPose(fig, frame) {
+      const el = fig?.querySelector?.('.owl-pose');
+      if (!el) return false;
+      const frames = Number(el.dataset.frames || 8);
+      el.style.backgroundPositionX = `${(frame / (frames - 1)) * 100}%`;
+      el.dataset.frame = String(frame);
+      return true;
+    }
     function owlFigure(outfit) {
       const holder = document.createElement('span');
       holder.className = 'owl-figure';
@@ -882,6 +897,17 @@
       shadow.setAttribute('aria-hidden', 'true');
       const idle = document.createElement('span');
       idle.className = 'owl-idle';
+      const sheet = OWL_POSE_SHEETS[outfit];
+      if (sheet) {
+        const pose = document.createElement('span');
+        pose.className = 'owl-pose';
+        pose.dataset.frames = String(sheet.frames);
+        pose.dataset.frame = '0';
+        pose.style.backgroundImage = `url('${sheet.src}')`;
+        idle.append(pose);
+        holder.append(shadow, idle);
+        return holder;
+      }
       const img = document.createElement('img');
       img.className = 'owl-sprite';
       img.src = OWL_SPRITES[outfit] || OWL_SPRITES.guarda;
@@ -1052,27 +1078,40 @@
         block.insertAdjacentHTML('afterbegin', buildWorldSceneSvg(world));
       }
 
-      // Motion graphics discreto sobre o cenário (névoa, partículas e
-      // efeito do tema). Emojis flutuantes antigos só ficam nos fundos
-      // SVG/gradiente — sobre foto eles poluem a cena.
-      const motionKind = /cofre|casa da moeda/i.test(world.name) ? 'laser'
-        : /patrulha noturna/i.test(world.name) ? 'rain'
-        : /rodovia|cruzamento|avenida|blitz|ponte|fiscaliza/i.test(world.name) ? 'traffic'
-        : /orla|escola|centro|crédito rural|sertão/i.test(world.name) ? 'leaves'
-        : /presídio|mansão|agência|banco|bolsa|central|posto/i.test(world.name) ? 'glow'
-        : 'fog';
-      const motion = document.createElement('div');
-      motion.className = `scene-motion motion-${motionKind}`;
-      motion.setAttribute('aria-hidden', 'true');
-      let motionHtml = '<span class="scene-fog"></span><span class="scene-fog fog-b"></span>';
-      for (let i = 0; i < 6; i++) motionHtml += `<span class="scene-dust" style="left:${8 + i * 16}%;bottom:${6 + (i % 3) * 9}%;animation-delay:${i * 1.7}s;animation-duration:${9 + i}s"></span>`;
-      if (motionKind === 'leaves') for (let i = 0; i < 7; i++) motionHtml += `<span class="scene-leaf" style="left:${4 + i * 14}%;animation-delay:${i * 1.9}s;animation-duration:${11 + (i % 4) * 2}s"></span>`;
-      if (motionKind === 'rain') motionHtml += '<span class="scene-rain"></span>';
-      if (motionKind === 'traffic') for (let i = 0; i < 3; i++) motionHtml += `<span class="scene-streak${i % 2 ? ' streak-rev' : ''}" style="top:${58 + i * 11}%;animation-delay:${i * 2.8}s"></span>`;
-      if (motionKind === 'glow') motionHtml += '<span class="scene-glow"></span><span class="scene-glow glow-b"></span>';
-      if (motionKind === 'laser') motionHtml += '<span class="scene-laser"></span><span class="scene-laser laser-b"></span>';
-      motion.innerHTML = motionHtml;
-      block.append(motion);
+      // Parallax em camadas: a foto é a base parada; faixas recortadas
+      // da própria foto (céu, mar) e elementos transparentes (nuvens,
+      // folhas, espuma, chuva) se mexem em velocidades diferentes.
+      // Terra parada, onda e folha vivas — sem vídeo, sem efeito solto.
+      if (world.img) {
+        const pxKind = /orla/i.test(world.name) ? 'praia'
+          : /patrulha noturna/i.test(world.name) ? 'chuva'
+          : /rodovia|cruzamento|avenida|blitz|ponte|fiscaliza/i.test(world.name) ? 'estrada'
+          : 'calmo';
+        const px = document.createElement('div');
+        px.className = `scene-parallax px-${pxKind}`;
+        px.setAttribute('aria-hidden', 'true');
+        const band = (cls, depth) => `<span class="px-layer" data-depth="${depth}"><span class="px-band ${cls}" style="background-image:url('${world.img}')"></span></span>`;
+        const layerImg = (src, cls, depth) => `<span class="px-layer" data-depth="${depth}"><img class="px-elem ${cls}" src="${src}" alt="" loading="lazy" decoding="async"></span>`;
+        let pxHtml = band('px-sky', 0.045);
+        if (pxKind === 'praia') {
+          pxHtml += band('px-sea', 0.02)
+            + layerImg('/assets/layer-nuvens.png', 'px-clouds', 0.06)
+            + layerImg('/assets/layer-folhas.png', 'px-fronds fronds-l', 0.09)
+            + layerImg('/assets/layer-folhas.png', 'px-fronds fronds-r', 0.09)
+            + layerImg('/assets/layer-espuma.png', 'px-foam', 0.015);
+        } else if (pxKind === 'chuva') {
+          pxHtml += '<span class="px-layer" data-depth="0.03"><span class="px-rain"></span></span>'
+            + '<span class="px-layer" data-depth="0.01"><span class="px-headlight"></span></span>';
+        } else if (pxKind === 'estrada') {
+          pxHtml += layerImg('/assets/layer-nuvens.png', 'px-clouds', 0.06)
+            + band('px-ground', 0.012);
+        } else {
+          pxHtml += layerImg('/assets/layer-nuvens.png', 'px-clouds clouds-soft', 0.055)
+            + '<span class="px-layer" data-depth="0.015"><span class="px-glowsoft"></span></span>';
+        }
+        px.innerHTML = pxHtml;
+        block.append(px);
+      }
 
       const fxLayer = document.createElement('div');
       fxLayer.className = 'world-fx-layer';
@@ -1171,6 +1210,31 @@
     } else {
       phaseBlocks.forEach(p => p.block.classList.add('is-live'));
     }
+    // Parallax de profundidade: camadas deslizam em velocidades
+    // diferentes conforme a fase atravessa a tela (só fases visíveis).
+    if (window.__tqPxScroll) window.removeEventListener('scroll', window.__tqPxScroll, true);
+    if (!reducedMotion) {
+      let pxTicking = false;
+      window.__tqPxScroll = () => {
+        if (pxTicking) return;
+        pxTicking = true;
+        requestAnimationFrame(() => {
+          pxTicking = false;
+          const vh = window.innerHeight || 800;
+          for (const block of mapEl.querySelectorAll('.trail-phase-block.is-live')) {
+            const r = block.getBoundingClientRect();
+            if (!r.height || r.bottom < 0 || r.top > vh) continue;
+            const off = (r.top + r.height / 2 - vh / 2);
+            for (const layer of block.querySelectorAll('.px-layer')) {
+              const depth = Number(layer.dataset.depth || 0);
+              layer.style.transform = `translateY(${(-off * depth).toFixed(1)}px)`;
+            }
+          }
+        });
+      };
+      window.addEventListener('scroll', window.__tqPxScroll, true);
+      window.__tqPxScroll();
+    }
     // Gestos ocasionais da coruja ociosa (aceno, giro, saltinho) só
     // nas fases visíveis, em intervalos irregulares.
     if (window.__tqOwlGestureTimer) clearInterval(window.__tqOwlGestureTimer);
@@ -1181,6 +1245,15 @@
         if (!live.length) return;
         const fig = live[Math.floor(Math.random() * live.length)];
         if (fig.classList.contains('gesturing')) return;
+        if (fig.querySelector('.owl-pose')) {
+          // Coruja por poses: aceno, pulinho ou comemoração trocando frame.
+          const seqs = [[1, 1, 0], [2, 3, 0], [7, 7, 0], [4, 0]];
+          const seq = seqs[Math.floor(Math.random() * seqs.length)];
+          fig.classList.add('gesturing');
+          seq.forEach((f, i) => setTimeout(() => setOwlPose(fig, f), i * 420));
+          setTimeout(() => { setOwlPose(fig, 0); fig.classList.remove('gesturing'); }, seq.length * 420 + 200);
+          return;
+        }
         const gesture = ['gesture-wave', 'gesture-spin', 'gesture-hop'][Math.floor(Math.random() * 3)];
         fig.classList.add('gesturing', gesture);
         setTimeout(() => fig.classList.remove('gesturing', gesture), 1300);
@@ -1252,6 +1325,7 @@
               lit.style.strokeDasharray = `0.1 16`;
               lit.style.strokeDashoffset = String(len);
             }
+            const wfigPose = Boolean(OWL_POSE_SHEETS[seg.world?.outfit]);
             const walker = document.createElement('div');
             walker.className = `trail-walker-owl walk-${mode}`;
             walker.setAttribute('aria-hidden', 'true');
@@ -1273,10 +1347,17 @@
               let lift = 0, rot = 0;
               if (mode === 'hop') lift = Math.abs(Math.sin(t * Math.PI * 3)) * 16;
               else if (mode === 'fly') lift = Math.sin(t * Math.PI) * 44;
-              else { lift = Math.sin(t * Math.PI) * 30; rot = ease * 360; }
+              else { lift = Math.sin(t * Math.PI) * 30; rot = wfigPose ? Math.sin(t * Math.PI) * -14 : ease * 360; }
               walker.style.left = `${pt.x}px`;
               walker.style.top = `${pt.y - lift}px`;
               walker.style.transform = `translate(-50%,-88%) rotate(${rot}deg)`;
+              const wfig = walker.querySelector('.owl-figure');
+              if (wfig?.querySelector('.owl-pose')) {
+                const frame = mode === 'fly' ? 5
+                  : mode === 'flip' ? (t < .3 ? 2 : t < .72 ? 6 : 3)
+                  : (Math.floor(t * 6) % 2 ? 4 : 2);
+                setOwlPose(wfig, frame);
+              }
               const idleEl = walker.querySelector('.owl-idle');
               if (idleEl) {
                 let sx = 1, sy = 1;
@@ -1302,7 +1383,15 @@
               else {
                 walker.remove();
                 lit.remove();
-                if (inlineOwl) inlineOwl.style.opacity = '';
+                if (inlineOwl) {
+                  inlineOwl.style.opacity = '';
+                  const ifig = inlineOwl.querySelector('.owl-figure');
+                  if (ifig?.querySelector('.owl-pose')) {
+                    setOwlPose(ifig, 3);
+                    setTimeout(() => setOwlPose(ifig, 7), 260);
+                    setTimeout(() => setOwlPose(ifig, 0), 1250);
+                  }
+                }
                 glowNew();
                 sfx()?.chestOpen?.();
               }

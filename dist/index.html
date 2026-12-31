@@ -415,43 +415,48 @@
     @keyframes owlHopFlip{0%,100%{transform:translateY(0) rotate(0) scale(1,1)}22%{transform:translateY(2px) scale(1.1,.88)}55%{transform:translateY(-30px) rotate(360deg) scale(.94,1.08)}82%{transform:translateY(0) rotate(360deg) scale(1.1,.9)}}
     @keyframes owlShadowGesture{0%,100%{transform:translateX(-50%) scaleX(1);opacity:.58}45%,60%{transform:translateX(-50%) scaleX(.55);opacity:.32}82%{transform:translateX(-50%) scaleX(1.15);opacity:.68}}
     .trail-walker-owl .owl-idle{animation:none}
-    /* Câmera lenta (Ken Burns) + camadas de motion por cenário */
-    .trail-phase-block.is-live .world-scene-img{animation:kenBurns 24s ease-in-out infinite alternate;will-change:transform}
-    @keyframes kenBurns{from{transform:scale(1.03) translate(0,0)}to{transform:scale(1.11) translate(-1.6%,-2.2%)}}
-    .scene-motion{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
-    .scene-motion>*{position:absolute;pointer-events:none}
-    .scene-fog{left:-45%;top:16%;width:90%;height:120px;border-radius:50%;background:radial-gradient(ellipse at center,rgba(255,255,255,.14),transparent 68%);filter:blur(6px)}
-    .scene-fog.fog-b{top:62%;opacity:.7}
-    .trail-phase-block.is-live .scene-fog{animation:fogDrift 26s ease-in-out infinite alternate}
-    .trail-phase-block.is-live .scene-fog.fog-b{animation-duration:34s;animation-direction:alternate-reverse}
-    @keyframes fogDrift{from{transform:translateX(0)}to{transform:translateX(85%)}}
-    .scene-dust{width:4px;height:4px;border-radius:50%;background:rgba(253,224,71,.75);box-shadow:0 0 7px rgba(253,224,71,.8);opacity:0}
-    .trail-phase-block.is-live .scene-dust{animation:dustRise linear infinite}
-    @keyframes dustRise{0%{transform:translateY(0) translateX(0);opacity:0}18%{opacity:.75}82%{opacity:.5}100%{transform:translateY(-190px) translateX(16px);opacity:0}}
-    .scene-leaf{top:-4%;width:11px;height:7px;border-radius:90% 4px 90% 4px;background:linear-gradient(135deg,rgba(74,222,128,.85),rgba(22,101,52,.85));opacity:0}
-    .trail-phase-block.is-live .scene-leaf{animation:leafFall linear infinite}
-    @keyframes leafFall{0%{transform:translateY(0) translateX(0) rotate(0);opacity:0}10%{opacity:.85}50%{transform:translateY(46vh) translateX(34px) rotate(230deg)}100%{transform:translateY(92vh) translateX(-18px) rotate(470deg);opacity:0}}
-    .scene-rain{inset:-12% 0;background:repeating-linear-gradient(103deg,transparent 0 17px,rgba(191,219,254,.20) 17px 18px,transparent 18px 34px);opacity:.55}
-    .trail-phase-block.is-live .scene-rain{animation:rainFall .55s linear infinite}
-    @keyframes rainFall{from{transform:translateY(-34px)}to{transform:translateY(0)}}
-    .scene-streak{left:-32%;width:30%;height:3px;border-radius:999px;background:linear-gradient(90deg,transparent,rgba(253,224,71,.9),rgba(255,255,255,.95));box-shadow:0 0 12px rgba(253,224,71,.75);opacity:0}
-    .scene-streak.streak-rev{background:linear-gradient(90deg,rgba(255,255,255,.95),rgba(248,113,113,.9),transparent);box-shadow:0 0 12px rgba(248,113,113,.7)}
-    .trail-phase-block.is-live .scene-streak{animation:streakPass 7.5s ease-in infinite}
-    .trail-phase-block.is-live .scene-streak.streak-rev{animation-name:streakPassRev}
-    @keyframes streakPass{0%,72%{transform:translateX(0);opacity:0}78%{opacity:.9}94%,100%{transform:translateX(470%);opacity:0}}
-    @keyframes streakPassRev{0%,72%{transform:translateX(470%);opacity:0}78%{opacity:.9}94%,100%{transform:translateX(0);opacity:0}}
-    .scene-glow{left:12%;top:12%;width:130px;height:130px;border-radius:50%;background:radial-gradient(circle,rgba(253,224,71,.30),transparent 66%)}
-    .scene-glow.glow-b{left:auto;right:9%;top:48%;width:100px;height:100px}
-    .trail-phase-block.is-live .scene-glow{animation:glowPulse 4.6s ease-in-out infinite alternate}
-    .trail-phase-block.is-live .scene-glow.glow-b{animation-delay:2.1s}
-    @keyframes glowPulse{from{opacity:.35;transform:scale(.9)}to{opacity:.95;transform:scale(1.14)}}
-    .scene-laser{left:-6%;top:34%;width:112%;height:2px;background:linear-gradient(90deg,transparent,rgba(74,222,128,.85),transparent);box-shadow:0 0 10px rgba(74,222,128,.8);transform:rotate(-7deg);opacity:.7}
-    .scene-laser.laser-b{top:64%;transform:rotate(6deg)}
-    .trail-phase-block.is-live .scene-laser{animation:laserSweep 9s ease-in-out infinite alternate}
-    .trail-phase-block.is-live .scene-laser.laser-b{animation-delay:3.4s}
-    @keyframes laserSweep{from{margin-top:-26px;opacity:.4}to{margin-top:30px;opacity:.85}}
+    /* Parallax em camadas: foto base parada, céu/mar recortados da
+       própria foto e elementos transparentes vivos por cima */
+    .scene-parallax{position:absolute;inset:-6% 0;overflow:hidden;pointer-events:none;z-index:1}
+    .px-layer{position:absolute;inset:0;pointer-events:none;will-change:transform}
+    .px-band{position:absolute;left:-4%;width:108%;background-size:cover;background-position:center 30%;pointer-events:none}
+    .px-sky{top:-2%;height:44%;-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 98%);mask-image:linear-gradient(180deg,#000 55%,transparent 98%)}
+    .trail-phase-block.is-live .px-sky{animation:pxSkyDrift 46s ease-in-out infinite alternate}
+    @keyframes pxSkyDrift{from{transform:translateX(-1.6%)}to{transform:translateX(1.6%)}}
+    .px-sea{top:40%;height:36%;-webkit-mask-image:linear-gradient(180deg,transparent,#000 22%,#000 78%,transparent);mask-image:linear-gradient(180deg,transparent,#000 22%,#000 78%,transparent)}
+    .trail-phase-block.is-live .px-sea{animation:pxSeaWave 7s ease-in-out infinite}
+    @keyframes pxSeaWave{0%,100%{transform:translateX(-1.1%) scaleY(1)}50%{transform:translateX(1.1%) scaleY(1.025)}}
+    .px-ground{top:56%;height:46%;-webkit-mask-image:linear-gradient(180deg,transparent,#000 30%);mask-image:linear-gradient(180deg,transparent,#000 30%)}
+    .trail-phase-block.is-live .px-ground{animation:pxGroundGlow 9s ease-in-out infinite alternate}
+    @keyframes pxGroundGlow{from{filter:brightness(.96)}to{filter:brightness(1.07)}}
+    .px-elem{position:absolute;pointer-events:none;user-select:none}
+    .px-clouds{top:-3%;left:-12%;width:88%;opacity:.85;filter:drop-shadow(0 10px 22px rgba(0,0,0,.35))}
+    .px-clouds.clouds-soft{opacity:.5}
+    .trail-phase-block.is-live .px-clouds{animation:pxCloudDrift 58s ease-in-out infinite alternate}
+    @keyframes pxCloudDrift{from{transform:translateX(-4%)}to{transform:translateX(16%)}}
+    .px-fronds{top:-4%;width:62%;filter:drop-shadow(0 8px 14px rgba(0,0,0,.5))}
+    .px-fronds.fronds-l{left:-14%;transform-origin:8% 0}
+    .px-fronds.fronds-r{right:-14%;transform-origin:92% 0;scale:-1 1}
+    .trail-phase-block.is-live .px-fronds.fronds-l{animation:pxFrondSwayL 5.6s ease-in-out infinite}
+    .trail-phase-block.is-live .px-fronds.fronds-r{animation:pxFrondSwayR 6.8s ease-in-out infinite}
+    @keyframes pxFrondSwayL{0%,100%{transform:rotate(-1.6deg)}50%{transform:rotate(2.2deg)}}
+    @keyframes pxFrondSwayR{0%,100%{transform:rotate(1.8deg)}50%{transform:rotate(-2.4deg)}}
+    .px-foam{bottom:16%;left:-6%;width:112%;opacity:.9;mix-blend-mode:screen}
+    .trail-phase-block.is-live .px-foam{animation:pxFoamWash 6.4s ease-in-out infinite}
+    @keyframes pxFoamWash{0%,100%{transform:translateY(10px) scaleY(.92);opacity:.55}45%{transform:translateY(-14px) scaleY(1.06);opacity:.95}}
+    .px-rain{position:absolute;inset:-18% -6%;background-image:url('/assets/layer-chuva.png');background-size:340px auto;background-repeat:repeat;opacity:.75}
+    .trail-phase-block.is-live .px-rain{animation:pxRainFall .7s linear infinite}
+    @keyframes pxRainFall{from{background-position:0 -480px}to{background-position:-46px 0}}
+    .px-headlight{position:absolute;left:8%;bottom:12%;width:190px;height:120px;border-radius:50%;background:radial-gradient(ellipse at center,rgba(191,219,254,.34),transparent 68%)}
+    .trail-phase-block.is-live .px-headlight{animation:pxGlowSoft 3.8s ease-in-out infinite alternate}
+    .px-glowsoft{position:absolute;right:6%;top:14%;width:170px;height:170px;border-radius:50%;background:radial-gradient(circle,rgba(253,224,71,.26),transparent 66%)}
+    .trail-phase-block.is-live .px-glowsoft{animation:pxGlowSoft 5.2s ease-in-out infinite alternate}
+    @keyframes pxGlowSoft{from{opacity:.4;transform:scale(.92)}to{opacity:1;transform:scale(1.12)}}
+    /* Coruja por poses (folha de 8 frames) */
+    .owl-pose{display:block;height:104px;aspect-ratio:382/320;background-size:800% 100%;background-repeat:no-repeat;background-position:0% 0;filter:drop-shadow(0 12px 16px rgba(2,6,23,.75)) drop-shadow(0 0 16px rgba(251,191,36,.45))}
+    .trail-walker-owl .owl-pose{height:96px}
     @media (prefers-reduced-motion: reduce){
-      .trail-phase-block .world-scene-img,.scene-motion>*,.owl-figure .owl-idle,.owl-figure .owl-ground-shadow{animation:none!important}
+      .scene-parallax .px-band,.scene-parallax .px-elem,.scene-parallax .px-rain,.scene-parallax .px-headlight,.scene-parallax .px-glowsoft,.owl-figure .owl-idle,.owl-figure .owl-ground-shadow{animation:none!important}
     }
     .trail-phase-banner{position:relative;z-index:2;display:inline-flex;align-items:center;gap:6px;background:rgba(8,10,16,0.65);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,0.14);border-radius:999px;padding:5px 14px;font-size:11.5px;font-weight:850;color:#f8fafc;margin:0 auto 10px}
     .chalkboard{background:radial-gradient(circle at 25% 15%,rgba(255,255,255,0.045),transparent 60%),#09110d;border:0!important;border-radius:18px;padding:13px 14px 12px;margin-top:10px;box-shadow:0 20px 46px rgba(0,0,0,0.78);font-family:"Patrick Hand","Plus Jakarta Sans",sans-serif;color:#f3f4ef}
@@ -1073,8 +1078,8 @@
 </div>
 <div class="fx-overlay" id="fxOverlay" aria-hidden="true"></div>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
-<script src="/sfx.js?v=20261230corujaviva" defer></script>
-<script src="/engine.js?v=20261230corujaviva" defer></script>
+<script src="/sfx.js?v=20261230parallax" defer></script>
+<script src="/engine.js?v=20261230parallax" defer></script>
 <script src="/app.js?v=20261230continua" defer></script>
 </body>
 </html>
