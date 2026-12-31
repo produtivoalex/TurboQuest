@@ -991,6 +991,15 @@
       ]
     };
     const trailWorlds = THEME_WORLDS[activeProductId] || THEME_WORLDS['gcm-parnaiba-2026'];
+    // Parallax profissional por mapa de profundidade (WebGL): a foto
+    // é deslocada por pixel conforme a profundidade (perto = claro),
+    // sem duplicar a cena. Só cena com depth map entra; as demais
+    // ficam com fundo fotográfico estático e limpo. Para plugar um
+    // novo cenário, basta adicionar a entrada aqui.
+    const SCENE_DEPTH = {
+      '/assets/scene-rodovia-prf.webp': '/assets/scene-rodovia-prf-depth.webp'
+    };
+    const depthReduced = window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches;
 
     function buildWorldSceneSvg(w) {
       const a = w.acc, m = w.mid;
@@ -1062,6 +1071,7 @@
       const block = document.createElement('div');
       block.className = 'trail-phase-block';
       block.style.background = world.bot;
+      let depthEntry = null;
       if (world.img) {
         const bgImg = document.createElement('img');
         bgImg.className = 'world-scene-img';
@@ -1070,43 +1080,21 @@
         bgImg.loading = 'lazy';
         bgImg.decoding = 'async';
         bgImg.setAttribute('aria-hidden', 'true');
+        block.append(bgImg);
+        // Canvas WebGL por cima da foto (fallback: a própria foto).
+        if (SCENE_DEPTH[world.img] && !depthReduced) {
+          const canvas = document.createElement('canvas');
+          canvas.className = 'world-scene-canvas';
+          canvas.setAttribute('aria-hidden', 'true');
+          block.append(canvas);
+          depthEntry = { block, canvas, imgSrc: world.img, depthSrc: SCENE_DEPTH[world.img], gl: null, ready: false, failed: false, cur: { x: 0, y: 0 }, pointer: { x: 0, y: 0 } };
+        }
         const shade = document.createElement('div');
         shade.className = 'world-scene-shade';
         shade.setAttribute('aria-hidden', 'true');
-        block.append(bgImg, shade);
+        block.append(shade);
       } else {
         block.insertAdjacentHTML('afterbegin', buildWorldSceneSvg(world));
-      }
-
-      // Foto base única e limpa (sem faixa recortada dela mesma, que
-      // duplicava a cena). Por cima, só elementos transparentes
-      // gerados: nuvens, folhas, espuma, chuva e brilho sutil.
-      if (world.img) {
-        const pxKind = /orla/i.test(world.name) ? 'praia'
-          : /patrulha noturna/i.test(world.name) ? 'chuva'
-          : /rodovia|cruzamento|avenida|blitz|ponte|fiscaliza/i.test(world.name) ? 'estrada'
-          : 'calmo';
-        const px = document.createElement('div');
-        px.className = `scene-parallax px-${pxKind}`;
-        px.setAttribute('aria-hidden', 'true');
-        const layerImg = (src, cls, depth) => `<span class="px-layer" data-depth="${depth}"><img class="px-elem ${cls}" src="${src}" alt="" loading="lazy" decoding="async"></span>`;
-        let pxHtml = '';
-        if (pxKind === 'praia') {
-          pxHtml += layerImg('/assets/layer-nuvens.png', 'px-clouds', 0.06)
-            + layerImg('/assets/layer-folhas.png', 'px-fronds fronds-l', 0.09)
-            + layerImg('/assets/layer-folhas.png', 'px-fronds fronds-r', 0.09)
-            + layerImg('/assets/layer-espuma.png', 'px-foam', 0.015);
-        } else if (pxKind === 'chuva') {
-          pxHtml += '<span class="px-layer" data-depth="0.03"><span class="px-rain"></span></span>'
-            + '<span class="px-layer" data-depth="0.01"><span class="px-headlight"></span></span>';
-        } else if (pxKind === 'estrada') {
-          pxHtml += layerImg('/assets/layer-nuvens.png', 'px-clouds', 0.06);
-        } else {
-          pxHtml += layerImg('/assets/layer-nuvens.png', 'px-clouds clouds-soft', 0.055)
-            + '<span class="px-layer" data-depth="0.015"><span class="px-glowsoft"></span></span>';
-        }
-        px.innerHTML = pxHtml;
-        block.append(px);
       }
 
       const fxLayer = document.createElement('div');
@@ -1191,50 +1179,184 @@
 
       stage.append(svg, inlineOwl, pathCol);
       block.append(fxLayer, banner, stage);
-      phaseBlocks.push({ block, stage, svg, inlineOwl, list: pData.list, world });
+      phaseBlocks.push({ block, stage, svg, inlineOwl, list: pData.list, world, depthEntry });
     }
     mapEl.replaceChildren(...phaseBlocks.map(p => p.block));
 
-    const reducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches;
-    // Só anima (Ken Burns, motion, coruja) nas fases perto da tela.
+    const reducedMotion = depthReduced;
+    // Só anima (coruja, depth parallax) nas fases perto da tela.
     if (window.__tqTrailIO) window.__tqTrailIO.disconnect();
+    if (window.__tqPxScroll) { window.removeEventListener('scroll', window.__tqPxScroll, true); window.__tqPxScroll = null; }
+    const depthEntries = phaseBlocks.map(p => p.depthEntry).filter(Boolean);
+    if (window.__tqDepthCleanup) window.__tqDepthCleanup();
+    if (depthEntries.length && !reducedMotion) {
+      // --- Depth-map parallax (WebGL) ---
+      // Fragment shader: uv deslocada por (profundidade-0.5)*offset.
+      // Perto (claro) anda mais, longe (escuro) anda menos: é o
+      // efeito 3D dos apps profissionais, sem duplicar a cena.
+      const VS = 'attribute vec2 p;varying vec2 vUv;void main(){vUv=p*0.5+0.5;gl_Position=vec4(p,0.0,1.0);}';
+      const FS = [
+        'precision mediump float;',
+        'varying vec2 vUv;',
+        'uniform sampler2D uImg;uniform sampler2D uDepth;',
+        'uniform vec2 uOffset;uniform vec2 uCoverScale;uniform vec2 uCoverOff;',
+        'void main(){',
+        '  vec2 uv = vUv * uCoverScale + uCoverOff;',
+        '  uv = (uv - 0.5) / 1.04 + 0.5;', // zoom de folga p/ borda nao vazar
+        '  float d = texture2D(uDepth, uv).r;',
+        '  vec2 duv = clamp(uv + (d - 0.5) * uOffset, 0.001, 0.999);',
+        '  gl_FragColor = texture2D(uImg, duv);',
+        '}'
+      ].join('\n');
+      const imgCache = new Map();
+      const loadImg = src => {
+        if (!imgCache.has(src)) {
+          imgCache.set(src, new Promise((res, rej) => {
+            const im = new Image();
+            im.onload = () => res(im);
+            im.onerror = rej;
+            im.src = src;
+          }));
+        }
+        return imgCache.get(src);
+      };
+      const compile = (gl, type, src) => {
+        const sh = gl.createShader(type);
+        gl.shaderSource(sh, src);
+        gl.compileShader(sh);
+        if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) throw new Error('shader');
+        return sh;
+      };
+      const makeTex = (gl, im, unit) => {
+        const tex = gl.createTexture();
+        gl.activeTexture(gl.TEXTURE0 + unit);
+        gl.bindTexture(gl.TEXTURE_2D, tex);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+        gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, true);
+        gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, im);
+        return tex;
+      };
+      const initEntry = async e => {
+        if (e.gl || e.failed || e.initPromise) return e.initPromise;
+        e.initPromise = (async () => {
+          try {
+            const [img, depth] = await Promise.all([loadImg(e.imgSrc), loadImg(e.depthSrc)]);
+            const gl = e.canvas.getContext('webgl', { antialias: false, alpha: false, depth: false, stencil: false, powerPreference: 'low-power' })
+              || e.canvas.getContext('experimental-webgl');
+            if (!gl) throw new Error('sem webgl');
+            const prog = gl.createProgram();
+            gl.attachShader(prog, compile(gl, gl.VERTEX_SHADER, VS));
+            gl.attachShader(prog, compile(gl, gl.FRAGMENT_SHADER, FS));
+            gl.linkProgram(prog);
+            if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) throw new Error('link');
+            gl.useProgram(prog);
+            const buf = gl.createBuffer();
+            gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+            gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+            const loc = gl.getAttribLocation(prog, 'p');
+            gl.enableVertexAttribArray(loc);
+            gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+            gl.uniform1i(gl.getUniformLocation(prog, 'uImg'), 0);
+            gl.uniform1i(gl.getUniformLocation(prog, 'uDepth'), 1);
+            makeTex(gl, img, 0);
+            makeTex(gl, depth, 1);
+            e.gl = gl;
+            e.prog = prog;
+            e.imgAspect = img.naturalWidth / img.naturalHeight;
+            e.uOffset = gl.getUniformLocation(prog, 'uOffset');
+            e.uCoverScale = gl.getUniformLocation(prog, 'uCoverScale');
+            e.uCoverOff = gl.getUniformLocation(prog, 'uCoverOff');
+            e.ready = true;
+            e.canvas.classList.add('is-on');
+          } catch (err) {
+            e.failed = true;
+            e.canvas.remove(); // fallback: foto estática limpa
+          } finally {
+            e.initPromise = null;
+          }
+        })();
+        return e.initPromise;
+      };
+      const teardownEntry = e => {
+        if (!e.gl) return;
+        try { e.gl.getExtension('WEBGL_lose_context')?.loseContext(); } catch (err) { /* ok */ }
+        e.gl = null;
+        e.ready = false;
+        e.canvas.classList.remove('is-on');
+      };
+      // Inclinação leve por toque/mouse sobre a fase.
+      const onPointer = ev => {
+        for (const e of depthEntries) {
+          if (!e.block.classList.contains('is-live')) continue;
+          const r = e.block.getBoundingClientRect();
+          if (ev.clientY < r.top || ev.clientY > r.bottom) { e.pointer.x = 0; e.pointer.y = 0; continue; }
+          e.pointer.x = Math.max(-1, Math.min(1, ((ev.clientX - r.left) / r.width) * 2 - 1));
+          e.pointer.y = Math.max(-1, Math.min(1, ((ev.clientY - r.top) / r.height) * 2 - 1));
+        }
+      };
+      window.addEventListener('pointermove', onPointer, { passive: true });
+      let rafId = null;
+      const renderLoop = () => {
+        rafId = null;
+        if (document.hidden) return;
+        const vh = window.innerHeight || 800;
+        let anyLive = false;
+        for (const e of depthEntries) {
+          if (!e.block.classList.contains('is-live') || e.failed) continue;
+          anyLive = true;
+          if (!e.ready) { initEntry(e); continue; }
+          const r = e.block.getBoundingClientRect();
+          if (!r.width || !r.height) continue;
+          const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+          const cw = Math.min(720, Math.round(r.width * dpr));
+          const ch = Math.round(cw * r.height / r.width);
+          if (e.canvas.width !== cw || e.canvas.height !== ch) { e.canvas.width = cw; e.canvas.height = ch; }
+          const gl = e.gl;
+          gl.viewport(0, 0, cw, ch);
+          // Progresso da fase na viewport: -1 (embaixo) .. 1 (em cima)
+          const prog = Math.max(-1, Math.min(1, (vh / 2 - (r.top + r.height / 2)) / (vh / 2 + r.height / 2)));
+          const tx = e.pointer.x * 0.012;
+          const ty = prog * 0.02 + e.pointer.y * 0.006;
+          e.cur.x += (tx - e.cur.x) * 0.08; // suavização profissional
+          e.cur.y += (ty - e.cur.y) * 0.08;
+          // object-fit: cover, object-position center 30%
+          const ca = cw / ch, ia = e.imgAspect || 0.5625;
+          let sx = 1, sy = 1;
+          if (ca > ia) sy = ia / ca; else sx = ca / ia;
+          gl.uniform2f(e.uCoverScale, sx, sy);
+          gl.uniform2f(e.uCoverOff, (1 - sx) / 2, (1 - sy) * 0.7);
+          gl.uniform2f(e.uOffset, e.cur.x, -e.cur.y);
+          gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+        }
+        if (anyLive) rafId = requestAnimationFrame(renderLoop);
+      };
+      const kick = () => { if (!rafId) rafId = requestAnimationFrame(renderLoop); };
+      window.__tqDepthCleanup = () => {
+        if (rafId) cancelAnimationFrame(rafId);
+        window.removeEventListener('pointermove', onPointer);
+        depthEntries.forEach(teardownEntry);
+        window.__tqDepthCleanup = null;
+      };
+      window.__tqDepthKick = kick;
+      window.__tqDepthTeardown = teardownEntry;
+      kick();
+    }
     if ('IntersectionObserver' in window && !reducedMotion) {
       window.__tqTrailIO = new IntersectionObserver(entries => {
-        for (const e of entries) e.target.classList.toggle('is-live', e.isIntersecting);
+        for (const e of entries) {
+          e.target.classList.toggle('is-live', e.isIntersecting);
+          const de = depthEntries.find(d => d.block === e.target);
+          if (de && !e.isIntersecting && window.__tqDepthTeardown) window.__tqDepthTeardown(de);
+        }
+        if (window.__tqDepthKick) window.__tqDepthKick();
       }, { rootMargin: '240px 0px' });
       phaseBlocks.forEach(p => window.__tqTrailIO.observe(p.block));
     } else {
       phaseBlocks.forEach(p => p.block.classList.add('is-live'));
-    }
-    // Parallax de profundidade: camadas deslizam em velocidades
-    // diferentes conforme a fase atravessa a tela (só fases visíveis).
-    if (window.__tqPxScroll) window.removeEventListener('scroll', window.__tqPxScroll, true);
-    if (!reducedMotion) {
-      let pxTicking = false;
-      window.__tqPxScroll = () => {
-        if (pxTicking) return;
-        pxTicking = true;
-        requestAnimationFrame(() => {
-          pxTicking = false;
-          const vh = window.innerHeight || 800;
-          for (const block of mapEl.querySelectorAll('.trail-phase-block.is-live')) {
-            const r = block.getBoundingClientRect();
-            if (!r.height || r.bottom < 0 || r.top > vh) continue;
-            const off = (r.top + r.height / 2 - vh / 2);
-            const bg = block.querySelector('.world-scene-img');
-            if (bg) {
-              const bgOff = Math.max(-24, Math.min(24, -off * 0.03));
-              bg.style.transform = `scale(1.06) translateY(${bgOff.toFixed(1)}px)`;
-            }
-            for (const layer of block.querySelectorAll('.px-layer')) {
-              const depth = Number(layer.dataset.depth || 0);
-              layer.style.transform = `translateY(${(-off * depth).toFixed(1)}px)`;
-            }
-          }
-        });
-      };
-      window.addEventListener('scroll', window.__tqPxScroll, true);
-      window.__tqPxScroll();
+      if (window.__tqDepthKick) window.__tqDepthKick();
     }
     // Gestos ocasionais da coruja ociosa (aceno, giro, saltinho) só
     // nas fases visíveis, em intervalos irregulares.
