@@ -1,4 +1,4 @@
-const CACHE = 'turboquest-v137-continuar-card';
+const CACHE = 'turboquest-v138-missoes-5';
 const AUDIO_CACHE = 'turboquest-audio-v1';
 const VIDEO_CACHE = 'turboquest-video-v2';
 const CORE = ['/', '/engine.js', '/sfx.js', '/app.js', '/manifest.webmanifest', '/data/lousa-gcm.json', '/data/lousa-audio.json', '/data/caderno-vivo-piloto.json', '/assets/owl-icon.svg', '/assets/owl-192.png', '/assets/owl-512.png', '/assets/bg-arcade-hub.webp', '/assets/bg-gcm-parnaiba.webp', '/assets/bg-quiz-arena.webp'];

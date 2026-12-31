@@ -1241,55 +1241,102 @@
     const weights = examWeights(manifest, role, subjects);
     const highTopics = new Set((manifest?.boardIntelligence?.highYieldTopics || []).map(t => t.topicId));
     const avgW = 1 / Math.max(1, subjects.length);
-    function tierFor(q) {
-      const w = weights[q.subject] || avgW;
-      const isHighImp = Boolean(q.highYield || highTopics.has(q.topicId) || w >= avgW * 1.15);
-      const isEasy = q.difficulty === 'easy';
-      const isHard = q.difficulty === 'hard' || q.difficulty === 'very-hard';
-      if (isHighImp && isEasy) return 1;
-      if (isHighImp && !isHard) return 2;
-      if (!isHighImp && !isHard) return 3;
-      return 4;
-    }
 
     const MISSION_SIZE = 5;
     const MISSIONS_PER_PHASE = 5;
-    const diffOrder = { easy: 1, medium: 2, hard: 3, 'very-hard': 4 };
-    const chunks = [];
-    const deck = [];
+    const diffOrder = { easy: 0, medium: 1, hard: 2, 'very-hard': 3 };
+    // Effective stage: difficulty progression, high-yield pulled earlier.
+    const stageOf = q => (diffOrder[q.difficulty] ?? 1) - (q.highYield || highTopics.has(q.topicId) ? 0.5 : 0);
 
-    for (let tier = 1; tier <= 4; tier++) {
-      const tierPool = pool.filter(q => tierFor(q) === tier);
-      const tierSubjects = [...new Set(tierPool.map(q => q.subject))]
-        .sort((a, b) => (weights[b] || 0) - (weights[a] || 0) || a.localeCompare(b));
-      const queues = new Map();
-      for (const subj of tierSubjects) {
-        const sPool = tierPool.filter(q => q.subject === subj).sort((a, b) => {
-          const hy = (b.highYield ? 1 : 0) - (a.highYield ? 1 : 0);
-          if (hy !== 0) return hy;
-          const da = diffOrder[a.difficulty] || 2, db = diffOrder[b.difficulty] || 2;
-          if (da !== db) return da - db;
-          return a.id.localeCompare(b.id);
-        });
-        const subjChunks = [];
-        for (let i = 0; i < sPool.length; i += MISSION_SIZE) {
-          subjChunks.push({ subject: subj, questions: sPool.slice(i, i + MISSION_SIZE) });
-        }
-        if (subjChunks.length) queues.set(subj, subjChunks);
+    // 1) Missions per subject: exactly MISSION_SIZE questions each.
+    //    Within a subject, questions run easy/high-yield -> hard.
+    //    The last mission is padded to 5 with review questions from the
+    //    same subject (hardest/high-yield first), marked in
+    //    reviewQuestionIds; progress is per question, so repeats only
+    //    reinforce records, never reset them.
+    const orderedSubjects = [...subjects]
+      .sort((a, b) => (weights[b] || 0) - (weights[a] || 0) || a.localeCompare(b));
+    const allChunks = [];
+    for (const subj of orderedSubjects) {
+      const sPool = pool.filter(q => q.subject === subj).sort((a, b) =>
+        stageOf(a) - stageOf(b) || a.id.localeCompare(b.id));
+      if (!sPool.length) continue;
+      const subjChunks = [];
+      for (let i = 0; i < sPool.length; i += MISSION_SIZE) {
+        subjChunks.push({ subject: subj, questions: sPool.slice(i, i + MISSION_SIZE), reviewQuestionIds: [] });
       }
+      const last = subjChunks[subjChunks.length - 1];
+      if (last.questions.length < MISSION_SIZE) {
+        const inLast = new Set(last.questions.map(q => q.id));
+        const reviewRank = q => (q.highYield || highTopics.has(q.topicId) ? 2 : 0) + (diffOrder[q.difficulty] ?? 1);
+        let candidates = sPool.filter(q => !inLast.has(q.id))
+          .sort((a, b) => reviewRank(b) - reviewRank(a) || a.id.localeCompare(b.id));
+        if (candidates.length < MISSION_SIZE - last.questions.length) {
+          // Subject with fewer than 5 questions in total: borrow review
+          // questions from the heaviest other subjects.
+          const extra = pool.filter(q => q.subject !== subj && !inLast.has(q.id))
+            .sort((a, b) => (weights[b.subject] || 0) - (weights[a.subject] || 0)
+              || reviewRank(b) - reviewRank(a) || a.id.localeCompare(b.id));
+          candidates = candidates.concat(extra);
+        }
+        for (const q of candidates) {
+          if (last.questions.length >= MISSION_SIZE) break;
+          last.questions.push(q);
+          last.reviewQuestionIds.push(q.id);
+        }
+      }
+      subjChunks.forEach((chunk, k) => {
+        chunk.subjIdx = k;
+        chunk.subjTotal = subjChunks.length;
+        chunk.stage = chunk.questions.reduce((sum, q) => sum + stageOf(q), 0) / chunk.questions.length;
+        chunk.hyShare = chunk.questions.filter(q => q.highYield || highTopics.has(q.topicId)).length / chunk.questions.length;
+        // 2) Ideal position on the trail (0..1): heavy subjects are
+        //    front-loaded (gamma > 1), light subjects spread to the end
+        //    (gamma < 1); harder missions drift later, high-yield earlier.
+        const rel = (weights[subj] || avgW) / avgW;
+        const gamma = Math.min(1.8, Math.max(0.6, 0.55 + 0.45 * rel));
+        const base = Math.pow((k + 0.5) / subjChunks.length, gamma);
+        chunk.ideal = base + 0.12 * (chunk.stage - 1) - 0.04 * chunk.hyShare;
+        allChunks.push(chunk);
+      });
+    }
 
-      // Interleave subjects so consecutive missions never repeat the same subject when avoidable
-      let lastSubj = chunks.length ? chunks[chunks.length - 1].subject : null;
-      while (queues.size > 0) {
-        const available = [...queues.keys()];
-        let picked = available.find(s => s !== lastSubj) || available[0];
-        const nextChunk = queues.get(picked).shift();
-        if (!queues.get(picked).length) queues.delete(picked);
-        chunks.push(nextChunk);
-        deck.push(...nextChunk.questions);
-        lastSubj = picked;
+    // 3) Global order by ideal position; ties broken by subject weight.
+    allChunks.sort((a, b) => a.ideal - b.ideal
+      || (weights[b.subject] || 0) - (weights[a.subject] || 0)
+      || a.subjIdx - b.subjIdx);
+    // Avoid the same subject twice in a row: within a small lookahead
+    // window, take the earliest mission of a different subject. Repeats
+    // only remain when one subject dominates the bank (>50% of missions).
+    const ordered = [];
+    const pending = [...allChunks];
+    while (pending.length) {
+      const lastSubj = ordered.length ? ordered[ordered.length - 1].subject : null;
+      let pick = 0;
+      if (pending[0].subject === lastSubj) {
+        const alt = pending.findIndex((c, i) => i < 15 && c.subject !== lastSubj);
+        if (alt > 0) pick = alt;
+      }
+      ordered.push(pending.splice(pick, 1)[0]);
+    }
+    allChunks.length = 0;
+    allChunks.push(...ordered);
+    // 4) Boss: the last mission of each phase is the phase's hardest /
+    //    heaviest mission, moved to the end of its phase.
+    for (let start = 0; start < allChunks.length; start += MISSIONS_PER_PHASE) {
+      const end = Math.min(allChunks.length, start + MISSIONS_PER_PHASE);
+      let bossAt = end - 1, bossScore = -Infinity;
+      for (let i = start; i < end; i++) {
+        const score = allChunks[i].stage + (weights[allChunks[i].subject] || 0);
+        if (score > bossScore) { bossScore = score; bossAt = i; }
+      }
+      if (bossAt !== end - 1) {
+        const [boss] = allChunks.splice(bossAt, 1);
+        allChunks.splice(end - 1, 0, boss);
       }
     }
+    const chunks = allChunks;
+    const deck = chunks.flatMap(chunk => chunk.questions);
 
     const totalMissions = Math.max(1, chunks.length);
     const totalPhases = Math.max(1, Math.ceil(totalMissions / MISSIONS_PER_PHASE));
@@ -1341,6 +1388,7 @@
         icon: isBoss ? '👑' : missionIcons[mInPhase % missionIcons.length],
         condLabel: topicsLabel || chunk.subject,
         questions: chunk.questions,
+        reviewQuestionIds: chunk.reviewQuestionIds || [],
         bonusQuestions: chunk.questions.slice(0, 3),
         isMidChest,
         isBoss,
