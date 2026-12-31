@@ -877,14 +877,20 @@
     function owlFigure(outfit) {
       const holder = document.createElement('span');
       holder.className = 'owl-figure';
+      const shadow = document.createElement('span');
+      shadow.className = 'owl-ground-shadow';
+      shadow.setAttribute('aria-hidden', 'true');
+      const idle = document.createElement('span');
+      idle.className = 'owl-idle';
       const img = document.createElement('img');
       img.className = 'owl-sprite';
       img.src = OWL_SPRITES[outfit] || OWL_SPRITES.guarda;
       img.alt = '';
       img.loading = 'lazy';
       img.decoding = 'async';
-      img.addEventListener('error', () => { holder.innerHTML = owlSvg(outfit); }, { once: true });
-      holder.append(img);
+      img.addEventListener('error', () => { idle.innerHTML = owlSvg(outfit); }, { once: true });
+      idle.append(img);
+      holder.append(shadow, idle);
       return holder;
     }
     function createInlineOwl(speech, outfit) {
@@ -1046,10 +1052,32 @@
         block.insertAdjacentHTML('afterbegin', buildWorldSceneSvg(world));
       }
 
+      // Motion graphics discreto sobre o cenário (névoa, partículas e
+      // efeito do tema). Emojis flutuantes antigos só ficam nos fundos
+      // SVG/gradiente — sobre foto eles poluem a cena.
+      const motionKind = /cofre|casa da moeda/i.test(world.name) ? 'laser'
+        : /patrulha noturna/i.test(world.name) ? 'rain'
+        : /rodovia|cruzamento|avenida|blitz|ponte|fiscaliza/i.test(world.name) ? 'traffic'
+        : /orla|escola|centro|crédito rural|sertão/i.test(world.name) ? 'leaves'
+        : /presídio|mansão|agência|banco|bolsa|central|posto/i.test(world.name) ? 'glow'
+        : 'fog';
+      const motion = document.createElement('div');
+      motion.className = `scene-motion motion-${motionKind}`;
+      motion.setAttribute('aria-hidden', 'true');
+      let motionHtml = '<span class="scene-fog"></span><span class="scene-fog fog-b"></span>';
+      for (let i = 0; i < 6; i++) motionHtml += `<span class="scene-dust" style="left:${8 + i * 16}%;bottom:${6 + (i % 3) * 9}%;animation-delay:${i * 1.7}s;animation-duration:${9 + i}s"></span>`;
+      if (motionKind === 'leaves') for (let i = 0; i < 7; i++) motionHtml += `<span class="scene-leaf" style="left:${4 + i * 14}%;animation-delay:${i * 1.9}s;animation-duration:${11 + (i % 4) * 2}s"></span>`;
+      if (motionKind === 'rain') motionHtml += '<span class="scene-rain"></span>';
+      if (motionKind === 'traffic') for (let i = 0; i < 3; i++) motionHtml += `<span class="scene-streak${i % 2 ? ' streak-rev' : ''}" style="top:${58 + i * 11}%;animation-delay:${i * 2.8}s"></span>`;
+      if (motionKind === 'glow') motionHtml += '<span class="scene-glow"></span><span class="scene-glow glow-b"></span>';
+      if (motionKind === 'laser') motionHtml += '<span class="scene-laser"></span><span class="scene-laser laser-b"></span>';
+      motion.innerHTML = motionHtml;
+      block.append(motion);
+
       const fxLayer = document.createElement('div');
       fxLayer.className = 'world-fx-layer';
       fxLayer.setAttribute('aria-hidden', 'true');
-      const elems = world.fx;
+      const elems = world.img ? [] : world.fx;
       const positions = [
         { left: '8%', top: '12%', cls: 'drift', dur: '14s', size: '24px' },
         { left: '82%', top: '18%', cls: 'twinkle', dur: '3.2s', size: '16px' },
@@ -1133,6 +1161,31 @@
     mapEl.replaceChildren(...phaseBlocks.map(p => p.block));
 
     const reducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches;
+    // Só anima (Ken Burns, motion, coruja) nas fases perto da tela.
+    if (window.__tqTrailIO) window.__tqTrailIO.disconnect();
+    if ('IntersectionObserver' in window && !reducedMotion) {
+      window.__tqTrailIO = new IntersectionObserver(entries => {
+        for (const e of entries) e.target.classList.toggle('is-live', e.isIntersecting);
+      }, { rootMargin: '240px 0px' });
+      phaseBlocks.forEach(p => window.__tqTrailIO.observe(p.block));
+    } else {
+      phaseBlocks.forEach(p => p.block.classList.add('is-live'));
+    }
+    // Gestos ocasionais da coruja ociosa (aceno, giro, saltinho) só
+    // nas fases visíveis, em intervalos irregulares.
+    if (window.__tqOwlGestureTimer) clearInterval(window.__tqOwlGestureTimer);
+    if (!reducedMotion) {
+      window.__tqOwlGestureTimer = setInterval(() => {
+        if (document.hidden) return;
+        const live = mapEl.querySelectorAll('.trail-phase-block.is-live .trail-inline-owl .owl-figure');
+        if (!live.length) return;
+        const fig = live[Math.floor(Math.random() * live.length)];
+        if (fig.classList.contains('gesturing')) return;
+        const gesture = ['gesture-wave', 'gesture-spin', 'gesture-hop'][Math.floor(Math.random() * 3)];
+        fig.classList.add('gesturing', gesture);
+        setTimeout(() => fig.classList.remove('gesturing', gesture), 1300);
+      }, 4200);
+    }
     requestAnimationFrame(() => {
       const segPaths = new Map(); // globalIdx de origem -> {d, stage, world}
       for (const p of phaseBlocks) {
@@ -1224,6 +1277,16 @@
               walker.style.left = `${pt.x}px`;
               walker.style.top = `${pt.y - lift}px`;
               walker.style.transform = `translate(-50%,-88%) rotate(${rot}deg)`;
+              const idleEl = walker.querySelector('.owl-idle');
+              if (idleEl) {
+                let sx = 1, sy = 1;
+                if (mode === 'hop') { const ph = Math.abs(Math.sin(t * Math.PI * 3)); sy = 0.9 + ph * 0.16; sx = 1.08 - ph * 0.1; }
+                else if (mode === 'fly') { sy = 1.06; sx = 0.96; }
+                else { sy = 1 + Math.sin(t * Math.PI) * 0.05; sx = 2 - sy; }
+                idleEl.style.transform = `scale(${sx.toFixed(3)},${sy.toFixed(3)})`;
+              }
+              const shEl = walker.querySelector('.owl-ground-shadow');
+              if (shEl) { const k = Math.max(.45, 1 - lift / 90); shEl.style.transform = `translateX(-50%) scaleX(${k.toFixed(3)})`; shEl.style.opacity = String(0.55 * k); }
               if (len) lit.style.strokeDashoffset = String(len * (1 - ease));
               if (now - lastSpark > 90 && t < 1) {
                 lastSpark = now;

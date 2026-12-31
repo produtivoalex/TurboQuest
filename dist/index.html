@@ -376,6 +376,83 @@
     .seg-next{filter:drop-shadow(0 0 9px rgba(253,224,71,1))}
     .seg-walk-lit{stroke-width:11}
     @media (prefers-reduced-motion: reduce){.owl-sprite,.duo-node.is-active::before{animation:none}}
+
+    /* Coruja viva + motion graphics discreto no cenário */
+    .owl-figure{position:relative;display:inline-block;line-height:0}
+    .owl-ground-shadow{position:absolute;left:50%;bottom:-5px;width:64%;height:13px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(ellipse at center,rgba(0,0,0,.62),rgba(0,0,0,0) 68%);pointer-events:none}
+    .owl-idle{display:block;transform-origin:50% 94%;will-change:transform}
+    .owl-sprite{animation:none}
+    .trail-phase-block.is-live .trail-inline-owl .owl-idle{animation:owlAlive 7s ease-in-out infinite}
+    .trail-phase-block.is-live .trail-inline-owl .owl-ground-shadow{animation:owlShadowAlive 7s ease-in-out infinite}
+    @keyframes owlAlive{
+      0%,100%{transform:translateY(0) rotate(-1.6deg) scale(1.015,.985)}
+      9%{transform:translateY(-1px) rotate(-.6deg) scale(.992,1.012)}
+      18%{transform:translateY(0) rotate(1.4deg) scale(1.015,.985)}
+      27%{transform:translateY(-1px) rotate(2deg) scale(.992,1.012)}
+      36%{transform:translateY(0) rotate(.4deg) scale(1.015,.985)}
+      45%{transform:translateY(-2px) rotate(-2.4deg) scale(.99,1.015)}
+      54%{transform:translateY(0) rotate(-1deg) scale(1.02,.98)}
+      63%{transform:translateY(1px) rotate(.8deg) scale(1.05,.93)}
+      70%{transform:translateY(-17px) rotate(-3deg) scale(.94,1.09)}
+      77%{transform:translateY(0) rotate(1.5deg) scale(1.09,.9)}
+      84%{transform:translateY(-4px) rotate(-.8deg) scale(.985,1.02)}
+      92%{transform:translateY(0) rotate(-1.6deg) scale(1.015,.985)}
+    }
+    @keyframes owlShadowAlive{
+      0%,18%,36%,54%,92%,100%{transform:translateX(-50%) scaleX(1);opacity:.58}
+      9%,27%,45%{transform:translateX(-50%) scaleX(.94);opacity:.52}
+      63%{transform:translateX(-50%) scaleX(1.12);opacity:.66}
+      70%{transform:translateX(-50%) scaleX(.58);opacity:.34}
+      77%{transform:translateX(-50%) scaleX(1.16);opacity:.68}
+      84%{transform:translateX(-50%) scaleX(.86);opacity:.46}
+    }
+    .owl-figure.gesture-wave .owl-idle{animation:owlWave 1.25s ease-in-out}
+    .owl-figure.gesture-spin .owl-idle{animation:owlSpin 1.25s ease-in-out}
+    .owl-figure.gesture-hop .owl-idle{animation:owlHopFlip 1.25s ease-in-out}
+    .owl-figure.gesturing .owl-ground-shadow{animation:owlShadowGesture 1.25s ease-in-out}
+    @keyframes owlWave{0%,100%{transform:rotate(0) scale(1,1)}18%{transform:rotate(-9deg) scale(1.03,.96)}38%{transform:rotate(8deg) scale(.97,1.04)}58%{transform:rotate(-7deg) scale(1.02,.97)}78%{transform:rotate(5deg) scale(.99,1.02)}}
+    @keyframes owlSpin{0%{transform:rotate(0) translateY(0) scale(1,1)}35%{transform:rotate(180deg) translateY(-10px) scale(.92,1.08)}70%{transform:rotate(360deg) translateY(0) scale(1.08,.92)}100%{transform:rotate(360deg) scale(1,1)}}
+    @keyframes owlHopFlip{0%,100%{transform:translateY(0) rotate(0) scale(1,1)}22%{transform:translateY(2px) scale(1.1,.88)}55%{transform:translateY(-30px) rotate(360deg) scale(.94,1.08)}82%{transform:translateY(0) rotate(360deg) scale(1.1,.9)}}
+    @keyframes owlShadowGesture{0%,100%{transform:translateX(-50%) scaleX(1);opacity:.58}45%,60%{transform:translateX(-50%) scaleX(.55);opacity:.32}82%{transform:translateX(-50%) scaleX(1.15);opacity:.68}}
+    .trail-walker-owl .owl-idle{animation:none}
+    /* Câmera lenta (Ken Burns) + camadas de motion por cenário */
+    .trail-phase-block.is-live .world-scene-img{animation:kenBurns 24s ease-in-out infinite alternate;will-change:transform}
+    @keyframes kenBurns{from{transform:scale(1.03) translate(0,0)}to{transform:scale(1.11) translate(-1.6%,-2.2%)}}
+    .scene-motion{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+    .scene-motion>*{position:absolute;pointer-events:none}
+    .scene-fog{left:-45%;top:16%;width:90%;height:120px;border-radius:50%;background:radial-gradient(ellipse at center,rgba(255,255,255,.14),transparent 68%);filter:blur(6px)}
+    .scene-fog.fog-b{top:62%;opacity:.7}
+    .trail-phase-block.is-live .scene-fog{animation:fogDrift 26s ease-in-out infinite alternate}
+    .trail-phase-block.is-live .scene-fog.fog-b{animation-duration:34s;animation-direction:alternate-reverse}
+    @keyframes fogDrift{from{transform:translateX(0)}to{transform:translateX(85%)}}
+    .scene-dust{width:4px;height:4px;border-radius:50%;background:rgba(253,224,71,.75);box-shadow:0 0 7px rgba(253,224,71,.8);opacity:0}
+    .trail-phase-block.is-live .scene-dust{animation:dustRise linear infinite}
+    @keyframes dustRise{0%{transform:translateY(0) translateX(0);opacity:0}18%{opacity:.75}82%{opacity:.5}100%{transform:translateY(-190px) translateX(16px);opacity:0}}
+    .scene-leaf{top:-4%;width:11px;height:7px;border-radius:90% 4px 90% 4px;background:linear-gradient(135deg,rgba(74,222,128,.85),rgba(22,101,52,.85));opacity:0}
+    .trail-phase-block.is-live .scene-leaf{animation:leafFall linear infinite}
+    @keyframes leafFall{0%{transform:translateY(0) translateX(0) rotate(0);opacity:0}10%{opacity:.85}50%{transform:translateY(46vh) translateX(34px) rotate(230deg)}100%{transform:translateY(92vh) translateX(-18px) rotate(470deg);opacity:0}}
+    .scene-rain{inset:-12% 0;background:repeating-linear-gradient(103deg,transparent 0 17px,rgba(191,219,254,.20) 17px 18px,transparent 18px 34px);opacity:.55}
+    .trail-phase-block.is-live .scene-rain{animation:rainFall .55s linear infinite}
+    @keyframes rainFall{from{transform:translateY(-34px)}to{transform:translateY(0)}}
+    .scene-streak{left:-32%;width:30%;height:3px;border-radius:999px;background:linear-gradient(90deg,transparent,rgba(253,224,71,.9),rgba(255,255,255,.95));box-shadow:0 0 12px rgba(253,224,71,.75);opacity:0}
+    .scene-streak.streak-rev{background:linear-gradient(90deg,rgba(255,255,255,.95),rgba(248,113,113,.9),transparent);box-shadow:0 0 12px rgba(248,113,113,.7)}
+    .trail-phase-block.is-live .scene-streak{animation:streakPass 7.5s ease-in infinite}
+    .trail-phase-block.is-live .scene-streak.streak-rev{animation-name:streakPassRev}
+    @keyframes streakPass{0%,72%{transform:translateX(0);opacity:0}78%{opacity:.9}94%,100%{transform:translateX(470%);opacity:0}}
+    @keyframes streakPassRev{0%,72%{transform:translateX(470%);opacity:0}78%{opacity:.9}94%,100%{transform:translateX(0);opacity:0}}
+    .scene-glow{left:12%;top:12%;width:130px;height:130px;border-radius:50%;background:radial-gradient(circle,rgba(253,224,71,.30),transparent 66%)}
+    .scene-glow.glow-b{left:auto;right:9%;top:48%;width:100px;height:100px}
+    .trail-phase-block.is-live .scene-glow{animation:glowPulse 4.6s ease-in-out infinite alternate}
+    .trail-phase-block.is-live .scene-glow.glow-b{animation-delay:2.1s}
+    @keyframes glowPulse{from{opacity:.35;transform:scale(.9)}to{opacity:.95;transform:scale(1.14)}}
+    .scene-laser{left:-6%;top:34%;width:112%;height:2px;background:linear-gradient(90deg,transparent,rgba(74,222,128,.85),transparent);box-shadow:0 0 10px rgba(74,222,128,.8);transform:rotate(-7deg);opacity:.7}
+    .scene-laser.laser-b{top:64%;transform:rotate(6deg)}
+    .trail-phase-block.is-live .scene-laser{animation:laserSweep 9s ease-in-out infinite alternate}
+    .trail-phase-block.is-live .scene-laser.laser-b{animation-delay:3.4s}
+    @keyframes laserSweep{from{margin-top:-26px;opacity:.4}to{margin-top:30px;opacity:.85}}
+    @media (prefers-reduced-motion: reduce){
+      .trail-phase-block .world-scene-img,.scene-motion>*,.owl-figure .owl-idle,.owl-figure .owl-ground-shadow{animation:none!important}
+    }
     .trail-phase-banner{position:relative;z-index:2;display:inline-flex;align-items:center;gap:6px;background:rgba(8,10,16,0.65);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,0.14);border-radius:999px;padding:5px 14px;font-size:11.5px;font-weight:850;color:#f8fafc;margin:0 auto 10px}
     .chalkboard{background:radial-gradient(circle at 25% 15%,rgba(255,255,255,0.045),transparent 60%),#09110d;border:0!important;border-radius:18px;padding:13px 14px 12px;margin-top:10px;box-shadow:0 20px 46px rgba(0,0,0,0.78);font-family:"Patrick Hand","Plus Jakarta Sans",sans-serif;color:#f3f4ef}
     .post-answer-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:10px;padding:10px 12px;border-radius:14px;background:rgba(15,23,42,0.88);border:1px solid rgba(59,130,246,0.28);animation:chalkWrite .24s ease}
@@ -996,8 +1073,8 @@
 </div>
 <div class="fx-overlay" id="fxOverlay" aria-hidden="true"></div>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
-<script src="/sfx.js?v=20261230coruja3d" defer></script>
-<script src="/engine.js?v=20261230coruja3d" defer></script>
+<script src="/sfx.js?v=20261230corujaviva" defer></script>
+<script src="/engine.js?v=20261230corujaviva" defer></script>
 <script src="/app.js?v=20261230continua" defer></script>
 </body>
 </html>
