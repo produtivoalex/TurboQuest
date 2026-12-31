@@ -991,15 +991,17 @@
       ]
     };
     const trailWorlds = THEME_WORLDS[activeProductId] || THEME_WORLDS['gcm-parnaiba-2026'];
-    // Parallax profissional por mapa de profundidade (WebGL): a foto
-    // é deslocada por pixel conforme a profundidade (perto = claro),
-    // sem duplicar a cena. Só cena com depth map entra; as demais
-    // ficam com fundo fotográfico estático e limpo. Para plugar um
-    // novo cenário, basta adicionar a entrada aqui.
-    const SCENE_DEPTH = {
-      '/assets/scene-rodovia-prf.webp': '/assets/scene-rodovia-prf-depth.webp'
+    // Vídeo parallax leve por cenário: loop curto ping-pong (<800KB)
+    // sobre a foto, que continua embaixo como reserva instantânea.
+    // Para plugar um novo cenário, basta adicionar a entrada aqui.
+    const SCENE_VIDEO = {
+      '/assets/scene-rodovia-prf.webp': '/assets/scene-rodovia-prf.mp4',
+      '/assets/scene-orla-farol.webp': '/assets/scene-orla-farol.mp4'
     };
     const depthReduced = window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches;
+    // Economia: saveData ou rede 2g = sem baixar vídeo, fica a foto.
+    const tqConn = navigator.connection || null;
+    const sceneVideoOk = !depthReduced && !(tqConn && (tqConn.saveData || /2g/.test(tqConn.effectiveType || '')));
 
     function buildWorldSceneSvg(w) {
       const a = w.acc, m = w.mid;
@@ -1071,7 +1073,7 @@
       const block = document.createElement('div');
       block.className = 'trail-phase-block';
       block.style.background = world.bot;
-      let depthEntry = null;
+      let videoEntry = null;
       if (world.img) {
         const bgImg = document.createElement('img');
         bgImg.className = 'world-scene-img';
@@ -1081,13 +1083,23 @@
         bgImg.decoding = 'async';
         bgImg.setAttribute('aria-hidden', 'true');
         block.append(bgImg);
-        // Canvas WebGL por cima da foto (fallback: a própria foto).
-        if (SCENE_DEPTH[world.img] && !depthReduced) {
-          const canvas = document.createElement('canvas');
-          canvas.className = 'world-scene-canvas';
-          canvas.setAttribute('aria-hidden', 'true');
-          block.append(canvas);
-          depthEntry = { block, canvas, imgSrc: world.img, depthSrc: SCENE_DEPTH[world.img], gl: null, ready: false, failed: false, cur: { x: 0, y: 0 }, pointer: { x: 0, y: 0 } };
+        // Vídeo parallax por cima da foto (poster = a própria foto,
+        // que também fica embaixo: aparece instantâneo e o vídeo
+        // assume com fade quando baixar / vier do cache).
+        if (SCENE_VIDEO[world.img] && sceneVideoOk) {
+          const video = document.createElement('video');
+          video.className = 'world-scene-video';
+          video.muted = true;
+          video.loop = true;
+          video.playsInline = true;
+          video.preload = 'none';
+          video.poster = world.img;
+          video.src = SCENE_VIDEO[world.img];
+          video.setAttribute('aria-hidden', 'true');
+          video.setAttribute('tabindex', '-1');
+          video.addEventListener('canplay', () => video.classList.add('is-on'));
+          block.append(video);
+          videoEntry = { block, video, idx: phaseBlocks.length };
         }
         const shade = document.createElement('div');
         shade.className = 'world-scene-shade';
@@ -1179,184 +1191,74 @@
 
       stage.append(svg, inlineOwl, pathCol);
       block.append(fxLayer, banner, stage);
-      phaseBlocks.push({ block, stage, svg, inlineOwl, list: pData.list, world, depthEntry });
+      phaseBlocks.push({ block, stage, svg, inlineOwl, list: pData.list, world, videoEntry });
     }
     mapEl.replaceChildren(...phaseBlocks.map(p => p.block));
 
     const reducedMotion = depthReduced;
-    // Só anima (coruja, depth parallax) nas fases perto da tela.
+    // Só anima (coruja, vídeo) nas fases perto da tela.
     if (window.__tqTrailIO) window.__tqTrailIO.disconnect();
     if (window.__tqPxScroll) { window.removeEventListener('scroll', window.__tqPxScroll, true); window.__tqPxScroll = null; }
-    const depthEntries = phaseBlocks.map(p => p.depthEntry).filter(Boolean);
-    if (window.__tqDepthCleanup) window.__tqDepthCleanup();
-    if (depthEntries.length && !reducedMotion) {
-      // --- Depth-map parallax (WebGL) ---
-      // Fragment shader: uv deslocada por (profundidade-0.5)*offset.
-      // Perto (claro) anda mais, longe (escuro) anda menos: é o
-      // efeito 3D dos apps profissionais, sem duplicar a cena.
-      const VS = 'attribute vec2 p;varying vec2 vUv;void main(){vUv=p*0.5+0.5;gl_Position=vec4(p,0.0,1.0);}';
-      const FS = [
-        'precision mediump float;',
-        'varying vec2 vUv;',
-        'uniform sampler2D uImg;uniform sampler2D uDepth;',
-        'uniform vec2 uOffset;uniform vec2 uCoverScale;uniform vec2 uCoverOff;',
-        'void main(){',
-        '  vec2 uv = vUv * uCoverScale + uCoverOff;',
-        '  uv = (uv - 0.5) / 1.04 + 0.5;', // zoom de folga p/ borda nao vazar
-        '  float d = texture2D(uDepth, uv).r;',
-        '  vec2 duv = clamp(uv + (d - 0.5) * uOffset, 0.001, 0.999);',
-        '  gl_FragColor = texture2D(uImg, duv);',
-        '}'
-      ].join('\n');
-      const imgCache = new Map();
-      const loadImg = src => {
-        if (!imgCache.has(src)) {
-          imgCache.set(src, new Promise((res, rej) => {
-            const im = new Image();
-            im.onload = () => res(im);
-            im.onerror = rej;
-            im.src = src;
-          }));
-        }
-        return imgCache.get(src);
-      };
-      const compile = (gl, type, src) => {
-        const sh = gl.createShader(type);
-        gl.shaderSource(sh, src);
-        gl.compileShader(sh);
-        if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) throw new Error('shader');
-        return sh;
-      };
-      const makeTex = (gl, im, unit) => {
-        const tex = gl.createTexture();
-        gl.activeTexture(gl.TEXTURE0 + unit);
-        gl.bindTexture(gl.TEXTURE_2D, tex);
-        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
-        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
-        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
-        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
-        gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, true);
-        gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, im);
-        return tex;
-      };
-      const initEntry = async e => {
-        if (e.gl || e.failed || e.initPromise) return e.initPromise;
-        e.initPromise = (async () => {
-          try {
-            const [img, depth] = await Promise.all([loadImg(e.imgSrc), loadImg(e.depthSrc)]);
-            const gl = e.canvas.getContext('webgl', { antialias: false, alpha: false, depth: false, stencil: false, powerPreference: 'low-power' })
-              || e.canvas.getContext('experimental-webgl');
-            if (!gl) throw new Error('sem webgl');
-            const prog = gl.createProgram();
-            gl.attachShader(prog, compile(gl, gl.VERTEX_SHADER, VS));
-            gl.attachShader(prog, compile(gl, gl.FRAGMENT_SHADER, FS));
-            gl.linkProgram(prog);
-            if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) throw new Error('link');
-            gl.useProgram(prog);
-            const buf = gl.createBuffer();
-            gl.bindBuffer(gl.ARRAY_BUFFER, buf);
-            gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
-            const loc = gl.getAttribLocation(prog, 'p');
-            gl.enableVertexAttribArray(loc);
-            gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
-            gl.uniform1i(gl.getUniformLocation(prog, 'uImg'), 0);
-            gl.uniform1i(gl.getUniformLocation(prog, 'uDepth'), 1);
-            makeTex(gl, img, 0);
-            makeTex(gl, depth, 1);
-            e.gl = gl;
-            e.prog = prog;
-            e.imgAspect = img.naturalWidth / img.naturalHeight;
-            e.uOffset = gl.getUniformLocation(prog, 'uOffset');
-            e.uCoverScale = gl.getUniformLocation(prog, 'uCoverScale');
-            e.uCoverOff = gl.getUniformLocation(prog, 'uCoverOff');
-            e.ready = true;
-            e.canvas.classList.add('is-on');
-          } catch (err) {
-            e.failed = true;
-            e.canvas.remove(); // fallback: foto estática limpa
-          } finally {
-            e.initPromise = null;
+    if (window.__tqVideoCleanup) window.__tqVideoCleanup();
+    const videoEntries = phaseBlocks.map(p => p.videoEntry).filter(Boolean);
+    if (videoEntries.length) {
+      // Pré-carregamento instantâneo: fase visível toca; vizinhas
+      // (anterior/seguinte) baixam em segundo plano com preload=auto;
+      // fases longe ficam preload=none e pausadas. O service worker
+      // guarda o mp4 em cache persistente, então da segunda visita
+      // em diante o vídeo vem do aparelho, sem rede.
+      const visibleIdx = new Set();
+      const safePlay = v => { try { const p = v.play(); if (p && p.catch) p.catch(() => {}); } catch (err) { /* jsdom/sem gesto */ } };
+      const safePause = v => { try { v.pause(); } catch (err) { /* ok */ } };
+      const updateVideos = () => {
+        for (const e of videoEntries) {
+          const dist = visibleIdx.size ? Math.min(...[...visibleIdx].map(i => Math.abs(i - e.idx))) : 99;
+          if (dist === 0 && !document.hidden) {
+            if (e.video.preload !== 'auto') e.video.preload = 'auto';
+            safePlay(e.video);
+          } else if (dist === 1) {
+            safePause(e.video);
+            if (e.video.preload !== 'auto') {
+              e.video.preload = 'auto';
+              try { e.video.load(); } catch (err) { /* ok */ }
+            }
+          } else {
+            safePause(e.video);
+            if (e.video.preload !== 'none') e.video.preload = 'none';
           }
-        })();
-        return e.initPromise;
-      };
-      const teardownEntry = e => {
-        if (!e.gl) return;
-        try { e.gl.getExtension('WEBGL_lose_context')?.loseContext(); } catch (err) { /* ok */ }
-        e.gl = null;
-        e.ready = false;
-        e.canvas.classList.remove('is-on');
-      };
-      // Inclinação leve por toque/mouse sobre a fase.
-      const onPointer = ev => {
-        for (const e of depthEntries) {
-          if (!e.block.classList.contains('is-live')) continue;
-          const r = e.block.getBoundingClientRect();
-          if (ev.clientY < r.top || ev.clientY > r.bottom) { e.pointer.x = 0; e.pointer.y = 0; continue; }
-          e.pointer.x = Math.max(-1, Math.min(1, ((ev.clientX - r.left) / r.width) * 2 - 1));
-          e.pointer.y = Math.max(-1, Math.min(1, ((ev.clientY - r.top) / r.height) * 2 - 1));
         }
       };
-      window.addEventListener('pointermove', onPointer, { passive: true });
-      let rafId = null;
-      const renderLoop = () => {
-        rafId = null;
-        if (document.hidden) return;
-        const vh = window.innerHeight || 800;
-        let anyLive = false;
-        for (const e of depthEntries) {
-          if (!e.block.classList.contains('is-live') || e.failed) continue;
-          anyLive = true;
-          if (!e.ready) { initEntry(e); continue; }
-          const r = e.block.getBoundingClientRect();
-          if (!r.width || !r.height) continue;
-          const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
-          const cw = Math.min(720, Math.round(r.width * dpr));
-          const ch = Math.round(cw * r.height / r.width);
-          if (e.canvas.width !== cw || e.canvas.height !== ch) { e.canvas.width = cw; e.canvas.height = ch; }
-          const gl = e.gl;
-          gl.viewport(0, 0, cw, ch);
-          // Progresso da fase na viewport: -1 (embaixo) .. 1 (em cima)
-          const prog = Math.max(-1, Math.min(1, (vh / 2 - (r.top + r.height / 2)) / (vh / 2 + r.height / 2)));
-          const tx = e.pointer.x * 0.012;
-          const ty = prog * 0.02 + e.pointer.y * 0.006;
-          e.cur.x += (tx - e.cur.x) * 0.08; // suavização profissional
-          e.cur.y += (ty - e.cur.y) * 0.08;
-          // object-fit: cover, object-position center 30%
-          const ca = cw / ch, ia = e.imgAspect || 0.5625;
-          let sx = 1, sy = 1;
-          if (ca > ia) sy = ia / ca; else sx = ca / ia;
-          gl.uniform2f(e.uCoverScale, sx, sy);
-          gl.uniform2f(e.uCoverOff, (1 - sx) / 2, (1 - sy) * 0.7);
-          gl.uniform2f(e.uOffset, e.cur.x, -e.cur.y);
-          gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
-        }
-        if (anyLive) rafId = requestAnimationFrame(renderLoop);
+      const onVisibility = () => updateVideos();
+      document.addEventListener('visibilitychange', onVisibility);
+      let visIO = null;
+      if ('IntersectionObserver' in window) {
+        visIO = new IntersectionObserver(entries => {
+          for (const en of entries) {
+            const e = videoEntries.find(v => v.block === en.target);
+            if (!e) continue;
+            if (en.isIntersecting) visibleIdx.add(e.idx); else visibleIdx.delete(e.idx);
+          }
+          updateVideos();
+        }, { rootMargin: '0px', threshold: 0.12 });
+        videoEntries.forEach(e => visIO.observe(e.block));
+      } else if (videoEntries[0]) {
+        visibleIdx.add(videoEntries[0].idx);
+        updateVideos();
+      }
+      window.__tqVideoCleanup = () => {
+        if (visIO) visIO.disconnect();
+        document.removeEventListener('visibilitychange', onVisibility);
+        videoEntries.forEach(e => safePause(e.video));
+        window.__tqVideoCleanup = null;
       };
-      const kick = () => { if (!rafId) rafId = requestAnimationFrame(renderLoop); };
-      window.__tqDepthCleanup = () => {
-        if (rafId) cancelAnimationFrame(rafId);
-        window.removeEventListener('pointermove', onPointer);
-        depthEntries.forEach(teardownEntry);
-        window.__tqDepthCleanup = null;
-      };
-      window.__tqDepthKick = kick;
-      window.__tqDepthTeardown = teardownEntry;
-      kick();
     }
     if ('IntersectionObserver' in window && !reducedMotion) {
       window.__tqTrailIO = new IntersectionObserver(entries => {
-        for (const e of entries) {
-          e.target.classList.toggle('is-live', e.isIntersecting);
-          const de = depthEntries.find(d => d.block === e.target);
-          if (de && !e.isIntersecting && window.__tqDepthTeardown) window.__tqDepthTeardown(de);
-        }
-        if (window.__tqDepthKick) window.__tqDepthKick();
+        for (const e of entries) e.target.classList.toggle('is-live', e.isIntersecting);
       }, { rootMargin: '240px 0px' });
       phaseBlocks.forEach(p => window.__tqTrailIO.observe(p.block));
     } else {
       phaseBlocks.forEach(p => p.block.classList.add('is-live'));
-      if (window.__tqDepthKick) window.__tqDepthKick();
     }
     // Gestos ocasionais da coruja ociosa (aceno, giro, saltinho) só
     // nas fases visíveis, em intervalos irregulares.
