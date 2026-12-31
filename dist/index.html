@@ -318,7 +318,7 @@
     .trail-phase-block::before,.trail-phase-block::after{content:"";position:absolute;left:0;right:0;height:56px;pointer-events:none;z-index:1}
     .trail-phase-block::before{top:0;background:linear-gradient(180deg,rgba(7,10,18,0.78),transparent)}
     .trail-phase-block::after{bottom:0;background:linear-gradient(0deg,rgba(7,10,18,0.82),transparent)}
-    .world-scene-svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;z-index:0;opacity:.92}
+    .world-scene-svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;z-index:0;opacity:.92;filter:brightness(.62) saturate(.9)}
     .world-fx-layer{position:absolute;inset:0;pointer-events:none;z-index:0;overflow:hidden}
     .world-elem{position:absolute;opacity:.38;animation:worldFloat 9s ease-in-out infinite}
     .world-elem.drift{animation:worldDrift 16s linear infinite}
@@ -373,7 +373,8 @@
     .duo-label b{font-size:13px}
     .duo-label small{font-size:11.5px;color:#bfdbfe}
     .trail-phase-banner{background:rgba(8,12,24,.68);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.2);padding:7px 18px;font-size:12.5px;box-shadow:0 10px 24px rgba(0,0,0,.5)}
-    .world-scene-shade{background:radial-gradient(ellipse at 50% 42%,rgba(5,8,16,.16) 0%,rgba(5,8,16,.34) 55%,rgba(5,8,16,.72) 100%),linear-gradient(180deg,rgba(5,8,16,.45),transparent 30%,transparent 70%,rgba(5,8,16,.6))}
+    /* Fundo escurecido ~50% (pedido do Alex): ênfase nos nós/coruja e disfarça a qualidade do vídeo */
+    .world-scene-shade{background:radial-gradient(ellipse at 50% 42%,rgba(5,8,20,.48) 0%,rgba(5,8,20,.58) 55%,rgba(5,8,20,.84) 100%),linear-gradient(180deg,rgba(5,8,20,.62),rgba(5,8,20,.28) 30%,rgba(5,8,20,.28) 70%,rgba(5,8,20,.78))}
     .seg-done{filter:drop-shadow(0 0 7px rgba(251,191,36,.9))}
     .seg-next{filter:drop-shadow(0 0 9px rgba(253,224,71,1))}
     .seg-walk-lit{stroke-width:11}
@@ -1043,8 +1044,8 @@
 </div>
 <div class="fx-overlay" id="fxOverlay" aria-hidden="true"></div>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
-<script src="/sfx.js?v=20261230cinemahq" defer></script>
-<script src="/engine.js?v=20261230cinemahq" defer></script>
+<script src="/sfx.js?v=20261230escuro" defer></script>
+<script src="/engine.js?v=20261230escuro" defer></script>
 <script src="/app.js?v=20261230continua" defer></script>
 </body>
 </html>
