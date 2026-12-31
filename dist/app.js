@@ -994,9 +994,16 @@
     // Vídeo parallax leve por cenário: loop curto ping-pong (<800KB)
     // sobre a foto, que continua embaixo como reserva instantânea.
     // Para plugar um novo cenário, basta adicionar a entrada aqui.
+    // Cinemagraph por cenário: foto de filme congelada, só um elemento vivo.
     const SCENE_VIDEO = {
-      '/assets/scene-rodovia-prf.webp': '/assets/scene-rodovia-prf.mp4',
-      '/assets/scene-orla-farol.webp': '/assets/scene-orla-farol.mp4'
+      '/assets/scene-presidio-presidiaria.webp': '/assets/scene-presidio-presidiaria.mp4',
+      '/assets/scene-patrulha-noturna.webp': '/assets/scene-patrulha-noturna.mp4',
+      '/assets/scene-orla-farol.webp': '/assets/scene-orla-farol.mp4',
+      '/assets/scene-cruzamento.webp': '/assets/scene-cruzamento.mp4',
+      '/assets/scene-presidio-guarda.webp': '/assets/scene-presidio-guarda.mp4',
+      '/assets/scene-cofre.webp': '/assets/scene-cofre.mp4',
+      '/assets/scene-mansao.webp': '/assets/scene-mansao.mp4',
+      '/assets/scene-rodovia-prf.webp': '/assets/scene-rodovia-prf.mp4'
     };
     const depthReduced = window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches;
     // Economia: saveData ou rede 2g = sem baixar vídeo, fica a foto.
