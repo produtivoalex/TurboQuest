@@ -28,6 +28,7 @@ export async function onRequestPost({ request, env }) {
   }
   const raw = await env.TQ_SYNC.get(`lb:${week}`);
   const map = raw ? JSON.parse(raw) : {};
+  const prev = map[id];
   map[id] = {
     id,
     name: String(body.name || 'Concurseiro').replace(/[<>&"'`]/g, '').trim().slice(0, 24) || 'Concurseiro',
@@ -38,6 +39,7 @@ export async function onRequestPost({ request, env }) {
   const sorted = Object.values(map).sort((a, b) => (b.xp || 0) - (a.xp || 0)).slice(0, 100);
   const pruned = {};
   for (const p of sorted) pruned[p.id] = p;
-  await env.TQ_SYNC.put(`lb:${week}`, JSON.stringify(pruned));
+  const unchanged = prev && prev.name === map[id].name && prev.avatar === map[id].avatar && prev.xp === map[id].xp;
+  if (!unchanged) await env.TQ_SYNC.put(`lb:${week}`, JSON.stringify(pruned));
   return Response.json({ ok: true, players: sorted }, { headers: { 'cache-control': 'no-store' } });
 }

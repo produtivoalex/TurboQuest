@@ -65,9 +65,17 @@
   }
 
   let pinSyncInFlight = false;
+  let lastPinPushAt = 0, pinPushDirty = false, pinPushGen = 0;
+  const PIN_PUSH_MIN_MS = 60000; // cota KV gratuita: 1.000 escritas/dia p/ todos; push no máx. 1/min por aparelho
+  function schedulePinPush() {
+    clearTimeout(pinSyncTimer);
+    const wait = Math.max(1100, PIN_PUSH_MIN_MS - (Date.now() - lastPinPushAt));
+    pinSyncTimer = setTimeout(() => pullAndMergePinSync(true), wait);
+  }
   async function pullAndMergePinSync(pushAfter = false) {
     const savedPin = localStorage.getItem('tq-sync-pin') || '';
-    if (!/^\d{4}$/.test(savedPin) || pinSyncInFlight) return;
+    if (!/^\d{4}$/.test(savedPin)) return;
+    if (pinSyncInFlight) { if (pushAfter && pinPushDirty) schedulePinPush(); return; }
     pinSyncInFlight = true;
     try {
       const getRes = await fetch('/api/sync', { cache: 'no-store', headers: { 'x-tq-pin': savedPin } });
@@ -84,13 +92,23 @@
         }
       }
       if (pushAfter) {
-        await fetch('/api/sync', {
+        const gen = pinPushGen;
+        lastPinPushAt = Date.now();
+        const postRes = await fetch('/api/sync', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ pin: savedPin, payload: state })
         });
+        // Só limpa o pendente se nada mais novo foi salvo durante o envio;
+        // se o push falhar, o estado continua pendente p/ o próximo ciclo/flush.
+        if (postRes.ok && gen === pinPushGen) pinPushDirty = false;
+        else if (pinPushDirty) schedulePinPush();
       }
-    } catch {} finally {
+    } catch {
+      // Falha (ex.: offline): tenta de novo só no próximo ciclo de 1 min,
+      // sem martelar a rede; o estado pendente não se perde.
+      if (pushAfter && pinPushDirty) { lastPinPushAt = Date.now(); schedulePinPush(); }
+    } finally {
       pinSyncInFlight = false;
     }
   }
@@ -105,8 +123,9 @@
     }
     const savedPin = localStorage.getItem('tq-sync-pin') || '';
     if (/^\d{4}$/.test(savedPin)) {
-      clearTimeout(pinSyncTimer);
-      pinSyncTimer = setTimeout(() => pullAndMergePinSync(true), 1100);
+      pinPushDirty = true;
+      pinPushGen++;
+      schedulePinPush();
     }
   }
 
@@ -5332,13 +5351,16 @@
 
   function flushPinSyncKeepalive() {
     const savedPin = localStorage.getItem('tq-sync-pin') || '';
-    if (!/^\d{4}$/.test(savedPin)) return;
+    if (!/^\d{4}$/.test(savedPin) || !pinPushDirty) return;
+    const gen = pinPushGen;
+    pinPushDirty = false; lastPinPushAt = Date.now();
     fetch('/api/sync', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ pin: savedPin, payload: state }),
       keepalive: true
-    }).catch(() => {});
+    }).then(res => { if (!res.ok && gen === pinPushGen) pinPushDirty = true; })
+      .catch(() => { if (gen === pinPushGen) pinPushDirty = true; });
   }
 
   document.addEventListener('visibilitychange', () => {
@@ -5352,7 +5374,7 @@
     if (session) persistSession();
     flushPinSyncKeepalive();
   });
-  window.addEventListener('online', () => { if (dirty) syncProgress(); pullAndMergePinSync(true); });
+  window.addEventListener('online', () => { if (dirty) syncProgress(); if (pinPushDirty) schedulePinPush(); else pullAndMergePinSync(false); });
   window.addEventListener('focus', () => pullAndMergePinSync(false));
   document.addEventListener('visibilitychange', () => { if (!document.hidden) pullAndMergePinSync(false); });
   setInterval(() => pullAndMergePinSync(false), 25000);

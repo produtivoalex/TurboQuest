@@ -66,6 +66,8 @@ export async function onRequestPost({ request, env }) {
   if (rateLimited(request)) {
     return Response.json({ ok: false, error: 'Muitas tentativas. Aguarde um minuto.' }, { status: 429 });
   }
-  await env.TQ_SYNC.put(`pin:${pin}`, JSON.stringify(body.payload));
+  const serialized = JSON.stringify(body.payload);
+  const existing = await env.TQ_SYNC.get(`pin:${pin}`);
+  if (existing !== serialized) await env.TQ_SYNC.put(`pin:${pin}`, serialized);
   return Response.json({ ok: true, saved: true, updatedAt: Date.now() });
 }
